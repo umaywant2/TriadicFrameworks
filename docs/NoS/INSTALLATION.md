@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_INSTALLATION_" src="https://github.com/user-attachments/assets/dcada8b8-2bd2-4b2b-9434-061fefa7cd2a" />
+
 # Installing NawderOS 🛠️  
 *(RTT‑Aware, Minimal, and Reversible)*
 
