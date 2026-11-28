@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_Distributed_System_Using_RTT_" src="https://github.com/user-attachments/assets/d148c834-b698-487e-bc1c-0af2252f4628" />
+
 ## Assignment: Instrument a Distributed System Using RTT 🌐  
 *(Observing Coherence Without Coordination)*
 
