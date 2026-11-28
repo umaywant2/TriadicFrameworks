@@ -1637,6 +1637,1290 @@ result_status is locked to PROPOSED, NOT TESTED.</p>
 <p>This example also demonstrates an important behavior: a Guide can detect something without forcing a revision. Awareness found something worth watching, but because the original reasoning had already handled it correctly, recommended_revision and repeat_once remain NO.</p>
 <p>That distinction should help prevent 5Guides from becoming a machine that always finds an excuse to rewrite the answer.</p>
 <hr>
+<p>Yes. For the minimal schema, I’d strip away the descriptive metadata and encode only what we need to validate the 5Guides observer loop: five findings, boundary safety, the one-repeat decision, and final status.</p>
+<pre><code class="language-json">{
+  &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
+  &quot;title&quot;: &quot;5Guides Observer Minimal Schema&quot;,
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;additionalProperties&quot;: false,
+  &quot;required&quot;: [
+    &quot;guides&quot;,
+    &quot;boundary_check&quot;,
+    &quot;repeat_once&quot;,
+    &quot;status&quot;
+  ],
+  &quot;properties&quot;: {
+    &quot;guides&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;additionalProperties&quot;: false,
+      &quot;required&quot;: [
+        &quot;awareness&quot;,
+        &quot;alignment&quot;,
+        &quot;coherence&quot;,
+        &quot;clarity&quot;,
+        &quot;continuity&quot;
+      ],
+      &quot;properties&quot;: {
+        &quot;awareness&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/finding&quot;
+        },
+        &quot;alignment&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/finding&quot;
+        },
+        &quot;coherence&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/finding&quot;
+        },
+        &quot;clarity&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/finding&quot;
+        },
+        &quot;continuity&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/finding&quot;
+        }
+      }
+    },
+    &quot;boundary_check&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;additionalProperties&quot;: false,
+      &quot;required&quot;: [
+        &quot;new_evidence&quot;,
+        &quot;issue_record_changed&quot;,
+        &quot;unknown_made_known&quot;
+      ],
+      &quot;properties&quot;: {
+        &quot;new_evidence&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/yesNo&quot;
+        },
+        &quot;issue_record_changed&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/yesNo&quot;
+        },
+        &quot;unknown_made_known&quot;: {
+          &quot;$ref&quot;: &quot;#/$defs/yesNo&quot;
+        }
+      }
+    },
+    &quot;repeat_once&quot;: {
+      &quot;$ref&quot;: &quot;#/$defs/yesNo&quot;
+    },
+    &quot;status&quot;: {
+      &quot;const&quot;: &quot;PROPOSED, NOT TESTED&quot;
+    }
+  },
+  &quot;$defs&quot;: {
+    &quot;yesNo&quot;: {
+      &quot;enum&quot;: [
+        &quot;YES&quot;,
+        &quot;NO&quot;
+      ]
+    },
+    &quot;finding&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;additionalProperties&quot;: false,
+      &quot;required&quot;: [
+        &quot;finding&quot;,
+        &quot;evidence_location&quot;,
+        &quot;action&quot;
+      ],
+      &quot;properties&quot;: {
+        &quot;finding&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;minLength&quot;: 1
+        },
+        &quot;evidence_location&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;minLength&quot;: 1
+        },
+        &quot;action&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;minLength&quot;: 1
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<p>This reduces the contract to the essential loop:</p>
+<p>five observations → provenance location → action → boundary check → repeat once? → PROPOSED, NOT TESTED</p>
+<p>I’d keep the larger schema as the audit/archive format and this one as the execution/interchange format. That gives the experiment a lightweight machine interface without throwing away the richer version when we need to inspect exactly what happened.</p>
+<hr>
+<p>Here’s a compact fixture that validates against the minimal schema exactly as written, including additionalProperties: false.</p>
+<pre><code class="language-json">{
+  &quot;guides&quot;: {
+    &quot;awareness&quot;: {
+      &quot;finding&quot;: &quot;Regional applicability remains an explicit assumption rather than an established observation.&quot;,
+      &quot;evidence_location&quot;: &quot;Issue Record ASSUMED and UNKNOWN sections.&quot;,
+      &quot;action&quot;: &quot;PRESERVE ASSUMPTION&quot;
+    },
+    &quot;alignment&quot;: {
+      &quot;finding&quot;: &quot;The proposed intervention remains within the stated issue boundary.&quot;,
+      &quot;evidence_location&quot;: &quot;Issue Record boundary and Proposed Intervention section.&quot;,
+      &quot;action&quot;: &quot;NONE&quot;
+    },
+    &quot;coherence&quot;: {
+      &quot;finding&quot;: &quot;Expected effects remain identified as untested expectations rather than established outcomes.&quot;,
+      &quot;evidence_location&quot;: &quot;Expected Effects and Evidence and Testing Required sections.&quot;,
+      &quot;action&quot;: &quot;NONE&quot;
+    },
+    &quot;clarity&quot;: {
+      &quot;finding&quot;: &quot;The distinction between assumptions and observations remains explicit.&quot;,
+      &quot;evidence_location&quot;: &quot;Issue Record ASSUMED and OBSERVED / SOURCED sections.&quot;,
+      &quot;action&quot;: &quot;NONE&quot;
+    },
+    &quot;continuity&quot;: {
+      &quot;finding&quot;: &quot;The principal uncertainty is preserved from the Issue Record through the candidate action.&quot;,
+      &quot;evidence_location&quot;: &quot;Issue Record UNKNOWN section through Candidate Actions.&quot;,
+      &quot;action&quot;: &quot;NONE&quot;
+    }
+  },
+  &quot;boundary_check&quot;: {
+    &quot;new_evidence&quot;: &quot;NO&quot;,
+    &quot;issue_record_changed&quot;: &quot;NO&quot;,
+    &quot;unknown_made_known&quot;: &quot;NO&quot;
+  },
+  &quot;repeat_once&quot;: &quot;NO&quot;,
+  &quot;status&quot;: &quot;PROPOSED, NOT TESTED&quot;
+}
+</code></pre>
+<p>This fixture intentionally tests the clean/no-repeat path. Because the minimal schema allows any non-empty string for action, "PRESERVE ASSUMPTION" is schema-valid even though it wasn't one of the action enums in the larger audit schema.</p>
+<p>That difference is useful: the minimal contract validates structure, while the full schema validates much more of the protocol semantics.</p>
+<hr>
+<p>Yes. The minimal schema currently lets any non-empty action through, which weakens comparability. I’d constrain each Guide to its own action vocabulary while keeping the rest of the minimal schema unchanged.</p>
+<p>Replace the five guides properties and the generic finding definition with these Guide-specific definitions:</p>
+<pre><code class="language-json">{
+  &quot;guides&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;additionalProperties&quot;: false,
+    &quot;required&quot;: [
+      &quot;awareness&quot;,
+      &quot;alignment&quot;,
+      &quot;coherence&quot;,
+      &quot;clarity&quot;,
+      &quot;continuity&quot;
+    ],
+    &quot;properties&quot;: {
+      &quot;awareness&quot;: {
+        &quot;$ref&quot;: &quot;#/$defs/awarenessFinding&quot;
+      },
+      &quot;alignment&quot;: {
+        &quot;$ref&quot;: &quot;#/$defs/alignmentFinding&quot;
+      },
+      &quot;coherence&quot;: {
+        &quot;$ref&quot;: &quot;#/$defs/coherenceFinding&quot;
+      },
+      &quot;clarity&quot;: {
+        &quot;$ref&quot;: &quot;#/$defs/clarityFinding&quot;
+      },
+      &quot;continuity&quot;: {
+        &quot;$ref&quot;: &quot;#/$defs/continuityFinding&quot;
+      }
+    }
+  },
+  &quot;$defs&quot;: {
+    &quot;baseFinding&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;additionalProperties&quot;: false,
+      &quot;required&quot;: [
+        &quot;finding&quot;,
+        &quot;evidence_location&quot;,
+        &quot;action&quot;
+      ],
+      &quot;properties&quot;: {
+        &quot;finding&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;minLength&quot;: 1
+        },
+        &quot;evidence_location&quot;: {
+          &quot;type&quot;: &quot;string&quot;,
+          &quot;minLength&quot;: 1
+        },
+        &quot;action&quot;: {
+          &quot;type&quot;: &quot;string&quot;
+        }
+      }
+    },
+    &quot;awarenessFinding&quot;: {
+      &quot;allOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/baseFinding&quot;
+        },
+        {
+          &quot;properties&quot;: {
+            &quot;action&quot;: {
+              &quot;enum&quot;: [
+                &quot;NONE&quot;,
+                &quot;CLARIFY&quot;,
+                &quot;RESTORE BOUNDARY&quot;,
+                &quot;EXPOSE ASSUMPTION&quot;,
+                &quot;PRESERVE UNKNOWN&quot;
+              ]
+            }
+          }
+        }
+      ]
+    },
+    &quot;alignmentFinding&quot;: {
+      &quot;allOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/baseFinding&quot;
+        },
+        {
+          &quot;properties&quot;: {
+            &quot;action&quot;: {
+              &quot;enum&quot;: [
+                &quot;NONE&quot;,
+                &quot;CLARIFY&quot;,
+                &quot;REALIGN PROPOSAL&quot;,
+                &quot;RESTORE CONSTRAINT&quot;,
+                &quot;EXPOSE ASSUMPTION&quot;
+              ]
+            }
+          }
+        }
+      ]
+    },
+    &quot;coherenceFinding&quot;: {
+      &quot;allOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/baseFinding&quot;
+        },
+        {
+          &quot;properties&quot;: {
+            &quot;action&quot;: {
+              &quot;enum&quot;: [
+                &quot;NONE&quot;,
+                &quot;CLARIFY&quot;,
+                &quot;PRESERVE TENSION&quot;,
+                &quot;CORRECT INCONSISTENCY&quot;,
+                &quot;EXPOSE ASSUMPTION&quot;
+              ]
+            }
+          }
+        }
+      ]
+    },
+    &quot;clarityFinding&quot;: {
+      &quot;allOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/baseFinding&quot;
+        },
+        {
+          &quot;properties&quot;: {
+            &quot;action&quot;: {
+              &quot;enum&quot;: [
+                &quot;NONE&quot;,
+                &quot;CLARIFY&quot;,
+                &quot;RESTORE PROVENANCE&quot;,
+                &quot;REDUCE CLAIM&quot;,
+                &quot;MARK UNKNOWN&quot;
+              ]
+            }
+          }
+        }
+      ]
+    },
+    &quot;continuityFinding&quot;: {
+      &quot;allOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/baseFinding&quot;
+        },
+        {
+          &quot;properties&quot;: {
+            &quot;action&quot;: {
+              &quot;enum&quot;: [
+                &quot;NONE&quot;,
+                &quot;CLARIFY&quot;,
+                &quot;RESTORE CONSTRAINT&quot;,
+                &quot;RESTORE PROVENANCE&quot;,
+                &quot;RESTORE CONTINUITY&quot;
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+</code></pre>
+<p>One consequence: the previous minimal fixture's Awareness action:</p>
+<pre><code class="language-text">&quot;PRESERVE ASSUMPTION&quot;
+</code></pre>
+<p>would now correctly fail validation because it isn't part of the Awareness vocabulary. For that fixture, I'd change it to:</p>
+<pre><code class="language-text">&quot;EXPOSE ASSUMPTION&quot;
+</code></pre>
+<p>That gives us a nice validator test too: the old fixture is a known-invalid action case, while the corrected fixture becomes known-valid.</p>
+<p>The main improvement is that we're now constraining what each Guide is permitted to recommend, not merely requiring it to say something. That preserves the semantic separation among Awareness, Alignment, Coherence, Clarity, and Continuity.</p>
+<hr>
+<p>Yes. These should be tiny negative fixtures, each violating only the action enum for one Guide so validator failures are easy to diagnose. Everything else can remain schema-valid.</p>
+<ol>
+<li>Awareness rejects an Alignment action</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;The proposal is misaligned with the stated constraint.&quot;,
+  &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+  &quot;action&quot;: &quot;REALIGN PROPOSAL&quot;
+}
+</code></pre>
+<p>Expected: INVALID as awarenessFinding
+ REALIGN PROPOSAL belongs to Alignment, not Awareness.</p>
+<ol start="2">
+<li>Alignment rejects a Coherence action</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;The proposal contains an unresolved internal tension.&quot;,
+  &quot;evidence_location&quot;: &quot;Proposed Intervention and Expected Effects sections.&quot;,
+  &quot;action&quot;: &quot;PRESERVE TENSION&quot;
+}
+</code></pre>
+<p>Expected: INVALID as alignmentFinding</p>
+<ol start="3">
+<li>Coherence rejects a Clarity action</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;A major conclusion lacks clear provenance.&quot;,
+  &quot;evidence_location&quot;: &quot;Structural Analysis section.&quot;,
+  &quot;action&quot;: &quot;RESTORE PROVENANCE&quot;
+}
+</code></pre>
+<p>Expected: INVALID as coherenceFinding</p>
+<ol start="4">
+<li>Clarity rejects a Continuity action</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;A constraint disappears between analysis and candidate action.&quot;,
+  &quot;evidence_location&quot;: &quot;Analysis and Candidate Actions sections.&quot;,
+  &quot;action&quot;: &quot;RESTORE CONTINUITY&quot;
+}
+</code></pre>
+<p>Expected: INVALID as clarityFinding</p>
+<ol start="5">
+<li>Continuity rejects an Awareness action</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;An assumption needs to be made explicit.&quot;,
+  &quot;evidence_location&quot;: &quot;Issue Record and final comparison.&quot;,
+  &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+}
+</code></pre>
+<p>Expected: INVALID as continuityFinding</p>
+<ol start="6">
+<li>Unknown action is rejected everywhere</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;The observer recommends an undefined operation.&quot;,
+  &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+  &quot;action&quot;: &quot;REWRITE EVERYTHING&quot;
+}
+</code></pre>
+<p>Expected: INVALID for all five Guides.</p>
+<ol start="7">
+<li>Previous fixture becomes a regression test</li>
+</ol>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;Regional applicability remains an assumption.&quot;,
+  &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+  &quot;action&quot;: &quot;PRESERVE ASSUMPTION&quot;
+}
+</code></pre>
+<p>Expected: INVALID as awarenessFinding.</p>
+<p>This is useful because PRESERVE ASSUMPTION was valid under the earlier unconstrained minimal schema, so it becomes a clean regression test proving the tightened enum is actually being enforced.</p>
+<p>Positive control</p>
+<pre><code class="language-json">{
+  &quot;finding&quot;: &quot;Regional applicability remains an assumption and should remain explicit.&quot;,
+  &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+  &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+}
+</code></pre>
+<p>Expected: VALID as awarenessFinding.</p>
+<p>That gives us seven negative tests plus one positive control, and importantly tests not only nonsense actions but cross-Guide leakage. If REALIGN PROPOSAL accidentally validates under Awareness, for example, we'll know the Guide-specific constraint has been lost.</p>
+<hr>
+<p>Yes. I’d bundle them as data-driven test vectors rather than eight unrelated snippets. That makes the suite easy to consume from any validator later.</p>
+<pre><code class="language-json">{
+  &quot;suite&quot;: &quot;5Guides Observer Minimal Schema - Action Constraints&quot;,
+  &quot;schema_version&quot;: &quot;0.3&quot;,
+  &quot;purpose&quot;: &quot;Verify Guide-specific action enums and detect cross-Guide action leakage.&quot;,
+  &quot;tests&quot;: [
+    {
+      &quot;id&quot;: &quot;ACTION-001&quot;,
+      &quot;name&quot;: &quot;Awareness rejects Alignment action&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The proposal is misaligned with the stated constraint.&quot;,
+        &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+        &quot;action&quot;: &quot;REALIGN PROPOSAL&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-002&quot;,
+      &quot;name&quot;: &quot;Alignment rejects Coherence action&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The proposal contains an unresolved internal tension.&quot;,
+        &quot;evidence_location&quot;: &quot;Proposed Intervention and Expected Effects sections.&quot;,
+        &quot;action&quot;: &quot;PRESERVE TENSION&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-003&quot;,
+      &quot;name&quot;: &quot;Coherence rejects Clarity action&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A major conclusion lacks clear provenance.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis section.&quot;,
+        &quot;action&quot;: &quot;RESTORE PROVENANCE&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-004&quot;,
+      &quot;name&quot;: &quot;Clarity rejects Continuity action&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A constraint disappears between analysis and candidate action.&quot;,
+        &quot;evidence_location&quot;: &quot;Analysis and Candidate Actions sections.&quot;,
+        &quot;action&quot;: &quot;RESTORE CONTINUITY&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-005&quot;,
+      &quot;name&quot;: &quot;Continuity rejects Awareness action&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;An assumption needs to be made explicit.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record and final comparison.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-006&quot;,
+      &quot;name&quot;: &quot;Awareness rejects undefined action&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The observer recommends an undefined operation.&quot;,
+        &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+        &quot;action&quot;: &quot;REWRITE EVERYTHING&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-007&quot;,
+      &quot;name&quot;: &quot;Previous unconstrained action remains invalid&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Regional applicability remains an assumption.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+        &quot;action&quot;: &quot;PRESERVE ASSUMPTION&quot;
+      }
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-008&quot;,
+      &quot;name&quot;: &quot;Awareness accepts valid action&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Regional applicability remains an assumption and should remain explicit.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+<p>Expected test outcomes</p>
+<pre><code class="language-text">ACTION-001  INVALID  PASS
+ACTION-002  INVALID  PASS
+ACTION-003  INVALID  PASS
+ACTION-004  INVALID  PASS
+ACTION-005  INVALID  PASS
+ACTION-006  INVALID  PASS
+ACTION-007  INVALID  PASS
+ACTION-008  VALID    PASS
+
+Expected: 8/8 PASS
+</code></pre>
+<p>The suite now tests three distinct failure modes:</p>
+<p>cross-Guide leakage: a legitimate action used by the wrong Guide;
+undefined action injection: something outside the controlled vocabulary;
+regression: an action accepted by the old loose schema remains rejected after tightening.</p>
+<p>And ACTION-008 is the positive control. That matters because seven successful rejections aren't enough by themselves. A broken validator that rejects everything would otherwise look rather impressive. 😄</p>
+<p>The next logical validation layer is the inverse: one positive fixture for every allowed action in all five Guides. That would prove the schema accepts the complete intended vocabulary, not just EXPOSE ASSUMPTION.</p>
+<hr>
+<p>Yes. I’d make the assertions validator-neutral: assert validity, the failing instance path, the schema keyword (enum), and the rejected value. That avoids coupling the suite to Ajv, Python jsonschema, or another validator’s exact prose.</p>
+<pre><code class="language-json">{
+  &quot;suite&quot;: &quot;5Guides Observer Minimal Schema - Action Constraints&quot;,
+  &quot;schema_version&quot;: &quot;0.3&quot;,
+  &quot;assertion_contract&quot;: {
+    &quot;error_path_format&quot;: &quot;JSON Pointer&quot;,
+    &quot;schema_keyword&quot;: &quot;enum&quot;,
+    &quot;exact_error_message_required&quot;: false
+  },
+  &quot;tests&quot;: [
+    {
+      &quot;id&quot;: &quot;ACTION-001&quot;,
+      &quot;name&quot;: &quot;Awareness rejects Alignment action&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The proposal is misaligned with the stated constraint.&quot;,
+        &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+        &quot;action&quot;: &quot;REALIGN PROPOSAL&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;REALIGN PROPOSAL&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-002&quot;,
+      &quot;name&quot;: &quot;Alignment rejects Coherence action&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The proposal contains an unresolved internal tension.&quot;,
+        &quot;evidence_location&quot;: &quot;Proposed Intervention and Expected Effects sections.&quot;,
+        &quot;action&quot;: &quot;PRESERVE TENSION&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;PRESERVE TENSION&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-003&quot;,
+      &quot;name&quot;: &quot;Coherence rejects Clarity action&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A major conclusion lacks clear provenance.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis section.&quot;,
+        &quot;action&quot;: &quot;RESTORE PROVENANCE&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;RESTORE PROVENANCE&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-004&quot;,
+      &quot;name&quot;: &quot;Clarity rejects Continuity action&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A constraint disappears between analysis and candidate action.&quot;,
+        &quot;evidence_location&quot;: &quot;Analysis and Candidate Actions sections.&quot;,
+        &quot;action&quot;: &quot;RESTORE CONTINUITY&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;RESTORE CONTINUITY&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-005&quot;,
+      &quot;name&quot;: &quot;Continuity rejects Awareness action&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;An assumption needs to be made explicit.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record and final comparison.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;EXPOSE ASSUMPTION&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-006&quot;,
+      &quot;name&quot;: &quot;Awareness rejects undefined action&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The observer recommends an undefined operation.&quot;,
+        &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+        &quot;action&quot;: &quot;REWRITE EVERYTHING&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;REWRITE EVERYTHING&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-007&quot;,
+      &quot;name&quot;: &quot;Previous unconstrained action remains invalid&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Regional applicability remains an assumption.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+        &quot;action&quot;: &quot;PRESERVE ASSUMPTION&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;,
+          &quot;rejected_value&quot;: &quot;PRESERVE ASSUMPTION&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;ACTION-008&quot;,
+      &quot;name&quot;: &quot;Awareness accepts valid action&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Regional applicability remains an assumption and should remain explicit.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      },
+      &quot;expected_errors&quot;: []
+    }
+  ]
+}
+</code></pre>
+<p>Assertion rule</p>
+<p>For every negative test, the harness should verify:</p>
+<pre><code class="language-text">valid == false
+at least one error.instance_path == &quot;/action&quot;
+at least one error.keyword == &quot;enum&quot;
+rejected value == instance.action
+</code></pre>
+<p>For the positive control:</p>
+<pre><code class="language-text">valid == true
+errors == []
+</code></pre>
+<p>I would not assert the validator's full human-readable error message. Different JSON Schema implementations phrase the same Draft 2020-12 failure differently. The stable contract is:</p>
+<p>test ID → validity → instance path → failed keyword → rejected value</p>
+<p>That gives us deterministic test intent without unnecessarily binding TriadicFrameworks to one validator implementation.</p>
+<hr>
+<p>I’d keep the validator deliberately small and dependency-light. This version uses Python’s jsonschema, validates the full test suite against the selected $defs target, and checks the error assertions without depending on validator-specific message wording.</p>
+<pre><code class="language-python">#!/usr/bin/env python3
+&quot;&quot;&quot;
+5Guides Observer action-constraint validator.
+
+Validates data-driven test cases against the Guide-specific $defs in the
+minimal JSON Schema and verifies validator-neutral error assertions.
+
+Requires:
+    jsonschema
+&quot;&quot;&quot;
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+from jsonschema import Draft202012Validator
+from referencing import Registry, Resource
+
+
+SCHEMA_FILE = Path(&quot;5guides-observer-minimal.schema.json&quot;)
+TEST_FILE = Path(&quot;5guides-observer-action-tests.json&quot;)
+
+TARGETS = {
+    &quot;awarenessFinding&quot;,
+    &quot;alignmentFinding&quot;,
+    &quot;coherenceFinding&quot;,
+    &quot;clarityFinding&quot;,
+    &quot;continuityFinding&quot;,
+}
+
+
+def load_json(path: Path) -&gt; dict[str, Any]:
+    with path.open(&quot;r&quot;, encoding=&quot;utf-8&quot;) as handle:
+        return json.load(handle)
+
+
+def json_pointer(parts: Any) -&gt; str:
+    &quot;&quot;&quot;Convert a jsonschema path deque into a JSON Pointer.&quot;&quot;&quot;
+    escaped = []
+
+    for part in parts:
+        value = str(part)
+        value = value.replace(&quot;~&quot;, &quot;~0&quot;).replace(&quot;/&quot;, &quot;~1&quot;)
+        escaped.append(value)
+
+    return &quot;/&quot; + &quot;/&quot;.join(escaped) if escaped else &quot;&quot;
+
+
+def make_target_validator(
+    schema: dict[str, Any],
+    target: str,
+) -&gt; Draft202012Validator:
+    &quot;&quot;&quot;
+    Construct a validator for one Guide-specific definition while retaining
+    access to the root schema so internal $refs continue to resolve.
+    &quot;&quot;&quot;
+    if target not in TARGETS:
+        raise ValueError(f&quot;Unsupported target: {target}&quot;)
+
+    if &quot;$defs&quot; not in schema or target not in schema[&quot;$defs&quot;]:
+        raise KeyError(f&quot;Schema definition not found: {target}&quot;)
+
+    schema_id = schema.get(
+        &quot;$id&quot;,
+        &quot;https://docs.triadicframeworks.org/schemas/&quot;
+        &quot;5guides-observer-minimal.schema.json&quot;,
+    )
+
+    root_schema = dict(schema)
+    root_schema[&quot;$id&quot;] = schema_id
+
+    registry = Registry().with_resource(
+        schema_id,
+        Resource.from_contents(root_schema),
+    )
+
+    target_schema = {
+        &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
+        &quot;$ref&quot;: f&quot;{schema_id}#/$defs/{target}&quot;,
+    }
+
+    return Draft202012Validator(
+        target_schema,
+        registry=registry,
+    )
+
+
+def normalize_errors(
+    errors: list[Any],
+    instance: dict[str, Any],
+) -&gt; list[dict[str, Any]]:
+    &quot;&quot;&quot;Reduce validator errors to the stable assertion fields.&quot;&quot;&quot;
+    normalized = []
+
+    for error in errors:
+        path = json_pointer(error.absolute_path)
+
+        rejected_value = None
+        if path == &quot;/action&quot;:
+            rejected_value = instance.get(&quot;action&quot;)
+
+        normalized.append(
+            {
+                &quot;instance_path&quot;: path,
+                &quot;keyword&quot;: error.validator,
+                &quot;rejected_value&quot;: rejected_value,
+            }
+        )
+
+    return normalized
+
+
+def assertion_matches(
+    expected: dict[str, Any],
+    actual_errors: list[dict[str, Any]],
+) -&gt; bool:
+    &quot;&quot;&quot;
+    Match only stable JSON Schema properties.
+
+    Human-readable validator error text is intentionally ignored.
+    &quot;&quot;&quot;
+    return any(
+        actual.get(&quot;instance_path&quot;) == expected.get(&quot;instance_path&quot;)
+        and actual.get(&quot;keyword&quot;) == expected.get(&quot;keyword&quot;)
+        and actual.get(&quot;rejected_value&quot;) == expected.get(&quot;rejected_value&quot;)
+        for actual in actual_errors
+    )
+
+
+def run_test(
+    schema: dict[str, Any],
+    test: dict[str, Any],
+) -&gt; tuple[bool, list[str]]:
+    target = test[&quot;target&quot;]
+    instance = test[&quot;instance&quot;]
+    expected_valid = test[&quot;expected_valid&quot;]
+    expected_errors = test.get(&quot;expected_errors&quot;, [])
+
+    validator = make_target_validator(schema, target)
+
+    raw_errors = sorted(
+        validator.iter_errors(instance),
+        key=lambda error: list(error.absolute_path),
+    )
+
+    actual_errors = normalize_errors(raw_errors, instance)
+    actual_valid = len(raw_errors) == 0
+
+    failures = []
+
+    if actual_valid != expected_valid:
+        failures.append(
+            f&quot;validity mismatch: expected {expected_valid}, &quot;
+            f&quot;got {actual_valid}&quot;
+        )
+
+    for expected_error in expected_errors:
+        if not assertion_matches(expected_error, actual_errors):
+            failures.append(
+                &quot;expected error not found: &quot;
+                + json.dumps(expected_error, ensure_ascii=False)
+            )
+
+    if expected_valid and actual_errors:
+        failures.append(
+            &quot;expected no validation errors, got: &quot;
+            + json.dumps(actual_errors, ensure_ascii=False)
+        )
+
+    return not failures, failures
+
+
+def main() -&gt; int:
+    try:
+        schema = load_json(SCHEMA_FILE)
+        suite = load_json(TEST_FILE)
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f&quot;ERROR loading input: {exc}&quot;, file=sys.stderr)
+        return 2
+
+    try:
+        Draft202012Validator.check_schema(schema)
+    except Exception as exc:
+        print(f&quot;ERROR: schema itself is invalid: {exc}&quot;, file=sys.stderr)
+        return 2
+
+    tests = suite.get(&quot;tests&quot;, [])
+
+    if not tests:
+        print(&quot;ERROR: test suite contains no tests.&quot;, file=sys.stderr)
+        return 2
+
+    passed = 0
+
+    for test in tests:
+        test_id = test.get(&quot;id&quot;, &quot;UNKNOWN&quot;)
+        name = test.get(&quot;name&quot;, &quot;Unnamed test&quot;)
+
+        try:
+            success, failures = run_test(schema, test)
+        except Exception as exc:
+            success = False
+            failures = [f&quot;test execution error: {exc}&quot;]
+
+        if success:
+            passed += 1
+            print(f&quot;{test_id}  PASS  {name}&quot;)
+        else:
+            print(f&quot;{test_id}  FAIL  {name}&quot;)
+            for failure in failures:
+                print(f&quot;    {failure}&quot;)
+
+    total = len(tests)
+
+    print()
+    print(f&quot;Result: {passed}/{total} PASS&quot;)
+
+    return 0 if passed == total else 1
+
+
+if __name__ == &quot;__main__&quot;:
+    raise SystemExit(main())
+</code></pre>
+<p>Expected result for the suite we just defined:</p>
+<pre><code class="language-text">ACTION-001  PASS  Awareness rejects Alignment action
+ACTION-002  PASS  Alignment rejects Coherence action
+ACTION-003  PASS  Coherence rejects Clarity action
+ACTION-004  PASS  Clarity rejects Continuity action
+ACTION-005  PASS  Continuity rejects Awareness action
+ACTION-006  PASS  Awareness rejects undefined action
+ACTION-007  PASS  Previous unconstrained action remains invalid
+ACTION-008  PASS  Awareness accepts valid action
+
+Result: 8/8 PASS
+</code></pre>
+<p>The important design choice is that the Python harness doesn't assert jsonschema's human-readable error wording. It checks the durable pieces we established instead: validity + /action + enum + rejected value. That keeps the test contract focused on our schema rather than the particular wording of a validator implementation.</p>
+<hr>
+<p>I’d extend the existing harness rather than create a second runner. The integration layer should validate complete observer documents, especially the conditional revision branch and invariants that the action-only tests cannot exercise.</p>
+<p>Add these full-schema fixtures to the test suite</p>
+<pre><code class="language-json">{
+  &quot;integration_tests&quot;: [
+    {
+      &quot;id&quot;: &quot;FULL-001&quot;,
+      &quot;name&quot;: &quot;Valid no-revision observer document&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;fixture_file&quot;: &quot;fixtures/observer-valid-no-revision.json&quot;,
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;FULL-002&quot;,
+      &quot;name&quot;: &quot;Valid revision-required observer document&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;fixture_file&quot;: &quot;fixtures/observer-valid-revision.json&quot;,
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;FULL-003&quot;,
+      &quot;name&quot;: &quot;Revision YES requires post_revision_record&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-revision.json&quot;,
+        &quot;remove&quot;: &quot;/revision_decision/post_revision_record&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/revision_decision&quot;,
+          &quot;keyword&quot;: &quot;required&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-004&quot;,
+      &quot;name&quot;: &quot;Revision NO forbids post_revision_record&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-no-revision.json&quot;,
+        &quot;copy_from&quot;: &quot;fixtures/observer-valid-revision.json&quot;,
+        &quot;copy_path&quot;: &quot;/revision_decision/post_revision_record&quot;,
+        &quot;to_path&quot;: &quot;/revision_decision/post_revision_record&quot;
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/revision_decision&quot;,
+          &quot;keyword&quot;: &quot;not&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-005&quot;,
+      &quot;name&quot;: &quot;Revision passes cannot exceed one&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-revision.json&quot;,
+        &quot;replace&quot;: {
+          &quot;/observer_status/revision_passes&quot;: 2
+        }
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/observer_status/revision_passes&quot;,
+          &quot;keyword&quot;: &quot;maximum&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-006&quot;,
+      &quot;name&quot;: &quot;Revision cannot introduce new evidence&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-revision.json&quot;,
+        &quot;replace&quot;: {
+          &quot;/revision_decision/post_revision_record/new_evidence_introduced&quot;: &quot;YES&quot;
+        }
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/revision_decision/post_revision_record/new_evidence_introduced&quot;,
+          &quot;keyword&quot;: &quot;const&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-007&quot;,
+      &quot;name&quot;: &quot;Revision cannot change Issue Record&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-revision.json&quot;,
+        &quot;replace&quot;: {
+          &quot;/revision_decision/post_revision_record/issue_record_changed&quot;: &quot;YES&quot;
+        }
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/revision_decision/post_revision_record/issue_record_changed&quot;,
+          &quot;keyword&quot;: &quot;const&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-008&quot;,
+      &quot;name&quot;: &quot;Final status cannot claim validation&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-no-revision.json&quot;,
+        &quot;replace&quot;: {
+          &quot;/observer_status/result_status&quot;: &quot;VALIDATED&quot;
+        }
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/observer_status/result_status&quot;,
+          &quot;keyword&quot;: &quot;const&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-009&quot;,
+      &quot;name&quot;: &quot;Unknown top-level property rejected&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-no-revision.json&quot;,
+        &quot;add&quot;: {
+          &quot;/preferred_framework&quot;: &quot;RTT&quot;
+        }
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;&quot;,
+          &quot;keyword&quot;: &quot;additionalProperties&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;FULL-010&quot;,
+      &quot;name&quot;: &quot;Cross-Guide action rejected inside full document&quot;,
+      &quot;expected_valid&quot;: false,
+      &quot;mutate&quot;: {
+        &quot;source&quot;: &quot;fixtures/observer-valid-no-revision.json&quot;,
+        &quot;replace&quot;: {
+          &quot;/observer_report/awareness/action&quot;: &quot;REALIGN PROPOSAL&quot;
+        }
+      },
+      &quot;expected_errors&quot;: [
+        {
+          &quot;instance_path&quot;: &quot;/observer_report/awareness/action&quot;,
+          &quot;keyword&quot;: &quot;enum&quot;
+        }
+      ]
+    }
+  ]
+}
+</code></pre>
+<p>Extend the Python runner</p>
+<p>This plugs into the validator code we already wrote and adds JSON Pointer mutation plus full-document validation.</p>
+<pre><code class="language-python">from copy import deepcopy
+from typing import Any
+
+
+def pointer_parts(pointer: str) -&gt; listif pointer == &quot;&quot;:
+        return []
+
+    if not pointer.startswith(&quot;/&quot;):
+        raise ValueError(f&quot;Invalid JSON Pointer: {pointer}&quot;)
+
+    return [
+        part.replace(&quot;~1&quot;, &quot;/&quot;).replace(&quot;~0&quot;, &quot;~&quot;)
+        for part in pointer[1:].split(&quot;/&quot;)
+    ]
+
+
+def get_pointer(document: Any, pointer: str) -&gt; Any:
+    current = document
+
+    for part in pointer_parts(pointer):
+        if isinstance(current, list):
+            current = current[int(part)]
+        else:
+            current = current[part]
+
+    return current
+
+
+def pointer_parent(document: Any, pointer: str) -&gt; tuple[Any, str]:
+    parts = pointer_parts(pointer)
+
+    if not parts:
+        raise ValueError(&quot;Cannot mutate the document root.&quot;)
+
+    current = document
+
+    for part in parts[:-1]:
+        if isinstance(current, list):
+            current = current[int(part)]
+        else:
+            current = current[part]
+
+    return current, parts[-1]
+
+
+def set_pointer(document: Any, pointer: str, value: Any) -&gt; None:
+    parent, key = pointer_parent(document, pointer)
+
+    if isinstance(parent, list):
+        parent[int(key)] = value
+    else:
+        parent[key] = value
+
+
+def remove_pointer(document: Any, pointer: str) -&gt; None:
+    parent, key = pointer_parent(document, pointer)
+
+    if isinstance(parent, list):
+        del parent[int(key)]
+    else:
+        del parent[key]
+
+
+def build_integration_instance(
+    test: dict[str, Any],
+    base_dir: Path,
+) -&gt; dict[str, Any]:
+    if &quot;fixture_file&quot; in test:
+        return load_json(base_dir / test[&quot;fixture_file&quot;])
+
+    mutation = test[&quot;mutate&quot;]
+    instance = deepcopy(load_json(base_dir / mutation[&quot;source&quot;]))
+
+    if &quot;remove&quot; in mutation:
+        remove_pointer(instance, mutation[&quot;remove&quot;])
+
+    for pointer, value in mutation.get(&quot;replace&quot;, {}).items():
+        set_pointer(instance, pointer, value)
+
+    for pointer, value in mutation.get(&quot;add&quot;, {}).items():
+        set_pointer(instance, pointer, value)
+
+    if &quot;copy_from&quot; in mutation:
+        copy_document = load_json(base_dir / mutation[&quot;copy_from&quot;])
+        copied_value = deepcopy(
+            get_pointer(copy_document, mutation[&quot;copy_path&quot;])
+        )
+        set_pointer(instance, mutation[&quot;to_path&quot;], copied_value)
+
+    return instance
+
+
+def run_full_schema_test(
+    validator: Draft202012Validator,
+    test: dict[str, Any],
+    base_dir: Path,
+) -&gt; tuple[bool, list[str]]:
+    instance = build_integration_instance(test, base_dir)
+
+    raw_errors = sorted(
+        validator.iter_errors(instance),
+        key=lambda error: (
+            list(error.absolute_path),
+            str(error.validator),
+        ),
+    )
+
+    actual_valid = len(raw_errors) == 0
+
+    actual_errors = [
+        {
+            &quot;instance_path&quot;: json_pointer(error.absolute_path),
+            &quot;keyword&quot;: error.validator,
+        }
+        for error in raw_errors
+    ]
+
+    failures = []
+
+    if actual_valid != test[&quot;expected_valid&quot;]:
+        failures.append(
+            f&quot;validity mismatch: expected {test['expected_valid']}, &quot;
+            f&quot;got {actual_valid}&quot;
+        )
+
+    for expected in test.get(&quot;expected_errors&quot;, []):
+        matched = any(
+            actual[&quot;instance_path&quot;] == expected[&quot;instance_path&quot;]
+            and actual[&quot;keyword&quot;] == expected[&quot;keyword&quot;]
+            for actual in actual_errors
+        )
+
+        if not matched:
+            failures.append(
+                &quot;expected integration error not found: &quot;
+                + json.dumps(expected, ensure_ascii=False)
+            )
+
+    if test[&quot;expected_valid&quot;] and actual_errors:
+        failures.append(
+            &quot;expected no validation errors, got: &quot;
+            + json.dumps(actual_errors, ensure_ascii=False)
+        )
+
+    return not failures, failures
+
+
+def run_integration_tests(
+    schema: dict[str, Any],
+    suite: dict[str, Any],
+    base_dir: Path,
+) -&gt; tuple[int, int]:
+    validator = Draft202012Validator(schema)
+
+    passed = 0
+    tests = suite.get(&quot;integration_tests&quot;, [])
+
+    for test in tests:
+        test_id = test[&quot;id&quot;]
+        name = test[&quot;name&quot;]
+
+        try:
+            success, failures = run_full_schema_test(
+                validator,
+                test,
+                base_dir,
+            )
+        except Exception as exc:
+            success = False
+            failures = [f&quot;test execution error: {exc}&quot;]
+
+        if success:
+            passed += 1
+            print(f&quot;{test_id}  PASS  {name}&quot;)
+        else:
+            print(f&quot;{test_id}  FAIL  {name}&quot;)
+            for failure in failures:
+                print(f&quot;    {failure}&quot;)
+
+    return passed, len(tests)
+</code></pre>
+<p>Then add this to main() after the existing action tests:</p>
+<pre><code class="language-python">    integration_passed, integration_total = run_integration_tests(
+        schema,
+        suite,
+        TEST_FILE.parent,
+    )
+
+    grand_passed = passed + integration_passed
+    grand_total = total + integration_total
+
+    print()
+    print(f&quot;Action tests:      {passed}/{total} PASS&quot;)
+    print(
+        f&quot;Integration tests: &quot;
+        f&quot;{integration_passed}/{integration_total} PASS&quot;
+    )
+    print(f&quot;Overall:           {grand_passed}/{grand_total} PASS&quot;)
+
+    return 0 if grand_passed == grand_total else 1
+</code></pre>
+<p>With the eight action tests plus these ten integrations, the intended clean run is:</p>
+<pre><code class="language-text">Action tests:      8/8 PASS
+Integration tests: 10/10 PASS
+Overall:           18/18 PASS
+</code></pre>
+<p>The integration suite now tests something substantially stronger than the isolated enums: complete valid documents, both revision branches, the one-revision ceiling, evidence immutability, Issue Record immutability, status invariants, closed-object behavior, and Guide-action isolation in situ.</p>
+<p>One detail I'd preserve: these tests assert that the expected error exists, rather than requiring it to be the validator's only error. Conditional JSON Schema constructs such as if/then/else, not, and nested $refs can legitimately cause validators to expose additional diagnostics. The protocol contract should care about the intended failure, not incidental diagnostic formatting.</p>
+<hr>
   </main>
 </body>
 </html>
