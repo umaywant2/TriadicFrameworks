@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_RTT_Baseline_Release_" src="https://github.com/user-attachments/assets/78e97e8e-a428-4069-a8c1-8a179ce85bda" />
+
 ## NawderOS v0.1.0 — RTT Baseline Release 🧭
 
 **Release Type:** Conceptual Baseline  
