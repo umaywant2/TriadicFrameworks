@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Meta_Summary_Paradoxes_101_108_" src="https://github.com/user-attachments/assets/a40664bd-da4a-4493-a9e4-33014ffa3938" />
+
 # 🧭 Meta‑Summary — Paradoxes 101–108  
 ## *The Computational–Modeling–Emergence–Causation Ladder*
 
