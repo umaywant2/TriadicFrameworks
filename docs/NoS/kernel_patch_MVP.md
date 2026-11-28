@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_kernel_patch_MVP_" src="https://github.com/user-attachments/assets/4caddce8-fe9e-400e-98c2-79a87b6ff4bb" />
+
 # NawderOS Minimal Kernel Patch (MVP) 🧠  
 *(RTT‑Aware Instrumentation Baseline)*
 
