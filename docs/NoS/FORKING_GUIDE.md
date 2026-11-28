@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_FORKING_GUIDE_" src="https://github.com/user-attachments/assets/79c76b5e-a412-4d51-b6b7-99ba58c5fea1" />
+
 # Forking NawderOS 🍴  
 *(Build Freely, Keep the Spine Intact)*
 
