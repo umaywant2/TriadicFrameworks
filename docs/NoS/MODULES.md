@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_MODULES_" src="https://github.com/user-attachments/assets/ef9e2bea-288e-477e-b106-7dd5e76c23da" />
+
 # NawderOS Modules 🧩  
 *(RTT‑Aligned System Components)*
 
