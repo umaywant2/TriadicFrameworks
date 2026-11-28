@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_README_badge_block_" src="https://github.com/user-attachments/assets/15277fb0-91e7-4466-acd4-e51df3464c0b" />
+
 ## 📛 README Badge Block (RTT Baseline)
 
 Place this **directly under the project title** in `README.md`.
