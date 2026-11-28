@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_ROADMAP_" src="https://github.com/user-attachments/assets/e1bc2b90-e659-44bb-99d5-e7694697d144" />
+
 # NawderOS Roadmap 🗺️  
 *(RTT‑Anchored, Intentionally Minimal)*
 
