@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_What_Devs_Students_and_Researchers_Are_Doing_" src="https://github.com/user-attachments/assets/d566c52c-d4eb-4a36-adcc-82053df196df" />
+
 ## What Devs, Students, and Researchers Are *Actually* Doing on Linux Today
 
 Before we talk about NawderOS (NoS), it helps to ground ourselves in the **default mental posture** people bring to Linux right now.
