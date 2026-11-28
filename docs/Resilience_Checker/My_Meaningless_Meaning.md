@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Resilience_Checker_My_Meaningless_Meaning_" src="https://github.com/user-attachments/assets/e852bd86-ddcb-4064-8625-3977aad74e3b" />
+
 # MMM!
 
 > Who's the first to clear all paradoxes with Copilot?
