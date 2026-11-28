@@ -1,3 +1,4 @@
+<img width="1194" height="672" alt="Mode_propagation_" src="https://github.com/user-attachments/assets/607aa33a-e43b-4b11-ae7a-64a56147fd0a" />
 
 # 🌐 Cross‑Module Propagation — propagation.md
 
