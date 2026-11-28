@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_Grading_Rubric_RTT_Two_Node_vs_N_Node_Lab_" src="https://github.com/user-attachments/assets/db8ce108-d42c-4169-85e6-98879bb560ea" />
+
 # Grading Rubric: RTT Two‑Node vs N‑Node Lab 📊  
 *(Insight Over Correctness)*
 
