@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_GLYPHIC_COMPILER_" src="https://github.com/user-attachments/assets/37615bb0-a164-4beb-8327-27947481e1e7" />
+
 # The Glyphic Compiler ✨  
 *(RTT‑Aligned Symbolic Tooling)*
 
