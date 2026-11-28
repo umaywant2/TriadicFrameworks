@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_Toy_OS_Using_RTT_" src="https://github.com/user-attachments/assets/91d87896-8341-4f94-b870-b6f3efe4a74a" />
+
 ## Assignment: Instrument a Toy OS Using RTT 🧪  
 *(Observation Without Control)*
 
