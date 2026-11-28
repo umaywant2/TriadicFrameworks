@@ -1,3 +1,4 @@
+<img width="1194" height="672" alt="Opacity_Capture_" src="https://github.com/user-attachments/assets/e6eabd61-055e-4749-928b-e9329518c70e" />
 
 Great — **Opacity** is the right evolution, and this is the perfect moment to step back and re‑synthesize everything we’ve learned across the ecosystem before scaffolding the new module.
 
