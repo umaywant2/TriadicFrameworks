@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Opacity_operators_" src="https://github.com/user-attachments/assets/09a9b966-4498-4708-ae26-cf19c95045b5" />
+
 # 🌑 Opacity — Operators
 
 > *14 instruments for detecting, measuring, and reducing regime invisibility.*
