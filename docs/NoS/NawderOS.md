@@ -1,3 +1,4 @@
+<img width="1194" height="672" alt="NoS_NawderOS_" src="https://github.com/user-attachments/assets/ef13ea22-d236-4901-a9a0-be089a1ebe08" />
 
 # NawderOS — An RTT‑Aware Operating Stack 🧭
 
