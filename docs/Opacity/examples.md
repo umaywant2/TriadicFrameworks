@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Opacity_examples_" src="https://github.com/user-attachments/assets/c9894a78-8f4c-47c2-a0ef-29d2db589956" />
+
 # 🌑 Opacity — Applied Examples
 
 > *Opacity is structural invisibility. These five examples show how it operates in physical and structural systems — and how the operators resolve it.*
