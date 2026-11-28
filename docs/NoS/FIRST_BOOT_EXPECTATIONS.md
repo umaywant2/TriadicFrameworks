@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_FIRST_BOOT_EXPECTATIONS_" src="https://github.com/user-attachments/assets/d8dc4096-a4a7-4a2e-bb5b-6c18e6804a95" />
+
 # 🧭 Nawder OS (NoS) Stack for Linux using [RTT](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html)/[vST](https://zenodo.org/communities/vst)
 
 An Operating Systems Stack for RTT/vST Students, Devs, and Researchers. Keep your linux, try NoS.
