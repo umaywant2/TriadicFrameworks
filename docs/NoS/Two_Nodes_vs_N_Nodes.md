@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_Two_Nodes_vs_N_Nodes_" src="https://github.com/user-attachments/assets/bab07071-e0e7-457c-b82f-02c4849eba7c" />
+
 ## Lab: RTT Instrumentation — Two Nodes vs N Nodes 🌐  
 *(Seeing Coherence Collapse as Scale Increases)*
 
