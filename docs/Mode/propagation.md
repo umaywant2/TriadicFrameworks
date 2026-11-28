@@ -1,23 +1,5 @@
+
 # 🌐 Cross‑Module Propagation — propagation.md
-
-<div style="font-size: 0.8em; margin-bottom: 0.5rem;">
-  <span style="
-    display:inline-block;
-    padding:3px 8px;
-    border-radius:999px;
-    background:#1a1a1a;
-    color:#fff;
-    font-family:Arial, sans-serif;
-    font-size:11px;
-  ">
-    🤖 AI‑Ready Module • TriadicFrameworks
-  </span>
-</div>
-
-![Module](https://img.shields.io/badge/Module-Mode-0aa)
-![Component](https://img.shields.io/badge/Component-Propagation-ffe600)
-![Status](https://img.shields.io/badge/Status-Active-0af)
-![RTT](https://img.shields.io/badge/RTT%2F1-Aligned-8A2BE2)
 
 ---
 
@@ -243,3 +225,22 @@ Pattern:   push-based, event-driven, declarative
 🔙 Back to Mode Module · Operators · Constraints · Tests
 
 Cross-Module Propagation v1.0 · RTT/1 Session Layer · TriadicFrameworks
+
+<div style="font-size: 0.8em; margin-bottom: 0.5rem;">
+  <span style="
+    display:inline-block;
+    padding:3px 8px;
+    border-radius:999px;
+    background:#1a1a1a;
+    color:#fff;
+    font-family:Arial, sans-serif;
+    font-size:11px;
+  ">
+    🤖 AI‑Ready Module • TriadicFrameworks
+  </span>
+</div>
+
+![Module](https://img.shields.io/badge/Module-Mode-0aa)
+![Component](https://img.shields.io/badge/Component-Propagation-ffe600)
+![Status](https://img.shields.io/badge/Status-Active-0af)
+![RTT](https://img.shields.io/badge/RTT%2F1-Aligned-8A2BE2)
