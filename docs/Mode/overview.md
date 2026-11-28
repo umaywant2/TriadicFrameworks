@@ -1,6 +1,4 @@
-<img width="1194" height="672" alt="Mode_module" src="https://github.com/user-attachments/assets/bbd96431-faf8-4fdd-9fd8-ccd94f9a4a69" />
-
----
+<!-- ---
 title: "Mode"
 description: "The session stance layer — five interaction modes that define how an RTT-compliant system engages, not what it processes."
 stability: stable
@@ -10,7 +8,7 @@ rtt:
   coherence: declared
   drift: bounded
   paradox: structural
----
+--- -->
 
 > ```
 > rtt=1 | coherence=declared | drift=bounded | paradox=structural
@@ -75,3 +73,5 @@ Mode state propagates to three other modules:
 
 v1.0 · Layer: Session · Status: Active  
 © 2026 Nawder Loswin · Byte Books Publishing · LCCN 2026917007
+
+<img width="1194" height="672" alt="Mode_module" src="https://github.com/user-attachments/assets/bbd96431-faf8-4fdd-9fd8-ccd94f9a4a69" />
