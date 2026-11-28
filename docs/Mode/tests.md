@@ -1,23 +1,5 @@
+
 # 🧪 Mode Layer Test Suite — tests.md
-
-<div style="font-size: 0.8em; margin-bottom: 0.5rem;">
-  <span style="
-    display:inline-block;
-    padding:3px 8px;
-    border-radius:999px;
-    background:#1a1a1a;
-    color:#fff;
-    font-family:Arial, sans-serif;
-    font-size:11px;
-  ">
-    🤖 AI‑Ready Module • TriadicFrameworks
-  </span>
-</div>
-
-![Module](https://img.shields.io/badge/Module-Mode-0aa)
-![Component](https://img.shields.io/badge/Component-Tests-00c8ff)
-![Status](https://img.shields.io/badge/Status-Active-0af)
-![RTT](https://img.shields.io/badge/RTT%2F1-Aligned-8A2BE2)
 
 ---
 
@@ -360,17 +342,24 @@ and stance is tested at least once.
 
 *Mode Layer Test Suite v1.0 · RTT/1 Session Layer · TriadicFrameworks*
 
+<div style="font-size: 0.8em; margin-bottom: 0.5rem;">
+  <span style="
+    display:inline-block;
+    padding:3px 8px;
+    border-radius:999px;
+    background:#1a1a1a;
+    color:#fff;
+    font-family:Arial, sans-serif;
+    font-size:11px;
+  ">
+    🤖 AI‑Ready Module • TriadicFrameworks
+  </span>
+</div>
 
-
-
-
-
-
-
-
-
-
-
+![Module](https://img.shields.io/badge/Module-Mode-0aa)
+![Component](https://img.shields.io/badge/Component-Tests-00c8ff)
+![Status](https://img.shields.io/badge/Status-Active-0af)
+![RTT](https://img.shields.io/badge/RTT%2F1-Aligned-8A2BE2)
 
 
 
