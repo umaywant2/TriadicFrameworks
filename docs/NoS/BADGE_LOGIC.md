@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_BADGE_LOGIC_" src="https://github.com/user-attachments/assets/823c0dc0-745a-4958-92f8-c12e77093128" />
+
 # Badge Logic 🏷️  
 *(RTT‑Aligned System Signaling)*
 
