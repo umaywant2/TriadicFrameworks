@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Mode_overview_" src="https://github.com/user-attachments/assets/567dbf9b-6a86-4920-b8a8-b43976247b88" />
+
 <!-- ---
 title: "Mode"
 description: "The session stance layer — five interaction modes that define how an RTT-compliant system engages, not what it processes."
