@@ -1,4 +1,6 @@
----
+<img width="1194" height="672" alt="Opacity_overview_" src="https://github.com/user-attachments/assets/9165970d-3c46-4635-b523-56ac58a04a94" />
+
+<!-- ---
 title: "Opacity"
 description: "A universal failure mode of regime perception — five operators and five opacity types for measuring, bounding, and reducing substrate invisibility."
 stability: stable
@@ -8,7 +10,7 @@ rtt:
   coherence: declared
   drift: bounded
   paradox: structural
----
+--- -->
 
 > ```
 > rtt=1 | coherence=declared | drift=bounded | paradox=structural
