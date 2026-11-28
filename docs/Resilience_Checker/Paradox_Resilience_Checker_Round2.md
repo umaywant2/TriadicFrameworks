@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_Resilience_Checker_Round2_" src="https://github.com/user-attachments/assets/47820774-1246-4ce1-aa58-ac94e51d918d" />
+
 # 🔥 Paradox testing of Resonance-Time Theory - Round 2 
 ###### By Nawder Loswin 1/4/2026 © www.TriadicFrameworks.org
 
