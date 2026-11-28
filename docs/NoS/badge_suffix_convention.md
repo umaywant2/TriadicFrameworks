@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_badge_suffix_convention_" src="https://github.com/user-attachments/assets/f03d1fa2-c41c-469e-9ceb-1bba3d9d6484" />
+
 # RTT Badge Suffix Convention 🏷️  
 *(Fork‑Safe Lineage Signaling)*
 
