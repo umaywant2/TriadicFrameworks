@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/MCP/L3_Forces_Unseen/examples/docs/error.md">
-  <title>error</title>
+  <title>Error Example — TriadicFrameworks MCP (R5)</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -92,7 +92,29 @@
   </aside>
 
   <main>
-
+<p><img width="1194" height="672" alt="MCP_L3_Forces_Unseen_examples_docs_error_" src="https://github.com/user-attachments/assets/27e475a7-ee0b-4e01-a324-35a698ec285c" /></p>
+<h1 id="error-example-triadicframeworks-mcp-r5">Error Example — TriadicFrameworks MCP (R5)</h1>
+<p><strong>Layer:</strong> L3_Forces_Unseen<br>
+<strong>Triad:</strong> forces<br>
+<strong>Lineage:</strong> qmroot → frequency → fluids → forces  </p>
+<h2 id="purpose">Purpose</h2>
+<p>The error example describes a condition where a force-regime interpretation cannot be resolved reliably within the expected structure.</p>
+<p>It provides a bounded response when the requested mapping, lineage, or interpretation is incomplete, inconsistent, or unavailable.</p>
+<h2 id="cosmology-role">Cosmology Role</h2>
+<ul>
+<li>Preserves structural boundaries when a force interpretation cannot be established.  </li>
+<li>Prevents unresolved conditions from being presented as canonical structure.  </li>
+<li>Maintains coherence across the forces lineage.</li>
+</ul>
+<h2 id="mcp-role">MCP Role</h2>
+<p>Used when a client request encounters:
+- unresolved mappings<br>
+- inconsistent structural relationships<br>
+- unavailable or insufficient information  </p>
+<h2 id="envelope-fields">Envelope Fields</h2>
+<p>Only the <code>error</code> field is populated.</p>
+<h2 id="notes">Notes</h2>
+<p>Error examples make structural failure explicit rather than silently converting uncertainty into interpretation.</p>
   </main>
 </body>
 </html>
