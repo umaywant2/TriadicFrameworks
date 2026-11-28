@@ -1,3 +1,4 @@
+<img width="1194" height="672" alt="Mode_tests_" src="https://github.com/user-attachments/assets/ad83cd5b-13ee-4e50-ab20-542f221ee2ae" />
 
 # 🧪 Mode Layer Test Suite — tests.md
 
