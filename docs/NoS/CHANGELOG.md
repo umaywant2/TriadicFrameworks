@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_CHANGELOG_" src="https://github.com/user-attachments/assets/4178f49e-f75e-42ef-99ea-3fac260a4345" />
+
 # NawderOS Changelog 📜  
 *(Coherence‑Preserving History)*
 
