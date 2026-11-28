@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_overview_" src="https://github.com/user-attachments/assets/fa35ab63-d279-4a67-ad6c-1960036afed6" />
+
 <!-- ---
 title: "NoS — Nawderian Operating Stack"
 description: "A minimal, forkable Linux-based operating stack anchored to RTT/Resonance-Time Theory. Coherence is observed, not imposed."
