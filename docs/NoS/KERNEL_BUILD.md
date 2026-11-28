@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_KERNEL_BUILD_" src="https://github.com/user-attachments/assets/7ec20905-aefb-4829-9ce2-79a9b8eacae0" />
+
 # Kernel Build Notes 🧠  
 *(RTT‑Aware Instrumentation, Not a Kernel Rewrite)*
 
