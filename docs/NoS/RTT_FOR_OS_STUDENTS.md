@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="NoS_RTT_FOR_OS_STUDENTS_" src="https://github.com/user-attachments/assets/7bc4706d-6152-4a57-8876-d43f0ae0a797" />
+
 # RTT for OS Students 🧠  
 *(A Practical Introduction)*
 
