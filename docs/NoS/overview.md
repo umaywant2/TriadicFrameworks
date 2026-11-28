@@ -1,4 +1,4 @@
----
+<!-- ---
 title: "NoS — Nawderian Operating Stack"
 description: "A minimal, forkable Linux-based operating stack anchored to RTT/Resonance-Time Theory. Coherence is observed, not imposed."
 stability: stable
@@ -8,7 +8,7 @@ rtt:
   coherence: declared
   drift: bounded
   paradox: structural
----
+--- -->
 
 > ```
 > rtt=1 | coherence=declared | drift=bounded | paradox=structural
