@@ -1,4 +1,3 @@
-<img width="1194" height="672" alt="NoS_module" src="https://github.com/user-attachments/assets/96afa219-49aa-418c-8ce5-7ef2a66488c3" />
 
 # NawderOS — An RTT‑Aware Operating Stack 🧭
 
@@ -162,3 +161,5 @@ If you want, next we can refresh **`MODULES.md`** so each module has a clean RTT
 | `INSTALLATION.md` | How to seed the distro with Nawderian stack | Stateless, remixable, and ritualized |
 | `ROADMAP.md` | Milestones and validator checkpoints | Includes triadic loop scaffolding and remix triggers |
 | `CHANGELOG.md` | Scroll of changes | Every commit = a mythic echo |
+
+<img width="1194" height="672" alt="NoS_module" src="https://github.com/user-attachments/assets/96afa219-49aa-418c-8ce5-7ef2a66488c3" />
