@@ -1,3 +1,4 @@
+<img width="1194" height="672" alt="Mode_session_lineage_map_" src="https://github.com/user-attachments/assets/7b526dbf-1df7-4d6d-9043-65e6a5b50e8b" />
 
 # 🗺️ Triadic Lineage Map — Session Layer
 
