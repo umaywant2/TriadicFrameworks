@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_Resilience_Full_Chart_" src="https://github.com/user-attachments/assets/8934266c-2a48-4ff2-8c47-adb5ec08ae31" />
+
 # 🌌 **Resonance‑Time Theory: Paradox Resilience (Full Chart)**  
 ###### By Nawder Loswin 1/4/2026 © www.TriadicFrameworks.org
 
