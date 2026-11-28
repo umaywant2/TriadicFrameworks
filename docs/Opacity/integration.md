@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Opacity_integration_" src="https://github.com/user-attachments/assets/5cd6b0da-0726-49fd-a73a-4d3d6d395b38" />
+
 # 🌑 Opacity — Integration Map
 
 > *Opacity touches every module that has depth. This file maps the eight integration surfaces and the bidirectional data flows between them.*
