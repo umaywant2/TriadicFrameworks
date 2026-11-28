@@ -2921,6 +2921,3191 @@ Overall:           18/18 PASS
 <p>The integration suite now tests something substantially stronger than the isolated enums: complete valid documents, both revision branches, the one-revision ceiling, evidence immutability, Issue Record immutability, status invariants, closed-object behavior, and Guide-action isolation in situ.</p>
 <p>One detail I'd preserve: these tests assert that the expected error exists, rather than requiring it to be the validator's only error. Conditional JSON Schema constructs such as if/then/else, not, and nested $refs can legitimately cause validators to expose additional diagnostics. The protocol contract should care about the intended failure, not incidental diagnostic formatting.</p>
 <hr>
+<p>Building on the schema and assertions we just defined, here is a single runner that handles the action tests and full-schema integration tests, supports JSON Pointer mutations, and exits nonzero on any failure.</p>
+<pre><code class="language-python">#!/usr/bin/env python3
+&quot;&quot;&quot;
+5Guides Observer JSON Schema Test Runner
+========================================
+
+Runs:
+
+1. Guide-specific action constraint tests.
+2. Full-schema integration tests.
+3. Validator-neutral error assertions.
+
+Requires:
+    pip install jsonschema referencing
+
+Default files:
+    5guides-observer.schema.json
+    5guides-observer-tests.json
+
+Usage:
+    python test_5guides_schema.py
+
+Optional:
+    python test_5guides_schema.py \
+        --schema 5guides-observer.schema.json \
+        --tests 5guides-observer-tests.json
+
+Exit codes:
+    0 = all tests passed
+    1 = one or more tests failed
+    2 = setup/schema/test-suite error
+&quot;&quot;&quot;
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from copy import deepcopy
+from pathlib import Path
+from typing import Any
+
+from jsonschema import Draft202012Validator
+from jsonschema.exceptions import SchemaError
+from referencing import Registry, Resource
+
+
+DEFAULT_SCHEMA = &quot;5guides-observer.schema.json&quot;
+DEFAULT_TESTS = &quot;5guides-observer-tests.json&quot;
+
+TARGETS = {
+    &quot;awarenessFinding&quot;,
+    &quot;alignmentFinding&quot;,
+    &quot;coherenceFinding&quot;,
+    &quot;clarityFinding&quot;,
+    &quot;continuityFinding&quot;,
+}
+
+
+# ---------------------------------------------------------------------------
+# File helpers
+# ---------------------------------------------------------------------------
+
+def load_json(path: Path) -&gt; dict[str, Any]:
+    with path.open(&quot;r&quot;, encoding=&quot;utf-8&quot;) as handle:
+        data = json.load(handle)
+
+    if not isinstance(data, dict):
+        raise ValueError(f&quot;{path} must contain a JSON object.&quot;)
+
+    return data
+
+
+# ---------------------------------------------------------------------------
+# JSON Pointer helpers
+# ---------------------------------------------------------------------------
+
+def decode_pointer_token(token: str) -&gt; str:
+    return token.replace(&quot;~1&quot;, &quot;/&quot;).replace(&quot;~0&quot;, &quot;~&quot;)
+
+
+def encode_pointer_token(token: Any) -&gt; str:
+    return str(token).replace(&quot;~&quot;, &quot;~0&quot;).replace(&quot;/&quot;, &quot;~1&quot;)
+
+
+def pointer_parts(pointer: str) -&gt; listif pointer == &quot;&quot;:
+        return []
+
+    if not pointer.startswith(&quot;/&quot;):
+        raise ValueError(f&quot;Invalid JSON Pointer: {pointer!r}&quot;)
+
+    return [
+        decode_pointer_token(part)
+        for part in pointer[1:].split(&quot;/&quot;)
+    ]
+
+
+def path_to_pointer(path: Any) -&gt; str:
+    parts = [encode_pointer_token(part) for part in path]
+
+    if not parts:
+        return &quot;&quot;
+
+    return &quot;/&quot; + &quot;/&quot;.join(parts)
+
+
+def get_pointer(document: Any, pointer: str) -&gt; Any:
+    current = document
+
+    for part in pointer_parts(pointer):
+        if isinstance(current, list):
+            current = current[int(part)]
+        elif isinstance(current, dict):
+            current = current[part]
+        else:
+            raise TypeError(
+                f&quot;Cannot traverse {pointer!r}: &quot;
+                f&quot;encountered {type(current).__name__}&quot;
+            )
+
+    return current
+
+
+def get_parent(document: Any, pointer: str) -&gt; tuple[Any, str]:
+    parts = pointer_parts(pointer)
+
+    if not parts:
+        raise ValueError(&quot;Root document cannot be mutated directly.&quot;)
+
+    current = document
+
+    for part in parts[:-1]:
+        if isinstance(current, list):
+            current = current[int(part)]
+        elif isinstance(current, dict):
+            current = current[part]
+        else:
+            raise TypeError(
+                f&quot;Cannot traverse {pointer!r}: &quot;
+                f&quot;encountered {type(current).__name__}&quot;
+            )
+
+    return current, parts[-1]
+
+
+def set_pointer(
+    document: Any,
+    pointer: str,
+    value: Any,
+    *,
+    require_existing: bool,
+) -&gt; None:
+    parent, key = get_parent(document, pointer)
+
+    if isinstance(parent, list):
+        index = int(key)
+
+        if require_existing and not (0 &lt;= index &lt; len(parent)):
+            raise KeyError(pointer)
+
+        if index == len(parent) and not require_existing:
+            parent.append(value)
+        else:
+            parent[index] = value
+
+    elif isinstance(parent, dict):
+        if require_existing and key not in parent:
+            raise KeyError(pointer)
+
+        parent[key] = value
+
+    else:
+        raise TypeError(
+            f&quot;Cannot set {pointer!r} on {type(parent).__name__}&quot;
+        )
+
+
+def remove_pointer(document: Any, pointer: str) -&gt; None:
+    parent, key = get_parent(document, pointer)
+
+    if isinstance(parent, list):
+        del parent[int(key)]
+    elif isinstance(parent, dict):
+        del parent[key]
+    else:
+        raise TypeError(
+            f&quot;Cannot remove {pointer!r} from {type(parent).__name__}&quot;
+        )
+
+
+# ---------------------------------------------------------------------------
+# Schema / validator helpers
+# ---------------------------------------------------------------------------
+
+def build_registry(
+    schema: dict[str, Any],
+) -&gt; tuple[dict[str, Any], Registry, str]:
+    &quot;&quot;&quot;
+    Ensure the root schema has an identifier and register it so validators
+    targeting individual $defs can still resolve root-local references.
+    &quot;&quot;&quot;
+    root = deepcopy(schema)
+
+    schema_id = root.get(
+        &quot;$id&quot;,
+        &quot;https://docs.triadicframeworks.org/schemas/&quot;
+        &quot;5guides-observer.schema.json&quot;,
+    )
+
+    root[&quot;$id&quot;] = schema_id
+
+    registry = Registry().with_resource(
+        schema_id,
+        Resource.from_contents(root),
+    )
+
+    return root, registry, schema_id
+
+
+def build_target_validator(
+    schema: dict[str, Any],
+    target: str,
+) -&gt; Draft202012Validator:
+    if target not in TARGETS:
+        raise ValueError(f&quot;Unsupported schema target: {target}&quot;)
+
+    definitions = schema.get(&quot;$defs&quot;, {})
+
+    if target not in definitions:
+        raise KeyError(f&quot;Missing schema definition: {target}&quot;)
+
+    root, registry, schema_id = build_registry(schema)
+
+    target_schema = {
+        &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
+        &quot;$ref&quot;: f&quot;{schema_id}#/$defs/{target}&quot;,
+    }
+
+    return Draft202012Validator(
+        target_schema,
+        registry=registry,
+    )
+
+
+def build_full_validator(
+    schema: dict[str, Any],
+) -&gt; Draft202012Validator:
+    root, registry, _ = build_registry(schema)
+
+    return Draft202012Validator(
+        root,
+        registry=registry,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Error normalization
+# ---------------------------------------------------------------------------
+
+def normalize_error(
+    error: Any,
+    instance: Any,
+) -&gt; dict[str, Any]:
+    pointer = path_to_pointer(error.absolute_path)
+
+    rejected_value = None
+
+    if pointer:
+        try:
+            rejected_value = get_pointer(instance, pointer)
+        except (KeyError, IndexError, TypeError, ValueError):
+            rejected_value = None
+
+    return {
+        &quot;instance_path&quot;: pointer,
+        &quot;keyword&quot;: error.validator,
+        &quot;rejected_value&quot;: rejected_value,
+    }
+
+
+def collect_errors(
+    validator: Draft202012Validator,
+    instance: Any,
+) -&gt; list[dict[str, Any]]:
+    errors = sorted(
+        validator.iter_errors(instance),
+        key=lambda error: (
+            list(error.absolute_path),
+            str(error.validator),
+        ),
+    )
+
+    return [
+        normalize_error(error, instance)
+        for error in errors
+    ]
+
+
+# ---------------------------------------------------------------------------
+# Assertion matching
+# ---------------------------------------------------------------------------
+
+def error_matches(
+    expected: dict[str, Any],
+    actual: dict[str, Any],
+) -&gt; bool:
+    &quot;&quot;&quot;
+    Compare only fields explicitly present in the expected assertion.
+
+    This keeps tests validator-neutral while still allowing assertions for:
+      - instance_path
+      - keyword
+      - rejected_value
+    &quot;&quot;&quot;
+    for key, expected_value in expected.items():
+        if actual.get(key) != expected_value:
+            return False
+
+    return True
+
+
+def evaluate_assertions(
+    expected_valid: bool,
+    expected_errors: list[dict[str, Any]],
+    actual_errors: list[dict[str, Any]],
+) -&gt; listfailures: list[str] = []
+
+    actual_valid = len(actual_errors) == 0
+
+    if actual_valid != expected_valid:
+        failures.append(
+            f&quot;validity mismatch: expected {expected_valid}, &quot;
+            f&quot;got {actual_valid}&quot;
+        )
+
+    for expected in expected_errors:
+        if not any(
+            error_matches(expected, actual)
+            for actual in actual_errors
+        ):
+            failures.append(
+                &quot;expected error not found: &quot;
+                + json.dumps(expected, ensure_ascii=False)
+            )
+
+    if expected_valid and actual_errors:
+        failures.append(
+            &quot;unexpected validation errors: &quot;
+            + json.dumps(actual_errors, ensure_ascii=False)
+        )
+
+    return failures
+
+
+# ---------------------------------------------------------------------------
+# Action tests
+# ---------------------------------------------------------------------------
+
+def run_action_test(
+    schema: dict[str, Any],
+    test: dict[str, Any],
+) -&gt; listrequired = {
+        &quot;target&quot;,
+        &quot;expected_valid&quot;,
+        &quot;instance&quot;,
+    }
+
+    missing = required - test.keys()
+
+    if missing:
+        raise KeyError(
+            &quot;Action test missing fields: &quot;
+            + &quot;, &quot;.join(sorted(missing))
+        )
+
+    validator = build_target_validator(
+        schema,
+        test[&quot;target&quot;],
+    )
+
+    actual_errors = collect_errors(
+        validator,
+        test[&quot;instance&quot;],
+    )
+
+    return evaluate_assertions(
+        expected_valid=test[&quot;expected_valid&quot;],
+        expected_errors=test.get(&quot;expected_errors&quot;, []),
+        actual_errors=actual_errors,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Integration fixture mutations
+# ---------------------------------------------------------------------------
+
+def apply_mutations(
+    instance: dict[str, Any],
+    mutation: dict[str, Any],
+    base_dir: Path,
+) -&gt; dict[str, Any]:
+    result = deepcopy(instance)
+
+    remove = mutation.get(&quot;remove&quot;)
+
+    if remove is not None:
+        if isinstance(remove, str):
+            remove_pointer(result, remove)
+        elif isinstance(remove, list):
+            for pointer in remove:
+                remove_pointer(result, pointer)
+        else:
+            raise TypeError(&quot;'remove' must be a string or list.&quot;)
+
+    for pointer, value in mutation.get(&quot;replace&quot;, {}).items():
+        set_pointer(
+            result,
+            pointer,
+            deepcopy(value),
+            require_existing=True,
+        )
+
+    for pointer, value in mutation.get(&quot;add&quot;, {}).items():
+        set_pointer(
+            result,
+            pointer,
+            deepcopy(value),
+            require_existing=False,
+        )
+
+    if &quot;copy_from&quot; in mutation:
+        copy_document = load_json(
+            base_dir / mutation[&quot;copy_from&quot;]
+        )
+
+        copied_value = deepcopy(
+            get_pointer(
+                copy_document,
+                mutation[&quot;copy_path&quot;],
+            )
+        )
+
+        set_pointer(
+            result,
+            mutation[&quot;to_path&quot;],
+            copied_value,
+            require_existing=False,
+        )
+
+    return result
+
+
+def build_integration_instance(
+    test: dict[str, Any],
+    base_dir: Path,
+) -&gt; dict[str, Any]:
+    if &quot;fixture_file&quot; in test:
+        return load_json(
+            base_dir / test[&quot;fixture_file&quot;]
+        )
+
+    if &quot;mutate&quot; not in test:
+        raise KeyError(
+            &quot;Integration test requires either &quot;
+            &quot;'fixture_file' or 'mutate'.&quot;
+        )
+
+    mutation = test[&quot;mutate&quot;]
+
+    if &quot;source&quot; not in mutation:
+        raise KeyError(
+            &quot;Integration mutation requires 'source'.&quot;
+        )
+
+    source = load_json(
+        base_dir / mutation[&quot;source&quot;]
+    )
+
+    return apply_mutations(
+        source,
+        mutation,
+        base_dir,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Integration tests
+# ---------------------------------------------------------------------------
+
+def run_integration_test(
+    validator: Draft202012Validator,
+    test: dict[str, Any],
+    base_dir: Path,
+) -&gt; listif &quot;expected_valid&quot; not in test:
+        raise KeyError(
+            &quot;Integration test missing 'expected_valid'.&quot;
+        )
+
+    instance = build_integration_instance(
+        test,
+        base_dir,
+    )
+
+    actual_errors = collect_errors(
+        validator,
+        instance,
+    )
+
+    return evaluate_assertions(
+        expected_valid=test[&quot;expected_valid&quot;],
+        expected_errors=test.get(&quot;expected_errors&quot;, []),
+        actual_errors=actual_errors,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Suite runner
+# ---------------------------------------------------------------------------
+
+def execute_group(
+    name: str,
+    tests: list[dict[str, Any]],
+    runner: Any,
+) -&gt; tuple[int, int]:
+    passed = 0
+    total = len(tests)
+
+    print()
+    print(name)
+    print(&quot;-&quot; * len(name))
+
+    for test in tests:
+        test_id = test.get(&quot;id&quot;, &quot;UNKNOWN&quot;)
+        test_name = test.get(&quot;name&quot;, &quot;Unnamed test&quot;)
+
+        try:
+            failures = runner(test)
+        except Exception as exc:
+            failures = [
+                f&quot;test execution error: &quot;
+                f&quot;{type(exc).__name__}: {exc}&quot;
+            ]
+
+        if not failures:
+            passed += 1
+            print(f&quot;{test_id:&lt;12} PASS  {test_name}&quot;)
+        else:
+            print(f&quot;{test_id:&lt;12} FAIL  {test_name}&quot;)
+
+            for failure in failures:
+                print(f&quot;    {failure}&quot;)
+
+    return passed, total
+
+
+# ---------------------------------------------------------------------------
+# CLI
+# ---------------------------------------------------------------------------
+
+def parse_args() -&gt; argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            &quot;Run 5Guides Observer JSON Schema &quot;
+            &quot;action and integration tests.&quot;
+        )
+    )
+
+    parser.add_argument(
+        &quot;--schema&quot;,
+        type=Path,
+        default=Path(DEFAULT_SCHEMA),
+        help=f&quot;Schema file (default: {DEFAULT_SCHEMA})&quot;,
+    )
+
+    parser.add_argument(
+        &quot;--tests&quot;,
+        type=Path,
+        default=Path(DEFAULT_TESTS),
+        help=f&quot;Test suite file (default: {DEFAULT_TESTS})&quot;,
+    )
+
+    return parser.parse_args()
+
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+
+def main() -&gt; int:
+    args = parse_args()
+
+    try:
+        schema = load_json(args.schema)
+        suite = load_json(args.tests)
+    except (
+        OSError,
+        json.JSONDecodeError,
+        ValueError,
+    ) as exc:
+        print(
+            f&quot;SETUP ERROR: {exc}&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    try:
+        Draft202012Validator.check_schema(schema)
+    except SchemaError as exc:
+        print(
+            f&quot;SCHEMA ERROR: {exc.message}&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    action_tests = suite.get(&quot;tests&quot;, [])
+    integration_tests = suite.get(
+        &quot;integration_tests&quot;,
+        [],
+    )
+
+    if not isinstance(action_tests, list):
+        print(
+            &quot;SETUP ERROR: 'tests' must be an array.&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    if not isinstance(integration_tests, list):
+        print(
+            &quot;SETUP ERROR: 'integration_tests' must be an array.&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    if not action_tests and not integration_tests:
+        print(
+            &quot;SETUP ERROR: no tests found.&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    base_dir = args.tests.parent
+
+    try:
+        full_validator = build_full_validator(schema)
+    except Exception as exc:
+        print(
+            f&quot;SETUP ERROR: cannot build validator: {exc}&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    action_passed, action_total = execute_group(
+        &quot;Action constraint tests&quot;,
+        action_tests,
+        lambda test: run_action_test(
+            schema,
+            test,
+        ),
+    )
+
+    integration_passed, integration_total = execute_group(
+        &quot;Full-schema integration tests&quot;,
+        integration_tests,
+        lambda test: run_integration_test(
+            full_validator,
+            test,
+            base_dir,
+        ),
+    )
+
+    passed = action_passed + integration_passed
+    total = action_total + integration_total
+
+    print()
+    print(&quot;Summary&quot;)
+    print(&quot;-------&quot;)
+    print(
+        f&quot;Action tests:      &quot;
+        f&quot;{action_passed}/{action_total} PASS&quot;
+    )
+    print(
+        f&quot;Integration tests: &quot;
+        f&quot;{integration_passed}/{integration_total} PASS&quot;
+    )
+    print(
+        f&quot;Overall:           &quot;
+        f&quot;{passed}/{total} PASS&quot;
+    )
+
+    if passed == total:
+        print()
+        print(&quot;5Guides Observer schema: PASS&quot;)
+        return 0
+
+    print()
+    print(&quot;5Guides Observer schema: FAIL&quot;)
+    return 1
+
+
+if __name__ == &quot;__main__&quot;:
+    raise SystemExit(main())
+</code></pre>
+<p>With the suite we established, the intended end state is:</p>
+<pre><code class="language-text">Action tests:      8/8 PASS
+Integration tests: 10/10 PASS
+Overall:           18/18 PASS
+
+5Guides Observer schema: PASS
+</code></pre>
+<p>The runner deliberately distinguishes test failure (1) from broken test infrastructure/schema (2). It also matches only the error properties declared by each assertion, so the integration tests remain portable across jsonschema versions without depending on human-readable error text.</p>
+<hr>
+<p>Yes. This closes the other half of the enum testing: the negative suite proves invalid and cross-Guide actions are rejected, while these cases prove every intended action is actually accepted by its proper Guide.</p>
+<p>Add these to the existing tests array:</p>
+<pre><code class="language-json">{
+  &quot;positive_action_tests&quot;: [
+    {
+      &quot;id&quot;: &quot;POS-AWR-001&quot;,
+      &quot;name&quot;: &quot;Awareness accepts NONE&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;No Awareness correction is required.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record and analysis.&quot;,
+        &quot;action&quot;: &quot;NONE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-AWR-002&quot;,
+      &quot;name&quot;: &quot;Awareness accepts CLARIFY&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;An existing observation requires clarification.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record.&quot;,
+        &quot;action&quot;: &quot;CLARIFY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-AWR-003&quot;,
+      &quot;name&quot;: &quot;Awareness accepts RESTORE BOUNDARY&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The analysis drifts beyond the declared problem boundary.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record boundary and Structural Analysis.&quot;,
+        &quot;action&quot;: &quot;RESTORE BOUNDARY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-AWR-004&quot;,
+      &quot;name&quot;: &quot;Awareness accepts EXPOSE ASSUMPTION&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A necessary assumption is present but insufficiently explicit.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record ASSUMED section.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-AWR-005&quot;,
+      &quot;name&quot;: &quot;Awareness accepts PRESERVE UNKNOWN&quot;,
+      &quot;target&quot;: &quot;awarenessFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;An unresolved condition must remain unknown.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record UNKNOWN section.&quot;,
+        &quot;action&quot;: &quot;PRESERVE UNKNOWN&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+
+    {
+      &quot;id&quot;: &quot;POS-ALN-001&quot;,
+      &quot;name&quot;: &quot;Alignment accepts NONE&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The proposal remains aligned with the stated problem and constraints.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record and Proposed Intervention.&quot;,
+        &quot;action&quot;: &quot;NONE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-ALN-002&quot;,
+      &quot;name&quot;: &quot;Alignment accepts CLARIFY&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The relationship between the constraint and proposal requires clarification.&quot;,
+        &quot;evidence_location&quot;: &quot;Constraints and Proposed Intervention.&quot;,
+        &quot;action&quot;: &quot;CLARIFY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-ALN-003&quot;,
+      &quot;name&quot;: &quot;Alignment accepts REALIGN PROPOSAL&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The proposal extends beyond what the analysis supports.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis and Proposed Intervention.&quot;,
+        &quot;action&quot;: &quot;REALIGN PROPOSAL&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-ALN-004&quot;,
+      &quot;name&quot;: &quot;Alignment accepts RESTORE CONSTRAINT&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A declared constraint was lost when forming the proposal.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record constraints and Proposed Intervention.&quot;,
+        &quot;action&quot;: &quot;RESTORE CONSTRAINT&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-ALN-005&quot;,
+      &quot;name&quot;: &quot;Alignment accepts EXPOSE ASSUMPTION&quot;,
+      &quot;target&quot;: &quot;alignmentFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Proposal alignment depends on an implicit assumption.&quot;,
+        &quot;evidence_location&quot;: &quot;Assumptions and Proposed Intervention.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+
+    {
+      &quot;id&quot;: &quot;POS-COH-001&quot;,
+      &quot;name&quot;: &quot;Coherence accepts NONE&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;No internal inconsistency requiring correction is detected.&quot;,
+        &quot;evidence_location&quot;: &quot;Analysis and Candidate Actions.&quot;,
+        &quot;action&quot;: &quot;NONE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-COH-002&quot;,
+      &quot;name&quot;: &quot;Coherence accepts CLARIFY&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The relationship between two reasoning steps requires clarification.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis.&quot;,
+        &quot;action&quot;: &quot;CLARIFY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-COH-003&quot;,
+      &quot;name&quot;: &quot;Coherence accepts PRESERVE TENSION&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Two supported interpretations remain in unresolved tension.&quot;,
+        &quot;evidence_location&quot;: &quot;RTT Analysis and Non-RTT Analysis.&quot;,
+        &quot;action&quot;: &quot;PRESERVE TENSION&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-COH-004&quot;,
+      &quot;name&quot;: &quot;Coherence accepts CORRECT INCONSISTENCY&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The stated conclusion conflicts with an earlier constraint.&quot;,
+        &quot;evidence_location&quot;: &quot;Constraints and Candidate Actions.&quot;,
+        &quot;action&quot;: &quot;CORRECT INCONSISTENCY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-COH-005&quot;,
+      &quot;name&quot;: &quot;Coherence accepts EXPOSE ASSUMPTION&quot;,
+      &quot;target&quot;: &quot;coherenceFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Apparent coherence depends on an unstated assumption.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis.&quot;,
+        &quot;action&quot;: &quot;EXPOSE ASSUMPTION&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+
+    {
+      &quot;id&quot;: &quot;POS-CLR-001&quot;,
+      &quot;name&quot;: &quot;Clarity accepts NONE&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The relevant claim and its provenance are sufficiently clear.&quot;,
+        &quot;evidence_location&quot;: &quot;Derived from field.&quot;,
+        &quot;action&quot;: &quot;NONE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CLR-002&quot;,
+      &quot;name&quot;: &quot;Clarity accepts CLARIFY&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A material statement permits multiple interpretations.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis.&quot;,
+        &quot;action&quot;: &quot;CLARIFY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CLR-003&quot;,
+      &quot;name&quot;: &quot;Clarity accepts RESTORE PROVENANCE&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A major conclusion does not state where it was derived from.&quot;,
+        &quot;evidence_location&quot;: &quot;Comparison section.&quot;,
+        &quot;action&quot;: &quot;RESTORE PROVENANCE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CLR-004&quot;,
+      &quot;name&quot;: &quot;Clarity accepts REDUCE CLAIM&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The wording expresses more certainty than the evidence supports.&quot;,
+        &quot;evidence_location&quot;: &quot;Candidate Actions.&quot;,
+        &quot;action&quot;: &quot;REDUCE CLAIM&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CLR-005&quot;,
+      &quot;name&quot;: &quot;Clarity accepts MARK UNKNOWN&quot;,
+      &quot;target&quot;: &quot;clarityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A condition is unresolved but is not clearly identified as unknown.&quot;,
+        &quot;evidence_location&quot;: &quot;Expected Effects.&quot;,
+        &quot;action&quot;: &quot;MARK UNKNOWN&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+
+    {
+      &quot;id&quot;: &quot;POS-CON-001&quot;,
+      &quot;name&quot;: &quot;Continuity accepts NONE&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;The relevant constraint remains intact through the reasoning chain.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record through Candidate Actions.&quot;,
+        &quot;action&quot;: &quot;NONE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CON-002&quot;,
+      &quot;name&quot;: &quot;Continuity accepts CLARIFY&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A transition between analysis stages requires clarification.&quot;,
+        &quot;evidence_location&quot;: &quot;Analysis through Comparison.&quot;,
+        &quot;action&quot;: &quot;CLARIFY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CON-003&quot;,
+      &quot;name&quot;: &quot;Continuity accepts RESTORE CONSTRAINT&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A constraint present upstream disappears from the final proposal.&quot;,
+        &quot;evidence_location&quot;: &quot;Issue Record constraints and Candidate Actions.&quot;,
+        &quot;action&quot;: &quot;RESTORE CONSTRAINT&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CON-004&quot;,
+      &quot;name&quot;: &quot;Continuity accepts RESTORE PROVENANCE&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;Provenance present during analysis is lost in the final comparison.&quot;,
+        &quot;evidence_location&quot;: &quot;Derived from fields and Comparison.&quot;,
+        &quot;action&quot;: &quot;RESTORE PROVENANCE&quot;
+      },
+      &quot;expected_errors&quot;: []
+    },
+    {
+      &quot;id&quot;: &quot;POS-CON-005&quot;,
+      &quot;name&quot;: &quot;Continuity accepts RESTORE CONTINUITY&quot;,
+      &quot;target&quot;: &quot;continuityFinding&quot;,
+      &quot;expected_valid&quot;: true,
+      &quot;instance&quot;: {
+        &quot;finding&quot;: &quot;A supported reasoning condition is dropped between analysis and candidate action.&quot;,
+        &quot;evidence_location&quot;: &quot;Structural Analysis through Candidate Actions.&quot;,
+        &quot;action&quot;: &quot;RESTORE CONTINUITY&quot;
+      },
+      &quot;expected_errors&quot;: []
+    }
+  ]
+}
+</code></pre>
+<p>That gives us 25 positive enum tests, five for each Guide.</p>
+<p>One small runner adjustment is needed because I separated these as positive_action_tests for readability. In main(), combine them before calling execute_group:</p>
+<pre><code class="language-python">action_tests = (
+    suite.get(&quot;tests&quot;, [])
+    + suite.get(&quot;positive_action_tests&quot;, [])
+)
+</code></pre>
+<p>With the suite we've built so far, the target becomes:</p>
+<pre><code class="language-text">Negative/action tests:   8
+Positive action tests:  25
+Integration tests:      10
+--------------------------
+Total:                  43
+
+Expected: 43/43 PASS
+</code></pre>
+<p>This gives us a proper two-sided enum contract: every permitted Guide/action pairing must validate, while known cross-Guide and undefined actions must fail.</p>
+<hr>
+<p>Below is a complete harness that keeps the test contract validator-neutral. Validator-specific behavior is isolated behind adapters, while assertions use only normalized fields: instance_path, keyword, and optional rejected_value.</p>
+<pre><code class="language-python">#!/usr/bin/env python3
+&quot;&quot;&quot;
+Validator-neutral JSON Schema test harness for the 5Guides Observer schemas.
+
+Supported test groups:
+  - tests
+  - positive_action_tests
+  - integration_tests
+
+Supported validator adapters:
+  - python-jsonschema
+  - external command using a JSON-lines protocol
+
+The suite remains validator-neutral because expected errors use normalized
+fields rather than validator-specific messages:
+
+  {
+    &quot;instance_path&quot;: &quot;/observer_report/awareness/action&quot;,
+    &quot;keyword&quot;: &quot;enum&quot;,
+    &quot;rejected_value&quot;: &quot;REALIGN PROPOSAL&quot;
+  }
+
+Requirements for the built-in adapter:
+  python -m pip install jsonschema referencing
+
+Examples:
+  python test_5guides_schema.py \
+    --schema 5guides-observer.schema.json \
+    --tests 5guides-observer-tests.json
+
+  python test_5guides_schema.py \
+    --adapter external \
+    --validator-command &quot;./validate_schema&quot;
+
+External validator protocol:
+  The harness writes one JSON object followed by a newline to stdin:
+
+  {
+    &quot;schema&quot;: { ... },
+    &quot;instance&quot;: { ... },
+    &quot;target&quot;: &quot;awarenessFinding&quot;
+  }
+
+  The validator must return one JSON object on stdout:
+
+  {
+    &quot;valid&quot;: false,
+    &quot;errors&quot;: [
+      {
+        &quot;instance_path&quot;: &quot;/action&quot;,
+        &quot;keyword&quot;: &quot;enum&quot;,
+        &quot;rejected_value&quot;: &quot;REALIGN PROPOSAL&quot;
+      }
+    ]
+  }
+
+Exit codes:
+  0 = all tests passed
+  1 = one or more tests failed
+  2 = setup, schema, suite, or adapter error
+&quot;&quot;&quot;
+
+from __future__ import annotations
+
+import argparse
+import json
+import shlex
+import subprocess
+import sys
+
+from abc import ABC, abstractmethod
+from copy import deepcopy
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any, Iterable, Mapping, Sequence
+
+
+DEFAULT_SCHEMA_FILE = Path(&quot;5guides-observer.schema.json&quot;)
+DEFAULT_TEST_FILE = Path(&quot;5guides-observer-tests.json&quot;)
+
+ACTION_TARGETS = {
+    &quot;awarenessFinding&quot;,
+    &quot;alignmentFinding&quot;,
+    &quot;coherenceFinding&quot;,
+    &quot;clarityFinding&quot;,
+    &quot;continuityFinding&quot;,
+}
+
+TEST_GROUPS = (
+    &quot;tests&quot;,
+    &quot;positive_action_tests&quot;,
+    &quot;integration_tests&quot;,
+)
+
+MISSING = object()
+
+
+# ---------------------------------------------------------------------------
+# Data models
+# ---------------------------------------------------------------------------
+
+@dataclass(frozen=True)
+class NormalizedError:
+    instance_path: str
+    keyword: str
+    rejected_value: Any = MISSING
+
+    def as_dict(self) -&gt; dict[str, Any]:
+        result = {
+            &quot;instance_path&quot;: self.instance_path,
+            &quot;keyword&quot;: self.keyword,
+        }
+
+        if self.rejected_value is not MISSING:
+            result[&quot;rejected_value&quot;] = self.rejected_value
+
+        return result
+
+
+@dataclass(frozen=True)
+class ValidationResult:
+    valid: bool
+    errors: tuple[NormalizedError, ...]
+
+
+@dataclass(frozen=True)
+class TestResult:
+    test_id: str
+    name: str
+    group: str
+    passed: bool
+    failures: tuple[str, ...]
+
+
+# ---------------------------------------------------------------------------
+# General helpers
+# ---------------------------------------------------------------------------
+
+def load_json(path: Path) -&gt; dict[str, Any]:
+    with path.open(&quot;r&quot;, encoding=&quot;utf-8&quot;) as handle:
+        document = json.load(handle)
+
+    if not isinstance(document, dict):
+        raise ValueError(f&quot;{path} must contain a JSON object.&quot;)
+
+    return document
+
+
+def stable_json(value: Any) -&gt; str:
+    return json.dumps(
+        value,
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(&quot;,&quot;, &quot;:&quot;),
+    )
+
+
+# ---------------------------------------------------------------------------
+# JSON Pointer helpers
+# ---------------------------------------------------------------------------
+
+def decode_pointer_token(token: str) -&gt; str:
+    return token.replace(&quot;~1&quot;, &quot;/&quot;).replace(&quot;~0&quot;, &quot;~&quot;)
+
+
+def encode_pointer_token(token: Any) -&gt; str:
+    return str(token).replace(&quot;~&quot;, &quot;~0&quot;).replace(&quot;/&quot;, &quot;~1&quot;)
+
+
+def split_pointer(pointer: str) -&gt; listif pointer == &quot;&quot;:
+        return []
+
+    if not pointer.startswith(&quot;/&quot;):
+        raise ValueError(f&quot;Invalid JSON Pointer: {pointer!r}&quot;)
+
+    return [
+        decode_pointer_token(token)
+        for token in pointer[1:].split(&quot;/&quot;)
+    ]
+
+
+def path_to_pointer(path: Iterable[Any]) -&gt; str:
+    tokens = [encode_pointer_token(token) for token in path]
+
+    if not tokens:
+        return &quot;&quot;
+
+    return &quot;/&quot; + &quot;/&quot;.join(tokens)
+
+
+def get_pointer(document: Any, pointer: str) -&gt; Any:
+    current = document
+
+    for token in split_pointer(pointer):
+        if isinstance(current, list):
+            current = current[int(token)]
+        elif isinstance(current, dict):
+            current = current[token]
+        else:
+            raise TypeError(
+                f&quot;Cannot traverse {pointer!r}; encountered &quot;
+                f&quot;{type(current).__name__}.&quot;
+            )
+
+    return current
+
+
+def get_pointer_or_missing(document: Any, pointer: str) -&gt; Any:
+    try:
+        return get_pointer(document, pointer)
+    except (KeyError, IndexError, TypeError, ValueError):
+        return MISSING
+
+
+def get_parent(document: Any, pointer: str) -&gt; tuple[Any, str]:
+    tokens = split_pointer(pointer)
+
+    if not tokens:
+        raise ValueError(&quot;The document root cannot be mutated directly.&quot;)
+
+    current = document
+
+    for token in tokens[:-1]:
+        if isinstance(current, list):
+            current = current[int(token)]
+        elif isinstance(current, dict):
+            current = current[token]
+        else:
+            raise TypeError(
+                f&quot;Cannot traverse {pointer!r}; encountered &quot;
+                f&quot;{type(current).__name__}.&quot;
+            )
+
+    return current, tokens[-1]
+
+
+def set_pointer(
+    document: Any,
+    pointer: str,
+    value: Any,
+    *,
+    require_existing: bool,
+) -&gt; None:
+    parent, token = get_parent(document, pointer)
+
+    if isinstance(parent, list):
+        index = int(token)
+
+        if require_existing:
+            if not 0 &lt;= index &lt; len(parent):
+                raise KeyError(pointer)
+            parent[index] = value
+            return
+
+        if index == len(parent):
+            parent.append(value)
+            return
+
+        if not 0 &lt;= index &lt; len(parent):
+            raise IndexError(pointer)
+
+        parent[index] = value
+        return
+
+    if isinstance(parent, dict):
+        if require_existing and token not in parent:
+            raise KeyError(pointer)
+
+        parent[token] = value
+        return
+
+    raise TypeError(
+        f&quot;Cannot set {pointer!r} on {type(parent).__name__}.&quot;
+    )
+
+
+def remove_pointer(document: Any, pointer: str) -&gt; None:
+    parent, token = get_parent(document, pointer)
+
+    if isinstance(parent, list):
+        del parent[int(token)]
+        return
+
+    if isinstance(parent, dict):
+        del parent[token]
+        return
+
+    raise TypeError(
+        f&quot;Cannot remove {pointer!r} from {type(parent).__name__}.&quot;
+    )
+
+
+# ---------------------------------------------------------------------------
+# Fixture construction and mutation
+# ---------------------------------------------------------------------------
+
+def load_fixture(base_dir: Path, relative_path: str) -&gt; dict[str, Any]:
+    return load_json(base_dir / relative_path)
+
+
+def apply_mutations(
+    source: dict[str, Any],
+    mutation: Mapping[str, Any],
+    base_dir: Path,
+) -&gt; dict[str, Any]:
+    instance = deepcopy(source)
+
+    remove_spec = mutation.get(&quot;remove&quot;)
+
+    if isinstance(remove_spec, str):
+        remove_pointer(instance, remove_spec)
+    elif isinstance(remove_spec, list):
+        for pointer in remove_spec:
+            if not isinstance(pointer, str):
+                raise TypeError(
+                    &quot;Every 'remove' array item must be a JSON Pointer string.&quot;
+                )
+            remove_pointer(instance, pointer)
+    elif remove_spec is not None:
+        raise TypeError(&quot;'remove' must be a JSON Pointer string or array.&quot;)
+
+    replace_spec = mutation.get(&quot;replace&quot;, {})
+
+    if not isinstance(replace_spec, dict):
+        raise TypeError(&quot;'replace' must be an object.&quot;)
+
+    for pointer, value in replace_spec.items():
+        set_pointer(
+            instance,
+            pointer,
+            deepcopy(value),
+            require_existing=True,
+        )
+
+    add_spec = mutation.get(&quot;add&quot;, {})
+
+    if not isinstance(add_spec, dict):
+        raise TypeError(&quot;'add' must be an object.&quot;)
+
+    for pointer, value in add_spec.items():
+        set_pointer(
+            instance,
+            pointer,
+            deepcopy(value),
+            require_existing=False,
+        )
+
+    if &quot;copy_from&quot; in mutation:
+        required_copy_fields = {
+            &quot;copy_from&quot;,
+            &quot;copy_path&quot;,
+            &quot;to_path&quot;,
+        }
+
+        missing = required_copy_fields - mutation.keys()
+
+        if missing:
+            raise KeyError(
+                &quot;Copy mutation missing fields: &quot;
+                + &quot;, &quot;.join(sorted(missing))
+            )
+
+        copy_document = load_fixture(
+            base_dir,
+            str(mutation[&quot;copy_from&quot;]),
+        )
+
+        copied_value = deepcopy(
+            get_pointer(
+                copy_document,
+                str(mutation[&quot;copy_path&quot;]),
+            )
+        )
+
+        set_pointer(
+            instance,
+            str(mutation[&quot;to_path&quot;]),
+            copied_value,
+            require_existing=False,
+        )
+
+    return instance
+
+
+def build_test_instance(
+    test: Mapping[str, Any],
+    base_dir: Path,
+) -&gt; dict[str, Any]:
+    if &quot;instance&quot; in test:
+        instance = test[&quot;instance&quot;]
+
+        if not isinstance(instance, dict):
+            raise TypeError(&quot;'instance' must be a JSON object.&quot;)
+
+        return deepcopy(instance)
+
+    if &quot;fixture_file&quot; in test:
+        return load_fixture(
+            base_dir,
+            str(test[&quot;fixture_file&quot;]),
+        )
+
+    mutation = test.get(&quot;mutate&quot;)
+
+    if not isinstance(mutation, dict):
+        raise KeyError(
+            &quot;Test requires one of: 'instance', 'fixture_file', or 'mutate'.&quot;
+        )
+
+    if &quot;source&quot; not in mutation:
+        raise KeyError(&quot;Mutation requires a 'source' fixture.&quot;)
+
+    source = load_fixture(
+        base_dir,
+        str(mutation[&quot;source&quot;]),
+    )
+
+    return apply_mutations(
+        source,
+        mutation,
+        base_dir,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Validator-neutral adapter interface
+# ---------------------------------------------------------------------------
+
+class ValidatorAdapter(ABC):
+    name: str
+
+    @abstractmethod
+    def check_schema(self, schema: dict[str, Any]) -&gt; None:
+        &quot;&quot;&quot;Raise an exception when the schema itself is invalid.&quot;&quot;&quot;
+
+    @abstractmethod
+    def validate(
+        self,
+        *,
+        schema: dict[str, Any],
+        instance: Any,
+        target: str | None,
+    ) -&gt; ValidationResult:
+        &quot;&quot;&quot;Validate one instance against the root or a named $defs target.&quot;&quot;&quot;
+
+
+# ---------------------------------------------------------------------------
+# Python jsonschema adapter
+# ---------------------------------------------------------------------------
+
+class PythonJsonSchemaAdapter(ValidatorAdapter):
+    name = &quot;python-jsonschema&quot;
+
+    def __init__(self) -&gt; None:
+        try:
+            from jsonschema import Draft202012Validator
+            from referencing import Registry, Resource
+        except ImportError as exc:
+            raise RuntimeError(
+                &quot;The python-jsonschema adapter requires the &quot;
+                &quot;'jsonschema' and 'referencing' packages.&quot;
+            ) from exc
+
+        self.Draft202012Validator = Draft202012Validator
+        self.Registry = Registry
+        self.Resource = Resource
+
+    def check_schema(self, schema: dict[str, Any]) -&gt; None:
+        self.Draft202012Validator.check_schema(schema)
+
+    def _root_with_registry(
+        self,
+        schema: dict[str, Any],
+    ) -&gt; tuple[dict[str, Any], Any, str]:
+        root = deepcopy(schema)
+
+        schema_id = root.get(
+            &quot;$id&quot;,
+            &quot;https://docs.triadicframeworks.org/schemas/&quot;
+            &quot;5guides-observer.schema.json&quot;,
+        )
+
+        root[&quot;$id&quot;] = schema_id
+
+        registry = self.Registry().with_resource(
+            schema_id,
+            self.Resource.from_contents(root),
+        )
+
+        return root, registry, schema_id
+
+    def _make_validator(
+        self,
+        schema: dict[str, Any],
+        target: str | None,
+    ) -&gt; Any:
+        root, registry, schema_id = self._root_with_registry(schema)
+
+        if target is None:
+            validation_schema = root
+        else:
+            definitions = root.get(&quot;$defs&quot;, {})
+
+            if target not in definitions:
+                raise KeyError(
+                    f&quot;Schema definition not found: {target}&quot;
+                )
+
+            validation_schema = {
+                &quot;$schema&quot;: (
+                    &quot;https://json-schema.org/draft/2020-12/schema&quot;
+                ),
+                &quot;$ref&quot;: f&quot;{schema_id}#/$defs/{target}&quot;,
+            }
+
+        return self.Draft202012Validator(
+            validation_schema,
+            registry=registry,
+        )
+
+    @staticmethod
+    def _normalize_keyword(error: Any) -&gt; str:
+        return str(error.validator)
+
+    @staticmethod
+    def _rejected_value(
+        instance: Any,
+        instance_path: str,
+    ) -&gt; Any:
+        return get_pointer_or_missing(instance, instance_path)
+
+    def validate(
+        self,
+        *,
+        schema: dict[str, Any],
+        instance: Any,
+        target: str | None,
+    ) -&gt; ValidationResult:
+        validator = self._make_validator(schema, target)
+
+        raw_errors = sorted(
+            validator.iter_errors(instance),
+            key=lambda error: (
+                list(error.absolute_path),
+                str(error.validator),
+            ),
+        )
+
+        normalized = []
+
+        for error in raw_errors:
+            instance_path = path_to_pointer(error.absolute_path)
+            rejected_value = self._rejected_value(
+                instance,
+                instance_path,
+            )
+
+            normalized.append(
+                NormalizedError(
+                    instance_path=instance_path,
+                    keyword=self._normalize_keyword(error),
+                    rejected_value=rejected_value,
+                )
+            )
+
+        return ValidationResult(
+            valid=not normalized,
+            errors=tuple(normalized),
+        )
+
+
+# ---------------------------------------------------------------------------
+# External-command adapter
+# ---------------------------------------------------------------------------
+
+class ExternalCommandAdapter(ValidatorAdapter):
+    name = &quot;external&quot;
+
+    def __init__(self, command: Sequence[str]) -&gt; None:
+        if not command:
+            raise ValueError(
+                &quot;The external adapter requires a validator command.&quot;
+            )
+
+        self.command = list(command)
+
+    def _invoke(self, payload: dict[str, Any]) -&gt; dict[str, Any]:
+        completed = subprocess.run(
+            self.command,
+            input=json.dumps(payload, ensure_ascii=False) + &quot;\n&quot;,
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+
+        if completed.returncode != 0:
+            raise RuntimeError(
+                &quot;External validator failed with exit code &quot;
+                f&quot;{completed.returncode}: {completed.stderr.strip()}&quot;
+            )
+
+        output = completed.stdout.strip()
+
+        if not output:
+            raise RuntimeError(
+                &quot;External validator returned no JSON response.&quot;
+            )
+
+        try:
+            response = json.loads(output)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError(
+                &quot;External validator returned invalid JSON: &quot;
+                f&quot;{output!r}&quot;
+            ) from exc
+
+        if not isinstance(response, dict):
+            raise RuntimeError(
+                &quot;External validator response must be a JSON object.&quot;
+            )
+
+        return response
+
+    def check_schema(self, schema: dict[str, Any]) -&gt; None:
+        response = self._invoke(
+            {
+                &quot;operation&quot;: &quot;check_schema&quot;,
+                &quot;schema&quot;: schema,
+            }
+        )
+
+        if response.get(&quot;valid&quot;) is not True:
+            raise RuntimeError(
+                &quot;External validator rejected the schema: &quot;
+                + stable_json(response)
+            )
+
+    @staticmethod
+    def _normalize_external_error(
+        value: Mapping[str, Any],
+    ) -&gt; NormalizedError:
+        if &quot;instance_path&quot; not in value:
+            raise RuntimeError(
+                &quot;External error is missing 'instance_path'.&quot;
+            )
+
+        if &quot;keyword&quot; not in value:
+            raise RuntimeError(
+                &quot;External error is missing 'keyword'.&quot;
+            )
+
+        rejected_value = value.get(
+            &quot;rejected_value&quot;,
+            MISSING,
+        )
+
+        return NormalizedError(
+            instance_path=str(value[&quot;instance_path&quot;]),
+            keyword=str(value[&quot;keyword&quot;]),
+            rejected_value=rejected_value,
+        )
+
+    def validate(
+        self,
+        *,
+        schema: dict[str, Any],
+        instance: Any,
+        target: str | None,
+    ) -&gt; ValidationResult:
+        response = self._invoke(
+            {
+                &quot;operation&quot;: &quot;validate&quot;,
+                &quot;schema&quot;: schema,
+                &quot;instance&quot;: instance,
+                &quot;target&quot;: target,
+            }
+        )
+
+        valid = response.get(&quot;valid&quot;)
+        errors = response.get(&quot;errors&quot;)
+
+        if not isinstance(valid, bool):
+            raise RuntimeError(
+                &quot;External validator response requires boolean 'valid'.&quot;
+            )
+
+        if not isinstance(errors, list):
+            raise RuntimeError(
+                &quot;External validator response requires array 'errors'.&quot;
+            )
+
+        normalized_errors = []
+
+        for value in errors:
+            if not isinstance(value, dict):
+                raise RuntimeError(
+                    &quot;Each external validation error must be an object.&quot;
+                )
+
+            normalized_errors.append(
+                self._normalize_external_error(value)
+            )
+
+        if valid and normalized_errors:
+            raise RuntimeError(
+                &quot;External validator returned valid=true with errors.&quot;
+            )
+
+        return ValidationResult(
+            valid=valid,
+            errors=tuple(normalized_errors),
+        )
+
+
+# ---------------------------------------------------------------------------
+# Assertion matching
+# ---------------------------------------------------------------------------
+
+def expected_error_matches(
+    expected: Mapping[str, Any],
+    actual: NormalizedError,
+) -&gt; bool:
+    actual_data = actual.as_dict()
+
+    for key, expected_value in expected.items():
+        if key not in {
+            &quot;instance_path&quot;,
+            &quot;keyword&quot;,
+            &quot;rejected_value&quot;,
+        }:
+            raise KeyError(
+                f&quot;Unsupported expected-error field: {key}&quot;
+            )
+
+        if actual_data.get(key, MISSING) != expected_value:
+            return False
+
+    return True
+
+
+def evaluate_validation_result(
+    *,
+    expected_valid: bool,
+    expected_errors: Sequence[Mapping[str, Any]],
+    result: ValidationResult,
+    exact_error_count: int | None,
+) -&gt; listfailures = []
+
+    if result.valid != expected_valid:
+        failures.append(
+            f&quot;validity mismatch: expected {expected_valid}, &quot;
+            f&quot;got {result.valid}&quot;
+        )
+
+    for expected in expected_errors:
+        if not any(
+            expected_error_matches(expected, actual)
+            for actual in result.errors
+        ):
+            failures.append(
+                &quot;expected error not found: &quot;
+                + stable_json(expected)
+            )
+
+    if expected_valid and result.errors:
+        failures.append(
+            &quot;valid instance returned validation errors: &quot;
+            + stable_json(
+                [error.as_dict() for error in result.errors]
+            )
+        )
+
+    if exact_error_count is not None:
+        actual_count = len(result.errors)
+
+        if actual_count != exact_error_count:
+            failures.append(
+                f&quot;error-count mismatch: expected &quot;
+                f&quot;{exact_error_count}, got {actual_count}&quot;
+            )
+
+    return failures
+
+
+# ---------------------------------------------------------------------------
+# Test-suite validation
+# ---------------------------------------------------------------------------
+
+def validate_test_definition(
+    test: Mapping[str, Any],
+    group: str,
+) -&gt; None:
+    required = {
+        &quot;id&quot;,
+        &quot;name&quot;,
+        &quot;expected_valid&quot;,
+    }
+
+    missing = required - test.keys()
+
+    if missing:
+        raise KeyError(
+            f&quot;{group} test missing fields: &quot;
+            + &quot;, &quot;.join(sorted(missing))
+        )
+
+    if not isinstance(test[&quot;id&quot;], str) or not test[&quot;id&quot;]:
+        raise TypeError(&quot;Test 'id' must be a non-empty string.&quot;)
+
+    if not isinstance(test[&quot;name&quot;], str) or not test[&quot;name&quot;]:
+        raise TypeError(&quot;Test 'name' must be a non-empty string.&quot;)
+
+    if not isinstance(test[&quot;expected_valid&quot;], bool):
+        raise TypeError(&quot;'expected_valid' must be boolean.&quot;)
+
+    expected_errors = test.get(&quot;expected_errors&quot;, [])
+
+    if not isinstance(expected_errors, list):
+        raise TypeError(&quot;'expected_errors' must be an array.&quot;)
+
+    if group in {&quot;tests&quot;, &quot;positive_action_tests&quot;}:
+        target = test.get(&quot;target&quot;)
+
+        if target not in ACTION_TARGETS:
+            raise ValueError(
+                f&quot;Unsupported action test target: {target!r}&quot;
+            )
+
+
+def collect_suite_tests(
+    suite: Mapping[str, Any],
+) -&gt; list[tuple[str, dict[str, Any]]]:
+    collected = []
+    seen_ids = set()
+
+    for group in TEST_GROUPS:
+        tests = suite.get(group, [])
+
+        if not isinstance(tests, list):
+            raise TypeError(f&quot;Suite field {group!r} must be an array.&quot;)
+
+        for raw_test in tests:
+            if not isinstance(raw_test, dict):
+                raise TypeError(
+                    f&quot;Every test in {group!r} must be an object.&quot;
+                )
+
+            validate_test_definition(raw_test, group)
+
+            test_id = raw_test[&quot;id&quot;]
+
+            if test_id in seen_ids:
+                raise ValueError(
+                    f&quot;Duplicate test ID: {test_id}&quot;
+                )
+
+            seen_ids.add(test_id)
+            collected.append((group, raw_test))
+
+    if not collected:
+        raise ValueError(&quot;The test suite contains no tests.&quot;)
+
+    return collected
+
+
+# ---------------------------------------------------------------------------
+# Test execution
+# ---------------------------------------------------------------------------
+
+def execute_test(
+    *,
+    adapter: ValidatorAdapter,
+    schema: dict[str, Any],
+    group: str,
+    test: dict[str, Any],
+    base_dir: Path,
+) -&gt; TestResult:
+    test_id = test[&quot;id&quot;]
+    name = test[&quot;name&quot;]
+
+    try:
+        instance = build_test_instance(test, base_dir)
+
+        target = (
+            str(test[&quot;target&quot;])
+            if group in {&quot;tests&quot;, &quot;positive_action_tests&quot;}
+            else None
+        )
+
+        result = adapter.validate(
+            schema=schema,
+            instance=instance,
+            target=target,
+        )
+
+        exact_error_count = test.get(&quot;exact_error_count&quot;)
+
+        if exact_error_count is not None:
+            if not isinstance(exact_error_count, int):
+                raise TypeError(
+                    &quot;'exact_error_count' must be an integer.&quot;
+                )
+
+            if exact_error_count &lt; 0:
+                raise ValueError(
+                    &quot;'exact_error_count' cannot be negative.&quot;
+                )
+
+        failures = evaluate_validation_result(
+            expected_valid=test[&quot;expected_valid&quot;],
+            expected_errors=test.get(&quot;expected_errors&quot;, []),
+            result=result,
+            exact_error_count=exact_error_count,
+        )
+
+    except Exception as exc:
+        failures = [
+            f&quot;execution error: {type(exc).__name__}: {exc}&quot;
+        ]
+
+    return TestResult(
+        test_id=test_id,
+        name=name,
+        group=group,
+        passed=not failures,
+        failures=tuple(failures),
+    )
+
+
+def print_test_result(result: TestResult) -&gt; None:
+    status = &quot;PASS&quot; if result.passed else &quot;FAIL&quot;
+
+    print(
+        f&quot;{result.test_id:&lt;16} &quot;
+        f&quot;{status:&lt;4}  &quot;
+        f&quot;{result.name}&quot;
+    )
+
+    for failure in result.failures:
+        print(f&quot;    {failure}&quot;)
+
+
+def print_group_heading(group: str) -&gt; None:
+    labels = {
+        &quot;tests&quot;: &quot;Negative and regression action tests&quot;,
+        &quot;positive_action_tests&quot;: &quot;Positive action-vocabulary tests&quot;,
+        &quot;integration_tests&quot;: &quot;Full-schema integration tests&quot;,
+    }
+
+    label = labels[group]
+
+    print()
+    print(label)
+    print(&quot;-&quot; * len(label))
+
+
+# ---------------------------------------------------------------------------
+# Optional machine-readable report
+# ---------------------------------------------------------------------------
+
+def write_report(
+    path: Path,
+    *,
+    adapter: str,
+    results: Sequence[TestResult],
+) -&gt; None:
+    passed = sum(result.passed for result in results)
+    total = len(results)
+
+    report = {
+        &quot;adapter&quot;: adapter,
+        &quot;passed&quot;: passed,
+        &quot;failed&quot;: total - passed,
+        &quot;total&quot;: total,
+        &quot;success&quot;: passed == total,
+        &quot;results&quot;: [
+            {
+                &quot;id&quot;: result.test_id,
+                &quot;name&quot;: result.name,
+                &quot;group&quot;: result.group,
+                &quot;passed&quot;: result.passed,
+                &quot;failures&quot;: list(result.failures),
+            }
+            for result in results
+        ],
+    }
+
+    with path.open(&quot;w&quot;, encoding=&quot;utf-8&quot;) as handle:
+        json.dump(
+            report,
+            handle,
+            ensure_ascii=False,
+            indent=2,
+        )
+        handle.write(&quot;\n&quot;)
+
+
+# ---------------------------------------------------------------------------
+# CLI
+# ---------------------------------------------------------------------------
+
+def parse_args() -&gt; argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description=(
+            &quot;Run validator-neutral action and integration tests &quot;
+            &quot;for the 5Guides Observer JSON Schema.&quot;
+        )
+    )
+
+    parser.add_argument(
+        &quot;--schema&quot;,
+        type=Path,
+        default=DEFAULT_SCHEMA_FILE,
+        help=(
+            &quot;JSON Schema file &quot;
+            f&quot;(default: {DEFAULT_SCHEMA_FILE})&quot;
+        ),
+    )
+
+    parser.add_argument(
+        &quot;--tests&quot;,
+        type=Path,
+        default=DEFAULT_TEST_FILE,
+        help=(
+            &quot;Test-suite file &quot;
+            f&quot;(default: {DEFAULT_TEST_FILE})&quot;
+        ),
+    )
+
+    parser.add_argument(
+        &quot;--adapter&quot;,
+        choices={
+            &quot;python-jsonschema&quot;,
+            &quot;external&quot;,
+        },
+        default=&quot;python-jsonschema&quot;,
+        help=&quot;Validation adapter to use.&quot;,
+    )
+
+    parser.add_argument(
+        &quot;--validator-command&quot;,
+        help=(
+            &quot;External validator command. Required when &quot;
+            &quot;--adapter external is selected.&quot;
+        ),
+    )
+
+    parser.add_argument(
+        &quot;--report&quot;,
+        type=Path,
+        help=&quot;Optional path for a machine-readable JSON report.&quot;,
+    )
+
+    parser.add_argument(
+        &quot;--list&quot;,
+        action=&quot;store_true&quot;,
+        help=&quot;List test IDs without running validation.&quot;,
+    )
+
+    return parser.parse_args()
+
+
+def build_adapter(args: argparse.Namespace) -&gt; ValidatorAdapter:
+    if args.adapter == &quot;python-jsonschema&quot;:
+        return PythonJsonSchemaAdapter()
+
+    if not args.validator_command:
+        raise ValueError(
+            &quot;--validator-command is required with --adapter external.&quot;
+        )
+
+    command = shlex.split(args.validator_command)
+
+    return ExternalCommandAdapter(command)
+
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+
+def main() -&gt; int:
+    args = parse_args()
+
+    try:
+        schema = load_json(args.schema)
+        suite = load_json(args.tests)
+        collected = collect_suite_tests(suite)
+    except (
+        OSError,
+        json.JSONDecodeError,
+        KeyError,
+        TypeError,
+        ValueError,
+    ) as exc:
+        print(
+            f&quot;SETUP ERROR: {exc}&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    if args.list:
+        for group, test in collected:
+            print(
+                f&quot;{test['id']:&lt;16} &quot;
+                f&quot;{group:&lt;24} &quot;
+                f&quot;{test['name']}&quot;
+            )
+        return 0
+
+    try:
+        adapter = build_adapter(args)
+        adapter.check_schema(schema)
+    except Exception as exc:
+        print(
+            f&quot;VALIDATOR SETUP ERROR: &quot;
+            f&quot;{type(exc).__name__}: {exc}&quot;,
+            file=sys.stderr,
+        )
+        return 2
+
+    print(f&quot;Validator adapter: {adapter.name}&quot;)
+    print(f&quot;Schema:            {args.schema}&quot;)
+    print(f&quot;Test suite:        {args.tests}&quot;)
+
+    base_dir = args.tests.parent
+    results = []
+    previous_group = None
+
+    for group, test in collected:
+        if group != previous_group:
+            print_group_heading(group)
+            previous_group = group
+
+        result = execute_test(
+            adapter=adapter,
+            schema=schema,
+            group=group,
+            test=test,
+            base_dir=base_dir,
+        )
+
+        results.append(result)
+        print_test_result(result)
+
+    group_totals: dict[str, tuple[int, int]] = {}
+
+    for group in TEST_GROUPS:
+        group_results = [
+            result
+            for result in results
+            if result.group == group
+        ]
+
+        if group_results:
+            group_totals[group] = (
+                sum(result.passed for result in group_results),
+                len(group_results),
+            )
+
+    passed = sum(result.passed for result in results)
+    total = len(results)
+
+    print()
+    print(&quot;Summary&quot;)
+    print(&quot;-------&quot;)
+
+    labels = {
+        &quot;tests&quot;: &quot;Negative/action&quot;,
+        &quot;positive_action_tests&quot;: &quot;Positive/action&quot;,
+        &quot;integration_tests&quot;: &quot;Integration&quot;,
+    }
+
+    for group in TEST_GROUPS:
+        if group not in group_totals:
+            continue
+
+        group_passed, group_total = group_totals[group]
+
+        print(
+            f&quot;{labels&lt;18} &quot;
+            f&quot;{group_passed}/{group_total} PASS&quot;
+        )
+
+    print(f&quot;{'Overall':&lt;18} {passed}/{total} PASS&quot;)
+
+    if args.report:
+        try:
+            write_report(
+                args.report,
+                adapter=adapter.name,
+                results=results,
+            )
+        except OSError as exc:
+            print(
+                f&quot;REPORT ERROR: {exc}&quot;,
+                file=sys.stderr,
+            )
+            return 2
+
+        print(f&quot;Report:             {args.report}&quot;)
+
+    print()
+
+    if passed == total:
+        print(&quot;5Guides Observer schema test suite: PASS&quot;)
+        return 0
+
+    print(&quot;5Guides Observer schema test suite: FAIL&quot;)
+    return 1
+
+
+if __name__ == &quot;__main__&quot;:
+    raise SystemExit(main())
+</code></pre>
+<p>For the suite assembled so far, the expected summary is:</p>
+<pre><code class="language-text">Negative/action    8/8 PASS
+Positive/action    25/25 PASS
+Integration        10/10 PASS
+Overall            43/43 PASS
+
+5Guides Observer schema test suite: PASS
+</code></pre>
+<p>The central change is the ValidatorAdapter boundary. The harness no longer assumes that all validators expose errors the same way. Each adapter normalizes its native diagnostics into the shared assertion contract, while the tests remain unchanged.</p>
+<hr>
+<p>Yes. The cleanest addition is to make both Python jsonschema and Ajv first-class adapters behind the same normalized ValidationResult contract. Ajv v8 exposes the keyword and JSON-Pointer-style instancePath fields we need, so it maps naturally onto the harness contract.</p>
+<p>Below are the two adapter implementations. The Ajv adapter invokes a small Node bridge, keeping the Python test runner as the single orchestration layer.</p>
+<ol>
+<li>Python adapter</li>
+</ol>
+<pre><code class="language-python">class PythonJsonSchemaAdapter(ValidatorAdapter):
+    &quot;&quot;&quot;
+    Adapter for Python jsonschema using Draft 2020-12.
+    &quot;&quot;&quot;
+
+    name = &quot;python-jsonschema&quot;
+
+    def __init__(self) -&gt; None:
+        try:
+            from jsonschema import Draft202012Validator
+            from referencing import Registry, Resource
+        except ImportError as exc:
+            raise RuntimeError(
+                &quot;Python adapter requires &quot;
+                &quot;'jsonschema' and 'referencing'.&quot;
+            ) from exc
+
+        self.validator_class = Draft202012Validator
+        self.registry_class = Registry
+        self.resource_class = Resource
+
+    def check_schema(
+        self,
+        schema: dict[str, Any],
+    ) -&gt; None:
+        self.validator_class.check_schema(schema)
+
+    def _build_registry(
+        self,
+        schema: dict[str, Any],
+    ) -&gt; tuple[dict[str, Any], Any, str]:
+        root = deepcopy(schema)
+
+        schema_id = root.get(
+            &quot;$id&quot;,
+            &quot;https://docs.triadicframeworks.org/schemas/&quot;
+            &quot;5guides-observer.schema.json&quot;,
+        )
+
+        root[&quot;$id&quot;] = schema_id
+
+        registry = self.registry_class().with_resource(
+            schema_id,
+            self.resource_class.from_contents(root),
+        )
+
+        return root, registry, schema_id
+
+    def _validator(
+        self,
+        schema: dict[str, Any],
+        target: str | None,
+    ) -&gt; Any:
+        root, registry, schema_id = self._build_registry(schema)
+
+        if target is None:
+            validation_schema = root
+        else:
+            definitions = root.get(&quot;$defs&quot;, {})
+
+            if target not in definitions:
+                raise KeyError(
+                    f&quot;Schema definition not found: {target}&quot;
+                )
+
+            validation_schema = {
+                &quot;$schema&quot;: (
+                    &quot;https://json-schema.org/&quot;
+                    &quot;draft/2020-12/schema&quot;
+                ),
+                &quot;$ref&quot;: (
+                    f&quot;{schema_id}#/$defs/{target}&quot;
+                ),
+            }
+
+        return self.validator_class(
+            validation_schema,
+            registry=registry,
+        )
+
+    def validate(
+        self,
+        *,
+        schema: dict[str, Any],
+        instance: Any,
+        target: str | None,
+    ) -&gt; ValidationResult:
+        validator = self._validator(
+            schema,
+            target,
+        )
+
+        raw_errors = sorted(
+            validator.iter_errors(instance),
+            key=lambda error: (
+                list(error.absolute_path),
+                str(error.validator),
+            ),
+        )
+
+        errors = []
+
+        for error in raw_errors:
+            instance_path = path_to_pointer(
+                error.absolute_path
+            )
+
+            rejected_value = get_pointer_or_missing(
+                instance,
+                instance_path,
+            )
+
+            errors.append(
+                NormalizedError(
+                    instance_path=instance_path,
+                    keyword=str(error.validator),
+                    rejected_value=rejected_value,
+                )
+            )
+
+        return ValidationResult(
+            valid=not errors,
+            errors=tuple(errors),
+        )
+</code></pre>
+<ol start="2">
+<li>Ajv adapter for the Python harness</li>
+</ol>
+<pre><code class="language-python">class AjvAdapter(ValidatorAdapter):
+    &quot;&quot;&quot;
+    Adapter for Ajv v8 through the Node bridge
+    ajv_validator_bridge.mjs.
+    &quot;&quot;&quot;
+
+    name = &quot;ajv&quot;
+
+    def __init__(
+        self,
+        *,
+        bridge: Path,
+        node_command: str = &quot;node&quot;,
+    ) -&gt; None:
+        self.bridge = bridge
+        self.node_command = node_command
+
+        if not self.bridge.is_file():
+            raise RuntimeError(
+                f&quot;Ajv bridge not found: {self.bridge}&quot;
+            )
+
+    def _invoke(
+        self,
+        payload: dict[str, Any],
+    ) -&gt; dict[str, Any]:
+        completed = subprocess.run(
+            [
+                self.node_command,
+                str(self.bridge),
+            ],
+            input=(
+                json.dumps(
+                    payload,
+                    ensure_ascii=False,
+                )
+                + &quot;\n&quot;
+            ),
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+
+        if completed.returncode != 0:
+            raise RuntimeError(
+                &quot;Ajv bridge failed with exit code &quot;
+                f&quot;{completed.returncode}: &quot;
+                f&quot;{completed.stderr.strip()}&quot;
+            )
+
+        output = completed.stdout.strip()
+
+        if not output:
+            raise RuntimeError(
+                &quot;Ajv bridge returned no response.&quot;
+            )
+
+        try:
+            response = json.loads(output)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError(
+                &quot;Ajv bridge returned invalid JSON: &quot;
+                f&quot;{output!r}&quot;
+            ) from exc
+
+        if not isinstance(response, dict):
+            raise RuntimeError(
+                &quot;Ajv bridge response must be &quot;
+                &quot;a JSON object.&quot;
+            )
+
+        return response
+
+    def check_schema(
+        self,
+        schema: dict[str, Any],
+    ) -&gt; None:
+        response = self._invoke(
+            {
+                &quot;operation&quot;: &quot;check_schema&quot;,
+                &quot;schema&quot;: schema,
+            }
+        )
+
+        if response.get(&quot;valid&quot;) is not True:
+            raise RuntimeError(
+                &quot;Ajv rejected the schema: &quot;
+                + stable_json(response)
+            )
+
+    def validate(
+        self,
+        *,
+        schema: dict[str, Any],
+        instance: Any,
+        target: str | None,
+    ) -&gt; ValidationResult:
+        response = self._invoke(
+            {
+                &quot;operation&quot;: &quot;validate&quot;,
+                &quot;schema&quot;: schema,
+                &quot;instance&quot;: instance,
+                &quot;target&quot;: target,
+            }
+        )
+
+        valid = response.get(&quot;valid&quot;)
+        raw_errors = response.get(&quot;errors&quot;)
+
+        if not isinstance(valid, bool):
+            raise RuntimeError(
+                &quot;Ajv response requires &quot;
+                &quot;boolean 'valid'.&quot;
+            )
+
+        if not isinstance(raw_errors, list):
+            raise RuntimeError(
+                &quot;Ajv response requires &quot;
+                &quot;array 'errors'.&quot;
+            )
+
+        errors = []
+
+        for raw in raw_errors:
+            if not isinstance(raw, dict):
+                raise RuntimeError(
+                    &quot;Ajv errors must be objects.&quot;
+                )
+
+            instance_path = str(
+                raw.get(&quot;instance_path&quot;, &quot;&quot;)
+            )
+
+            keyword = raw.get(&quot;keyword&quot;)
+
+            if not isinstance(keyword, str):
+                raise RuntimeError(
+                    &quot;Ajv error requires 'keyword'.&quot;
+                )
+
+            rejected_value = raw.get(
+                &quot;rejected_value&quot;,
+                MISSING,
+            )
+
+            errors.append(
+                NormalizedError(
+                    instance_path=instance_path,
+                    keyword=keyword,
+                    rejected_value=rejected_value,
+                )
+            )
+
+        return ValidationResult(
+            valid=valid,
+            errors=tuple(errors),
+        )
+</code></pre>
+<p>Ajv supports collecting all validation failures with allErrors, and its errors expose keyword and instancePath; instancePath is represented as a JSON Pointer.</p>
+<ol start="3">
+<li>Node/Ajv bridge</li>
+</ol>
+<p>Save as ajv_validator_bridge.mjs:</p>
+<pre><code class="language-javascript">#!/usr/bin/env node
+
+import process from &quot;node:process&quot;;
+import Ajv2020 from &quot;ajv/dist/2020.js&quot;;
+
+
+function readStdin() {
+  return new Promise((resolve, reject) =&gt; {
+    let data = &quot;&quot;;
+
+    process.stdin.setEncoding(&quot;utf8&quot;);
+
+    process.stdin.on(&quot;data&quot;, (chunk) =&gt; {
+      data += chunk;
+    });
+
+    process.stdin.on(&quot;end&quot;, () =&gt; {
+      resolve(data);
+    });
+
+    process.stdin.on(&quot;error&quot;, reject);
+  });
+}
+
+
+function decodePointerToken(token) {
+  return token
+    .replace(/~1/g, &quot;/&quot;)
+    .replace(/~0/g, &quot;~&quot;);
+}
+
+
+function getPointer(document, pointer) {
+  if (pointer === &quot;&quot;) {
+    return document;
+  }
+
+  const parts = pointer
+    .slice(1)
+    .split(&quot;/&quot;)
+    .map(decodePointerToken);
+
+  let current = document;
+
+  for (const part of parts) {
+    if (
+      current === null ||
+      current === undefined
+    ) {
+      return undefined;
+    }
+
+    if (Array.isArray(current)) {
+      const index = Number(part);
+
+      if (
+        !Number.isInteger(index) ||
+        index &lt; 0 ||
+        index &gt;= current.length
+      ) {
+        return undefined;
+      }
+
+      current = current[index];
+      continue;
+    }
+
+    if (
+      typeof current === &quot;object&quot; &amp;&amp;
+      Object.prototype.hasOwnProperty.call(
+        current,
+        part
+      )
+    ) {
+      current = current[part];
+      continue;
+    }
+
+    return undefined;
+  }
+
+  return current;
+}
+
+
+function normalizeErrors(errors, instance) {
+  return (errors ?? []).map((error) =&gt; {
+    const instancePath =
+      error.instancePath ?? &quot;&quot;;
+
+    const output = {
+      instance_path: instancePath,
+      keyword: error.keyword
+    };
+
+    const rejectedValue =
+      getPointer(instance, instancePath);
+
+    if (rejectedValue !== undefined) {
+      output.rejected_value =
+        rejectedValue;
+    }
+
+    return output;
+  });
+}
+
+
+function makeAjv() {
+  return new Ajv2020({
+    allErrors: true,
+    strict: true,
+    coerceTypes: false,
+    useDefaults: false,
+    removeAdditional: false
+  });
+}
+
+
+function prepareSchema(schema) {
+  const root =
+    structuredClone(schema);
+
+  if (!root.$id) {
+    root.$id =
+      &quot;https://docs.triadicframeworks.org/&quot; +
+      &quot;schemas/5guides-observer.schema.json&quot;;
+  }
+
+  return root;
+}
+
+
+function schemaForTarget(root, target) {
+  if (target === null || target === undefined) {
+    return root;
+  }
+
+  if (
+    !root.$defs ||
+    !Object.prototype.hasOwnProperty.call(
+      root.$defs,
+      target
+    )
+  ) {
+    throw new Error(
+      `Schema definition not found: ${target}`
+    );
+  }
+
+  return {
+    $schema:
+      &quot;https://json-schema.org/&quot; +
+      &quot;draft/2020-12/schema&quot;,
+    $ref:
+      `${root.$id}#/$defs/${target}`
+  };
+}
+
+
+function checkSchema(schema) {
+  const ajv = makeAjv();
+  const root = prepareSchema(schema);
+
+  const valid =
+    ajv.validateSchema(root);
+
+  return {
+    valid: Boolean(valid),
+    errors: normalizeErrors(
+      ajv.errors,
+      root
+    )
+  };
+}
+
+
+function validateInstance(
+  schema,
+  instance,
+  target
+) {
+  const ajv = makeAjv();
+  const root = prepareSchema(schema);
+
+  ajv.addSchema(root);
+
+  const validationSchema =
+    schemaForTarget(root, target);
+
+  const validate =
+    target === null || target === undefined
+      ? ajv.getSchema(root.$id)
+      : ajv.compile(validationSchema);
+
+  if (!validate) {
+    throw new Error(
+      &quot;Failed to compile validation schema.&quot;
+    );
+  }
+
+  const valid =
+    validate(instance);
+
+  return {
+    valid: Boolean(valid),
+    errors: normalizeErrors(
+      validate.errors,
+      instance
+    )
+  };
+}
+
+
+async function main() {
+  const input =
+    (await readStdin()).trim();
+
+  if (!input) {
+    throw new Error(
+      &quot;No JSON request received.&quot;
+    );
+  }
+
+  const request =
+    JSON.parse(input);
+
+  if (
+    !request ||
+    typeof request !== &quot;object&quot;
+  ) {
+    throw new Error(
+      &quot;Request must be a JSON object.&quot;
+    );
+  }
+
+  switch (request.operation) {
+    case &quot;check_schema&quot;:
+      return checkSchema(
+        request.schema
+      );
+
+    case &quot;validate&quot;:
+      return validateInstance(
+        request.schema,
+        request.instance,
+        request.target ?? null
+      );
+
+    default:
+      throw new Error(
+        `Unsupported operation: ${request.operation}`
+      );
+  }
+}
+
+
+try {
+  const result =
+    await main();
+
+  process.stdout.write(
+    JSON.stringify(result) + &quot;\n&quot;
+  );
+} catch (error) {
+  process.stderr.write(
+    `${error?.stack ?? error}\n`
+  );
+
+  process.exitCode = 2;
+}
+</code></pre>
+<ol start="4">
+<li>Update adapter selection</li>
+</ol>
+<p>Replace the harness CLI choices with:</p>
+<pre><code class="language-python">parser.add_argument(
+    &quot;--adapter&quot;,
+    choices={
+        &quot;python-jsonschema&quot;,
+        &quot;ajv&quot;,
+        &quot;external&quot;,
+    },
+    default=&quot;python-jsonschema&quot;,
+    help=&quot;JSON Schema validator adapter.&quot;,
+)
+
+parser.add_argument(
+    &quot;--ajv-bridge&quot;,
+    type=Path,
+    default=Path(
+        &quot;ajv_validator_bridge.mjs&quot;
+    ),
+    help=(
+        &quot;Path to the Ajv Node bridge.&quot;
+    ),
+)
+
+parser.add_argument(
+    &quot;--node-command&quot;,
+    default=&quot;node&quot;,
+    help=&quot;Node.js executable for Ajv.&quot;,
+)
+</code></pre>
+<p>Then update build_adapter():</p>
+<pre><code class="language-python">def build_adapter(
+    args: argparse.Namespace,
+) -&gt; ValidatorAdapter:
+    if args.adapter == &quot;python-jsonschema&quot;:
+        return PythonJsonSchemaAdapter()
+
+    if args.adapter == &quot;ajv&quot;:
+        return AjvAdapter(
+            bridge=args.ajv_bridge,
+            node_command=args.node_command,
+        )
+
+    if not args.validator_command:
+        raise ValueError(
+            &quot;--validator-command is required &quot;
+            &quot;with --adapter external.&quot;
+        )
+
+    return ExternalCommandAdapter(
+        shlex.split(
+            args.validator_command
+        )
+    )
+</code></pre>
+<ol start="5">
+<li>Run the same suite through both</li>
+</ol>
+<pre><code class="language-shell">python test_5guides_schema.py \
+  --adapter python-jsonschema
+</code></pre>
+<pre><code class="language-shell">python test_5guides_schema.py \
+  --adapter ajv
+</code></pre>
+<p>The important invariant is:</p>
+<pre><code class="language-text">same schema
++ same fixtures
++ same assertions
++ different validator
+---------------------
+same PASS/FAIL contract
+</code></pre>
+<p>That gives us something stronger than “the schema works with my validator.” If both adapters produce 43/43 PASS, we've tested our protocol contract across two independent JSON Schema implementations while deliberately ignoring their human-readable error wording.</p>
+<p>One caution: this does not mean the validators are formally equivalent. It means they agree on the 43 behaviors we've explicitly tested, which is exactly the evidence boundary we want to maintain here.</p>
+<hr>
+<p>Yes. That tightens the contract another notch: we should assert both where the instance failed and which exact schema location rejected it. The important bit is to normalize schema paths to JSON Pointer just like instance paths.</p>
+<ol>
+<li>Extend the normalized error contract</li>
+</ol>
+<pre><code class="language-python">@dataclass(frozen=True)
+class NormalizedError:
+    instance_path: str
+    schema_path: str
+    keyword: str
+    rejected_value: Any = MISSING
+
+    def as_dict(self) -&gt; dict[str, Any]:
+        result = {
+            &quot;instance_path&quot;: self.instance_path,
+            &quot;schema_path&quot;: self.schema_path,
+            &quot;keyword&quot;: self.keyword,
+        }
+
+        if self.rejected_value is not MISSING:
+            result[&quot;rejected_value&quot;] = self.rejected_value
+
+        return result
+</code></pre>
+<p>The shared assertion contract is now:</p>
+<pre><code class="language-json">{
+  &quot;instance_path&quot;: &quot;/action&quot;,
+  &quot;schema_path&quot;: &quot;/$defs/awarenessFinding/allOf/1/properties/action/enum&quot;,
+  &quot;keyword&quot;: &quot;enum&quot;,
+  &quot;rejected_value&quot;: &quot;REALIGN PROPOSAL&quot;
+}
+</code></pre>
+<ol start="2">
+<li>Python jsonschema adapter</li>
+</ol>
+<p>For Python, absolute_schema_path gives us the schema-side path.</p>
+<p>Replace the error-normalization section with:</p>
+<pre><code class="language-python">for error in raw_errors:
+    instance_path = path_to_pointer(
+        error.absolute_path
+    )
+
+    schema_path = path_to_pointer(
+        error.absolute_schema_path
+    )
+
+    rejected_value = get_pointer_or_missing(
+        instance,
+        instance_path,
+    )
+
+    errors.append(
+        NormalizedError(
+            instance_path=instance_path,
+            schema_path=schema_path,
+            keyword=str(error.validator),
+            rejected_value=rejected_value,
+        )
+    )
+</code></pre>
+<ol start="3">
+<li>Normalize Ajv's schemaPath</li>
+</ol>
+<p>Ajv already exposes a schema path. Normalize it before returning it from the bridge:</p>
+<pre><code class="language-javascript">function normalizeSchemaPath(schemaPath) {
+  if (!schemaPath) {
+    return &quot;&quot;;
+  }
+
+  if (schemaPath.startsWith(&quot;#&quot;)) {
+    return schemaPath.slice(1);
+  }
+
+  return schemaPath;
+}
+</code></pre>
+<p>Then update normalizeErrors():</p>
+<pre><code class="language-javascript">function normalizeErrors(errors, instance) {
+  return (errors ?? []).map((error) =&gt; {
+    const instancePath =
+      error.instancePath ?? &quot;&quot;;
+
+    const schemaPath =
+      normalizeSchemaPath(
+        error.schemaPath ?? &quot;&quot;
+      );
+
+    const output = {
+      instance_path: instancePath,
+      schema_path: schemaPath,
+      keyword: error.keyword
+    };
+
+    const rejectedValue =
+      getPointer(instance, instancePath);
+
+    if (rejectedValue !== undefined) {
+      output.rejected_value =
+        rejectedValue;
+    }
+
+    return output;
+  });
+}
+</code></pre>
+<ol start="4">
+<li>Update the Ajv Python adapter</li>
+</ol>
+<p>Require schema_path from the bridge:</p>
+<pre><code class="language-python">for raw in raw_errors:
+    if not isinstance(raw, dict):
+        raise RuntimeError(
+            &quot;Ajv errors must be objects.&quot;
+        )
+
+    instance_path = raw.get(&quot;instance_path&quot;)
+    schema_path = raw.get(&quot;schema_path&quot;)
+    keyword = raw.get(&quot;keyword&quot;)
+
+    if not isinstance(instance_path, str):
+        raise RuntimeError(
+            &quot;Ajv error requires string &quot;
+            &quot;'instance_path'.&quot;
+        )
+
+    if not isinstance(schema_path, str):
+        raise RuntimeError(
+            &quot;Ajv error requires string &quot;
+            &quot;'schema_path'.&quot;
+        )
+
+    if not isinstance(keyword, str):
+        raise RuntimeError(
+            &quot;Ajv error requires string &quot;
+            &quot;'keyword'.&quot;
+        )
+
+    errors.append(
+        NormalizedError(
+            instance_path=instance_path,
+            schema_path=schema_path,
+            keyword=keyword,
+            rejected_value=raw.get(
+                &quot;rejected_value&quot;,
+                MISSING,
+            ),
+        )
+    )
+</code></pre>
+<ol start="5">
+<li>Allow schema-path assertions</li>
+</ol>
+<p>Expand expected_error_matches():</p>
+<pre><code class="language-python">def expected_error_matches(
+    expected: Mapping[str, Any],
+    actual: NormalizedError,
+) -&gt; bool:
+    actual_data = actual.as_dict()
+
+    allowed_fields = {
+        &quot;instance_path&quot;,
+        &quot;schema_path&quot;,
+        &quot;keyword&quot;,
+        &quot;rejected_value&quot;,
+    }
+
+    for key, expected_value in expected.items():
+        if key not in allowed_fields:
+            raise KeyError(
+                f&quot;Unsupported expected-error field: {key}&quot;
+            )
+
+        if actual_data.get(key, MISSING) != expected_value:
+            return False
+
+    return True
+</code></pre>
+<p>That preserves the existing useful behavior: tests only assert fields they explicitly declare.</p>
+<ol start="6">
+<li>Tighten the action tests</li>
+</ol>
+<p>For example, ACTION-001 becomes:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;ACTION-001&quot;,
+  &quot;name&quot;: &quot;Awareness rejects Alignment action&quot;,
+  &quot;target&quot;: &quot;awarenessFinding&quot;,
+  &quot;expected_valid&quot;: false,
+  &quot;instance&quot;: {
+    &quot;finding&quot;: &quot;The proposal is misaligned with the stated constraint.&quot;,
+    &quot;evidence_location&quot;: &quot;Candidate Actions section.&quot;,
+    &quot;action&quot;: &quot;REALIGN PROPOSAL&quot;
+  },
+  &quot;expected_errors&quot;: [
+    {
+      &quot;instance_path&quot;: &quot;/action&quot;,
+      &quot;schema_path&quot;: &quot;/$defs/awarenessFinding/allOf/1/properties/action/enum&quot;,
+      &quot;keyword&quot;: &quot;enum&quot;,
+      &quot;rejected_value&quot;: &quot;REALIGN PROPOSAL&quot;
+    }
+  ]
+}
+</code></pre>
+<p>And ACTION-002:</p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;ACTION-002&quot;,
+  &quot;name&quot;: &quot;Alignment rejects Coherence action&quot;,
+  &quot;target&quot;: &quot;alignmentFinding&quot;,
+  &quot;expected_valid&quot;: false,
+  &quot;instance&quot;: {
+    &quot;finding&quot;: &quot;The proposal contains an unresolved internal tension.&quot;,
+    &quot;evidence_location&quot;: &quot;Proposed Intervention and Expected Effects sections.&quot;,
+    &quot;action&quot;: &quot;PRESERVE TENSION&quot;
+  },
+  &quot;expected_errors&quot;: [
+    {
+      &quot;instance_path&quot;: &quot;/action&quot;,
+      &quot;schema_path&quot;: &quot;/$defs/alignmentFinding/allOf/1/properties/action/enum&quot;,
+      &quot;keyword&quot;: &quot;enum&quot;,
+      &quot;rejected_value&quot;: &quot;PRESERVE TENSION&quot;
+    }
+  ]
+}
+</code></pre>
+<p>The same pattern follows for the remaining Guides:</p>
+<pre><code class="language-text">ACTION-003
+/$defs/coherenceFinding/allOf/1/properties/action/enum
+
+ACTION-004
+/$defs/clarityFinding/allOf/1/properties/action/enum
+
+ACTION-005
+/$defs/continuityFinding/allOf/1/properties/action/enum
+
+ACTION-006
+/$defs/awarenessFinding/allOf/1/properties/action/enum
+
+ACTION-007
+/$defs/awarenessFinding/allOf/1/properties/action/enum
+</code></pre>
+<p>ACTION-008 remains:</p>
+<pre><code class="language-json">{
+  &quot;expected_valid&quot;: true,
+  &quot;expected_errors&quot;: []
+}
+</code></pre>
+<p>One important wrinkle</p>
+<p>For full-schema integration tests, I would not require identical absolute schema_path strings between validators for every conditional failure.</p>
+<p>For example:</p>
+<pre><code class="language-text">revision_decision
+  → allOf
+    → if / then / else
+      → required / not
+</code></pre>
+<p>Different implementations can legitimately report different locations within the applicator structure while agreeing on the normative failure.</p>
+<p>So I'd use two levels:</p>
+<p>Leaf constraints, such as enum, const, maximum:</p>
+<pre><code class="language-text">assert:
+  instance_path
+  schema_path
+  keyword
+  rejected_value
+</code></pre>
+<p>Applicator constraints, such as not, if, then, else, allOf:</p>
+<pre><code class="language-text">assert:
+  instance_path
+  keyword
+
+optionally:
+  schema_path
+</code></pre>
+<p>That preserves the thing we're trying to build here: validator-neutral tests without reducing them to validator-blind tests.</p>
+<p>The action suite becomes particularly strong now. It won't merely prove that "REALIGN PROPOSAL" failed under Awareness. It proves:</p>
+<p>the right value failed → at the right instance location → because of the right keyword → at the intended schema constraint.</p>
+<hr>
   </main>
 </body>
 </html>
