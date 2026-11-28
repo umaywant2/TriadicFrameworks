@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Mode_index_" src="https://github.com/user-attachments/assets/268427be-61f6-4baf-ab83-18b9d9813d4a" />
+
 # Mode Layer (RTT/1 Canonical)
 
 ## Identity
