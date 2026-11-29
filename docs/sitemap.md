@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Sitemap_" src="https://github.com/user-attachments/assets/365dfd30-384a-44dc-bbf4-6c27c18b6fab" />
+<img width="1194" height="672" alt="Sitemap_" src="https://github.com/user-attachments/assets/7ef06e8c-acd4-450c-832b-17d022f87fbe" />
 
 - [`sitemap_module.json`](sitemap_module.json) — Agentic module schema role assignments
 - [`sitemap_main.xml`](https://www.triadicframeworks.org/sitemap_main.xml) — Machine sitemap (urlset)
