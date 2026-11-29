@@ -1,1 +1,59 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/compare-output.schema.json",
+  "title": "Language Atlas Compare Output",
+  "description": "Output produced by the provisional compare operator.",
+  "type": "object",
+  "required": [
+    "comparison"
+  ],
+  "properties": {
+    "comparison": {
+      "type": "object",
+      "required": [
+        "comparison_id",
+        "aligned_properties",
+        "differences",
+        "semantic_equivalence",
+        "unresolved_properties"
+      ],
+      "properties": {
+        "comparison_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "aligned_properties": {
+          "$ref": "#/$defs/stringSet"
+        },
+        "differences": {
+          "$ref": "#/$defs/stringSet"
+        },
+        "semantic_equivalence": {
+          "type": "string",
+          "enum": [
+            "established",
+            "not-established",
+            "unknown",
+            "not-applicable"
+          ]
+        },
+        "unresolved_properties": {
+          "$ref": "#/$defs/stringSet"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "stringSet": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  }
+}
