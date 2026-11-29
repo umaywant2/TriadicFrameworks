@@ -2,61 +2,411 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/revise-output.schema.json",
   "title": "Language Atlas Revise Output",
-  "description": "Output produced by the provisional revise operator.",
+  "description": "Defines the output produced by the provisional Language Atlas revise operator. A revision records a non-destructive change to an analytical artifact while preserving prior state, revision evidence, provenance, uncertainty, and lineage.",
   "type": "object",
   "required": [
     "revision"
   ],
   "properties": {
     "revision": {
+      "$ref": "#/$defs/revision"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "artifactType": {
+      "type": "string",
+      "enum": [
+        "annotation",
+        "structural-profile",
+        "interpretation",
+        "comparison",
+        "derived-artifact"
+      ]
+    },
+    "evidentiaryState": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "assigned",
+        "inferred",
+        "derived",
+        "unknown",
+        "not-applicable",
+        "not-evaluated"
+      ]
+    },
+    "revisionStatus": {
+      "type": "string",
+      "enum": [
+        "proposed",
+        "accepted",
+        "rejected",
+        "superseded",
+        "withdrawn"
+      ]
+    },
+    "artifactReference": {
       "type": "object",
       "required": [
-        "revision_id",
-        "supersedes",
-        "previous_claim",
-        "revised_claim",
-        "reason",
-        "status",
-        "original_observation_preserved",
-        "uncertainty"
+        "artifact_id",
+        "artifact_type"
       ],
       "properties": {
-        "revision_id": {
-          "type": "string",
-          "minLength": 1,
-          "pattern": "^[a-z][a-z0-9-]*$"
+        "artifact_id": {
+          "$ref": "#/$defs/identifier"
         },
-        "supersedes": {
-          "type": "string",
-          "minLength": 1,
-          "pattern": "^[a-z][a-z0-9-]*$"
+        "artifact_type": {
+          "$ref": "#/$defs/artifactType"
         },
-        "previous_claim": {
-          "type": "string",
-          "minLength": 1
-        },
-        "revised_claim": {
-          "type": "string",
-          "minLength": 1
-        },
-        "reason": {
-          "type": "string",
-          "minLength": 1
-        },
-        "status": {
-          "type": "string",
-          "minLength": 1
-        },
-        "original_observation_preserved": {
-          "const": true
-        },
-        "uncertainty": {
+        "version": {
           "type": "string",
           "minLength": 1
         }
       },
       "additionalProperties": false
+    },
+    "stateSnapshot": {
+      "type": "object",
+      "required": [
+        "artifact",
+        "content"
+      ],
+      "properties": {
+        "artifact": {
+          "$ref": "#/$defs/artifactReference"
+        },
+        "content": {
+          "description": "Snapshot of the relevant analytical state before or after revision. The shape is intentionally open because revise may operate on several analytical artifact classes."
+        },
+        "evidentiary_state": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "revisionEvidence": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "relationship"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "relationship": {
+          "type": "string",
+          "enum": [
+            "supports",
+            "contradicts",
+            "weakens",
+            "clarifies",
+            "extends",
+            "recontextualizes"
+          ]
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "change": {
+      "type": "object",
+      "required": [
+        "path",
+        "change_type",
+        "reason"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Logical path or property identifying what changed."
+        },
+        "change_type": {
+          "type": "string",
+          "enum": [
+            "add",
+            "remove",
+            "replace",
+            "reclassify",
+            "clarify"
+          ]
+        },
+        "previous_value": {},
+        "revised_value": {},
+        "previous_evidentiary_state": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "revised_evidentiary_state": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "reason": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "change_type": {
+                "enum": [
+                  "replace",
+                  "reclassify",
+                  "clarify"
+                ]
+              }
+            },
+            "required": [
+              "change_type"
+            ]
+          },
+          "then": {
+            "required": [
+              "previous_value",
+              "revised_value"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "change_type": {
+                "const": "add"
+              }
+            },
+            "required": [
+              "change_type"
+            ]
+          },
+          "then": {
+            "required": [
+              "revised_value"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "change_type": {
+                "const": "remove"
+              }
+            },
+            "required": [
+              "change_type"
+            ]
+          },
+          "then": {
+            "required": [
+              "previous_value"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "revised_evidentiary_state": {
+                "const": "observed"
+              }
+            },
+            "required": [
+              "revised_evidentiary_state"
+            ]
+          },
+          "then": {
+            "required": [
+              "supporting_evidence"
+            ],
+            "properties": {
+              "supporting_evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "prior_artifact_ids",
+        "evidence_ids"
+      ],
+      "properties": {
+        "prior_artifact_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "observation_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "revision": {
+      "type": "object",
+      "required": [
+        "revision_id",
+        "target",
+        "supersedes",
+        "previous_state",
+        "revised_state",
+        "changes",
+        "reason",
+        "evidence",
+        "status",
+        "original_observation_preserved",
+        "provenance",
+        "uncertainty"
+      ],
+      "properties": {
+        "revision_id": {
+          "$ref": "#/$defs/identifier",
+          "description": "Stable identifier for this revision event."
+        },
+        "target": {
+          "$ref": "#/$defs/artifactReference",
+          "description": "Analytical artifact being revised."
+        },
+        "supersedes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/artifactReference"
+          },
+          "description": "Previous analytical state or states superseded by this revision."
+        },
+        "previous_state": {
+          "$ref": "#/$defs/stateSnapshot"
+        },
+        "revised_state": {
+          "$ref": "#/$defs/stateSnapshot"
+        },
+        "changes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/change"
+          },
+          "description": "Explicit description of what changed."
+        },
+        "reason": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Reason the revision was performed."
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/revisionEvidence"
+          },
+          "description": "Evidence motivating or supporting the revision."
+        },
+        "status": {
+          "$ref": "#/$defs/revisionStatus"
+        },
+        "original_observation_preserved": {
+          "const": true,
+          "description": "Requires the revision to assert preservation of the original observational record."
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      },
+      "additionalProperties": false
     }
-  },
-  "additionalProperties": false
+  }
 }
