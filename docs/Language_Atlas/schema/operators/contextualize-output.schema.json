@@ -1,1 +1,72 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/contextualize-output.schema.json",
+  "title": "Language Atlas Contextualize Output",
+  "description": "Output produced by the provisional contextualize operator.",
+  "type": "object",
+  "required": [
+    "context_envelope"
+  ],
+  "properties": {
+    "context_envelope": {
+      "type": "object",
+      "required": [
+        "context_id",
+        "source_or_producer",
+        "observer",
+        "recipient",
+        "modality",
+        "environment",
+        "temporal_context",
+        "observed_context",
+        "inferred_context"
+      ],
+      "properties": {
+        "context_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "source_or_p*oducer": {
+          "type": "stri*g",
+          "minLength": 1
+     *  },
+        "observer": {
+       *  "type": "string",
+          "min*ength": 1
+        },
+        "reci*ient": {
+          "type": "string*,
+          "minLength": 1
+       *},
+        "modality": {
+         *"type": "string",
+          "minLe*gth": 1
+        },
+        "enviro*ment": {
+          "type": "string*,
+          "minLength": 1
+       *},
+        "temporal_context": {
+ *        "type": "string",
+        * "minLength": 1
+        },
+       *"observed_context": {
+          "t*pe": "array",
+          "items": {*            "type": "string",
+    *       "minLength": 1
+          },*          "uniqueItems": true
+    *   },
+        "inferred_context": *
+          "type": "array",
+      *   "items": {
+            "type": *string",
+            "minLength": *
+          },
+          "uniqueIte*s": true
+        }
+      },
+      *additionalProperties": false
+    }*  },
+  "additionalProperties": fal*e
+}
