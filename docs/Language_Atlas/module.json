@@ -1,1 +1,248 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "module": {
+    "id": "language-atlas",
+    "name": "Language Atlas",
+    "version": "0.1.0",
+    "status": "provisional",
+    "maturity": "experimental",
+    "canonical": false
+  },
+  "description": "A provisional structural grammar for representing and examining communicative expressions while preserving context, provenance, uncertainty, domain differences, and the distinction between observation and interpretation.",
+  "scope": {
+    "primary_unit": "communicative-expression-unit",
+    "abbreviation": "CEU",
+    "domains": [
+      "human-language",
+      "animal-communication",
+      "symbolic-systems",
+      "programming-language"
+    ],
+    "comparison_mode": "context-bound",
+    "cross_domain_equivalence_assumed": false,
+    "communicative_intent_assumed": false,
+    "semantic_meaning_assumed": false
+  },
+  "grammar": {
+    "status": "provisional",
+    "specification": "grammar.md",
+    "processing_sequence": [
+      "source",
+      "observation",
+      "communicative-expression-unit",
+      "context-envelope",
+      "structural-profile",
+      "interpretation",
+      "comparison",
+      "revision"
+    ],
+    "operators": [
+      "observe",
+      "identify",
+      "contextualize",
+      "profile",
+      "interpret",
+      "compare",
+      "revise"
+    ],
+    "structural_profile": {
+      "primary_axis_count": 9,
+      "triads": {
+        "semantic_orientation": [
+          "being",
+          "knowing",
+          "meaning"
+        ],
+        "realization_structure": [
+          "expression",
+          "representation",
+          "relation"
+        ],
+        "signal_condition": [
+          "clarity",
+          "noise",
+          "resonance"
+        ]
+      }
+    },
+    "interaction_layer": {
+      "status": "proposed",
+      "optional": true,
+      "derived": true,
+      "maximum_cells": 27,
+      "canonical_operation_defined": false,
+      "independent_dimensions_claimed": false
+    }
+  },
+  "annotation": {
+    "primary_mechanism": "annotation",
+    "numerical_scoring_required": false,
+    "universal_numeric_scale_defined": false,
+    "evidentiary_states": [
+      "observed",
+      "assigned",
+      "inferred",
+      "derived",
+      "unknown",
+      "not-applicable",
+      "not-evaluated"
+    ],
+    "distinct_missing_states": [
+      "unknown",
+      "absent",
+      "zero",
+      "not-applicable",
+      "not-evaluated"
+    ],
+    "rubric": "scoring-rubric.md"
+  },
+  "principles": {
+    "context_required_for_annotation": true,
+    "provenance_required_for_interpretation": true,
+    "alignment_criteria_required_for_comparison": true,
+    "uncertainty_supported": true,
+    "unknown_is_valid_result": true,
+    "incomplete_profiles_permitted": true,
+    "observation_separated_from_interpretation": true,
+    "expression_separated_from_representation": true,
+    "derived_values_identified": true,
+    "revision_preserves_lineage": true,
+    "structural_similarity_implies_semantic_equivalence": false,
+    "shared_grammar_implies_shared_kind": false
+  },
+  "invariants": [
+    "no-annotation-or-score-without-context",
+    "no-interpretation-without-provenance",
+    "no-comparison-without-declared-alignment-criteria",
+    "no-derived-value-presented-as-direct-observation",
+    "no-semantic-claim-beyond-available-evidence",
+    "no-structural-similarity-presumed-to-establish-semantic-equivalence",
+    "no-forced-completion-of-incomplete-profile",
+    "no-inference-silently-promoted-to-observation",
+    "no-revision-by-erasure",
+    "unknown-remains-a-valid-result"
+  ],
+  "domain_boundaries": {
+    "animal_communication": {
+      "status": "primary-boundary-test",
+      "human_translation_required": false,
+      "meaning_from_observed_response_assumed": false,
+      "communicative_intent_from_correlation_assumed": false
+    },
+    "human_language": {
+      "status": "supported-domain",
+      "treated_as_universal_template": false,
+      "source_expression_distinguished_from_transcription": true,
+      "source_expression_distinguished_from_translation": true
+    },
+    "programming_and_symbolic_systems": {
+      "status": "supported-domain",
+      "execution_behavior_equated_with_human_intent": false,
+      "shared_structure_equated_with_shared_kind": false
+    }
+  },
+  "files": {
+    "readme": "README.md",
+    "grammar": "grammar.md",
+    "scoring_rubric": "scoring-rubric.md",
+    "lineage": "LINEAGE.md",
+    "historical_source": "l_Source.md",
+    "schemas": {
+      "expression_unit": "schema/expression-unit.schema.json",
+      "observation_context": "schema/observation-context.schema.json",
+      "operator_outputs": {
+        "observe": "schema/operators/observe-output.schema.json",
+        "identify": "schema/operators/identify-output.schema.json",
+        "contextualize": "schema/operators/contextualize-output.schema.json",
+        "profile": "schema/operators/profile-output.schema.json",
+        "interpret": "schema/operators/interpret-output.schema.json",
+        "compare": "schema/operators/compare-output.schema.json",
+        "revise": "schema/operators/revise-output.schema.json"
+      }
+    },
+    "examples": {
+      "human_language": "examples/human-language-example.json",
+      "animal_communication": "examples/animal-communication-example.json",
+      "programming_language": "examples/programming-language-example.json"
+    },
+    "validation": {
+      "overview": "validation/README.md",
+      "checklist": "validation/starter-checks.md",
+      "operator_example_schema": "validation/schema/operator-example.schema.json",
+      "operator_examples": {
+        "observe": "validation/examples/observe.valid.json",
+        "identify": "validation/examples/identify.valid.json",
+        "contextualize": "validation/examples/contextualize.valid.json",
+        "profile": "validation/examples/profile.valid.json",
+        "interpret": "validation/examples/interpret.valid.json",
+        "compare": "validation/examples/compare.valid.json",
+        "revise": "validation/examples/revise.valid.json"
+      },
+      "invalid_cases": "validation/examples/invalid-cases.md"
+    }
+  },
+  "lineage": {
+    "source_preserved": true,
+    "source_file": "l_Source.md",
+    "source_role": "historical-origin",
+    "source_is_canonical": false,
+    "lineage_document": "LINEAGE.md",
+    "major_changes": [
+      "word-to-communicative-expression-unit",
+      "spoken-written-grammar-to-expression-representation-relation",
+      "scoring-to-annotation",
+      "twenty-seven-dimensions-to-nine-primary-axes-plus-derived-interactions",
+      "context-envelope-introduced",
+      "observation-interpretation-boundary-formalized",
+      "provenance-and-uncertainty-made-structural",
+      "operators-introduced",
+      "revision-made-non-destructive",
+      "machine-readable-validation-introduced"
+    ]
+  },
+  "validation_contract": {
+    "structural_validation_is_scientific_validation": false,
+    "schema_conformance_establishes_truth": false,
+    "schema_conformance_establishes_meaning": false,
+    "schema_conformance_establishes_communicative_intent": false,
+    "schema_conformance_establishes_semantic_equivalence": false
+  },
+  "provenance": {
+    "project": "TriadicFrameworks",
+    "repository": "umaywant2/TriadicFrameworks",
+    "path": "docs/Language_Atlas",
+    "authority": "https://www.triadicframeworks.org"
+  },
+  "review": {
+    "required_before_canonical": true,
+    "grammar_review": "pending",
+    "terminology_review": "pending",
+    "invariant_review": "pending",
+    "operator_review": "pending",
+    "transition_review": "pending",
+    "scoring_rubric_review": "pending",
+    "schema_review": "pending",
+    "automated_validation_review": "pending",
+    "example_review": "pending",
+    "animal_communication_boundary_review": "pending",
+    "human_language_boundary_review": "pending",
+    "programming_symbolic_boundary_review": "pending",
+    "cross_domain_comparison_review": "pending",
+    "derived_interaction_review": "pending",
+    "lineage_review": "pending",
+    "canon_alignment_review": "pending"
+  },
+  "open_questions": [
+    "semantic-orientation-terminology",
+    "nine-axis-final-composition",
+    "resonance-operational-definition",
+    "annotation-scale-standardization",
+    "uncertainty-representation",
+    "uncertainty-propagation",
+    "derived-interaction-operation",
+    "domain-specific-ceu-qualification",
+    "machine-readable-transition-constraints",
+    "cross-domain-comparison-limits",
+    "alignment-with-other-triadicframeworks-operators"
+  ]
+}
