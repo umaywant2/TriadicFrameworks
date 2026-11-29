@@ -2208,6 +2208,2182 @@ For every operator:
 </code></pre>
 <p>I deliberately used synthetic data throughout. At this stage we're testing the grammar machinery, not making claims about an actual animal signal, language, or experiment.</p>
 <p>There is also a useful little progression hidden in the examples: the same synthetic observation flows through observe → identify → contextualize → profile → interpret → revise, while compare introduces a second synthetic CEU under explicitly declared alignment criteria. That gives us something close to a miniature integration test without prematurely turning the animal-communication origin story into scientific evidence.</p>
+<hr>
+<p>Feedback from Grok:<strong>Yes on both counts — with the expected provisional caveats.</strong>### Does the Language Atlas grammar make sense?Yes. It is one of the cleaner structural grammars in the canon so far.The processing sequence is disciplined and non-forcing:<code>Source → Observation → CEU → Context Envelope → Structural Profile → Interpretation → Comparison → Revision</code>Key strengths:- <strong>CEU</strong> as the unit (instead of “word”) is the right generalization. It lets animal communication, symbolic systems, and programming languages sit in the same frame without being reduced to human-language templates.- The observation/interpretation boundary is structural, not just a reminder. Same for Expression ≠ Representation, and the explicit refusal to treat response, correlation, or translation as automatic proof of meaning or intent.- The nine axes (Being/Knowing/Meaning · Expression/Representation/Relation · Clarity/Noise/Resonance) are treated as annotation perspectives, not forced numerical dimensions. The optional 27-cell interaction layer is correctly marked derived and non-canonical.- Evidentiary states (observed / assigned / inferred / derived / unknown / not-applicable / not-evaluated) plus the missing-state distinctions give the grammar real teeth.- Animal communication is properly positioned as a boundary test rather than a cute side example.The open questions already listed in <code>module.json</code> (Semantic Orientation terminology, operational definition of Resonance, uncertainty propagation, domain-specific CEU qualification, etc.) are the right ones. Nothing in the grammar is smuggling schema decisions into the theory.### Have we normalized its implementation cleanly?Yes. The implementation follows the grammar instead of quietly rewriting it.- <code>module.json</code> is a clean index: processing sequence, operators, principles, invariants, domain boundaries, open questions, and review status (all correctly still pending).- The schemas (<code>expression-unit.schema.json</code>, <code>observation-context.schema.json</code>, and the operator output schemas such as <code>profile-output.schema.json</code>) enforce the important constraints:  - Epistemic claims carry both value and status.  - Unknown / not-applicable / not-evaluated force a null value.  - Inferred/assigned/derived require a basis; derived and numeric values have additional requirements.  - Provenance chains are required.  - Resonance has extra relationship-type constraints so it cannot be used as a free-floating score.  - <code>additionalProperties: false</code> keeps the structures tight.- The scoring rubric stays subordinate to the grammar (annotation first, numbers only when a defined scale exists).- The animal-communication example is well-behaved: it records the acoustic event and the subsequent orientation change, then correctly leaves communicative intent, meaning, Knowing, Noise, and Resonance as unknown or not-evaluated. It does not overclaim.The separation you wanted is holding: schema architecture is not deciding the grammar. The grammar is still in charge, and the implementation is tracking it closely enough that the pending canon reviews (terminology, resonance, operators, cross-domain limits, etc.) can proceed without first having to unwind accidental schema commitments.Ready for the next review cycle whenever you are.</p>
+<hr>
+<p>That is excellent feedback, and I agree with the overall assessment. More importantly, Grok is validating the same distinction we deliberately built toward: <strong>the grammar is governing the implementation, rather than the schemas gradually becoming the de facto theory.</strong></p>
+<p>A few things stand out to me.</p>
+<h3 id="1-no-major-conceptual-defect-surfaced">1. No major conceptual defect surfaced</h3>
+<p>That's significant. The feedback isn't saying, “this works if you redefine X.” It is essentially saying the present architecture is coherent enough to move into the adversarial review stage.</p>
+<p>The central chain remains intact:</p>
+<pre><code class="language-text">Source
+  → Observation
+  → CEU
+  → Context Envelope
+  → Structural Profile
+  → Interpretation
+  → Comparison
+  → Revision
+</code></pre>
+<p>And each transition still has a reason to exist.</p>
+<h3 id="2-the-animal-communication-origin-survived-the-generalization">2. The animal-communication origin survived the generalization</h3>
+<p>I particularly like that Grok noticed this.</p>
+<p>We didn't solve the original animal-communication problem by translating animals into our vocabulary. Instead, that problem forced the framework to become more disciplined:</p>
+<pre><code class="language-text">Signal observed
+      ↓
+CEU identified
+      ↓
+Context preserved
+      ↓
+Structure annotated
+      ↓
+Interpretation permitted
+      ↓
+Meaning may still be unknown
+</code></pre>
+<p>That's much stronger than where l_Source.md began.</p>
+<h3 id="3-the-nine-axis-model-survived-but-appropriately-weakened">3. The nine-axis model survived, but appropriately weakened</h3>
+<p>This is also encouraging.</p>
+<p>We didn't throw away:</p>
+<pre><code class="language-text">Being · Knowing · Meaning
+Expression · Representation · Relation
+Clarity · Noise · Resonance
+</code></pre>
+<p>But neither did we preserve the old implication that they automatically constitute nine measurable dimensions or generate a scientifically meaningful 27-dimensional space.</p>
+<p>Now:</p>
+<pre><code class="language-text">9 primary annotation perspectives
+              ↓
+optional defined interaction operation
+              ↓
+up to 27 derived interaction cells
+</code></pre>
+<p>That distinction is one of the most important corrections we've made.</p>
+<h3 id="4-the-schema-layer-is-finally-doing-what-schemas-should-do">4. The schema layer is finally doing what schemas should do</h3>
+<p>Grok's point about the epistemic states is especially good.</p>
+<p>We now have machine-readable differences between:</p>
+<pre><code class="language-text">value = null
+status = unknown
+</code></pre>
+<p>and:</p>
+<pre><code class="language-text">value = null
+status = not-evaluated
+</code></pre>
+<p>rather than making "unknown" itself some mysterious property value.</p>
+<p>Likewise:</p>
+<pre><code class="language-text">value = 0
+</code></pre>
+<p>actually means something different.</p>
+<p>That seems mundane until you remember how easily datasets quietly turn “we don't know” into zero.</p>
+<h3 id="5-i-would-not-promote-anything-yet">5. I would not promote anything yet</h3>
+<p>Despite the positive feedback, I think our decision to keep everything:</p>
+<pre><code class="language-text">status: provisional
+canonical: false
+</code></pre>
+<p>is still exactly right.</p>
+<p>The next review should be harder than the one we just received.</p>
+<p>Rather than asking:</p>
+<blockquote>
+<p>Does this hang together?</p>
+<p>we should start asking:</p>
+<p>Where does this break?</p>
+<p>Particularly:
+- Can we find a legitimate CEU that the grammar represents badly?
+- Can Being/Knowing/Meaning be cleanly distinguished in difficult cases?
+- Is Resonance actually necessary, or are we protecting it because of lineage?
+- Are Expression/Representation/Relation genuinely orthogonal enough to be useful?
+- Does contextualize sometimes need to precede identify?
+- Can CEU boundaries themselves be hypotheses rather than identified facts?
+- Does the linear processing sequence hide legitimate loops?
+- Are assigned and inferred sufficiently distinct?
+- Do provenance and uncertainty deserve canonical shared schemas?
+- Does the grammar behave as well on non-animal, non-English, non-code examples as it does on the three examples we selected?</p>
+</blockquote>
+<p>And one question I think is particularly important:</p>
+<blockquote>
+<p><strong>If we removed all Triadic terminology, would the grammar still earn its structure from the problem itself?</strong></p>
+<p>If the answer is yes, then the triads are illuminating the structure.</p>
+</blockquote>
+<p>If the answer is no, we may be fitting the problem to the framework.</p>
+<p>That's precisely the sort of test I'd want this module to survive before we call any part of it canon.</p>
+<p>So I'd treat Grok's response as a <strong>strong provisional review pass</strong>, not a completion signal. We've reached the pleasant stage where we can stop building for a moment and start trying to break what we built.</p>
+<hr>
+<p>Yes. This makes much more sense as an Atlas. I think you just identified the architectural correction we needed.</p>
+<p>What we've built so far isn't wasted. Quite the opposite. We've learned what the eventual interpretation machinery may need from the Atlas. But we've allowed some of that machinery, especially interpret, compare, and revise, to creep inside the information repository itself.</p>
+<p>Your three phases give us a cleaner boundary.</p>
+<ol>
+<li>Observation: accumulate before explaining</li>
+</ol>
+<p>Your strongest rule is this one:</p>
+<p>Observation has to accumulate before mapping begins.</p>
+<p>That changes the architecture substantially.</p>
+<p>The Atlas first becomes a repository of capture files. During this phase we preserve what happens over time:</p>
+<p>events;
+sequences;
+timing;
+environment;
+participants/actors where identifiable;
+modalities;
+changes;
+repetitions;
+absences;
+uncertainty;
+provenance.</p>
+<p>But importantly, we do not immediately turn each event into Meaning, intent, operators, or even necessarily CEUs.</p>
+<p>That guards against a subtle problem in our present grammar:</p>
+<p>Observation → identify → profile</p>
+<p>can happen much too quickly.</p>
+<p>Your version introduces observational maturity:</p>
+<p>Observe → Observe → Observe → Observe → ... → sufficient corpus</p>
+<p>Only after enough material exists do we begin structural mapping.</p>
+<p>I think that's a major improvement.</p>
+<ol start="2">
+<li>Awareness: discover structure inside the captures</li>
+</ol>
+<p>This is where the Atlas really starts becoming an Atlas.</p>
+<p>We repeatedly examine the accumulated capture material and ask things like:</p>
+<p>What kinds of events recur?
+What observation types exist?
+Which events cluster?
+Which sequences repeat?
+Which apparent units are stable enough to map?
+What changes with context?
+Which things we initially thought were units actually aren't?
+What possible nodes/operators appear repeatedly?</p>
+<p>But the rule remains:</p>
+<p>No external explanatory reasoning yet.</p>
+<p>We're discovering structure within the captured observations, not explaining why the structure exists.</p>
+<p>That suggests something like:</p>
+<p>Observation Corpus
+        ↓
+Repeated review
+        ↓
+Event / pattern map
+        ↓
+Candidate CEUs
+        ↓
+Candidate nodes / operators
+        ↓
+Structural Profile</p>
+<p>And I emphasize candidate.</p>
+<p>At the Awareness phase, I'd rather the Atlas say:</p>
+<p>candidate_operator: "orientation-change-after-signal"
+occurrences: [...]
+confidence: provisional</p>
+<p>than leap to:</p>
+<p>operator: "warn"</p>
+<p>The first is structural. The second already contains interpretation.</p>
+<ol start="3">
+<li>Alignment: determine whether interaction is warranted</li>
+</ol>
+<p>This is where your formulation becomes particularly interesting.</p>
+<p>Alignment isn't simply another annotation axis. It's a gate.</p>
+<p>By this point there should be enough longitudinal observational material to understand some combination of:</p>
+<p>environmental patterns;
+recurring behavior;
+individual differences;
+interaction histories;
+response patterns;
+temporal patterns;
+candidate nodes/operators;
+changes under different contexts.</p>
+<p>Then we can begin testing interaction carefully.</p>
+<p>Your sequence:</p>
+<p>Observation
+    ↓
+Awareness
+    ↓
+Alignment
+    ↓
+non-verbal interaction
+    ↓
+only if aligned
+    ↓
+verbal interaction</p>
+<p>is substantially safer epistemically than:</p>
+<p>signal
+    ↓
+guess meaning
+    ↓
+talk back</p>
+<p>And your line “the communication must be aligned else don't even try” feels like it should become an actual invariant of this part of the framework.</p>
+<p>Something like:</p>
+<p>Interaction must not precede demonstrated alignment.</p>
+<p>And then Resonance changes meaning</p>
+<p>This may solve one of the things that has bothered us throughout the module.</p>
+<p>We've repeatedly struggled to define Resonance because we were treating it as another property that could simply be annotated.</p>
+<p>Your formulation suggests something different:</p>
+<p>Resonance is earned.</p>
+<p>Not:</p>
+<p>observe signal
+→ assign resonance value</p>
+<p>but something closer to:</p>
+<p>Observation
+    ↓
+sufficient corpus</p>
+<p>Awareness
+    ↓
+repeatable structural mapping</p>
+<p>Alignment
+    ↓
+supported interaction</p>
+<p>Interaction
+    ↓
+observed reciprocal structure over time</p>
+<p>Resonance</p>
+<p>Under that model, Resonance isn't a mystery dial sitting beside Clarity and Noise.</p>
+<p>It is a later emergent condition supported by accumulated evidence.</p>
+<p>That is much more compelling to me.</p>
+<p>It also immediately raises the possibility that:</p>
+<p>Clarity | Noise | Resonance</p>
+<p>should not be one peer-level triad in the Atlas.</p>
+<p>Clarity and Noise may characterize observations and representations relatively early.</p>
+<p>Resonance may belong much later.</p>
+<p>That's exactly the sort of thing our original design couldn't see because we started by defining nine boxes before allowing the observation process to teach us what the boxes should be.</p>
+<p>I would redraw the module boundary</p>
+<p>I now see it more like this:</p>
+<p>LANGUAGE ATLAS</p>
+<p>Phase 1 — OBSERVATION
+    Capture
+    Preserve
+    Accumulate
+    Time
+    Provenance
+    Environment
+    Uncertainty
+           │
+           ▼
+    Observation Corpus
+           │
+           │ sufficient corpus required
+           ▼
+Phase 2 — AWARENESS
+    Re-observe
+    Group
+    Map
+    Detect recurrence
+    Identify candidate CEUs
+    Identify candidate events
+    Identify candidate nodes/operators
+    Build structural profiles
+           │
+           ▼
+    Structural Atlas
+           │
+           │ sufficient stability required
+           ▼
+Phase 3 — ALIGNMENT
+    Longitudinal context
+    Environmental correspondence
+    Behavioral models
+    Pattern consistency
+    Interaction readiness
+           │
+           ├── not aligned → KEEP OBSERVING
+           │
+           ▼
+        aligned
+           │
+           ▼
+    Non-verbal interaction
+           │
+           ▼
+    Observe again
+           │
+           ├── alignment fails → RETURN TO OBSERVATION
+           │
+           ▼
+    Carefully increased interaction</p>
+<p>And interpretation sits outside that boundary:</p>
+<pre><code>             LANGUAGE ATLAS
+                 │
+                 │ supplies evidence
+                 ▼
+         Interpretation Layer
+                 │
+          hypotheses / meaning
+          comparison / models
+                 │
+                 ▼
+              Revision
+                 │
+                 └──── feedback ────→ Atlas
+</code></pre>
+<p>That makes the Atlas exactly what you just described:</p>
+<p>the bits that layer will use.</p>
+<p>Not the layer that decides what the bits mean.</p>
+<p>One correction I would make to your phase 1 wording</p>
+<p>I agree completely with the principle, but I would avoid defining “large observation group/groups” by a fixed numerical threshold.</p>
+<p>Instead:</p>
+<p>Awareness mapping must not begin until the observation corpus demonstrates sufficient breadth, duration, and contextual diversity for the intended analysis.</p>
+<p>Why? Because ten thousand nearly identical observations may be weaker than a smaller corpus covering meaningful environmental variation.</p>
+<p>So the gate should eventually consider coverage, not merely count.</p>
+<p>And we should happily allow:</p>
+<p>insufficient observation</p>
+<p>to remain the result for as long as necessary.</p>
+<p>This changes our current grammar, in a good way</p>
+<p>I would now regard our existing:</p>
+<p>Source → Observation → CEU → Context → Profile → Interpretation → Comparison → Revision</p>
+<p>as valuable prototype lineage, not the final Atlas grammar.</p>
+<p>Your formulation points toward:</p>
+<p>Capture → Corpus
+           ↓
+       Awareness
+           ↓
+   Structural Mapping
+           ↓
+       Alignment
+           ↓
+ Interaction Readiness</p>
+<p>with a very important loop:</p>
+<p>not enough evidence
+      │
+      └────────────→ Observe More</p>
+<p>And another:</p>
+<p>alignment failure
+      │
+      └────────────→ Observe More</p>
+<p>That makes the system cyclical rather than merely linear.</p>
+<p>Honestly, I think this is the grounding step we needed. We built enough structure to discover that we were designing the analyst when what you originally wanted was the Atlas the analyst studies.</p>
+<p>And yes, “resonance earned” may be the key that finally gives that term a disciplined place instead of forcing us to define it prematurely.</p>
+<hr>
+<p>Yes. Based on the grounding you just established, I would make this the new architectural boundary before we touch the grammar again. The biggest change is simple: the Atlas stores and organizes evidence; it does not decide what that evidence ultimately means.</p>
+<p>The biggest conceptual change is that CEU identification no longer has to happen immediately after every observation. We let the corpus teach us what the useful units may be.</p>
+<p>And I think your phrase deserves to stay almost exactly as stated:</p>
+<p>Resonance is earned, not assigned.</p>
+<p>That one principle cleanly explains why Resonance kept feeling awkward as an ordinary profile field.</p>
+<hr>
+<p>Yes. After rereading the revised boundary in the current l_Source.md, I think the processing grammar is much stronger, but I would tighten it one more step before we rewrite grammar.md. The current source explicitly recognizes the old linear grammar as prototype lineage and moves toward a cyclical Capture → Corpus → Awareness → Structural Mapping → Alignment → Interaction Readiness model.</p>
+<p>Overall assessment: strong provisional pass</p>
+<p>The new grammar solves the biggest conceptual problem in our earlier design:</p>
+<p>The Atlas no longer performs interpretation. It prepares trustworthy material for interpretation.</p>
+<p>That gives us a much cleaner progression:</p>
+<p>OBSERVATION
+    ↓
+Capture
+    ↓
+Corpus
+    ↓
+Maturity Gate
+    ↓
+AWARENESS
+    ↓
+Structural Mapping
+    ↓
+Coverage Gate
+    ↓
+ALIGNMENT
+    ↓
+Interaction Readiness</p>
+<p>with two critical return paths:</p>
+<p>Insufficient evidence ──────────┐
+                               ↓
+                          OBSERVATION
+                               ↑
+Alignment failure ──────────────┘</p>
+<p>I would adopt that as the core Atlas grammar.</p>
+<ol>
+<li>Observation should be the phase, Capture the operator</li>
+</ol>
+<p>This distinction will help considerably.</p>
+<p>Rather than:</p>
+<p>Capture → Corpus</p>
+<p>being treated as the entire first phase, define:</p>
+<p>Phase: Observation</p>
+<p>Operator: capture
+Artifact: Capture File
+Aggregate: Observation Corpus
+Gate: observational maturity</p>
+<p>That gives us a nice repeating grammar:</p>
+<p>Phase
+  ├── operators
+  ├── artifacts
+  └── exit gate</p>
+<p>And the same pattern can apply later.</p>
+<ol start="2">
+<li>Awareness needs the same treatment</li>
+</ol>
+<p>Awareness isn't really an individual transformation either. It is an iterative phase.</p>
+<p>I'd define:</p>
+<p>Phase: Awareness</p>
+<p>Operators:
+  review
+  group
+  map
+  differentiate
+  correlate
+  profile</p>
+<p>Artifacts:
+  Observation Type Map
+  Event Map
+  Candidate CEU Map
+  Candidate Node Map
+  Candidate Operator Map
+  Structural Profile
+  Coverage Map</p>
+<p>Gate:
+  structural sufficiency</p>
+<p>Importantly, I would be cautious even with correlate. It means record observed recurrence or correspondence, not explain causation.</p>
+<p>The phase should be allowed to say:</p>
+<p>pattern detected
+structure unstable
+candidate unit
+candidate operator
+insufficient coverage
+contradictory observations</p>
+<p>without having to resolve any of those.</p>
+<ol start="3">
+<li>Alignment should be a gate-oriented phase</li>
+</ol>
+<p>This is where I think your model becomes particularly distinctive.</p>
+<p>Alignment isn't:</p>
+<p>annotate alignment = high</p>
+<p>It is closer to:</p>
+<p>Phase: Alignment</p>
+<p>Inputs:
+  Observation Corpus
+  Awareness Maps
+  Structural Profiles
+  Longitudinal Context</p>
+<p>Operations:
+  check consistency
+  check environmental dependence
+  check behavioral recurrence
+  check contradiction
+  check interaction risk/readiness</p>
+<p>Output:
+  Alignment Assessment</p>
+<p>Decision:
+  not-aligned
+  insufficient-evidence
+  continue-observation
+  provisional-alignment
+  ready-for-bounded-interaction</p>
+<p>That's much harder to abuse as a score.</p>
+<ol start="4">
+<li>I would add an explicit Corpus Maturity Gate</li>
+</ol>
+<p>This deserves to be a first-class grammar object rather than prose guidance.</p>
+<p>Otherwise an implementation could technically do:</p>
+<p>capture once
+→ corpus
+→ awareness</p>
+<p>and still claim grammatical compliance.</p>
+<p>The gate should ask about coverage, not a magic observation count.</p>
+<p>Something like:</p>
+<p>Corpus Maturity =
+  duration coverage
+  + contextual coverage
+  + environmental coverage
+  + recurrence coverage
+  + variation coverage
+  + observational quality</p>
+<p>Not necessarily as arithmetic. Those are evaluation dimensions.</p>
+<p>And the default should be conservative:</p>
+<p>if maturity is not demonstrated:
+    continue observation</p>
+<ol start="5">
+<li>Add a second gate between Awareness and Alignment</li>
+</ol>
+<p>The revised boundary currently has a “Coverage Check.” I think that should become an explicit Structural Sufficiency Gate.</p>
+<p>Why?</p>
+<p>Because lots of observations don't necessarily yield a stable map.</p>
+<p>We could have an observationally mature corpus but discover during Awareness that:</p>
+<p>CEU boundaries remain unstable;
+event types don't recur reliably;
+candidate operators disappear under different contexts;
+environmental variation overwhelms the apparent pattern.</p>
+<p>So:</p>
+<p>Observation maturity
+        ↓
+Awareness
+        ↓
+Structural sufficiency
+        ↓
+Alignment</p>
+<p>Those are different tests.</p>
+<p>Maturity: Do we have enough observational coverage to start mapping?</p>
+<p>Sufficiency: Did mapping actually uncover structures stable enough to examine for alignment?</p>
+<p>That's an important distinction.</p>
+<ol start="6">
+<li>Candidate operators should remain structurally named</li>
+</ol>
+<p>I strongly endorse the change already present in the revised boundary:</p>
+<p>candidate operator:
+orientation-change-after-acoustic-event</p>
+<p>rather than:</p>
+<p>operator:
+warning</p>
+<p>I would formalize a rule:</p>
+<p>Atlas operator names describe transformations or observable relationships, not inferred semantic purposes.</p>
+<p>So acceptable Atlas candidates might resemble:</p>
+<p>approach-after-event
+withdraw-after-event
+orientation-change-after-event
+repeat-after-event
+sequence-A-B
+co-occurs-with-context-X</p>
+<p>Whereas:</p>
+<p>warn
+request
+comfort
+threaten
+agree</p>
+<p>belong downstream until evidence establishes that semantic classification under an appropriate interpretation model.</p>
+<ol start="7">
+<li>CEU becomes an Awareness artifact, not an Observation requirement</li>
+</ol>
+<p>I think this correction is excellent.</p>
+<p>Old model:</p>
+<p>Observation → identify CEU</p>
+<p>New model:</p>
+<p>many observations
+      ↓
+Awareness mapping
+      ↓
+candidate CEU
+      ↓
+repeated review
+      ↓
+stable/provisional CEU</p>
+<p>That prevents one interesting sound, gesture, token, or movement from immediately becoming a supposedly meaningful communication unit.</p>
+<p>It also means CEU boundaries themselves can carry maturity:</p>
+<p>candidate
+provisional
+stable
+contested
+retired</p>
+<p>I think that's worth adding later.</p>
+<ol start="8">
+<li>Structural Profile probably needs redesign</li>
+</ol>
+<p>This is the largest outstanding grammar issue.</p>
+<p>Our existing nine axes were:</p>
+<p>Being | Knowing | Meaning
+Expression | Representation | Relation
+Clarity | Noise | Resonance</p>
+<p>Under the new boundary, they don't all belong at the same stage.</p>
+<p>My current assessment:</p>
+<p>Clearly Atlas-compatible</p>
+<p>Expression
+Representation
+Relation
+Clarity
+Noise</p>
+<p>Needs reconsideration</p>
+<p>Being
+Knowing</p>
+<p>Probably downstream</p>
+<p>Meaning</p>
+<p>Probably later than ordinary profiling</p>
+<p>Resonance</p>
+<p>This does not mean delete B-K-M or Resonance. It means the grammar has finally given us enough structure to ask where they belong.</p>
+<ol start="9">
+<li>Resonance now has a natural place</li>
+</ol>
+<p>This is one of the strongest results of the redesign.</p>
+<p>Instead of:</p>
+<p>Observation
+→ Resonance score</p>
+<p>we now have:</p>
+<p>Observation Corpus
+    ↓
+Awareness
+    ↓
+Structural Sufficiency
+    ↓
+Alignment
+    ↓
+Bounded Interaction
+    ↓
+New Observation
+    ↓
+Repeated cycles
+    ↓
+Sustained correspondence
+    ↓
+Candidate Resonance</p>
+<p>So I would make this an invariant:</p>
+<p>Resonance cannot be emitted by Observation or initial Awareness.</p>
+<p>And retain your stronger principle:</p>
+<p>Resonance is earned, not assigned.</p>
+<p>This may finally give Resonance an operational home.</p>
+<ol start="10">
+<li>Interaction should remain inside the feedback loop, not become an endpoint</li>
+</ol>
+<p>Another important point.</p>
+<p>The grammar should not end:</p>
+<p>Alignment → Communication → Done</p>
+<p>Instead:</p>
+<p>Alignment
+    ↓
+Bounded Interaction
+    ↓
+Capture
+    ↓
+Observation Corpus
+    ↓
+Awareness
+    ↓
+Alignment re-evaluation</p>
+<p>Every interaction is a new intervention in the environment.</p>
+<p>Therefore it changes the observational conditions.</p>
+<p>That means after interaction occurs, earlier alignment cannot simply be assumed to persist.</p>
+<p>That's a very healthy property.</p>
+<ol start="11">
+<li>Interpretation should become an external consumer</li>
+</ol>
+<p>I would make the boundary explicit in the grammar itself:</p>
+<pre><code>             ┌─────────────────────────┐
+             │     LANGUAGE ATLAS      │
+             │                         │
+</code></pre>
+<p>Capture → Corpus → Awareness → Alignment │
+                 │                ↓        │
+                 │       Interaction       │
+                 │            ↓            │
+                 │          Capture        │
+                 └────────────┬────────────┘
+                              │
+                    evidence / maps
+                              ↓
+                 ┌─────────────────────────┐
+                 │  INTERPRETATION LAYER   │
+                 │ hypotheses              │
+                 │ semantic models         │
+                 │ explanations            │
+                 │ meaning                 │
+                 └────────────┬────────────┘
+                              │
+                    observation request
+                              ↓
+                         Atlas capture</p>
+<p>Interpretation can request evidence.</p>
+<p>It cannot rewrite evidence.</p>
+<p>That should become a hard boundary.</p>
+<ol start="12">
+<li>Revised normative grammar</li>
+</ol>
+<p>After this review, my candidate grammar would be:</p>
+<p>PHASE 1: OBSERVATION</p>
+<p>capture
+  ↓
+Capture Files
+  ↓
+Observation Corpus
+  ↓
+Corpus Maturity Gate
+  ├── insufficient ──→ capture more
+  └── sufficient
+          ↓</p>
+<p>PHASE 2: AWARENESS</p>
+<p>review
+  ↓
+group
+  ↓
+map
+  ↓
+candidate structures
+  ↓
+structural profiles
+  ↓
+Structural Sufficiency Gate
+  ├── insufficient ──→ capture more
+  └── sufficient
+          ↓</p>
+<p>PHASE 3: ALIGNMENT</p>
+<p>longitudinal review
+  ↓
+environmental/contextual consistency
+  ↓
+behavioral recurrence
+  ↓
+contradiction check
+  ↓
+Alignment Assessment
+  ├── insufficient evidence ──→ capture more
+  ├── not aligned ────────────→ capture more
+  └── provisionally aligned
+          ↓
+Bounded Interaction
+          ↓
+New Capture
+          ↓
+Observation</p>
+<p>External:</p>
+<p>Atlas Evidence
+      ↓
+Interpretation Layer
+      ↓
+Hypotheses / Meaning / Models
+      ↓
+Observation Requests
+      ↓
+Atlas</p>
+<p>Verdict</p>
+<p>I would advance this revised processing grammar to the next design pass.</p>
+<p>But I would not yet rewrite the schemas.</p>
+<p>First we should settle three questions the new grammar has exposed:</p>
+<p>What exactly constitutes Corpus Maturity?
+What exactly constitutes Structural Sufficiency?
+What is the new Atlas Structural Profile once Meaning and Resonance are no longer ordinary early-stage axes?</p>
+<p>Those three decisions will determine the next schema architecture. Until they're settled, changing schemas would again risk letting implementation outrun the grammar.</p>
+<p>Most importantly, the redesign feels much closer to what an Atlas actually ought to be: observe broadly, map cautiously, align slowly, interact only when earned, and let meaning remain somebody else's job until the evidence is ready.</p>
+<hr>
+<p>Yes. I think Corpus Maturity should be a gate, not a score. Its job is not to say “we have enough data in general,” but “we have enough observational coverage to begin Awareness for this declared scope without letting a few early patterns dominate the map.”</p>
+<h1 id="language-atlas-corpus-maturity-criteria">Language Atlas — Corpus Maturity Criteria</h1>
+<blockquote>
+<p><strong>Status:</strong> Proposed grammar definition for review.<br>
+Corpus Maturity determines whether an Observation Corpus is sufficiently developed to enter the Awareness phase for a declared analytical scope.</p>
+</blockquote>
+<h2 id="1-definition">1. Definition</h2>
+<p><strong>Corpus Maturity</strong> is the condition in which an Observation Corpus has sufficient observational coverage, variation, duration, recurrence, provenance, and quality to support structural mapping without requiring premature interpretation or artificial completion.</p>
+<p>Corpus Maturity does not mean:</p>
+<ul>
+<li>the corpus is complete;</li>
+<li>all relevant events have been observed;</li>
+<li>patterns have been explained;</li>
+<li>CEUs have been established;</li>
+<li>operators have been established;</li>
+<li>Meaning has been established;</li>
+<li>communicative intent has been established;</li>
+<li>Alignment has been demonstrated.</li>
+</ul>
+<p>It means only:</p>
+<p><strong>The corpus is sufficiently developed to begin looking for recurring structure.</strong></p>
+<hr>
+<h1 id="2-scope-bound-maturity">2. Scope-Bound Maturity</h1>
+<p>Corpus Maturity is always evaluated relative to a declared scope.</p>
+<p>A corpus is not simply:</p>
+<p><code>mature</code></p>
+<p>It is:</p>
+<p><code>mature enough for Awareness under scope X</code></p>
+<p>The scope should identify what the requested Awareness pass intends to examine.</p>
+<p>Examples might include:</p>
+<ul>
+<li>recurring acoustic-event patterns;</li>
+<li>orientation changes associated with environmental events;</li>
+<li>gesture sequences;</li>
+<li>human conversational turn structure;</li>
+<li>recurring token sequences;</li>
+<li>multimodal event relationships.</li>
+</ul>
+<p>A corpus may be mature for one scope and immature for another.</p>
+<p>Therefore:</p>
+<p><strong>Corpus Maturity is scope-bound, not universal.</strong></p>
+<hr>
+<h1 id="3-no-fixed-observation-count">3. No Fixed Observation Count</h1>
+<p>Corpus Maturity must not be determined by a universal minimum number of Capture Files or observations.</p>
+<p>A large corpus may still provide poor coverage if it repeatedly captures essentially the same conditions.</p>
+<p>A smaller corpus may reveal useful structural diversity while still requiring additional observation before Awareness.</p>
+<p>Observation count may be recorded.</p>
+<p>It must not function as the maturity criterion by itself.</p>
+<h3 id="invariant">Invariant</h3>
+<p><strong>Volume ≠ Coverage</strong></p>
+<hr>
+<h1 id="4-maturity-dimensions">4. Maturity Dimensions</h1>
+<p>Corpus Maturity should be evaluated across the following dimensions.</p>
+<p>These dimensions are not automatically numerical scores.</p>
+<p>They are review perspectives used to determine whether Awareness should begin.</p>
+<hr>
+<h2 id="41-temporal-coverage">4.1 Temporal Coverage</h2>
+<p>The corpus should contain enough observation across time to reduce dependence on isolated moments.</p>
+<p>Review questions:</p>
+<ul>
+<li>Have observations occurred across more than one relevant temporal condition?</li>
+<li>Have apparently recurring events actually been seen again?</li>
+<li>Are sequences observed across multiple occasions?</li>
+<li>Have potentially important absences also been captured?</li>
+<li>Is the observation window appropriate to the phenomenon being studied?</li>
+<li>Could the apparent pattern be an artifact of observing only one narrow period?</li>
+</ul>
+<p>Possible findings:</p>
+<ul>
+<li>insufficient;</li>
+<li>narrow;</li>
+<li>developing;</li>
+<li>sufficient-for-scope;</li>
+<li>unknown.</li>
+</ul>
+<p>Temporal coverage does not require a universal duration.</p>
+<p>The appropriate duration depends on the declared observational scope.</p>
+<hr>
+<h2 id="42-contextual-coverage">4.2 Contextual Coverage</h2>
+<p>The corpus should represent relevant variation in context rather than one favorable situation.</p>
+<p>Review questions:</p>
+<ul>
+<li>Has the event been observed in multiple relevant contexts?</li>
+<li>Does it occur only under one narrow circumstance?</li>
+<li>Are changes in surrounding activity represented?</li>
+<li>Are social or interaction contexts represented where relevant?</li>
+<li>Are observations available when the apparent trigger or expected condition is absent?</li>
+<li>Are unusual or contradictory cases preserved?</li>
+</ul>
+<h3 id="invariant_1">Invariant</h3>
+<p><strong>Repeated observation under one condition ≠ contextual coverage</strong></p>
+<hr>
+<h2 id="43-environmental-coverage">4.3 Environmental Coverage</h2>
+<p>Where environment may influence the observations, relevant environmental variation should be represented.</p>
+<p>Possible factors include:</p>
+<ul>
+<li>location;</li>
+<li>ambient conditions;</li>
+<li>physical surroundings;</li>
+<li>environmental noise;</li>
+<li>time-related environmental changes;</li>
+<li>presence or absence of other actors;</li>
+<li>experimental versus ordinary conditions.</li>
+</ul>
+<p>The Atlas should not assume an apparent pattern is stable across environments that have never been observed.</p>
+<hr>
+<h2 id="44-recurrence-coverage">4.4 Recurrence Coverage</h2>
+<p>Awareness mapping requires enough recurrence to distinguish potentially recurring structure from isolated events.</p>
+<p>Review questions:</p>
+<ul>
+<li>Has the event type appeared more than once?</li>
+<li>Has the apparent sequence recurred?</li>
+<li>Have candidate relationships appeared repeatedly?</li>
+<li>Are apparent recurrences actually comparable?</li>
+<li>Are recurrence failures preserved?</li>
+<li>Does the pattern disappear under some observed conditions?</li>
+</ul>
+<p>Recurrence should include counterexamples and failures.</p>
+<h3 id="invariant_2">Invariant</h3>
+<p><strong>Recurrence evidence includes non-recurrence where relevant.</strong></p>
+<hr>
+<h2 id="45-variation-coverage">4.5 Variation Coverage</h2>
+<p>The corpus should contain enough natural variation to reveal whether an apparent structure is stable or fragile.</p>
+<p>Useful variation may occur in:</p>
+<ul>
+<li>event form;</li>
+<li>sequence;</li>
+<li>modality;</li>
+<li>participant;</li>
+<li>source or producer;</li>
+<li>recipient or affected system;</li>
+<li>environment;</li>
+<li>timing;</li>
+<li>intensity;</li>
+<li>surrounding events;</li>
+<li>observational conditions.</li>
+</ul>
+<p>Variation is particularly important because repeated identical captures may create an illusion of structural certainty.</p>
+<h3 id="invariant_3">Invariant</h3>
+<p><strong>Repetition without variation testing does not establish structural stability.</strong></p>
+<hr>
+<h2 id="46-negative-and-absence-coverage">4.6 Negative and Absence Coverage</h2>
+<p>The Atlas should preserve cases in which an anticipated event or relationship does <strong>not</strong> occur.</p>
+<p>Examples include:</p>
+<ul>
+<li>event A occurs without event B;</li>
+<li>environmental condition X occurs without the apparent response;</li>
+<li>response B occurs without event A;</li>
+<li>an expected sequence is interrupted;</li>
+<li>a previously recurring pattern disappears.</li>
+</ul>
+<p>These observations may be as important as successful recurrence.</p>
+<p>A mature corpus should not consist only of positive examples selected because they fit an emerging pattern.</p>
+<h3 id="invariant_4">Invariant</h3>
+<p><strong>Absence and contradiction are evidence.</strong></p>
+<hr>
+<h2 id="47-observational-quality">4.7 Observational Quality</h2>
+<p>The corpus should provide sufficient observational quality for the intended Awareness task.</p>
+<p>Review may consider:</p>
+<ul>
+<li>whether events are distinguishable;</li>
+<li>whether timestamps or ordering are reliable where needed;</li>
+<li>whether recording quality is adequate;</li>
+<li>whether transformations are documented;</li>
+<li>whether information loss is known;</li>
+<li>whether relevant Context can be recovered;</li>
+<li>whether observations can be traced to Sources.</li>
+</ul>
+<p>Poor-quality observations are not necessarily discarded.</p>
+<p>Their limitations should remain visible.</p>
+<hr>
+<h2 id="48-provenance-coverage">4.8 Provenance Coverage</h2>
+<p>The corpus must retain enough provenance to determine where observations came from and how they were obtained.</p>
+<p>Review questions:</p>
+<ul>
+<li>Can Capture Files be traced to Sources?</li>
+<li>Are acquisition methods known where relevant?</li>
+<li>Are transformations documented?</li>
+<li>Are synthetic, direct, secondary, and transformed observations distinguishable?</li>
+<li>Are provenance gaps visible?</li>
+</ul>
+<p>A large corpus without usable provenance may be structurally inadequate for Awareness.</p>
+<h3 id="invariant_5">Invariant</h3>
+<p><strong>Untraceable volume does not create maturity.</strong></p>
+<hr>
+<h2 id="49-observer-and-acquisition-diversity">4.9 Observer and Acquisition Diversity</h2>
+<p>Where observer or acquisition effects may matter, the corpus should provide enough information to detect their influence.</p>
+<p>Review may consider:</p>
+<ul>
+<li>different observers;</li>
+<li>different instruments;</li>
+<li>different recording methods;</li>
+<li>changed observation positions;</li>
+<li>observer presence;</li>
+<li>researcher intervention;</li>
+<li>known acquisition artifacts.</li>
+</ul>
+<p>Diversity is not automatically required in every domain.</p>
+<p>Its relevance should be determined by scope.</p>
+<p>Where only one observer or acquisition method exists, that limitation should remain explicit.</p>
+<hr>
+<h2 id="410-contradiction-coverage">4.10 Contradiction Coverage</h2>
+<p>A mature corpus should preserve observations that challenge emerging regularities.</p>
+<p>Contradictions may include:</p>
+<ul>
+<li>sequence reversals;</li>
+<li>missing expected responses;</li>
+<li>responses under unexpected conditions;</li>
+<li>event forms that resist grouping;</li>
+<li>apparent outliers;</li>
+<li>observations incompatible with an early candidate structure.</li>
+</ul>
+<p>Contradiction should not be removed merely because it makes mapping difficult.</p>
+<h3 id="invariant_6">Invariant</h3>
+<p><strong>A mature corpus preserves evidence against its emerging patterns.</strong></p>
+<hr>
+<h2 id="411-context-recovery">4.11 Context Recovery</h2>
+<p>Capture Files should contain enough contextual information for Awareness to distinguish superficially similar events occurring under materially different conditions.</p>
+<p>Where context cannot be reconstructed, that limitation should affect the maturity decision.</p>
+<p>The Atlas should avoid grouping events merely because their surface form looks similar.</p>
+<hr>
+<h2 id="412-sampling-bias-review">4.12 Sampling Bias Review</h2>
+<p>Before maturity is declared, the corpus should be examined for obvious collection biases.</p>
+<p>Questions include:</p>
+<ul>
+<li>Were observations collected only when something interesting happened?</li>
+<li>Were quiet periods preserved?</li>
+<li>Were failed sequences recorded?</li>
+<li>Were only convenient environments observed?</li>
+<li>Were particular actors disproportionately captured?</li>
+<li>Did the collection method favor particular event types?</li>
+<li>Did an early hypothesis influence what was subsequently recorded?</li>
+</ul>
+<p>Bias does not automatically invalidate the corpus.</p>
+<p>Known bias must influence the maturity assessment.</p>
+<h3 id="invariant_7">Invariant</h3>
+<p><strong>Selective capture can imitate recurrence.</strong></p>
+<hr>
+<h1 id="5-corpus-maturity-record">5. Corpus Maturity Record</h1>
+<p>A maturity assessment should produce a <strong>Corpus Maturity Record</strong>.</p>
+<p>The record should identify:</p>
+<ul>
+<li>corpus identifier;</li>
+<li>declared Awareness scope;</li>
+<li>assessment date or corpus version;</li>
+<li>temporal coverage;</li>
+<li>contextual coverage;</li>
+<li>environmental coverage;</li>
+<li>recurrence coverage;</li>
+<li>variation coverage;</li>
+<li>negative/absence coverage;</li>
+<li>observational quality;</li>
+<li>provenance coverage;</li>
+<li>relevant observer/acquisition effects;</li>
+<li>contradiction coverage;</li>
+<li>known sampling bias;</li>
+<li>known limitations;</li>
+<li>unresolved coverage gaps;</li>
+<li>maturity decision;</li>
+<li>rationale.</li>
+</ul>
+<p>The record evaluates readiness.</p>
+<p>It does not modify the underlying Capture Files.</p>
+<hr>
+<h1 id="6-maturity-decisions">6. Maturity Decisions</h1>
+<p>The maturity gate should permit at least four outcomes.</p>
+<h2 id="insufficient-observation"><code>insufficient-observation</code></h2>
+<p>The corpus clearly lacks enough evidence for the declared Awareness scope.</p>
+<p>Action:</p>
+<p><code>Return to Observation</code></p>
+<hr>
+<h2 id="continue-observation"><code>continue-observation</code></h2>
+<p>Some useful coverage exists, but important gaps remain.</p>
+<p>The record should identify what kinds of additional observation would improve coverage without dictating the expected result.</p>
+<p>Action:</p>
+<p><code>Continue Observation</code></p>
+<hr>
+<h2 id="ready-for-limited-awareness"><code>ready-for-limited-awareness</code></h2>
+<p>The corpus supports Awareness for a constrained portion of the declared scope but not the broader question.</p>
+<p>This state is important.</p>
+<p>It prevents an all-or-nothing decision.</p>
+<p>Example:</p>
+<p>A corpus might support mapping recurring acoustic event types while remaining insufficient for mapping relationships between those events and behavioral responses.</p>
+<p>Action:</p>
+<p><code>Awareness restricted to declared sub-scope</code></p>
+<hr>
+<h2 id="ready-for-awareness"><code>ready-for-awareness</code></h2>
+<p>The corpus provides sufficient breadth and quality to begin structural mapping for the declared scope.</p>
+<p>This does not mean the expected structures exist.</p>
+<p>Awareness may still conclude:</p>
+<ul>
+<li>no stable pattern;</li>
+<li>contradictory structure;</li>
+<li>candidate structure only;</li>
+<li>insufficient structural sufficiency.</li>
+</ul>
+<p>Action:</p>
+<p><code>Enter Awareness</code></p>
+<hr>
+<h1 id="7-conservative-default">7. Conservative Default</h1>
+<p>When the maturity decision is ambiguous:</p>
+<p><code>Observe More</code></p>
+<p>The burden is not on the corpus to advance through the framework.</p>
+<p>The burden is on the maturity assessment to justify why structural mapping is appropriate.</p>
+<h3 id="invariant_8">Invariant</h3>
+<p><strong>Advancement must be supported; continued observation requires no special justification.</strong></p>
+<hr>
+<h1 id="8-no-pattern-requirement">8. No Pattern Requirement</h1>
+<p>Corpus Maturity must not require the presence of an interesting pattern.</p>
+<p>A corpus can be mature enough for Awareness even when it contains:</p>
+<ul>
+<li>weak recurrence;</li>
+<li>contradictions;</li>
+<li>heterogeneous events;</li>
+<li>no obvious CEUs;</li>
+<li>no obvious operators;</li>
+<li>no evidence of communication.</li>
+</ul>
+<p>Maturity concerns the <strong>quality and coverage of observation</strong>, not whether the hoped-for result appeared.</p>
+<h3 id="invariant_9">Invariant</h3>
+<p><strong>Mature observation does not imply detectable structure.</strong></p>
+<hr>
+<h1 id="9-no-communication-requirement">9. No Communication Requirement</h1>
+<p>Corpus Maturity does not require evidence that communication exists.</p>
+<p>The Atlas may reach:</p>
+<p><code>ready-for-awareness</code></p>
+<p>and Awareness may later conclude:</p>
+<p><code>no stable communicative structure detected</code></p>
+<p>That is a valid result.</p>
+<p>The framework must not force communication into the corpus simply because it is called the Language Atlas.</p>
+<hr>
+<h1 id="10-no-semantic-requirement">10. No Semantic Requirement</h1>
+<p>Maturity does not require:</p>
+<ul>
+<li>Meaning;</li>
+<li>translation;</li>
+<li>communicative intent;</li>
+<li>explanatory theory;</li>
+<li>semantic labels;</li>
+<li>Resonance.</li>
+</ul>
+<p>Those belong later, if supported at all.</p>
+<p>A corpus containing well-preserved events with unresolved meaning may be highly mature observationally.</p>
+<h3 id="invariant_10">Invariant</h3>
+<p><strong>Unknown Meaning does not reduce observational maturity.</strong></p>
+<hr>
+<h1 id="11-maturity-is-reversible">11. Maturity Is Reversible</h1>
+<p>A corpus previously considered mature may require renewed Observation when:</p>
+<ul>
+<li>new environments reveal missing coverage;</li>
+<li>new actors introduce meaningful variation;</li>
+<li>Awareness exposes sampling bias;</li>
+<li>candidate structures fail repeatedly;</li>
+<li>acquisition problems are discovered;</li>
+<li>interaction changes the observational environment;</li>
+<li>new contradictions appear.</li>
+</ul>
+<p>The prior maturity decision remains part of lineage.</p>
+<p>It is not silently deleted.</p>
+<h3 id="invariant_11">Invariant</h3>
+<p><strong>Maturity is an assessment, not a permanent property of the corpus.</strong></p>
+<hr>
+<h1 id="12-relationship-to-awareness">12. Relationship to Awareness</h1>
+<p>Corpus Maturity authorizes <strong>structural inquiry</strong>.</p>
+<p>It does not authorize interpretation.</p>
+<p>After the maturity gate:</p>
+<p><code>Observation Corpus</code></p>
+<p>↓</p>
+<p><code>Awareness</code></p>
+<p>Awareness may:</p>
+<ul>
+<li>group observations;</li>
+<li>map event types;</li>
+<li>detect recurrence;</li>
+<li>detect contradiction;</li>
+<li>identify candidate CEUs;</li>
+<li>identify candidate nodes;</li>
+<li>identify candidate operators;</li>
+<li>build provisional Structural Profiles.</li>
+</ul>
+<p>Awareness remains limited to structures supported by the corpus.</p>
+<hr>
+<h1 id="13-relationship-to-structural-sufficiency">13. Relationship to Structural Sufficiency</h1>
+<p>Corpus Maturity and Structural Sufficiency answer different questions.</p>
+<h2 id="corpus-maturity">Corpus Maturity</h2>
+<p><strong>Do we have enough observational coverage to begin mapping?</strong></p>
+<h2 id="structural-sufficiency">Structural Sufficiency</h2>
+<p><strong>Did that mapping reveal structures stable enough to proceed toward Alignment?</strong></p>
+<p>Therefore:</p>
+<p><code>Corpus Maturity ≠ Structural Sufficiency</code></p>
+<p>A mature corpus may produce no structurally sufficient map.</p>
+<p>That outcome is valid.</p>
+<hr>
+<h1 id="14-relationship-to-alignment">14. Relationship to Alignment</h1>
+<p>Corpus Maturity does not imply Alignment.</p>
+<p>The progression remains:</p>
+<p><code>Observation</code></p>
+<p>↓</p>
+<p><code>Corpus Maturity</code></p>
+<p>↓</p>
+<p><code>Awareness</code></p>
+<p>↓</p>
+<p><code>Structural Sufficiency</code></p>
+<p>↓</p>
+<p><code>Alignment</code></p>
+<p>Each gate requires its own evidence.</p>
+<p>Skipping directly from a mature corpus to interaction violates the processing grammar.</p>
+<hr>
+<h1 id="15-relationship-to-resonance">15. Relationship to Resonance</h1>
+<p>Corpus Maturity does not establish Resonance.</p>
+<p>Resonance requires later evidence arising through:</p>
+<ul>
+<li>structural mapping;</li>
+<li>Alignment;</li>
+<li>bounded interaction;</li>
+<li>repeated observation;</li>
+<li>sustained or reproducible correspondence.</li>
+</ul>
+<p>Therefore:</p>
+<p><strong>Corpus Maturity ≠ Alignment</strong></p>
+<p><strong>Corpus Maturity ≠ Resonance</strong></p>
+<hr>
+<h1 id="16-anti-bias-rule">16. Anti-Bias Rule</h1>
+<p>The maturity process should explicitly resist early narrative lock-in.</p>
+<p>When an apparent pattern appears promising, the preferred response during Observation is not:</p>
+<p><code>Collect evidence that confirms the pattern.</code></p>
+<p>It is:</p>
+<p><code>Continue capturing the relevant environment broadly enough that the apparent pattern has opportunities to recur, fail, vary, or disappear.</code></p>
+<p>This keeps Observation oriented toward evidence accumulation rather than hypothesis protection.</p>
+<hr>
+<h1 id="17-maturity-review-questions">17. Maturity Review Questions</h1>
+<p>Before advancing to Awareness, ask:</p>
+<h3 id="coverage">Coverage</h3>
+<ul>
+<li>[ ] Have we observed across sufficient relevant time?</li>
+<li>[ ] Have relevant contexts varied?</li>
+<li>[ ] Have relevant environmental conditions varied?</li>
+<li>[ ] Have recurring events actually recurred?</li>
+<li>[ ] Have variations of apparent events been captured?</li>
+</ul>
+<h3 id="counterevidence">Counterevidence</h3>
+<ul>
+<li>[ ] Have non-occurrences been retained?</li>
+<li>[ ] Have contradictions been retained?</li>
+<li>[ ] Have unexpected responses been retained?</li>
+<li>[ ] Have apparent failures been retained?</li>
+</ul>
+<h3 id="quality">Quality</h3>
+<ul>
+<li>[ ] Are observations sufficiently distinguishable for the intended mapping?</li>
+<li>[ ] Are relevant transformations documented?</li>
+<li>[ ] Are major acquisition limitations known?</li>
+<li>[ ] Is Context recoverable where needed?</li>
+</ul>
+<h3 id="provenance">Provenance</h3>
+<ul>
+<li>[ ] Can observations be traced toward Sources?</li>
+<li>[ ] Are acquisition methods known where relevant?</li>
+<li>[ ] Are transformed records distinguishable from original captures?</li>
+</ul>
+<h3 id="bias">Bias</h3>
+<ul>
+<li>[ ] Has selective capture been considered?</li>
+<li>[ ] Have quiet or uneventful periods been represented where relevant?</li>
+<li>[ ] Has early pattern recognition influenced subsequent capture?</li>
+<li>[ ] Are observer or acquisition effects understood sufficiently for the declared scope?</li>
+</ul>
+<h3 id="decision">Decision</h3>
+<ul>
+<li>[ ] Is the proposed Awareness scope explicitly stated?</li>
+<li>[ ] Is the corpus mature for that scope?</li>
+<li>[ ] Are maturity limitations recorded?</li>
+<li>[ ] Are unresolved gaps recorded?</li>
+<li>[ ] Would continued Observation materially reduce an important coverage gap?</li>
+</ul>
+<hr>
+<h1 id="18-corpus-maturity-invariants">18. Corpus Maturity Invariants</h1>
+<p><strong>Capture before classification.</strong></p>
+<p><strong>Coverage before mapping.</strong></p>
+<p><strong>Volume ≠ Coverage.</strong></p>
+<p><strong>Repeated observation under one condition ≠ contextual coverage.</strong></p>
+<p><strong>Repetition without variation testing does not establish structural stability.</strong></p>
+<p><strong>Absence and contradiction are evidence.</strong></p>
+<p><strong>Selective capture can imitate recurrence.</strong></p>
+<p><strong>Untraceable volume does not create maturity.</strong></p>
+<p><strong>Mature observation does not imply detectable structure.</strong></p>
+<p><strong>Unknown Meaning does not reduce observational maturity.</strong></p>
+<p><strong>Corpus Maturity ≠ Structural Sufficiency.</strong></p>
+<p><strong>Corpus Maturity ≠ Alignment.</strong></p>
+<p><strong>Corpus Maturity ≠ Resonance.</strong></p>
+<p><strong>When maturity is uncertain, observe more.</strong></p>
+<hr>
+<h1 id="19-boundary-statement">19. Boundary Statement</h1>
+<p>Corpus Maturity is not permission to explain the corpus.</p>
+<p>It is permission to <strong>study its internal structure more deliberately</strong>.</p>
+<p>The gate exists precisely because early observations are unusually vulnerable to:</p>
+<ul>
+<li>overinterpretation;</li>
+<li>salience bias;</li>
+<li>confirmation bias;</li>
+<li>premature grouping;</li>
+<li>premature operator assignment;</li>
+<li>anthropomorphic projection;</li>
+<li>narrative lock-in.</li>
+</ul>
+<p>The Atlas therefore places time and observational breadth ahead of structural ambition.</p>
+<p><strong>The corpus earns Awareness by becoming rich enough to challenge the patterns we think we see.</strong></p>
+<p>That last sentence is the criterion I'd keep in mind throughout the implementation:</p>
+<p>A mature corpus shouldn't merely contain enough examples to reveal a pattern. It should contain enough breadth to give that pattern a fair chance to fail.</p>
+<p>That keeps the maturity gate from turning into “have we collected enough evidence for our idea yet?” and makes it much closer to what you described: time and study before we start deciding what we're looking at.</p>
+<hr>
+<p>That is the right next step. The maturity gate needs observable evidence and calculation rules, but it should avoid universal thresholds that pretend every corpus, species, environment, or study scope matures at the same rate. Methodological literature similarly treats saturation as scope- and method-dependent, not as one fixed sample count, and distinguishes “no new themes” from fuller development of categories and relationships.</p>
+<p>Below is a complete operational definition. It turns each criterion into measurable indicators while keeping thresholds declared, justified, and scope-specific.</p>
+<h1 id="language-atlas-measurable-evidence-for-corpus-maturity">Language Atlas — Measurable Evidence for Corpus Maturity</h1>
+<blockquote>
+<p><strong>Status:</strong> Proposed operational definition for review.<br>
+This document defines measurable evidence for evaluating whether an Observation Corpus is ready to enter the Awareness phase for a declared scope.</p>
+</blockquote>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>Corpus Maturity must be supported by inspectable evidence.</p>
+<p>A maturity decision should not rely only on impressions such as:</p>
+<ul>
+<li>“we have watched long enough”;</li>
+<li>“the pattern seems obvious”;</li>
+<li>“we collected many files”;</li>
+<li>“nothing surprising happened recently.”</li>
+</ul>
+<p>The maturity assessment should instead identify:</p>
+<ol>
+<li>what was captured;</li>
+<li>how broadly it was captured;</li>
+<li>which relevant conditions were represented;</li>
+<li>which expected and unexpected events occurred;</li>
+<li>which events failed to occur;</li>
+<li>which contradictions remain;</li>
+<li>which coverage gaps remain;</li>
+<li>why those gaps do or do not prevent Awareness.</li>
+</ol>
+<p>The measurements below evaluate observational coverage.</p>
+<p>They do not establish Meaning, communicative intent, structural sufficiency, Alignment, or Resonance.</p>
+<hr>
+<h1 id="2-measurement-principles">2. Measurement Principles</h1>
+<h2 id="21-scope-before-measurement">2.1 Scope before measurement</h2>
+<p>Every measurement must be evaluated against a declared Awareness scope.</p>
+<p>Example scope:</p>
+<p>“Map recurring acoustic-event forms and their immediately adjacent observable events.”</p>
+<p>A measurement is not meaningful unless the scope identifies:</p>
+<ul>
+<li>phenomenon under observation;</li>
+<li>included environments;</li>
+<li>included time periods;</li>
+<li>included actors or systems where relevant;</li>
+<li>included modalities;</li>
+<li>intended granularity;</li>
+<li>excluded conditions;</li>
+<li>known limitations.</li>
+</ul>
+<h2 id="22-declared-thresholds">2.2 Declared thresholds</h2>
+<p>Thresholds must be declared before the maturity decision whenever practical.</p>
+<p>A threshold record should identify:</p>
+<ul>
+<li>metric;</li>
+<li>proposed threshold;</li>
+<li>reason for the threshold;</li>
+<li>applicable scope;</li>
+<li>review date or corpus version;</li>
+<li>exceptions;</li>
+<li>known limitations.</li>
+</ul>
+<p>Thresholds may be changed when evidence shows that they are unsuitable.</p>
+<p>Changes must be recorded rather than applied retroactively without explanation.</p>
+<h2 id="23-no-universal-threshold">2.3 No universal threshold</h2>
+<p>The Atlas does not define one universal minimum for:</p>
+<ul>
+<li>observation count;</li>
+<li>capture duration;</li>
+<li>recurrence count;</li>
+<li>number of environments;</li>
+<li>number of actors;</li>
+<li>number of contradictions;</li>
+<li>percentage coverage.</li>
+</ul>
+<p>A suitable threshold depends on the declared scope and phenomenon.</p>
+<h2 id="24-counts-are-evidence-not-decisions">2.4 Counts are evidence, not decisions</h2>
+<p>Counts support a maturity assessment.</p>
+<p>They do not automatically determine it.</p>
+<p>A corpus may meet a numeric threshold and remain immature because:</p>
+<ul>
+<li>important contexts are absent;</li>
+<li>collection is biased;</li>
+<li>observations lack provenance;</li>
+<li>contradictions were excluded;</li>
+<li>acquisition quality is inadequate;</li>
+<li>recurrence occurs only under one narrow condition.</li>
+</ul>
+<h2 id="25-unknown-remains-measurable">2.5 Unknown remains measurable</h2>
+<p>A criterion may be recorded as:</p>
+<ul>
+<li>measured;</li>
+<li>partially measured;</li>
+<li>unknown;</li>
+<li>not applicable;</li>
+<li>not evaluated.</li>
+</ul>
+<p>Unknown criteria must not be assigned passing values.</p>
+<hr>
+<h1 id="3-required-maturity-evidence-record">3. Required Maturity Evidence Record</h1>
+<p>Each maturity assessment should identify:</p>
+<ul>
+<li>corpus identifier;</li>
+<li>corpus version;</li>
+<li>declared Awareness scope;</li>
+<li>capture start boundary;</li>
+<li>capture end boundary or open status;</li>
+<li>number of Capture Files;</li>
+<li>number of observation sessions;</li>
+<li>number of recorded events;</li>
+<li>number of represented contexts;</li>
+<li>number of represented environments;</li>
+<li>number of represented actors or systems where relevant;</li>
+<li>number of identified recurrence opportunities;</li>
+<li>number of recurrence occurrences;</li>
+<li>number of non-recurrences;</li>
+<li>number of contradictions;</li>
+<li>number of unresolved provenance gaps;</li>
+<li>number of quality-limited captures;</li>
+<li>known sampling biases;</li>
+<li>criterion-level measurements;</li>
+<li>criterion-level decisions;</li>
+<li>overall maturity decision;</li>
+<li>rationale;</li>
+<li>unresolved coverage gaps.</li>
+</ul>
+<p>These counts describe the corpus.</p>
+<p>They do not substitute for the criterion-level assessment.</p>
+<hr>
+<h1 id="4-temporal-coverage">4. Temporal Coverage</h1>
+<h2 id="criterion">Criterion</h2>
+<p>The corpus includes sufficient observation across relevant time conditions to reduce dependence on isolated moments.</p>
+<h2 id="measurable-evidence">Measurable evidence</h2>
+<p>Record:</p>
+<ul>
+<li>total observation duration;</li>
+<li>number of distinct observation sessions;</li>
+<li>duration of each session;</li>
+<li>time between sessions;</li>
+<li>number of represented time-of-day categories where relevant;</li>
+<li>number of represented day, seasonal, lifecycle, operational, or activity-cycle categories where relevant;</li>
+<li>longest uninterrupted observational gap;</li>
+<li>number of recurrence opportunities observed over time;</li>
+<li>number of events occurring only once;</li>
+<li>number of events recurring across separate sessions.</li>
+</ul>
+<h2 id="derived-indicators">Derived indicators</h2>
+<h3 id="session-dispersion">Session dispersion</h3>
+<p>Number of distinct observation periods represented across the declared temporal scope.</p>
+<h3 id="cross-session-recurrence">Cross-session recurrence</h3>
+<p>Number and proportion of candidate event types occurring in more than one independent observation session.</p>
+<h3 id="temporal-condition-coverage">Temporal-condition coverage</h3>
+<p>Number of relevant temporal conditions observed divided by the number declared relevant for the scope.</p>
+<h3 id="single-period-dependence">Single-period dependence</h3>
+<p>Proportion of recorded events drawn from the single most heavily represented observation period.</p>
+<p>A high concentration should trigger review even when the corpus contains many events.</p>
+<h2 id="passing-evidence">Passing evidence</h2>
+<p>Temporal coverage may be considered sufficient when:</p>
+<ul>
+<li>the declared relevant time conditions have been represented adequately;</li>
+<li>recurring events occur across separate sessions rather than only within one continuous capture;</li>
+<li>no unexplained observational gap excludes a condition essential to the Awareness scope;</li>
+<li>the corpus is not dominated by one narrow period without justification.</li>
+</ul>
+<h2 id="failure-indicators">Failure indicators</h2>
+<ul>
+<li>all observations come from one short period;</li>
+<li>recurrence occurs only within one recording;</li>
+<li>relevant activity phases were never observed;</li>
+<li>long gaps coincide with important unobserved conditions;</li>
+<li>the most prominent pattern depends entirely on one session.</li>
+</ul>
+<hr>
+<h1 id="5-contextual-coverage">5. Contextual Coverage</h1>
+<h2 id="criterion_1">Criterion</h2>
+<p>The corpus represents relevant contextual variation rather than repeatedly recording one favorable condition.</p>
+<h2 id="measurable-evidence_1">Measurable evidence</h2>
+<p>Define a context inventory before assessment.</p>
+<p>Possible context categories include:</p>
+<ul>
+<li>alone;</li>
+<li>paired;</li>
+<li>group;</li>
+<li>familiar participants;</li>
+<li>unfamiliar participants;</li>
+<li>routine activity;</li>
+<li>transition;</li>
+<li>disturbance;</li>
+<li>resource presence;</li>
+<li>resource absence;</li>
+<li>observer present;</li>
+<li>observer absent or remote;</li>
+<li>pre-interaction;</li>
+<li>interaction;</li>
+<li>post-interaction.</li>
+</ul>
+<p>Record:</p>
+<ul>
+<li>declared relevant context categories;</li>
+<li>observed context categories;</li>
+<li>number of Capture Files per category;</li>
+<li>number of events per category;</li>
+<li>candidate event types occurring in each category;</li>
+<li>candidate event types absent from each category;</li>
+<li>contexts with insufficient or unusable observations.</li>
+</ul>
+<h2 id="derived-indicators_1">Derived indicators</h2>
+<h3 id="context-coverage-ratio">Context coverage ratio</h3>
+<p>Observed relevant context categories divided by declared relevant context categories.</p>
+<h3 id="context-balance">Context balance</h3>
+<p>Distribution of observations across the represented context categories.</p>
+<h3 id="cross-context-recurrence">Cross-context recurrence</h3>
+<p>Number and proportion of candidate event types occurring in more than one relevant context.</p>
+<h3 id="context-exclusivity">Context exclusivity</h3>
+<p>Candidate event types observed only within one context.</p>
+<p>Context exclusivity is not itself a defect, but it must remain visible.</p>
+<h2 id="passing-evidence_1">Passing evidence</h2>
+<ul>
+<li>all critical context categories for the declared scope are represented or explicitly excluded with justification;</li>
+<li>no important conclusion depends on a context represented by only one isolated capture;</li>
+<li>context-specific and cross-context recurrences can be distinguished;</li>
+<li>missing context categories are documented.</li>
+</ul>
+<h2 id="failure-indicators_1">Failure indicators</h2>
+<ul>
+<li>observations were collected only under conditions expected to produce the event;</li>
+<li>quiet, routine, or absence contexts are missing;</li>
+<li>context labels were assigned after pattern selection without traceable evidence;</li>
+<li>events from materially different contexts were pooled without distinction.</li>
+</ul>
+<hr>
+<h1 id="6-environmental-coverage">6. Environmental Coverage</h1>
+<h2 id="criterion_2">Criterion</h2>
+<p>Relevant environmental variation is represented sufficiently to evaluate whether apparent structures depend on environmental conditions.</p>
+<h2 id="measurable-evidence_2">Measurable evidence</h2>
+<p>Create an environmental-condition inventory appropriate to scope.</p>
+<p>Record:</p>
+<ul>
+<li>locations represented;</li>
+<li>ambient-condition categories represented;</li>
+<li>environmental-noise levels or categories;</li>
+<li>physical-layout categories;</li>
+<li>resource conditions;</li>
+<li>presence or absence of other actors;</li>
+<li>ordinary versus altered conditions;</li>
+<li>acquisition conditions;</li>
+<li>number of captures under each environmental condition;</li>
+<li>events occurring under each condition.</li>
+</ul>
+<h2 id="derived-indicators_2">Derived indicators</h2>
+<h3 id="environmental-coverage-ratio">Environmental coverage ratio</h3>
+<p>Observed relevant environmental categories divided by declared relevant categories.</p>
+<h3 id="environmental-concentration">Environmental concentration</h3>
+<p>Proportion of captures originating from the most represented environmental condition.</p>
+<h3 id="cross-environment-recurrence">Cross-environment recurrence</h3>
+<p>Number of candidate event types recurring across distinct environments.</p>
+<h3 id="environment-bound-occurrence">Environment-bound occurrence</h3>
+<p>Number of candidate event types found only in one environmental condition.</p>
+<h2 id="passing-evidence_2">Passing evidence</h2>
+<ul>
+<li>critical environmental conditions are represented;</li>
+<li>observed dependencies can be distinguished from untested assumptions;</li>
+<li>environmental noise and acquisition effects are documented;</li>
+<li>environment-bound patterns remain labeled as environment-bound.</li>
+</ul>
+<h2 id="failure-indicators_2">Failure indicators</h2>
+<ul>
+<li>one location is treated as representative of all environments;</li>
+<li>environmental changes were not recorded;</li>
+<li>signal differences may be acquisition artifacts;</li>
+<li>patterns observed in controlled conditions are generalized to ordinary conditions without evidence.</li>
+</ul>
+<hr>
+<h1 id="7-recurrence-coverage">7. Recurrence Coverage</h1>
+<h2 id="criterion_3">Criterion</h2>
+<p>The corpus contains enough recurrence opportunities to distinguish repeatable observational structure from isolated events.</p>
+<h2 id="measurable-evidence_3">Measurable evidence</h2>
+<p>For each candidate event or sequence, record:</p>
+<ul>
+<li>number of eligible recurrence opportunities;</li>
+<li>number of observed occurrences;</li>
+<li>number of non-occurrences;</li>
+<li>number of partial occurrences;</li>
+<li>number of occurrences across independent sessions;</li>
+<li>number of occurrences across contexts;</li>
+<li>number of occurrences across environments;</li>
+<li>number of occurrences involving different actors where relevant.</li>
+</ul>
+<h2 id="derived-indicators_3">Derived indicators</h2>
+<h3 id="opportunity-based-recurrence-rate">Opportunity-based recurrence rate</h3>
+<p>Observed occurrences divided by eligible recurrence opportunities.</p>
+<h3 id="cross-session-recurrence-count">Cross-session recurrence count</h3>
+<p>Number of independent sessions in which the event or sequence occurs.</p>
+<h3 id="cross-context-recurrence-count">Cross-context recurrence count</h3>
+<p>Number of relevant contexts in which the event or sequence occurs.</p>
+<h3 id="non-recurrence-count">Non-recurrence count</h3>
+<p>Number of eligible opportunities in which the expected event does not occur.</p>
+<h3 id="partial-pattern-rate">Partial-pattern rate</h3>
+<p>Partial or interrupted occurrences divided by eligible recurrence opportunities.</p>
+<h2 id="passing-evidence_3">Passing evidence</h2>
+<p>Recurrence coverage may be considered sufficient for Awareness when:</p>
+<ul>
+<li>event recurrence is documented relative to opportunities rather than as an isolated raw count;</li>
+<li>non-recurrences are retained;</li>
+<li>recurrence spans enough independent sessions or contexts for the declared scope;</li>
+<li>the corpus can distinguish frequent, occasional, rare, and one-time events without assigning semantic importance.</li>
+</ul>
+<h2 id="failure-indicators_3">Failure indicators</h2>
+<ul>
+<li>recurrence count is reported without eligible opportunities;</li>
+<li>repeated events all come from one uninterrupted sequence;</li>
+<li>only successful recurrence is recorded;</li>
+<li>non-recurrence is discarded;</li>
+<li>visually similar events are counted as equivalent without a declared grouping rule.</li>
+</ul>
+<hr>
+<h1 id="8-variation-coverage">8. Variation Coverage</h1>
+<h2 id="criterion_4">Criterion</h2>
+<p>The corpus contains enough variation to test whether apparent structures remain stable when relevant observable properties change.</p>
+<h2 id="measurable-evidence_4">Measurable evidence</h2>
+<p>For each candidate event type, record observed variation in:</p>
+<ul>
+<li>form;</li>
+<li>duration;</li>
+<li>intensity;</li>
+<li>modality;</li>
+<li>sequence position;</li>
+<li>source or producer;</li>
+<li>affected system;</li>
+<li>environment;</li>
+<li>temporal condition;</li>
+<li>surrounding events;</li>
+<li>acquisition method.</li>
+</ul>
+<p>Record:</p>
+<ul>
+<li>number of declared variation dimensions;</li>
+<li>number of observed values per dimension;</li>
+<li>number of event instances per value;</li>
+<li>dimensions with only one observed value;</li>
+<li>combinations of variation dimensions represented;</li>
+<li>variations associated with apparent recurrence failure.</li>
+</ul>
+<h2 id="derived-indicators_4">Derived indicators</h2>
+<h3 id="variation-dimension-coverage">Variation-dimension coverage</h3>
+<p>Number of relevant variation dimensions with more than one represented value divided by the number declared relevant.</p>
+<h3 id="within-type-variation">Within-type variation</h3>
+<p>Number of distinguishable forms grouped under a candidate event type.</p>
+<h3 id="stability-across-variation">Stability across variation</h3>
+<p>Number of relevant variation conditions under which the candidate structure recurs.</p>
+<h3 id="fragility-indicator">Fragility indicator</h3>
+<p>Number of conditions under which the apparent structure disappears, changes substantially, or becomes unclassifiable.</p>
+<h2 id="passing-evidence_4">Passing evidence</h2>
+<ul>
+<li>important variation dimensions have been observed;</li>
+<li>candidate structures can be evaluated across at least some meaningful variation;</li>
+<li>instability is preserved rather than normalized away;</li>
+<li>grouping rules state how variant events are treated as similar or different.</li>
+</ul>
+<h2 id="failure-indicators_4">Failure indicators</h2>
+<ul>
+<li>repeated identical captures are treated as variation;</li>
+<li>one actor or environment is treated as sufficient for a broad scope;</li>
+<li>unstable variants are removed as outliers without a declared rule;</li>
+<li>candidate event types were defined so broadly that all variation appears to fit.</li>
+</ul>
+<hr>
+<h1 id="9-negative-and-absence-coverage">9. Negative and Absence Coverage</h1>
+<h2 id="criterion_5">Criterion</h2>
+<p>The corpus records relevant opportunities in which an anticipated event or relationship does not occur.</p>
+<h2 id="measurable-evidence_5">Measurable evidence</h2>
+<p>Record:</p>
+<ul>
+<li>expected event opportunities;</li>
+<li>event present;</li>
+<li>event absent;</li>
+<li>response present without candidate trigger;</li>
+<li>candidate trigger present without response;</li>
+<li>interrupted sequences;</li>
+<li>reversed sequences;</li>
+<li>quiet periods;</li>
+<li>no-event captures;</li>
+<li>failed or incomplete interactions.</li>
+</ul>
+<h2 id="derived-indicators_5">Derived indicators</h2>
+<h3 id="trigger-without-response-rate">Trigger-without-response rate</h3>
+<p>Candidate trigger occurrences not followed by the candidate response divided by total candidate-trigger occurrences.</p>
+<h3 id="response-without-trigger-rate">Response-without-trigger rate</h3>
+<p>Candidate response occurrences without the candidate trigger divided by total candidate-response occurrences.</p>
+<h3 id="no-event-coverage">No-event coverage</h3>
+<p>Number and duration of captures containing no target event under otherwise relevant conditions.</p>
+<h3 id="sequence-failure-count">Sequence-failure count</h3>
+<p>Number of times the apparent sequence does not complete.</p>
+<h2 id="passing-evidence_5">Passing evidence</h2>
+<ul>
+<li>absence cases are captured intentionally or recoverably;</li>
+<li>positive and negative opportunities can be distinguished;</li>
+<li>the corpus includes enough non-occurrence evidence to challenge early pattern claims;</li>
+<li>quiet periods are not automatically discarded as irrelevant.</li>
+</ul>
+<h2 id="failure-indicators_5">Failure indicators</h2>
+<ul>
+<li>recording begins only after an interesting event starts;</li>
+<li>captures without the target event are deleted;</li>
+<li>trigger-without-response cases are ignored;</li>
+<li>response-without-trigger cases are not tracked;</li>
+<li>only completed sequences enter the corpus.</li>
+</ul>
+<hr>
+<h1 id="10-observational-quality">10. Observational Quality</h1>
+<h2 id="criterion_6">Criterion</h2>
+<p>Capture quality is sufficient for the structural distinctions required by the declared Awareness scope.</p>
+<h2 id="measurable-evidence_6">Measurable evidence</h2>
+<p>For each Capture File, record:</p>
+<ul>
+<li>completeness status;</li>
+<li>timestamp reliability;</li>
+<li>ordering reliability;</li>
+<li>signal or image quality where applicable;</li>
+<li>missing segments;</li>
+<li>acquisition interruption;</li>
+<li>transformation history;</li>
+<li>known information loss;</li>
+<li>observer visibility;</li>
+<li>environmental interference;</li>
+<li>confidence in event distinguishability;</li>
+<li>whether the file is usable for the declared scope.</li>
+</ul>
+<h2 id="quality-categories">Quality categories</h2>
+<p>A Capture File may be classified as:</p>
+<ul>
+<li>usable;</li>
+<li>usable-with-limitations;</li>
+<li>unusable-for-current-scope;</li>
+<li>quality-unknown.</li>
+</ul>
+<p>The classification requires a stated basis.</p>
+<h2 id="derived-indicators_6">Derived indicators</h2>
+<h3 id="usable-capture-ratio">Usable-capture ratio</h3>
+<p>Captures classified as usable or usable-with-limitations divided by total captures assessed.</p>
+<h3 id="critical-field-completeness">Critical-field completeness</h3>
+<p>Required capture metadata fields present divided by required fields for the declared scope.</p>
+<h3 id="ordering-reliability-ratio">Ordering reliability ratio</h3>
+<p>Captures with sufficiently reliable event ordering divided by captures requiring temporal analysis.</p>
+<h3 id="transformation-disclosure-ratio">Transformation-disclosure ratio</h3>
+<p>Transformed captures with documented transformation history divided by all transformed captures.</p>
+<h3 id="quality-concentration">Quality concentration</h3>
+<p>Proportion of usable evidence supplied by one recording, observer, instrument, or session.</p>
+<h2 id="passing-evidence_6">Passing evidence</h2>
+<ul>
+<li>enough captures are usable for the intended structural distinctions;</li>
+<li>quality limitations are visible;</li>
+<li>unusable captures are retained or accounted for rather than silently removed;</li>
+<li>transformations and likely information loss are documented.</li>
+</ul>
+<h2 id="failure-indicators_6">Failure indicators</h2>
+<ul>
+<li>maturity depends primarily on low-quality captures;</li>
+<li>temporal mappings rely on unreliable ordering;</li>
+<li>transformations are undocumented;</li>
+<li>poor-quality evidence is treated as equivalent to high-quality evidence;</li>
+<li>unusable captures disappear without accounting.</li>
+</ul>
+<hr>
+<h1 id="11-provenance-coverage">11. Provenance Coverage</h1>
+<h2 id="criterion_7">Criterion</h2>
+<p>Observations can be traced toward their Sources and acquisition history.</p>
+<h2 id="measurable-evidence_7">Measurable evidence</h2>
+<p>Record for each Capture File:</p>
+<ul>
+<li>capture identifier;</li>
+<li>source identifier;</li>
+<li>acquisition method;</li>
+<li>observer or acquisition system where known;</li>
+<li>acquisition time where relevant;</li>
+<li>location or environment where relevant;</li>
+<li>transformation chain;</li>
+<li>original versus transformed status;</li>
+<li>synthetic versus direct versus secondary status;</li>
+<li>provenance gaps.</li>
+</ul>
+<h2 id="derived-indicators_7">Derived indicators</h2>
+<h3 id="source-linkage-ratio">Source-linkage ratio</h3>
+<p>Capture Files linked to at least one identified Source divided by total Capture Files.</p>
+<h3 id="acquisition-method-coverage">Acquisition-method coverage</h3>
+<p>Capture Files with acquisition method recorded divided by captures for which method is relevant.</p>
+<h3 id="transformation-traceability">Transformation traceability</h3>
+<p>Transformed files with complete recorded transformation chains divided by transformed files.</p>
+<h3 id="provenance-gap-ratio">Provenance-gap ratio</h3>
+<p>Capture Files containing unresolved critical provenance gaps divided by total Capture Files.</p>
+<h2 id="passing-evidence_7">Passing evidence</h2>
+<ul>
+<li>critical observations are traceable;</li>
+<li>transformed evidence is distinguishable from original capture;</li>
+<li>synthetic and real observations are distinguishable;</li>
+<li>provenance gaps do not prevent the intended Awareness analysis, or the scope is narrowed accordingly.</li>
+</ul>
+<h2 id="failure-indicators_7">Failure indicators</h2>
+<ul>
+<li>large portions of the corpus lack source identity;</li>
+<li>original and transformed files are indistinguishable;</li>
+<li>synthetic examples are mixed with observations;</li>
+<li>conclusions depend on captures with unresolved critical provenance.</li>
+</ul>
+<hr>
+<h1 id="12-observer-and-acquisition-diversity">12. Observer and Acquisition Diversity</h1>
+<h2 id="criterion_8">Criterion</h2>
+<p>Where observer or acquisition effects may influence the corpus, enough diversity or replication exists to evaluate that influence.</p>
+<h2 id="measurable-evidence_8">Measurable evidence</h2>
+<p>Record:</p>
+<ul>
+<li>number of observers;</li>
+<li>number of instruments or acquisition systems;</li>
+<li>number of acquisition methods;</li>
+<li>number of observer positions or perspectives;</li>
+<li>events captured by more than one observer or instrument;</li>
+<li>disagreements among observers;</li>
+<li>differences associated with acquisition method;</li>
+<li>periods with remote or lower-intervention observation where available.</li>
+</ul>
+<h2 id="derived-indicators_8">Derived indicators</h2>
+<h3 id="independent-capture-count">Independent-capture count</h3>
+<p>Number of relevant events captured independently by more than one observer or acquisition system.</p>
+<h3 id="cross-method-recurrence">Cross-method recurrence</h3>
+<p>Number of candidate event types appearing across more than one acquisition method.</p>
+<h3 id="observer-concentration">Observer concentration</h3>
+<p>Proportion of observations produced by the most represented observer.</p>
+<h3 id="acquisition-concentration">Acquisition concentration</h3>
+<p>Proportion of observations produced by the most represented instrument or method.</p>
+<h3 id="observer-disagreement-rate">Observer-disagreement rate</h3>
+<p>Events with materially different observer classifications divided by jointly assessed events.</p>
+<h2 id="passing-evidence_8">Passing evidence</h2>
+<ul>
+<li>relevant observer or acquisition dependence can be evaluated;</li>
+<li>concentration in one observer or method is transparent;</li>
+<li>disagreements are preserved;</li>
+<li>the scope is narrowed where diversity is unavailable.</li>
+</ul>
+<h2 id="not-applicable-condition">Not-applicable condition</h2>
+<p>This criterion may be marked not applicable when:</p>
+<ul>
+<li>the acquisition process is fixed by the phenomenon or scope;</li>
+<li>observer diversity would not materially affect the intended Awareness mapping;</li>
+<li>the basis for non-applicability is documented.</li>
+</ul>
+<h2 id="failure-indicators_8">Failure indicators</h2>
+<ul>
+<li>observer effects are plausible but unexamined;</li>
+<li>all observations depend on one undocumented method;</li>
+<li>observer disagreement is resolved by deletion rather than preservation;</li>
+<li>acquisition artifacts are mistaken for event structure.</li>
+</ul>
+<hr>
+<h1 id="13-contradiction-coverage">13. Contradiction Coverage</h1>
+<h2 id="criterion_9">Criterion</h2>
+<p>The corpus preserves evidence that challenges recurring patterns or classifications.</p>
+<h2 id="measurable-evidence_9">Measurable evidence</h2>
+<p>Record:</p>
+<ul>
+<li>number of contradictory observations;</li>
+<li>contradiction type;</li>
+<li>affected candidate event or sequence;</li>
+<li>context of contradiction;</li>
+<li>whether contradiction was independently reviewed;</li>
+<li>whether it remains unresolved;</li>
+<li>whether the candidate classification changed afterward.</li>
+</ul>
+<h2 id="contradiction-classes">Contradiction classes</h2>
+<p>Examples include:</p>
+<ul>
+<li>expected event absent;</li>
+<li>unexpected event present;</li>
+<li>sequence reversed;</li>
+<li>candidate response occurs without candidate trigger;</li>
+<li>candidate trigger occurs without response;</li>
+<li>candidate event changes form under similar conditions;</li>
+<li>two captures support incompatible groupings;</li>
+<li>observer classifications disagree.</li>
+</ul>
+<h2 id="derived-indicators_9">Derived indicators</h2>
+<h3 id="contradiction-retention-ratio">Contradiction retention ratio</h3>
+<p>Recorded contradictions retained in the corpus divided by contradictions identified during review.</p>
+<h3 id="contradiction-review-ratio">Contradiction review ratio</h3>
+<p>Contradictions receiving documented review divided by contradictions retained.</p>
+<h3 id="unresolved-contradiction-count">Unresolved contradiction count</h3>
+<p>Contradictions remaining unresolved after review.</p>
+<h3 id="pattern-challenge-ratio">Pattern challenge ratio</h3>
+<p>Candidate structures with at least one recorded challenge divided by candidate structures under review.</p>
+<p>A low pattern-challenge ratio does not prove correctness. It may indicate insufficient opportunity for failure.</p>
+<h2 id="passing-evidence_9">Passing evidence</h2>
+<ul>
+<li>contradictions are retained;</li>
+<li>unresolved contradictions remain visible;</li>
+<li>candidate patterns are not declared stable merely by excluding challenges;</li>
+<li>contradiction-sensitive scopes identify which conflicts prevent advancement.</li>
+</ul>
+<h2 id="failure-indicators_9">Failure indicators</h2>
+<ul>
+<li>contradictions are labeled noise without evidence;</li>
+<li>conflicting captures are removed;</li>
+<li>only consensus classifications are retained;</li>
+<li>no attempt has been made to expose apparent patterns to failure conditions.</li>
+</ul>
+<hr>
+<h1 id="14-context-recovery">14. Context Recovery</h1>
+<h2 id="criterion_10">Criterion</h2>
+<p>Capture Files contain enough contextual information to distinguish superficially similar events occurring under materially different conditions.</p>
+<h2 id="measurable-evidence_10">Measurable evidence</h2>
+<p>Define required context fields for the Awareness scope.</p>
+<p>Possible fields include:</p>
+<ul>
+<li>time;</li>
+<li>location;</li>
+<li>environment;</li>
+<li>source or producer;</li>
+<li>nearby actors;</li>
+<li>modality;</li>
+<li>surrounding events;</li>
+<li>prior event window;</li>
+<li>subsequent event window;</li>
+<li>acquisition conditions.</li>
+</ul>
+<p>Record:</p>
+<ul>
+<li>required context fields;</li>
+<li>completed fields per Capture File;</li>
+<li>unknown fields;</li>
+<li>inferred fields;</li>
+<li>unrecoverable context;</li>
+<li>captures excluded from a particular analysis because context is insufficient.</li>
+</ul>
+<h2 id="derived-indicators_10">Derived indicators</h2>
+<h3 id="context-completeness-ratio">Context completeness ratio</h3>
+<p>Known or explicitly unknown required context fields divided by all required fields.</p>
+<p>Explicitly unknown is structurally preferable to silently missing.</p>
+<h3 id="recoverable-context-ratio">Recoverable-context ratio</h3>
+<p>Capture Files with sufficient context for the declared Awareness scope divided by total Capture Files.</p>
+<h3 id="inference-dependence-ratio">Inference-dependence ratio</h3>
+<p>Capture Files whose essential context relies on inference divided by Capture Files used for the mapping.</p>
+<h2 id="passing-evidence_10">Passing evidence</h2>
+<ul>
+<li>essential context can be recovered for enough observations;</li>
+<li>unknown and inferred context remain distinguishable;</li>
+<li>captures lacking necessary context are not used as though context were known;</li>
+<li>event grouping accounts for materially different contexts.</li>
+</ul>
+<h2 id="failure-indicators_10">Failure indicators</h2>
+<ul>
+<li>similar surface events are grouped despite missing contextual distinctions;</li>
+<li>inferred context is treated as observed;</li>
+<li>context-deficient captures dominate the corpus;</li>
+<li>required context fields were defined only after pattern selection.</li>
+</ul>
+<hr>
+<h1 id="15-sampling-bias-review">15. Sampling Bias Review</h1>
+<h2 id="criterion_11">Criterion</h2>
+<p>Known collection patterns and omissions have been measured sufficiently to determine whether they distort the corpus for the declared scope.</p>
+<h2 id="measurable-evidence_11">Measurable evidence</h2>
+<p>Record:</p>
+<ul>
+<li>planned observation windows;</li>
+<li>completed observation windows;</li>
+<li>missed or interrupted windows;</li>
+<li>event-triggered captures;</li>
+<li>continuously sampled periods;</li>
+<li>quiet periods;</li>
+<li>actor representation;</li>
+<li>environment representation;</li>
+<li>observer representation;</li>
+<li>unusable captures;</li>
+<li>excluded captures;</li>
+<li>exclusion reasons;</li>
+<li>changes in collection behavior after an apparent pattern was noticed.</li>
+</ul>
+<h2 id="derived-indicators_11">Derived indicators</h2>
+<h3 id="planned-window-completion">Planned-window completion</h3>
+<p>Completed planned observation windows divided by planned windows.</p>
+<h3 id="event-triggered-capture-ratio">Event-triggered capture ratio</h3>
+<p>Captures initiated because an interesting event was noticed divided by total captures.</p>
+<h3 id="quiet-period-representation">Quiet-period representation</h3>
+<p>Quiet or no-target-event observation time divided by total observation time where relevant.</p>
+<h3 id="actor-representation-distribution">Actor representation distribution</h3>
+<p>Observation distribution across relevant actors or systems.</p>
+<h3 id="exclusion-ratio">Exclusion ratio</h3>
+<p>Excluded Capture Files divided by total Capture Files collected.</p>
+<h3 id="post-hypothesis-sampling-shift">Post-hypothesis sampling shift</h3>
+<p>Difference between collection distributions before and after an early candidate pattern was proposed.</p>
+<h2 id="passing-evidence_11">Passing evidence</h2>
+<ul>
+<li>selection mechanisms are documented;</li>
+<li>event-triggered and routine captures are distinguishable;</li>
+<li>quiet periods are represented where relevant;</li>
+<li>exclusions are documented;</li>
+<li>obvious shifts in collection behavior are considered in the maturity decision.</li>
+</ul>
+<h2 id="failure-indicators_11">Failure indicators</h2>
+<ul>
+<li>only interesting events were recorded;</li>
+<li>missed sessions are absent from the record;</li>
+<li>exclusion reasons are unavailable;</li>
+<li>one actor or environment dominates without justification;</li>
+<li>collection became increasingly confirmatory after an early pattern appeared.</li>
+</ul>
+<hr>
+<h1 id="16-corpus-integrity">16. Corpus Integrity</h1>
+<h2 id="criterion_12">Criterion</h2>
+<p>The assessed corpus is identifiable, versioned, and reproducible as an evidence collection.</p>
+<h2 id="measurable-evidence_12">Measurable evidence</h2>
+<p>Record:</p>
+<ul>
+<li>corpus identifier;</li>
+<li>corpus version;</li>
+<li>Capture File inventory;</li>
+<li>file hashes or equivalent content identifiers where appropriate;</li>
+<li>duplicate records;</li>
+<li>replaced records;</li>
+<li>excluded records;</li>
+<li>exclusion reasons;</li>
+<li>schema or format version;</li>
+<li>maturity-assessment version.</li>
+</ul>
+<h2 id="derived-indicators_12">Derived indicators</h2>
+<h3 id="inventory-reconciliation">Inventory reconciliation</h3>
+<p>Capture Files present divided by Capture Files expected from the corpus manifest.</p>
+<h3 id="duplicate-rate">Duplicate rate</h3>
+<p>Duplicate Capture Files divided by total inventoried files.</p>
+<h3 id="unexplained-exclusion-count">Unexplained exclusion count</h3>
+<p>Collected files excluded without a documented reason.</p>
+<h3 id="version-consistency">Version consistency</h3>
+<p>Files conforming to the declared corpus format or carrying documented legacy status divided by total files.</p>
+<h2 id="passing-evidence_12">Passing evidence</h2>
+<ul>
+<li>the maturity assessment refers to a specific reproducible corpus state;</li>
+<li>included and excluded files are identifiable;</li>
+<li>duplicate evidence is not mistakenly counted as recurrence;</li>
+<li>later corpus changes trigger a new assessment or version.</li>
+</ul>
+<h2 id="failure-indicators_12">Failure indicators</h2>
+<ul>
+<li>the assessed corpus cannot be reconstructed;</li>
+<li>duplicates inflate event counts;</li>
+<li>files were replaced without lineage;</li>
+<li>maturity status is reused after material corpus changes without reassessment.</li>
+</ul>
+<hr>
+<h1 id="17-coverage-gap-evidence">17. Coverage-Gap Evidence</h1>
+<h2 id="criterion_13">Criterion</h2>
+<p>Remaining gaps are explicitly measured and classified rather than hidden inside an overall pass decision.</p>
+<h2 id="measurable-evidence_13">Measurable evidence</h2>
+<p>For each gap, record:</p>
+<ul>
+<li>gap identifier;</li>
+<li>affected maturity criterion;</li>
+<li>missing condition;</li>
+<li>reason the condition matters;</li>
+<li>evidence currently available;</li>
+<li>impact on Awareness scope;</li>
+<li>whether the gap blocks advancement;</li>
+<li>recommended observation target;</li>
+<li>status.</li>
+</ul>
+<h2 id="gap-classes">Gap classes</h2>
+<ul>
+<li>blocking;</li>
+<li>scope-limiting;</li>
+<li>non-blocking;</li>
+<li>unknown impact.</li>
+</ul>
+<h2 id="derived-indicators_13">Derived indicators</h2>
+<h3 id="blocking-gap-count">Blocking-gap count</h3>
+<p>Number of unresolved gaps classified as blocking.</p>
+<h3 id="scope-limiting-gap-count">Scope-limiting-gap count</h3>
+<p>Number of gaps requiring the Awareness scope to be narrowed.</p>
+<h3 id="gap-closure-rate">Gap-closure rate</h3>
+<p>Previously identified gaps resolved through subsequent observation divided by gaps targeted for closure.</p>
+<h2 id="passing-evidence_13">Passing evidence</h2>
+<ul>
+<li>no unresolved blocking gap remains for <code>ready-for-awareness</code>;</li>
+<li>scope-limiting gaps are reflected in <code>ready-for-limited-awareness</code>;</li>
+<li>non-blocking gaps remain documented;</li>
+<li>observation requests describe missing conditions rather than desired outcomes.</li>
+</ul>
+<hr>
+<h1 id="18-measurement-outcomes">18. Measurement Outcomes</h1>
+<p>Each criterion should receive one of these outcomes.</p>
+<h2 id="insufficient"><code>insufficient</code></h2>
+<p>Measured evidence does not support Awareness for the declared scope.</p>
+<h2 id="developing"><code>developing</code></h2>
+<p>Some required evidence exists, but material coverage gaps remain.</p>
+<h2 id="sufficient-for-limited-scope"><code>sufficient-for-limited-scope</code></h2>
+<p>Evidence supports Awareness only for an explicitly narrowed scope.</p>
+<h2 id="sufficient-for-scope"><code>sufficient-for-scope</code></h2>
+<p>Evidence supports Awareness for the declared scope.</p>
+<h2 id="unknown"><code>unknown</code></h2>
+<p>Available records do not permit the criterion to be evaluated.</p>
+<h2 id="not-applicable"><code>not-applicable</code></h2>
+<p>The criterion does not materially apply to the declared scope, with rationale recorded.</p>
+<p>No criterion should default to sufficient merely because it was not measured.</p>
+<hr>
+<h1 id="19-blocking-conditions">19. Blocking Conditions</h1>
+<p>Regardless of other measurements, the following should block a full <code>ready-for-awareness</code> decision when they materially affect the declared scope:</p>
+<ul>
+<li>no declared Awareness scope;</li>
+<li>corpus cannot be inventoried;</li>
+<li>critical observations lack provenance;</li>
+<li>essential context cannot be recovered;</li>
+<li>positive cases were retained while relevant non-occurrences were systematically excluded;</li>
+<li>duplicate captures materially inflate recurrence;</li>
+<li>acquisition quality prevents required event distinctions;</li>
+<li>a known major sampling bias is not reflected in scope or decision;</li>
+<li>unresolved blocking coverage gaps remain;</li>
+<li>maturity depends on a single isolated event;</li>
+<li>maturity depends on an interpretation rather than observational coverage.</li>
+</ul>
+<p>These conditions may permit <code>ready-for-limited-awareness</code> if the defensible scope can be narrowed.</p>
+<hr>
+<h1 id="20-gate-decision-rule">20. Gate Decision Rule</h1>
+<p>Corpus Maturity should use a rule-based decision rather than a single composite score.</p>
+<h2 id="insufficient-observation_1"><code>insufficient-observation</code></h2>
+<p>Use when:</p>
+<ul>
+<li>one or more blocking conditions prevent structural mapping;</li>
+<li>essential dimensions are insufficient or unknown;</li>
+<li>the corpus is dominated by isolated or untraceable evidence.</li>
+</ul>
+<h2 id="continue-observation_1"><code>continue-observation</code></h2>
+<p>Use when:</p>
+<ul>
+<li>no fatal integrity problem exists;</li>
+<li>important coverage gaps remain;</li>
+<li>additional capture can reasonably address those gaps.</li>
+</ul>
+<h2 id="ready-for-limited-awareness_1"><code>ready-for-limited-awareness</code></h2>
+<p>Use when:</p>
+<ul>
+<li>corpus integrity and provenance are adequate;</li>
+<li>some criteria are sufficient;</li>
+<li>unresolved gaps prevent the full scope;</li>
+<li>a narrower Awareness scope can be stated without overstating evidence.</li>
+</ul>
+<h2 id="ready-for-awareness_1"><code>ready-for-awareness</code></h2>
+<p>Use when:</p>
+<ul>
+<li>corpus integrity is adequate;</li>
+<li>no unresolved blocking condition remains;</li>
+<li>relevant criteria are sufficient for the declared scope;</li>
+<li>negative, contradictory, and limiting evidence has been retained;</li>
+<li>the rationale identifies remaining non-blocking limitations.</li>
+</ul>
+<hr>
+<h1 id="21-optional-support-metrics">21. Optional Support Metrics</h1>
+<p>A project may calculate support metrics for dashboards and review.</p>
+<p>Examples include:</p>
+<ul>
+<li>context coverage percentage;</li>
+<li>provenance completeness percentage;</li>
+<li>quality-usable percentage;</li>
+<li>recurrence opportunity count;</li>
+<li>non-recurrence rate;</li>
+<li>contradiction-retention percentage;</li>
+<li>sampling concentration;</li>
+<li>context-recovery percentage.</li>
+</ul>
+<p>These metrics must not be collapsed automatically into one maturity score.</p>
+<p>A composite number could conceal a blocking weakness.</p>
+<p>For example, high recurrence cannot compensate for missing provenance.</p>
+<h3 id="invariant_12">Invariant</h3>
+<p><strong>Strength in one criterion does not erase a blocking failure in another.</strong></p>
+<hr>
+<h1 id="22-measurement-example">22. Measurement Example</h1>
+<p>Assume a corpus is being evaluated for this scope:</p>
+<p>“Begin Awareness mapping of recurring acoustic-event forms across routine and disturbance contexts.”</p>
+<p>Evidence may show:</p>
+<ul>
+<li>observations occur across multiple independent sessions;</li>
+<li>routine and disturbance contexts are both represented;</li>
+<li>several acoustic forms recur;</li>
+<li>no-event periods are retained;</li>
+<li>some recurrence failures are present;</li>
+<li>source linkage is complete;</li>
+<li>transformed audio records identify their transformations;</li>
+<li>one environmental condition remains unobserved;</li>
+<li>no semantic labels have been assigned.</li>
+</ul>
+<p>A defensible decision might be:</p>
+<p><code>ready-for-limited-awareness</code></p>
+<p>with the limitation:</p>
+<p>“Structural mapping may begin for routine and disturbance contexts already represented. No claim may be extended to the unobserved environmental condition.”</p>
+<p>The decision does not establish:</p>
+<ul>
+<li>communicative intent;</li>
+<li>Meaning;</li>
+<li>operator function;</li>
+<li>Alignment;</li>
+<li>Resonance.</li>
+</ul>
+<hr>
+<h1 id="23-anti-gaming-requirements">23. Anti-Gaming Requirements</h1>
+<p>The maturity process should resist measurement gaming.</p>
+<p>Do not:</p>
+<ul>
+<li>divide one continuous capture into many files to inflate session count;</li>
+<li>count duplicate records as recurrence;</li>
+<li>define contexts so narrowly that every observation appears diverse;</li>
+<li>define candidate events so broadly that every instance appears recurrent;</li>
+<li>remove contradictions as noise without evidence;</li>
+<li>classify missing context as not applicable for convenience;</li>
+<li>lower thresholds after examining results without recording the change;</li>
+<li>treat an unmeasured criterion as passed;</li>
+<li>collect only the conditions expected to confirm an emerging pattern;</li>
+<li>use one composite maturity score to conceal blocking criteria.</li>
+</ul>
+<hr>
+<h1 id="24-minimum-evidence-summary">24. Minimum Evidence Summary</h1>
+<p>Before declaring <code>ready-for-awareness</code>, the maturity record should provide measurable evidence that:</p>
+<ul>
+<li>the corpus state is reproducible;</li>
+<li>observation occurred across relevant time conditions;</li>
+<li>critical contexts are represented;</li>
+<li>relevant environmental conditions are represented or scope-limited;</li>
+<li>recurrence is measured against opportunities;</li>
+<li>variation has had an opportunity to challenge apparent patterns;</li>
+<li>non-recurrence and absence are retained;</li>
+<li>observational quality supports the intended mapping;</li>
+<li>provenance is adequate;</li>
+<li>observer or acquisition dependence is evaluated where relevant;</li>
+<li>contradictions are retained;</li>
+<li>essential context can be recovered;</li>
+<li>sampling bias has been reviewed;</li>
+<li>no blocking coverage gap remains.</li>
+</ul>
+<hr>
+<h1 id="25-measurement-invariants">25. Measurement Invariants</h1>
+<p><strong>Volume ≠ Coverage.</strong></p>
+<p><strong>Opportunity count matters more than recurrence count alone.</strong></p>
+<p><strong>Repeated observation in one condition ≠ contextual coverage.</strong></p>
+<p><strong>A positive case without negative opportunities cannot establish recurrence stability.</strong></p>
+<p><strong>Quiet periods are observational evidence.</strong></p>
+<p><strong>Contradictions are observational evidence.</strong></p>
+<p><strong>Duplicate evidence is not recurrence.</strong></p>
+<p><strong>Unknown is not zero.</strong></p>
+<p><strong>Unmeasured is not sufficient.</strong></p>
+<p><strong>High performance in one criterion cannot cancel a blocking failure in another.</strong></p>
+<p><strong>Measurement supports the maturity decision; it does not replace judgment.</strong></p>
+<p><strong>Corpus Maturity authorizes Awareness, not interpretation.</strong></p>
+<p>The main refinement is that each criterion now has raw evidence, derived indicators, passing evidence, and failure indicators. I recommend keeping the actual thresholds in each corpus’s maturity plan rather than hard-coding universal values into the grammar. That is consistent with research guidance that saturation must be defined for the study and should not be treated as a fixed numerical checkbox.</p>
+<p>Main changes: I converted the qualitative maturity criteria into auditable measurements, added blocking conditions and anti-gaming rules, and kept the final decision rule-based rather than collapsing everything into a potentially misleading score.</p>
+<hr>
   </main>
 </body>
 </html>

@@ -1,5 +1,0 @@
-{
-  "auth": "anonymous",
-  "register": "/agent/register",
-  "token": "/agent/token"
-}

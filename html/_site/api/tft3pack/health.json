@@ -1,5 +1,0 @@
-{
-  "endpoint": "/api/tft3pack/health",
-  "status": "ok",
-  "description": "Health check for TFT_3Pack subsystem."
-}
