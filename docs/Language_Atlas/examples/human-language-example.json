@@ -1,1 +1,537 @@
-
+{
+  "example_id": "human-language-example-001",
+  "module": "language-atlas",
+  "version": "0.1.0",
+  "status": "provisional-example",
+  "domain": "human-language",
+  "synthetic": true,
+  "purpose": "Demonstrate the Language Atlas grammar using a synthetic human-language utterance while preserving distinctions among expression, transcription, conventional meaning, contextual interpretation, and speaker intent.",
+  "source": {
+    "source_id": "source-human-001",
+    "type": "synthetic-observation-record",
+    "provenance": "Constructed solely as a Language Atlas validation and teaching example.",
+    "real_world_claim": false
+  },
+  "observation": {
+    "observation_id": "observation-human-001",
+    "source_ids": [
+      "source-human-001"
+    ],
+    "description": "A speaker produces the English utterance \"The door is open.\" A textual transcription records the same lexical sequence.",
+    "acquisition": {
+      "method": "synthetic direct-observation scenario",
+      "observer": "synthetic observer",
+      "instrument": null,
+      "temporal_context": "The textual transcription is produced after the synthetic spoken utterance.",
+      "environment": "synthetic unspecified indoor setting",
+      "conditions": [
+        "No actual recording is represented.",
+        "No broader conversation is supplied.",
+        "Speaker intention beyond production of the utterance is not stipulated."
+      ]
+    },
+    "observed_elements": [
+      {
+        "element_id": "element-utterance-001",
+        "description": "The speaker produces the English utterance \"The door is open.\"",
+        "status": "observed",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "Production of the synthetic utterance is stipulated by the scenario."
+        }
+      },
+      {
+        "element_id": "element-transcription-001",
+        "description": "The utterance is represented textually as \"The door is open.\"",
+        "status": "observed",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The textual representation is stipulated by the synthetic scenario."
+        }
+      }
+    ],
+    "transformations": [
+      {
+        "type": "transcription",
+        "description": "The synthetic spoken expression is represented as written English text.",
+        "method": "synthetic textual transcription",
+        "information_loss_possible": true,
+        "notes": "Prosody, timing, voice quality, and other properties of spoken realization are not preserved by the textual representation."
+      }
+    ],
+    "limitations": [
+      "This is synthetic data.",
+      "No actual acoustic recording exists.",
+      "No broader conversational history is supplied.",
+      "Speaker intent beyond producing the utterance is unresolved.",
+      "Pragmatic force is not established by the lexical sequence alone."
+    ],
+    "provenance": {
+      "source_ids": [
+        "source-human-001"
+      ],
+      "method": "synthetic construction for Language Atlas validation"
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "The utterance and transcription are stipulated, while pragmatic intent and broader contextual interpretation remain unresolved.",
+      "basis": "The synthetic scenario specifies the lexical expression but intentionally omits broader discourse context."
+    }
+  },
+  "expression_unit": {
+    "ceu_id": "ceu-human-001",
+    "type": "spoken-utterance",
+    "representation": {
+      "value": "The door is open.",
+      "kind": "textual-transcription",
+      "source_is_original_expression": false,
+      "transformation": "Synthetic spoken utterance transcribed into written English."
+    },
+    "source_observations": [
+      "observation-human-001"
+    ],
+    "communicative_intent": {
+      "value": null,
+      "status": "unknown",
+      "basis": "Production of the utterance is stipulated, but whether the speaker intended to inform, request action, complain, warn, or perform another communicative function is not established."
+    },
+    "meaning": {
+      "value": "The expression conventionally describes a door as being in an open state.",
+      "status": "assigned",
+      "basis": "The example stipulates ordinary English usage of the lexical and grammatical construction.",
+      "supporting_evidence": [
+        "observation-human-001"
+      ],
+      "uncertainty": {
+        "status": "present",
+        "description": "The conventional proposition can be assigned for the synthetic example, while pragmatic meaning remains context-dependent.",
+        "basis": "No broader discourse context is supplied."
+      }
+    },
+    "modalities": [
+      "spoken",
+      "textual-representation"
+    ],
+    "boundaries": {
+      "method": "The complete synthetic utterance is selected as one CEU.",
+      "basis": "The utterance forms the bounded expression under analysis."
+    },
+    "provenance": {
+      "source_ids": [
+        "source-human-001"
+      ],
+      "observation_ids": [
+        "observation-human-001"
+      ],
+      "method": "CEU identified from the synthetic utterance."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "The lexical sequence and conventional proposition are stipulated, while pragmatic function and speaker intent remain unresolved.",
+      "basis": "The example intentionally omits sufficient conversational context for stronger pragmatic claims."
+    }
+  },
+  "context_envelope": {
+    "context_id": "context-human-001",
+    "observation_ids": [
+      "observation-human-001"
+    ],
+    "ceu_ids": [
+      "ceu-human-001"
+    ],
+    "scope": {
+      "value": "Structural examination of a synthetic English utterance and its textual representation.",
+      "status": "assigned",
+      "basis": "Defined as the analytical scope of this example."
+    },
+    "source_or_producer": {
+      "value": "synthetic English speaker",
+      "status": "assigned",
+      "basis": "Defined by the synthetic scenario."
+    },
+    "observer": {
+      "value": "synthetic observer",
+      "status": "assigned",
+      "basis": "Defined solely for the synthetic example."
+    },
+    "recipient": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The scenario does not identify an intended recipient."
+    },
+    "audience": {
+      "value": null,
+      "status": "unknown",
+      "basis": "No intended audience is specified."
+    },
+    "affected_system": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No listener response or downstream effect is specified."
+    },
+    "species": {
+      "value": "human",
+      "status": "assigned",
+      "basis": "The example is explicitly constructed as human language."
+    },
+    "linguistic_context": {
+      "value": {
+        "language": "English",
+        "utterance_form": "declarative",
+        "lexical_sequence": "The door is open."
+      },
+      "status": "assigned",
+      "basis": "Defined by the synthetic example."
+    },
+    "cultural_context": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No culture-specific interpretation is required for this example."
+    },
+    "computational_context": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "The source expression is a synthetic human utterance."
+    },
+    "location": {
+      "value": "synthetic unspecified indoor setting",
+      "status": "assigned",
+      "basis": "Defined only to provide minimal situational context."
+    },
+    "temporal_context": {
+      "value": "utterance precedes textual transcription",
+      "status": "assigned",
+      "basis": "Defined by the synthetic scenario."
+    },
+    "channel": {
+      "value": "acoustic speech",
+      "status": "assigned",
+      "basis": "The source expression is stipulated as spoken."
+    },
+    "modality": {
+      "value": "spoken language",
+      "status": "assigned",
+      "basis": "The source CEU is a synthetic spoken English utterance."
+    },
+    "environment": {
+      "value": "synthetic unspecified indoor setting",
+      "status": "assigned",
+      "basis": "No environmental influence is being tested."
+    },
+    "surrounding_expressions": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No surrounding dialogue is supplied."
+    },
+    "prior_interactions": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No conversational history is supplied."
+    },
+    "experimental_conditions": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "The example does not represent an experiment."
+    },
+    "observer_effects": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "Observer effects are not relevantly specified."
+    },
+    "observed_context": [
+      {
+        "statement": "The synthetic source expression is an English utterance represented as \"The door is open.\"",
+        "status": "observed",
+        "supporting_evidence": [
+          "observation-human-001"
+        ]
+      },
+      {
+        "statement": "A textual transcription represents the utterance using the same lexical sequence.",
+        "status": "observed",
+        "supporting_evidence": [
+          "observation-human-001"
+        ]
+      }
+    ],
+    "inferred_context": [],
+    "provenance": {
+      "source_ids": [
+        "source-human-001"
+      ],
+      "observation_ids": [
+        "observation-human-001"
+      ],
+      "method": "Context constructed solely from the synthetic scenario."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Language and expression form are stipulated, while recipient, discourse history, pragmatic purpose, and speaker intent remain unresolved.",
+      "basis": "The example intentionally supplies only enough context to demonstrate the grammar."
+    }
+  },
+  "structural_profile": {
+    "profile_id": "profile-human-001",
+    "ceu_ids": [
+      "ceu-human-001"
+    ],
+    "context_ids": [
+      "context-human-001"
+    ],
+    "semantic_orientation": {
+      "being": {
+        "value": "a door represented as being in an open state",
+        "status": "assigned",
+        "basis": "The synthetic English construction conventionally represents a state involving the referenced door.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "method": "synthetic conventional-language annotation",
+        "uncertainty": {
+          "status": "present",
+          "description": "The conventional state description is assigned; actual physical state outside the synthetic expression is not independently observed.",
+          "basis": "The example concerns the expression rather than verification of a real door."
+        }
+      },
+      "knowing": {
+        "value": "the expression makes a proposition available for linguistic interpretation",
+        "status": "assigned",
+        "basis": "The declarative construction supplies an interpretable proposition in the stipulated English-language context.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "method": "synthetic linguistic annotation",
+        "uncertainty": {
+          "status": "present",
+          "description": "No claim is made about what any speaker or listener actually knows or believes.",
+          "basis": "No mental-state evidence is supplied."
+        }
+      },
+      "meaning": {
+        "value": "the door is represented as open",
+        "status": "assigned",
+        "basis": "The synthetic example stipulates ordinary conventional English interpretation of the utterance.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "method": "synthetic conventional-language annotation",
+        "uncertainty": {
+          "status": "present",
+          "description": "Conventional propositional meaning is assigned, while pragmatic meaning remains unresolved.",
+          "basis": "No broader discourse context is supplied."
+        }
+      }
+    },
+    "realization_structure": {
+      "expression": {
+        "value": "spoken English utterance",
+        "status": "assigned",
+        "basis": "The synthetic scenario defines the source expression as spoken.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "method": "synthetic modality classification"
+      },
+      "representation": {
+        "value": "The door is open.",
+        "status": "assigned",
+        "basis": "The spoken expression is represented by a textual transcription.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "method": "textual transcription"
+      },
+      "relation": {
+        "value": "declarative English clause with a subject-predicate relationship",
+        "status": "assigned",
+        "basis": "The synthetic utterance is classified according to its stipulated English grammatical structure.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "method": "synthetic grammatical annotation",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The grammatical classification is stipulated for purposes of the synthetic example."
+        }
+      }
+    },
+    "signal_condition": {
+      "clarity": {
+        "value": "lexical sequence and syntactic form are distinguishable in the supplied representation",
+        "status": "assigned",
+        "basis": "The textual representation is intentionally unambiguous at the transcription level.",
+        "method": "synthetic representational assessment",
+        "uncertainty": {
+          "status": "present",
+          "description": "Representational clarity does not establish pragmatic clarity.",
+          "basis": "The utterance may perform different pragmatic functions in different contexts."
+        }
+      },
+      "noise": {
+        "value": "spoken prosody and other acoustic detail are absent from the textual representation",
+        "status": "assigned",
+        "basis": "The synthetic textual transcription does not encode prosody, timing, or voice quality.",
+        "method": "representation-loss assessment",
+        "uncertainty": {
+          "status": "present",
+          "description": "The amount or significance of omitted acoustic information is not quantified.",
+          "basis": "No actual recording is supplied."
+        }
+      },
+      "resonance": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "The example supplies no listener response, repetition history, temporal coordination evidence, or other declared Resonance relationship."
+      }
+    },
+    "provenance": {
+      "source_ids": [
+        "source-human-001"
+      ],
+      "observation_ids": [
+        "observation-human-001"
+      ],
+      "ceu_ids": [
+        "ceu-human-001"
+      ],
+      "context_ids": [
+        "context-human-001"
+      ],
+      "method": "Synthetic Language Atlas human-language profile annotation."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Conventional linguistic structure is stipulated while pragmatic function, intended recipient, speaker intent, and Resonance remain unresolved.",
+      "basis": "The synthetic example intentionally limits discourse context."
+    },
+    "limitations": [
+      "Synthetic example only.",
+      "No real speaker or listener is represented.",
+      "No acoustic recording is supplied.",
+      "No broader conversation is supplied.",
+      "Pragmatic function is not established.",
+      "No claim is made about speaker or listener mental state."
+    ]
+  },
+  "interpretation": {
+    "interpretation_id": "interpretation-human-001",
+    "claim": "Within the stipulated English-language context, the utterance conventionally represents a door as being open. The available context does not establish whether the speaker intended only to state this proposition or also to request action, warn someone, complain, imply criticism, or perform another pragmatic function.",
+    "status": "provisional",
+    "supporting_observations": [
+      "observation-human-001"
+    ],
+    "ceu_ids": [
+      "ceu-human-001"
+    ],
+    "context_ids": [
+      "context-human-001"
+    ],
+    "profile_ids": [
+      "profile-human-001"
+    ],
+    "semantic_meaning": {
+      "value": "the door is represented as open",
+      "status": "assigned",
+      "basis": "The example stipulates ordinary conventional English interpretation of the declarative expression.",
+      "supporting_evidence": [
+        "observation-human-001"
+      ],
+      "uncertainty": {
+        "status": "present",
+        "description": "Conventional propositional meaning is distinguishable from unresolved pragmatic meaning.",
+        "basis": "No broader discourse context is supplied."
+      }
+    },
+    "communicative_intent": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The lexical and grammatical form alone does not determine whether the speaker intended to inform, request, warn, complain, or perform another communicative act.",
+      "supporting_evidence": [
+        "observation-human-001"
+      ],
+      "uncertainty": {
+        "status": "unresolved",
+        "description": "Speaker intent remains unresolved."
+      }
+    },
+    "assumptions": [
+      {
+        "statement": "The utterance is analyzed according to ordinary English lexical and grammatical conventions.",
+        "status": "declared",
+        "basis": "The example is constructed specifically as an English-language case.",
+        "impact": "Supports conventional linguistic annotation but not a unique pragmatic interpretation."
+      }
+    ],
+    "alternative_interpretations": [
+      {
+        "claim": "The speaker may be making a simple informative statement.",
+        "status": "hypothesis",
+        "basis": "A declarative utterance can function informatively, but the scenario does not establish this as the speaker's intent.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "No conversational context establishes the intended speech act."
+        }
+      },
+      {
+        "claim": "The speaker may be indirectly requesting that someone close the door.",
+        "status": "hypothesis",
+        "basis": "Such a pragmatic interpretation is possible in some contexts, but no such context is stipulated here.",
+        "supporting_evidence": [
+          "observation-human-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "The interpretation remains possible but unsupported as the unique intended function."
+        }
+      }
+    ],
+    "counterevidence": [],
+    "provenance": {
+      "source_ids": [
+        "source-human-001"
+      ],
+      "observation_ids": [
+        "observation-human-001"
+      ],
+      "ceu_ids": [
+        "ceu-human-001"
+      ],
+      "context_ids": [
+        "context-human-001"
+      ],
+      "profile_ids": [
+        "profile-human-001"
+      ],
+      "method": "Conservative interpretation of the synthetic human-language observation and Structural Profile."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Conventional propositional interpretation is stipulated; pragmatic interpretation and speaker intent remain unresolved.",
+      "basis": "The example contains no broader dialogue or behavioral evidence."
+    },
+    "limitations": [
+      "No real speaker intent can be inferred because the example is synthetic.",
+      "No unique pragmatic function is established.",
+      "No listener interpretation or response is supplied."
+    ]
+  },
+  "derived_interaction_layer": {
+    "status": "not-evaluated",
+    "reason": "The optional 27-cell interaction layer is not used because no canonical interaction operation is defined in Language Atlas version 0.1.0."
+  },
+  "validation_expectations": [
+    "The example must remain explicitly synthetic.",
+    "The spoken Expression must remain distinguishable from its textual Representation.",
+    "Conventional propositional Meaning must remain distinguishable from pragmatic interpretation.",
+    "Speaker intent must remain unknown unless additional evidence establishes it.",
+    "No listener knowledge or belief may be inferred without evidence.",
+    "Representational clarity must not be treated as proof of pragmatic clarity.",
+    "Unknown and not-evaluated values must not be replaced with fabricated values.",
+    "The Structural Profile must remain context-bound.",
+    "The Interpretation must remain distinguishable from the Observation.",
+    "The optional 27-cell interaction layer must not be populated without a defined interaction operation."
+  ]
+}
