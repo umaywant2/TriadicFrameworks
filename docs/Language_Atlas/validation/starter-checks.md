@@ -1,349 +1,928 @@
 ---
 module: language-atlas
 document: starter-checks
-status: scaffold
+status: provisional
 version: 0.1.0
 canonical: false
 ---
 
 # Language Atlas — Validation Checklist
 
-> **Status:** Scaffold — validation criteria remain subject to canon review.
+> **Status:** Provisional review checklist.  
+> Passing this checklist does not by itself make the Language Atlas canonical.
 
-This checklist provides the initial validation framework for the Language Atlas module.
+This checklist tests the current Language Atlas against its declared grammar, annotation rubric, schemas, examples, evidentiary boundaries, domain boundaries, and lineage.
 
-Passing this checklist does not by itself make an artifact canonical. It identifies structural, evidentiary, contextual, and interpretive conditions that should be examined during review.
+A checkmark means that the specific condition was examined and satisfied.
+
+It does not imply that:
+
+- the entire module has been validated;
+- an interpretation is scientifically established;
+- a schema-valid claim is true;
+- the grammar itself has been externally validated;
+- a provisional construct has become canonical.
+
+The checklist should be revisited whenever the grammar, rubric, schemas, or operator contracts materially change.
 
 ---
 
-## 1. Module Structure
+# 1. Module Structure
 
-- [ ] Required module files are present.
-- [ ] `module.json` is valid JSON.
-- [ ] Schema files are valid JSON Schema documents.
-- [ ] Example files are valid JSON.
-- [ ] Referenced paths resolve to existing module resources.
-- [ ] Source, canonical, generated, and validation artifacts are distinguishable.
-- [ ] Experimental and provisional artifacts are clearly identified.
+- [ ] `README.md` exists and describes the current module.
+- [ ] `grammar.md` exists and defines the working grammar.
+- [ ] `scoring-rubric.md` exists and defines annotation behavior.
+- [ ] `module.json` is present and valid JSON.
+- [ ] `LINEAGE.md` records material conceptual changes.
+- [ ] `l_Source.md` remains identifiable as historical source material.
+- [ ] Required schema files are present.
+- [ ] Required validation files are present.
+- [ ] Required example files are present.
+- [ ] Referenced module paths resolve to their intended resources.
+- [ ] Source, specification, example, validation, and historical artifacts are distinguishable.
+- [ ] Provisional and experimental artifacts are clearly identified.
 
-## 2. Source and Provenance
+---
 
-- [ ] The origin of the observation or data is recorded.
-- [ ] Direct observation is distinguishable from secondary-source information.
-- [ ] The observation method or acquisition procedure is identified when known.
-- [ ] Recorded or transformed material identifies its source.
-- [ ] Transcription is distinguishable from the original signal or expression.
-- [ ] Translation is distinguishable from transcription.
-- [ ] Model-generated annotations are identifiable as derived outputs.
-- [ ] Interpretation is traceable to its supporting evidence.
-- [ ] Unknown provenance remains explicitly unknown rather than inferred.
+# 2. Historical Source Integrity
 
-## 3. Observation
+- [ ] `l_Source.md` remains recognizable as the historical source.
+- [ ] Historical claims are not silently promoted to current module claims.
+- [ ] Historical terminology is not silently treated as current terminology.
+- [ ] Major changes from the source are documented in `LINEAGE.md`.
+- [ ] Rejected ideas are distinguishable from revised ideas.
+- [ ] Generalized ideas are identified as generalized.
+- [ ] Constrained ideas are identified as constrained.
+- [ ] Historical numerical or dimensional claims are not inherited without renewed justification.
+- [ ] Current documents do not retroactively rewrite the historical source.
 
-- [ ] An observation is explicitly distinguishable from an interpretation.
-- [ ] The observed expression or event is preserved without unnecessary normalization.
-- [ ] Observation method is recorded when known.
-- [ ] Relevant observational conditions can be recorded.
-- [ ] Observer or instrumentation effects can be recorded when relevant.
-- [ ] A later interpretation does not overwrite the original observation.
-- [ ] Unknown observational properties remain unknown rather than being fabricated.
+---
 
-## 4. Communicative Expression Unit
+# 3. Core Grammar
 
-- [ ] A Communicative Expression Unit is explicitly identified.
-- [ ] Each expression unit has an identifier that remains stable across annotation and revision.
-- [ ] The unit type is declared.
-- [ ] The representation of the unit is preserved without unnecessary normalization.
-- [ ] The unit can represent more than human-language words.
-- [ ] Vocal, gestural, symbolic, textual, computational, or multimodal units can be represented where appropriate.
-- [ ] Missing or unavailable properties can be represented without fabrication.
-- [ ] The expression can be examined without assuming a human-language equivalent.
-- [ ] Communicative intent is not assumed merely because an observable signal exists.
+The current provisional processing grammar is:
 
-## 5. Context Envelope
+`Source → Observation → CEU → Context Envelope → Structural Profile → Interpretation → Comparison → Revision`
 
-- [ ] A Context Envelope is explicitly associated with the expression unit.
-- [ ] The Context Envelope declares its observational scope.
-- [ ] Source or producer is identified when known.
-- [ ] Observer, recipient, audience, or affected system is identified when known and relevant.
-- [ ] Communication channel or modality is identified when known.
-- [ ] Relevant environmental or situational context can be represented.
-- [ ] Temporal context can be recorded when relevant.
-- [ ] Species, cultural, linguistic, computational, or other domain-specific context can be retained where relevant.
-- [ ] Context recorded from evidence is distinguishable from context inferred during interpretation.
-- [ ] Unknown contextual properties remain explicitly unknown rather than inferred.
-- [ ] Changes in context create a new observation or documented revision rather than silently altering the original record.
+Validate that:
 
-## 6. Observation and Interpretation Boundary
+- [ ] Every grammar object has a defined role.
+- [ ] The object sequence is consistent across `README.md`, `grammar.md`, and `module.json`.
+- [ ] Processing may stop before the final stage.
+- [ ] Incomplete processing does not require fabricated values.
+- [ ] Unknown and unresolved results are permitted.
+- [ ] Information introduced at each stage can be distinguished from inherited information.
+- [ ] Downstream processing does not silently rewrite upstream evidence.
 
-- [ ] Direct observations are distinguishable from interpretations.
-- [ ] Interpretations do not overwrite source observations.
-- [ ] Hypotheses are explicitly labeled as hypotheses.
-- [ ] Alternative interpretations can coexist.
-- [ ] Unsupported interpretations are not presented as established findings.
-- [ ] Revision of an interpretation does not destroy the underlying observation.
-- [ ] Every interpretation references the observation and Context Envelope on which it depends.
-- [ ] Interpretive confidence is distinguishable from evidentiary strength.
+---
 
-## 7. Structural Profile Grammar
+# 4. Source
 
-The current proposed Structural Profile contains three triads:
+- [ ] Source identifies provenance.
+- [ ] Source does not establish interpretation merely by existing.
+- [ ] Direct observation can be distinguished from secondary-source information.
+- [ ] Synthetic sources can be explicitly identified as synthetic.
+- [ ] Source transformations can be recorded.
+- [ ] Relevant source limitations can be represented.
+- [ ] Unknown source properties can remain unknown.
 
-- Semantic Orientation: Being, Knowing, Meaning
-- Realization Structure: Expression, Representation, Relation
-- Signal Condition: Clarity, Noise, Resonance
+### Required invariant
 
-These names and semantics remain provisional until grammar review is completed.
+- [ ] `Source ≠ Interpretation`
+
+---
+
+# 5. Observation
+
+- [ ] Observation is explicitly distinguishable from Interpretation.
+- [ ] Observation records available evidence before interpretive claims are applied.
+- [ ] Observation method or acquisition procedure can be recorded.
+- [ ] Observer or instrumentation information can be represented when relevant.
+- [ ] Temporal conditions can be represented when relevant.
+- [ ] Environmental conditions can be represented when relevant.
+- [ ] Known transformations can be recorded.
+- [ ] Observational limitations can be preserved.
+- [ ] Unknown observational properties remain unknown rather than fabricated.
+- [ ] Later interpretation does not overwrite the original Observation.
+
+### Required invariant
+
+- [ ] `Observation ≠ Meaning`
+
+---
+
+# 6. Communicative Expression Unit
+
+- [ ] A CEU can be explicitly identified.
+- [ ] Every CEU can carry a stable identifier.
+- [ ] CEU identity can survive annotation and revision.
+- [ ] CEUs are not restricted to human-language words.
+- [ ] Vocalizations can be represented.
+- [ ] Gestures can be represented.
+- [ ] Posture can be represented.
+- [ ] Symbols can be represented.
+- [ ] Chemical or tactile signals can be represented where relevant.
+- [ ] Computational tokens or instructions can be represented where appropriate.
+- [ ] Sequences can be represented where appropriate.
+- [ ] Multimodal events can be represented.
+- [ ] CEU selection does not automatically establish semantic Meaning.
+- [ ] CEU selection does not automatically establish communicative intent.
+- [ ] CEU qualification remains methodological rather than evidentiary.
+
+### Required invariants
+
+- [ ] `CEU ≠ Human Word`
+- [ ] `CEU ≠ Proven Communication`
+- [ ] `CEU ≠ Proven Meaning`
+
+---
+
+# 7. Context Envelope
+
+- [ ] Every contextualized CEU can reference a Context Envelope.
+- [ ] Context scope can be explicitly declared.
+- [ ] Source or producer can be represented when known.
+- [ ] Observer can be represented when known.
+- [ ] Recipient or audience can be represented when relevant.
+- [ ] Affected system can be represented where appropriate.
+- [ ] Species can be represented where relevant.
+- [ ] Linguistic or cultural context can be represented.
+- [ ] Computational context can be represented.
+- [ ] Modality can be represented.
+- [ ] Environment can be represented.
+- [ ] Temporal context can be represented.
+- [ ] Surrounding expressions or interactions can be represented where relevant.
+- [ ] Observed context is distinguishable from inferred context.
+- [ ] Unknown contextual properties remain unknown.
+- [ ] Material context changes do not silently rewrite the original Context Envelope.
+
+### Required invariant
+
+- [ ] `Same CEU + Different Context → Potentially Different Profile`
+
+---
+
+# 8. Annotation State
+
+The current grammar permits:
+
+- observed,
+- assigned,
+- inferred,
+- derived,
+- unknown,
+- not applicable,
+- not evaluated.
+
+Validate that:
+
+- [ ] Every evidentiary-state term has a documented meaning.
+- [ ] Observed values require observational support.
+- [ ] Assigned values identify or permit declaration of a classification basis.
+- [ ] Inferred values remain distinguishable from observed values.
+- [ ] Derived values remain traceable to their inputs.
+- [ ] Unknown remains a valid value state.
+- [ ] Not applicable remains distinguishable from unknown.
+- [ ] Not evaluated remains distinguishable from unknown.
+- [ ] Evidentiary state is not silently changed by downstream operators.
+
+---
+
+# 9. Missing and Null-like States
+
+Validate the distinction:
+
+`Unknown ≠ Absent ≠ Zero ≠ Not Applicable ≠ Not Evaluated`
+
+- [ ] Unknown represents insufficient evidence.
+- [ ] Absent represents supported absence within scope.
+- [ ] Zero is used only where an explicit quantitative scale exists.
+- [ ] Not applicable indicates that the property does not meaningfully apply.
+- [ ] Not evaluated indicates that evaluation has not occurred.
+- [ ] Unknown is not silently converted to zero.
+- [ ] Not evaluated is not silently converted to absent.
+- [ ] Schema design permits these distinctions where required.
+- [ ] Missing values are not fabricated merely to satisfy structural completeness.
+
+---
+
+# 10. Structural Profile
+
+The current profile contains nine primary axes.
+
+## Semantic Orientation
+
+- Being
+- Knowing
+- Meaning
+
+## Realization Structure
+
+- Expression
+- Representation
+- Relation
+
+## Signal Condition
+
+- Clarity
+- Noise
+- Resonance
+
+Validate that:
 
 - [ ] The profile uses only axes defined by the current grammar.
-- [ ] Being, Knowing, and Meaning annotations follow documented semantics.
-- [ ] Expression, Representation, and Relation annotations follow documented semantics.
-- [ ] Clarity, Noise, and Resonance annotations follow documented semantics.
-- [ ] Each annotation identifies whether it is observed, assigned, inferred, or derived.
-- [ ] Primary annotations are distinguishable from derived interactions.
-- [ ] No derived value is represented as a direct observation.
-- [ ] Each assigned value has an identifiable basis.
-- [ ] Missing values are permitted.
-- [ ] An omitted axis is distinguishable from an axis evaluated as unknown.
-- [ ] The framework does not require artificial completion of every axis.
-- [ ] Axis semantics remain consistent across examples.
-- [ ] Profile values do not imply that the three triads are interchangeable.
+- [ ] The nine axes are represented as primary annotations.
+- [ ] The grammar does not automatically treat them as numerical dimensions.
+- [ ] Every populated annotation has an evidentiary state.
+- [ ] Every populated annotation can identify its basis where appropriate.
+- [ ] Missing axes are permitted.
+- [ ] Unknown axes are permitted.
+- [ ] Not-evaluated axes are permitted.
+- [ ] Derived interactions remain distinguishable from primary annotations.
+- [ ] The three triads are not treated as interchangeable.
 
-## 8. Meaning Boundary
+---
 
-- [ ] A Meaning annotation does not exceed the evidence available for semantic interpretation.
-- [ ] Observed response is not automatically treated as evidence of semantic meaning.
-- [ ] Human translation is not silently substituted for inferred meaning.
-- [ ] Competing semantic interpretations can coexist.
-- [ ] Unknown meaning can remain explicitly unknown.
+# 11. Being
 
-## 9. Signal Condition
+- [ ] Being has a documented definition.
+- [ ] Being concerns identity, existence, presence, state, or condition.
+- [ ] Values remain evidence-bound.
+- [ ] Unsupported entities are not manufactured.
+- [ ] Being does not silently substitute for Meaning.
+- [ ] Being can remain unknown where evidence is insufficient.
 
-### Clarity
+---
 
-- [ ] Clarity is evaluated relative to a declared context.
-- [ ] Clarity is not presented as a permanent intrinsic property of an expression.
+# 12. Knowing
 
-### Noise
+- [ ] Knowing has a documented definition.
+- [ ] Knowing concerns information, distinction, recognition, evidence, or epistemic relationship.
+- [ ] Knowing does not automatically imply consciousness.
+- [ ] Knowing does not automatically imply subjective awareness.
+- [ ] Knowing does not automatically imply belief.
+- [ ] Knowing does not automatically imply comprehension.
+- [ ] Claims exceeding available evidence are identified as interpretations rather than observations.
 
-- [ ] Noise is evaluated relative to a declared context.
-- [ ] Environmental, observational, representational, and interpretive noise can be distinguished where relevant.
-- [ ] Noise is not automatically treated as absence of communication.
+---
 
-### Resonance
+# 13. Meaning
 
-- [ ] The applicable definition of Resonance is declared before assigning a value.
-- [ ] Resonance is evaluated relative to a declared context.
-- [ ] Resonance is not used as an undefined substitute for response strength, emotional impact, repetition, entrainment, structural correspondence, or successful reception.
-- [ ] Evidence supporting a Resonance annotation is identifiable.
+- [ ] Meaning has a documented definition.
+- [ ] Meaning is evaluated within a declared context.
+- [ ] Conventional Meaning can be distinguished from inferred Meaning.
+- [ ] Formal Meaning can be distinguished where appropriate.
+- [ ] Contextual Meaning can be represented.
+- [ ] Disputed Meaning can be represented.
+- [ ] Unknown Meaning can be represented.
+- [ ] Alternative interpretations can coexist.
+- [ ] Observed response is not automatically treated as proof of Meaning.
+- [ ] Translation is not automatically treated as semantic identity.
+- [ ] Correlation is not automatically treated as proven Meaning.
+- [ ] Meaning claims do not exceed supporting evidence.
 
-### Context Dependence
+### Required invariant
 
-- [ ] Sender/source and receiver/observer differences can be represented.
-- [ ] Environmental effects can be represented where relevant.
-- [ ] Context-sensitive conditions are not presented as context-independent facts.
+- [ ] `Observed Response ≠ Proven Meaning`
 
-## 10. Uncertainty
+---
+
+# 14. Expression
+
+- [ ] Expression has a documented definition.
+- [ ] Expression records realization rather than presumed Meaning.
+- [ ] Acoustic expression can be represented.
+- [ ] Spoken or signed expression can be represented.
+- [ ] Gestural or postural expression can be represented.
+- [ ] Visual expression can be represented.
+- [ ] Chemical or tactile expression can be represented where relevant.
+- [ ] Computational expression can be represented where appropriate.
+- [ ] Multimodal expression can be represented.
+- [ ] Expression remains distinguishable from Representation.
+
+---
+
+# 15. Representation
+
+- [ ] Representation has a documented definition.
+- [ ] The representation can remain traceable to its source expression where possible.
+- [ ] Transcription can be distinguished from original Expression.
+- [ ] Translation can be distinguished from original Expression.
+- [ ] Audio/video recording can be distinguished from the original event.
+- [ ] Symbolic encoding can be represented.
+- [ ] Information loss or transformation can be documented.
+- [ ] Representation is not automatically treated as Meaning.
+
+### Required invariants
+
+- [ ] `Expression ≠ Representation`
+- [ ] `Representation ≠ Meaning`
+
+---
+
+# 16. Relation
+
+- [ ] Relation has a documented definition.
+- [ ] Sequence relations can be represented.
+- [ ] Temporal relationships can be represented.
+- [ ] Adjacency can be represented.
+- [ ] Dependencies can be represented.
+- [ ] Grammatical or syntactic relationships can be represented where appropriate.
+- [ ] Response relationships can be represented.
+- [ ] Observed Relation is distinguishable from inferred Relation.
+- [ ] Structural Relation does not automatically establish semantic Relation.
+- [ ] Sequence does not automatically establish grammar.
+
+---
+
+# 17. Clarity
+
+- [ ] Clarity has a documented definition.
+- [ ] Every Clarity annotation identifies what is being evaluated.
+- [ ] Clarity is context-dependent.
+- [ ] Signal clarity can be distinguished from interpretive clarity.
+- [ ] Representational clarity can be represented.
+- [ ] Ambiguity can be represented.
+- [ ] Clarity does not automatically imply correctness.
+- [ ] Clarity is not treated as a permanent intrinsic property of a CEU.
+
+---
+
+# 18. Noise
+
+- [ ] Noise has a documented definition.
+- [ ] Noise annotations can identify the layer at which interference occurs.
+- [ ] Physical noise can be represented.
+- [ ] Environmental noise can be represented.
+- [ ] Observational or instrumental noise can be represented.
+- [ ] Representational noise can be represented.
+- [ ] Transcriptional or translational noise can be represented.
+- [ ] Interpretive noise can be represented.
+- [ ] Noise does not automatically imply absence of communication.
+- [ ] Low Noise does not automatically establish correctness.
+
+---
+
+# 19. Resonance
+
+Resonance remains explicitly provisional.
+
+- [ ] Resonance has a documented provisional definition.
+- [ ] Every Resonance annotation declares what relationship is being evaluated.
+- [ ] Structural correspondence can be represented where appropriate.
+- [ ] Temporal coordination can be represented where appropriate.
+- [ ] Repeated response can be represented where appropriate.
+- [ ] Behavioral response can be represented where appropriate.
+- [ ] Pattern reinforcement can be represented where appropriate.
+- [ ] Contextual correspondence can be represented where appropriate.
+- [ ] Candidate Resonance forms are not silently treated as equivalent.
+- [ ] Resonance is not an undefined measure of emotional impact.
+- [ ] Resonance is not an undefined measure of importance.
+- [ ] Resonance is not automatically equivalent to Meaning.
+- [ ] Resonance is not automatically equivalent to repetition.
+- [ ] Resonance is not automatically equivalent to successful communication.
+- [ ] The operational definition of Resonance remains flagged for final review.
+
+---
+
+# 20. Annotation and Scoring
+
+- [ ] Annotation is the primary evaluation mechanism.
+- [ ] Annotation does not require numerical scoring.
+- [ ] Numerical scoring is permitted only when a defined scale exists.
+- [ ] A numeric scale identifies what its values mean.
+- [ ] Scale endpoints or categories are operationally defined.
+- [ ] The scoring method is declared.
+- [ ] Relevant context accompanies a score.
+- [ ] Uncertainty can accompany a score.
+- [ ] Decimal precision is not treated as evidence of measurement quality.
+- [ ] Domain-specific scales do not silently redefine the general axes.
+
+### Required invariants
+
+- [ ] `Annotation ≠ Measurement`
+- [ ] `Number ≠ Measurement merely because it has decimals`
+
+---
+
+# 21. Uncertainty
 
 - [ ] Uncertainty can be explicitly represented.
-- [ ] Unknown is distinguishable from absent.
-- [ ] Unknown is distinguishable from zero.
-- [ ] Unknown is distinguishable from not applicable.
-- [ ] Confidence is not substituted for evidence.
-- [ ] Conflicting evidence can be retained.
-- [ ] Competing interpretations can carry independent uncertainty.
-- [ ] Derived conclusions preserve relevant uncertainty from their inputs.
-- [ ] Uncertainty can increase following comparison or revision rather than being forced toward resolution.
+- [ ] Observational uncertainty can be represented.
+- [ ] Identification uncertainty can be represented.
+- [ ] Contextual uncertainty can be represented.
+- [ ] Interpretive uncertainty can be represented.
+- [ ] Comparison uncertainty can be represented.
+- [ ] Derived uncertainty can be represented.
+- [ ] Conflicting evidence can remain visible.
+- [ ] Competing interpretations can retain independent uncertainty.
+- [ ] Downstream processing does not silently erase upstream uncertainty.
+- [ ] A change in uncertainty has an identifiable basis.
 
-## 11. Grammar Transitions
+### Required invariant
 
-The current proposed processing sequence is:
+- [ ] `Uncertain Input → Derived Result carrying relevant uncertainty`
 
-`Source → Observation → Expression Unit → Context Envelope → Structural Profile → Interpretation → Comparison → Revision`
+---
 
-- [ ] Each transition used by an artifact is permitted by the current grammar.
-- [ ] Information introduced at each transition is identifiable.
-- [ ] No transition silently removes provenance.
-- [ ] No transition silently removes uncertainty.
-- [ ] Derived information remains distinguishable from information inherited from an earlier stage.
-- [ ] Bypassed stages are explicitly permitted by the grammar or documented as exceptions.
-- [ ] Invalid transition sequences can be detected during validation.
+# 22. Provenance
 
-## 12. Operators
+- [ ] Observation can be traced toward Source.
+- [ ] CEU can be traced toward supporting Observation.
+- [ ] Context can be traced toward evidence or marked inferred.
+- [ ] Profile annotations can identify supporting evidence.
+- [ ] Interpretation can identify supporting Observation and Context.
+- [ ] Derived values can identify their inputs.
+- [ ] Comparison can preserve the provenance of compared artifacts.
+- [ ] Revision can preserve prior provenance while adding new evidence.
+- [ ] Known breaks in provenance are explicitly represented.
 
-> **Provisional:** Operator semantics remain to be defined in `grammar.md`.
+### Target chain
 
-Candidate operations currently include observation, contextualization, profiling, interpretation, comparison, and revision.
+- [ ] `Interpretation → Profile → Context → CEU → Observation → Source`
 
-- [ ] Every used operator is defined by the grammar.
+---
+
+# 23. Operator Set
+
+The provisional operator set is:
+
+- `observe`
+- `identify`
+- `contextualize`
+- `profile`
+- `interpret`
+- `compare`
+- `revise`
+
+Validate that:
+
+- [ ] Every operator is defined in `grammar.md`.
+- [ ] Every operator has declared inputs.
+- [ ] Every operator has a declared output.
 - [ ] Every operator has a declared purpose.
-- [ ] Operator inputs are declared.
-- [ ] Operator outputs are declared.
-- [ ] Operator preconditions are documented where applicable.
-- [ ] Information introduced by an operator is identifiable.
-- [ ] Operators do not erase provenance.
-- [ ] Operators do not erase uncertainty.
-- [ ] Operators preserve the distinction between observation and derivation.
-- [ ] Invalid operator sequences are detectable.
+- [ ] Every operator has at least one explicit invariant.
+- [ ] Operators preserve relevant provenance.
+- [ ] Operators preserve relevant uncertainty.
+- [ ] Operators do not silently promote inference to observation.
+- [ ] Invalid operator behavior is documented in validation examples.
 
-## 13. Interpretation
+---
 
-- [ ] Interpretations reference supporting observations.
-- [ ] Interpretations reference the applicable Context Envelope.
-- [ ] Interpretive assumptions are identifiable.
-- [ ] Hypotheses remain distinguishable from findings.
-- [ ] Alternative interpretations may coexist without forced resolution.
-- [ ] Interpretation does not modify the source expression.
-- [ ] Interpretation does not retrospectively redefine an observation.
+# 24. `observe`
 
-## 14. Comparison
+- [ ] Input is a Source.
+- [ ] Output is an Observation.
+- [ ] Provenance is preserved.
+- [ ] Known observational limitations can be retained.
+- [ ] Meaning is not manufactured.
+- [ ] Communicative intent is not manufactured.
+- [ ] Inference is not silently represented as Observation.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
 
-- [ ] The domains being compared are explicitly identified.
-- [ ] Alignment criteria are declared before comparison.
-- [ ] Comparison consumes documented observations, profiles, or interpretations rather than untracked conclusions.
-- [ ] Comparison does not imply semantic equivalence.
-- [ ] Structural similarity is distinguishable from shared meaning.
-- [ ] Domain-specific distinctions are preserved.
+---
+
+# 25. `identify`
+
+- [ ] Input references an Observation.
+- [ ] Output identifies a CEU.
+- [ ] CEU identity is stable.
+- [ ] Connection to supporting Observation can be retained.
+- [ ] Meaning is not required to identify the CEU.
+- [ ] Communicative intent is not assumed.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
+
+---
+
+# 26. `contextualize`
+
+- [ ] Input references Observation and CEU.
+- [ ] Output is a Context Envelope.
+- [ ] Observed context remains distinguishable from inferred context.
+- [ ] Unknown context can remain unknown.
+- [ ] Inferred context is not silently promoted to observed context.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
+
+---
+
+# 27. `profile`
+
+- [ ] Input references CEU and Context Envelope.
+- [ ] Supporting evidence can be associated with profiling.
+- [ ] Output is a Structural Profile.
+- [ ] Evidentiary state is preserved.
+- [ ] Unknown values are permitted.
+- [ ] Unsupported axes are not artificially populated.
+- [ ] Derived values are not presented as observations.
+- [ ] Meaning is not inferred solely from response or correlation.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
+
+---
+
+# 28. `interpret`
+
+- [ ] Input can reference Observation, CEU, Context, and available Profile.
+- [ ] Output is an Interpretation.
+- [ ] Supporting Observation is identifiable.
+- [ ] Context is identifiable.
+- [ ] Assumptions can be represented.
+- [ ] Uncertainty can be represented.
+- [ ] Interpretation does not rewrite Observation.
+- [ ] Hypothesis is not presented as Observation.
+- [ ] Response is not automatically treated as Meaning.
+- [ ] Intent is not assumed without supporting evidence.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
+
+---
+
+# 29. `compare`
+
+- [ ] Input includes two or more compatible analytical artifacts.
+- [ ] Alignment criteria are declared.
+- [ ] Output is a Comparison.
+- [ ] Relevant domains can be identified.
+- [ ] Comparable properties can be declared.
 - [ ] Non-comparable properties can remain non-comparable.
-- [ ] Results identify important limitations or alignment failures.
-- [ ] Comparison does not manufacture missing values for symmetry.
+- [ ] Missing values are not fabricated for symmetry.
+- [ ] Structural similarity is not automatically treated as semantic equivalence.
+- [ ] Comparison may validly conclude that alignment is insufficient.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
 
-## 15. Revision
+### Required invariant
 
-- [ ] Revisions preserve the original observation.
-- [ ] Each revision identifies what changed.
-- [ ] Each revision records the reason for the change.
-- [ ] Revised interpretations remain traceable to prior interpretations.
-- [ ] A revision does not silently convert an inferred value into an observed value.
-- [ ] Revision status can be represented.
-- [ ] Version or revision identity can be represented.
-- [ ] Revisions preserve relevant provenance.
-- [ ] Revisions preserve unresolved uncertainty.
-- [ ] A superseded interpretation remains distinguishable from deleted or invalid source evidence.
+- [ ] `Structural Similarity ≠ Semantic Equivalence`
 
-## 16. Animal Communication Boundary Test
+---
 
-- [ ] Animal communication does not require translation into human sentences.
-- [ ] Vocalizations can be represented as signals without assumed lexical meaning.
-- [ ] Gestures can be represented without assumed lexical meaning.
-- [ ] Posture can be represented.
-- [ ] Chemical, tactile, visual, acoustic, and other modalities can be represented where relevant.
-- [ ] Multimodal communication can be represented.
-- [ ] Observed responses are distinguishable from inferred meaning.
-- [ ] Human interpretation is explicitly identified as interpretation.
-- [ ] Species-specific context can be retained.
-- [ ] Anthropomorphic interpretation is not treated as direct observation.
-- [ ] Communicative intent is not assumed solely from correlated behavior.
-- [ ] Unknown communicative function can remain unknown.
-- [ ] Habituation, conditioning, researcher influence, and observer effects can be recorded when relevant.
+# 30. `revise`
 
-## 17. Human Language Boundary Test
+- [ ] Input includes an existing analytical artifact.
+- [ ] Revision evidence can be identified.
+- [ ] Output preserves revision lineage.
+- [ ] Prior state remains traceable.
+- [ ] Revised state is identifiable.
+- [ ] Reason for change is recorded.
+- [ ] Relevant uncertainty is preserved.
+- [ ] Original Observation is not silently rewritten.
+- [ ] Inference is not silently promoted to Observation.
+- [ ] A valid synthetic example exists.
+- [ ] An invalid case is documented.
+- [ ] An operator-output schema exists.
 
-- [ ] Spoken, signed, written, or otherwise expressed forms can be distinguished where relevant.
-- [ ] Representation is distinguishable from meaning.
-- [ ] Translation does not silently replace the source expression.
-- [ ] Transcription does not silently replace the source expression.
-- [ ] Grammatical or relational structure can be represented without being treated as universal across languages.
-- [ ] Cultural and contextual dependence can be retained.
-- [ ] Meaning is not assumed to be preserved perfectly across translation.
+### Required invariant
 
-## 18. Programming and Symbolic Systems Boundary Test
+- [ ] `Revision ≠ Erasure`
 
-- [ ] Tokens or symbols can function as expression units where appropriate.
-- [ ] Syntax or structural relations can be represented.
-- [ ] Formal semantics are distinguishable from human interpretation.
-- [ ] Execution behavior is distinguishable from inferred intent.
-- [ ] Structural comparison with natural communication does not imply that the systems are equivalent.
-- [ ] Machine-readable structure is not automatically treated as communicative meaning.
+---
 
-## 19. Derived Interaction Layer
+# 31. Grammar Transitions
 
-> **Status:** Proposed and optional until validated.
+- [ ] `Source --observe→ Observation` is defined.
+- [ ] `Observation --identify→ CEU` is defined.
+- [ ] `Observation + CEU --contextualize→ Context Envelope` is defined.
+- [ ] `CEU + Context + Evidence --profile→ Structural Profile` is defined.
+- [ ] `Evidence + Profile --interpret→ Interpretation` is defined.
+- [ ] `Compatible Artifacts + Alignment Criteria --compare→ Comparison` is defined.
+- [ ] `Existing Analytical Artifact + Evidence --revise→ Revised Artifact` is defined.
+- [ ] Invalid transitions can be identified.
+- [ ] Bypassed stages are either permitted or explicitly documented.
+- [ ] A transition does not silently discard provenance.
+- [ ] A transition does not silently discard uncertainty.
 
-- [ ] The interaction layer is explicitly identified as derived.
-- [ ] The proposed interaction operation is defined before use.
-- [ ] The relationship between primary axes and derived cells is documented.
-- [ ] An interaction cell can be traced to its source annotations.
-- [ ] Uncertainty in primary annotations propagates into derived interactions where applicable.
-- [ ] No interaction cell is represented as a direct observation.
-- [ ] No claim of independent dimensionality is made without justification.
-- [ ] The 27-cell construction remains optional until validated.
-- [ ] Failure to populate the interaction layer does not invalidate an otherwise valid primary profile.
+---
 
-## 20. Schema Validation
+# 32. Animal Communication Boundary Test
 
-- [ ] Expression examples validate against `expression-unit.schema.json`.
-- [ ] Context examples validate against `observation-context.schema.json`.
-- [ ] Required fields reflect actual invariants rather than convenience.
-- [ ] Schemas permit explicitly unknown values where appropriate.
-- [ ] Schemas distinguish unknown, absent, and not-applicable values where necessary.
-- [ ] Schema constraints do not force unsupported interpretations.
-- [ ] Schema constraints preserve provenance requirements.
-- [ ] Schema constraints preserve observation/interpretation separation.
-- [ ] Schema revisions remain compatible with documented module versioning rules.
+- [ ] Analysis does not require translation into human sentences.
+- [ ] Vocalization can remain an acoustic signal with unknown Meaning.
+- [ ] Gesture can remain a gesture with unknown Meaning.
+- [ ] Posture can be represented without lexical assumptions.
+- [ ] Visual display can be represented.
+- [ ] Chemical signals can be represented.
+- [ ] Tactile signals can be represented.
+- [ ] Multimodal signals can be represented.
+- [ ] Observed behavioral response remains distinguishable from inferred Meaning.
+- [ ] Human interpretation remains explicitly identifiable as Interpretation.
+- [ ] Species-specific Context can be retained.
+- [ ] Habituation can be represented when relevant.
+- [ ] Conditioning can be represented when relevant.
+- [ ] Observer or researcher effects can be represented.
+- [ ] Communicative intent is not assumed from correlated behavior.
+- [ ] Anthropomorphic interpretation is not presented as Observation.
+- [ ] Unknown communicative function remains valid.
 
-## 21. Example Validation
+### Required boundaries
 
-- [ ] Human-language example conforms to the schemas.
-- [ ] Animal-communication example conforms to the schemas.
-- [ ] Programming-language example conforms to the schemas.
-- [ ] Examples distinguish observations from illustrative assumptions.
-- [ ] Synthetic data, if used, is explicitly labeled synthetic.
-- [ ] Examples do not introduce undocumented grammar constructs.
-- [ ] Examples demonstrate limitations as well as successful representation.
-- [ ] Examples contain at least one intentionally unknown or unresolved property where appropriate.
-- [ ] Examples do not imply cross-domain equivalence merely by sharing a schema.
+- [ ] `Observed Signal ≠ Human Translation`
+- [ ] `Observed Response ≠ Proven Meaning`
+- [ ] `Correlation ≠ Proven Communicative Intent`
+- [ ] `Human Interpretation ≠ Animal Experience`
 
-## 22. Lineage
+---
 
-- [ ] `l_Source.md` remains preserved as historical source material.
-- [ ] Historical statements are not silently promoted to canonical claims.
-- [ ] Changes from the original concept are documented in `LINEAGE.md`.
-- [ ] Retained concepts can be traced to their origins.
-- [ ] Rejected or substantially revised concepts are documented where significant.
-- [ ] Current terminology is distinguishable from historical terminology.
-- [ ] Historical numerical or dimensional claims are not inherited without renewed justification.
+# 33. Human-Language Boundary Test
 
-## 23. Canon Alignment
+- [ ] Spoken expression can be represented.
+- [ ] Signed expression can be represented.
+- [ ] Written Representation can be represented.
+- [ ] Transcription remains distinguishable from source Expression.
+- [ ] Translation remains distinguishable from source Expression.
+- [ ] Grammar can be represented as a structural Relation where appropriate.
+- [ ] Cultural context can be retained.
+- [ ] Pragmatic context can be retained.
+- [ ] Ambiguity can be retained.
+- [ ] Polysemy does not require forced resolution.
+- [ ] Translation is not assumed to preserve complete semantic identity.
 
-- [ ] Terminology is consistent with the current TriadicFrameworks canon.
-- [ ] Observation, interpretation, derivation, and conclusion remain distinguishable.
-- [ ] Operators have explicit semantics.
-- [ ] Structural claims do not exceed available evidence.
-- [ ] Proposed constructs are labeled as proposed.
-- [ ] Experimental constructs are labeled as experimental.
+### Required boundaries
+
+- [ ] `Source Expression ≠ Transcription`
+- [ ] `Source Expression ≠ Translation`
+- [ ] `Transcription ≠ Translation`
+
+---
+
+# 34. Programming and Symbolic-System Boundary Test
+
+- [ ] Tokens can function as CEUs where appropriate.
+- [ ] Symbols can function as CEUs where appropriate.
+- [ ] Syntax can be represented.
+- [ ] Formal semantics can be represented where defined.
+- [ ] Execution behavior can be represented.
+- [ ] Documentation can remain distinguishable from execution behavior.
+- [ ] Human interpretation remains distinguishable from formal semantics.
+- [ ] Programmer intent is not automatically inferred from execution.
+- [ ] Structural comparison with natural communication does not imply equivalence.
+
+### Required boundaries
+
+- [ ] `Execution Behavior ≠ Human Intent`
+- [ ] `Shared Structure ≠ Shared Kind`
+
+---
+
+# 35. Cross-Domain Comparison
+
+- [ ] Compared domains are explicitly identified.
+- [ ] Alignment criteria are declared before comparison.
+- [ ] Axis definitions are compatible or differences are documented.
+- [ ] Context differences are retained.
+- [ ] Non-comparable properties remain non-comparable.
+- [ ] Shared labels do not automatically establish shared Meaning.
+- [ ] Similar structure does not establish shared cognition.
+- [ ] Similar structure does not establish shared mechanism.
+- [ ] Similar structure does not establish shared origin.
+- [ ] Similar structure does not establish shared ontology.
+- [ ] Comparison refusal is permitted when alignment is inadequate.
+
+### Required invariant
+
+- [ ] `Shared Annotation ≠ Shared Meaning`
+
+---
+
+# 36. Optional Derived Interaction Layer
+
+The proposed interaction structure is:
+
+`Semantic Orientation ⊗ Realization Structure ⊗ Signal Condition`
+
+with at most:
+
+`3 × 3 × 3 = 27`
+
+interaction cells.
+
+Validate that:
+
+- [ ] The interaction layer remains explicitly optional.
+- [ ] The interaction layer remains explicitly derived.
+- [ ] Primary annotations remain distinguishable from interaction cells.
+- [ ] Every populated cell can identify its three source annotations.
+- [ ] Every populated cell identifies its interaction operation.
+- [ ] Relevant provenance can be retained.
+- [ ] Relevant uncertainty can propagate.
+- [ ] Interaction cells are not represented as direct observations.
+- [ ] No arbitrary multiplication or averaging is assumed.
+- [ ] No canonical interaction operation is claimed before one is defined.
+- [ ] Omission of the layer does not invalidate the primary Profile.
+- [ ] The module does not describe the cells as 27 independently observed dimensions.
+
+### Required invariant
+
+- [ ] `27 Interaction Cells ≠ 27 Observed Dimensions`
+
+---
+
+# 37. Schema Validation
+
+- [ ] All JSON Schema files are valid JSON.
+- [ ] Schemas declare the intended JSON Schema dialect.
+- [ ] Schema `$id` values are internally consistent with the module namespace.
+- [ ] Operator output schemas correspond to the current grammar.
+- [ ] `operator-example.schema.json` delegates outputs to standalone operator schemas.
+- [ ] Relative `$ref` paths resolve correctly.
+- [ ] Required fields reflect grammar invariants rather than convenience.
+- [ ] Schemas do not force unsupported semantic values.
+- [ ] Schemas permit explicit unknown states where required.
+- [ ] Schemas distinguish structure validation from evidentiary validation.
+- [ ] Schema conformance is not presented as evidence of scientific validity.
+
+---
+
+# 38. Operator Validation Examples
+
+For every provisional operator:
+
+- [ ] A valid synthetic fixture exists.
+- [ ] The fixture identifies itself as synthetic.
+- [ ] The fixture passes its applicable schema.
+- [ ] The fixture demonstrates the intended operator transition.
+- [ ] The fixture preserves relevant provenance.
+- [ ] The fixture preserves relevant uncertainty.
+- [ ] The fixture does not introduce undocumented grammar constructs.
+- [ ] At least one corresponding invalid behavior is documented.
+- [ ] Validation assertions match the operator's grammar invariants.
+
+---
+
+# 39. Domain Examples
+
+- [ ] Human-language example exists.
+- [ ] Animal-communication example exists.
+- [ ] Programming-language example exists.
+- [ ] Examples conform to applicable schemas.
+- [ ] Synthetic examples are explicitly labeled synthetic.
+- [ ] Real examples identify actual provenance.
+- [ ] Examples preserve Observation/Interpretation distinctions.
+- [ ] Examples demonstrate unknown or unresolved states where appropriate.
+- [ ] Examples demonstrate limitations rather than only successful cases.
+- [ ] Examples do not imply equivalence merely because they share a grammar.
+
+---
+
+# 40. Automated Validation Boundary
+
+Verify that automated validation is not claimed to establish:
+
+- [ ] Interpretation truth.
+- [ ] Communicative intent.
+- [ ] Animal semantic Meaning.
+- [ ] Complete translation equivalence.
+- [ ] Scientific validity.
+- [ ] Resonance validity merely from structural conformance.
+- [ ] Epistemic warrant for a numerical score.
+- [ ] Semantic equivalence between compared artifacts.
+- [ ] Canonical status.
+
+### Required distinctions
+
+- [ ] `Schema Conformance ≠ Evidentiary Adequacy`
+- [ ] `Structural Validation ≠ Scientific Validation`
+
+---
+
+# 41. Validator Behavior
+
+An automated validator should not silently:
+
+- [ ] Invent missing values.
+- [ ] Assign Meaning.
+- [ ] Infer communicative intent.
+- [ ] Change evidentiary state.
+- [ ] Discard uncertainty.
+- [ ] Create alignment criteria.
+- [ ] Rewrite provenance.
+- [ ] Convert inferred context to observed context.
+- [ ] Repair an invalid analytical claim without reporting the original failure.
+
+When repair is offered:
+
+- [ ] The proposed repair remains distinguishable from the original artifact.
+- [ ] The original validation failure remains visible.
+
+---
+
+# 42. Validation Failure as Feedback
+
+- [ ] Validation failure can indicate missing evidence.
+- [ ] Validation failure can indicate missing context.
+- [ ] Validation failure can indicate schema mismatch.
+- [ ] Validation failure can indicate unsupported interpretation.
+- [ ] Validation failure can indicate invalid operator behavior.
+- [ ] Validation failure can indicate incompatible comparison.
+- [ ] Validation failure can indicate unresolved uncertainty.
+- [ ] Validation failure can indicate a weakness in the grammar itself.
+- [ ] Recurring legitimate failures are reviewed as possible grammar defects rather than automatically treated as bad data.
+
+---
+
+# 43. Cross-Document Consistency
+
+- [ ] `README.md` uses terminology consistent with `grammar.md`.
+- [ ] `scoring-rubric.md` uses axes consistent with `grammar.md`.
+- [ ] `module.json` lists the current operators.
+- [ ] `module.json` lists the current Structural Profile axes.
+- [ ] `module.json` identifies the same provisional status as the human-readable documents.
+- [ ] `LINEAGE.md` accurately describes major changes reflected in the current grammar.
+- [ ] Validation documentation does not define contradictory operator behavior.
+- [ ] Schemas do not silently redefine grammar objects.
+- [ ] Examples do not introduce undocumented terminology.
+- [ ] Historical source terminology remains distinguishable from current terminology.
+
+---
+
+# 44. Canon Alignment
+
+- [ ] Language Atlas terminology is compared against current TriadicFrameworks canon.
+- [ ] Reused canon terms retain their established meaning or explicitly declare adaptation.
 - [ ] Module-local terminology does not silently redefine established canon terms.
-- [ ] Dependencies on other TriadicFrameworks concepts are explicit.
-- [ ] Canon terms retain their documented meaning when reused by this module.
-- [ ] Domain-specific adaptations are identified as adaptations rather than silent redefinitions.
+- [ ] Operator names are reviewed against other TriadicFrameworks operator systems.
+- [ ] Observation remains distinguishable from interpretation.
+- [ ] Interpretation remains distinguishable from derivation.
+- [ ] Derivation remains distinguishable from conclusion.
+- [ ] Provenance expectations align with broader project practice.
+- [ ] Uncertainty expectations align with broader project practice.
+- [ ] Structural claims do not exceed available evidence.
+- [ ] Experimental constructs remain labeled experimental.
+- [ ] Proposed constructs remain labeled provisional or proposed.
 
-## 24. Review Gate
+---
 
-Before the module can move beyond experimental/scaffold status:
+# 45. Open Questions
 
+Before final review, explicitly address:
+
+- [ ] Are Being, Knowing, and Meaning the correct Semantic Orientation terms?
+- [ ] Should all nine primary axes survive?
+- [ ] Is Resonance sufficiently operationalized to remain an axis?
+- [ ] Should any primary axes receive standardized qualitative vocabularies?
+- [ ] Should any primary axes receive quantitative scales?
+- [ ] How should uncertainty be represented machine-readably?
+- [ ] How should uncertainty propagate through operators?
+- [ ] Should CEU qualification vary by domain?
+- [ ] Should grammar transitions become machine-enforceable?
+- [ ] What limits should govern cross-domain comparison?
+- [ ] Should the 27-cell interaction layer survive?
+- [ ] If it survives, what operation defines an interaction cell?
+- [ ] How do these operators align with other TriadicFrameworks operators?
+
+No open question should be silently marked resolved merely because implementation work has proceeded around it.
+
+---
+
+# 46. Review Gate
+
+Before the Language Atlas moves beyond provisional or experimental status:
+
+- [ ] Module structure review completed.
+- [ ] Historical-source review completed.
 - [ ] Grammar review completed.
+- [ ] Terminology review completed.
+- [ ] Invariant review completed.
+- [ ] Annotation-rubric review completed.
 - [ ] Operator review completed.
 - [ ] Transition review completed.
+- [ ] Missing-state review completed.
+- [ ] Uncertainty review completed.
+- [ ] Provenance review completed.
 - [ ] Schema review completed.
-- [ ] Example review completed.
-- [ ] Validation review completed.
+- [ ] Automated validation completed.
+- [ ] Valid-example review completed.
+- [ ] Invalid-case review completed.
 - [ ] Animal-communication boundary review completed.
 - [ ] Human-language boundary review completed.
-- [ ] Programming/symbolic-systems boundary review completed.
+- [ ] Programming/symbolic-system boundary review completed.
 - [ ] Cross-domain comparison review completed.
 - [ ] Derived-interaction review completed.
 - [ ] Lineage review completed.
 - [ ] Canon-alignment review completed.
 - [ ] Outstanding ambiguities are documented.
 - [ ] Known limitations are documented.
-- [ ] Unresolved questions are documented rather than silently normalized.
-- [ ] `module.json` status and maturity have been deliberately reviewed.
+- [ ] Open questions are either resolved or explicitly carried forward.
+- [ ] `module.json` status and maturity are deliberately reviewed.
 
 ---
 
-## Validation Principles
+# 47. Validation Principles
+
+The current validation framework adopts the following principles:
 
 **No annotation or score without context.**
+
+**No score without a defined scale.**
 
 **No interpretation without provenance.**
 
@@ -355,20 +934,30 @@ Before the module can move beyond experimental/scaffold status:
 
 **No structural similarity presumed to establish semantic equivalence.**
 
+**No forced completion of an incomplete profile.**
+
+**No inference silently promoted to observation.**
+
+**No uncertainty silently discarded.**
+
+**No revision by erasure.**
+
 **Unknown remains a valid result.**
 
 ---
 
-## Current Validation Status
+# 48. Current Checklist Status
 
-This checklist is itself **provisional**.
+This checklist is itself provisional.
 
-It should not be treated as evidence that the Language Atlas grammar has already been validated. Several checks depend on formal definitions that remain to be completed in `grammar.md`, particularly:
+It provides a review instrument for the current Language Atlas, not evidence that the module has already passed review.
 
-- operator semantics,
-- transition rules,
-- the nine primary axis definitions,
-- Resonance semantics,
-- the optional derived interaction operation.
+During the final review cycle, individual checks should be marked complete only after the underlying artifact or behavior has actually been examined.
 
-Those dependencies should be resolved during the module fill phase and challenged again during the full review cycle.
+Failures should be recorded rather than worked around.
+
+Where repeated legitimate cases fail the checklist, the possibility that the **grammar or checklist is wrong** should remain open.
+
+The purpose of validation is not to protect the framework from criticism.
+
+It is to make the framework easier to test, challenge, revise, and improve.
