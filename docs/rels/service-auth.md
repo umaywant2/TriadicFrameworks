@@ -3,6 +3,9 @@
 **Canonical relation URI:**  
 `https://www.triadicframeworks.org/rels/service-auth`
 
+**Rendered definition:**  
+[https://www.triadicframeworks.org/rels/service-auth](https://www.triadicframeworks.org/rels/service-auth)
+
 ## Definition
 
 The **service-auth** relation identifies a resource that describes authentication or authorization information for services associated with the link context.
