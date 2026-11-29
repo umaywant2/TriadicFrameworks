@@ -1,4 +1,5 @@
 {
+  "$schema": "schema/operator-example.schema.json",
   "example_id": "validation-contextualize-001",
   "operator": "contextualize",
   "status": "validation-example",
@@ -9,16 +10,157 @@
   "output": {
     "context_envelope": {
       "context_id": "context-001",
-      "source_or_producer": "unknown",
-      "observer": "human observer",
-      "recipient": "unknown",
-      "modality": "acoustic",
-      "environment": "unspecified",
-      "temporal_context": "unspecified",
-      "observed_context": [
-        "acoustic signal detected"
+      "observation_ids": [
+        "observation-001"
       ],
-      "inferred_context": []
+      "ceu_ids": [
+        "ceu-001"
+      ],
+      "scope": {
+        "value": "Structural examination of a synthetic acoustic event and its immediate observational context.",
+        "status": "assigned",
+        "basis": "Defined as the analytical scope of this validation fixture."
+      },
+      "source_or_producer": {
+        "value": "synthetic focal animal",
+        "status": "assigned",
+        "basis": "Defined solely for the synthetic validation scenario."
+      },
+      "observer": {
+        "value": "synthetic observer",
+        "status": "assigned",
+        "basis": "Defined solely for the synthetic validation scenario."
+      },
+      "recipient": {
+        "value": null,
+        "status": "unknown",
+        "basis": "The presence of another individual does not establish intended recipient status."
+      },
+      "audience": {
+        "value": null,
+        "status": "unknown",
+        "basis": "No intended audience is established by the synthetic observation."
+      },
+      "affected_system": {
+        "value": "nearby synthetic individual",
+        "status": "assigned",
+        "basis": "The validation scenario defines a nearby individual whose orientation changes after the acoustic event."
+      },
+      "species": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No species-specific claims are required to validate the contextualize operator."
+      },
+      "linguistic_context": {
+        "value": null,
+        "status": "not-applicable",
+        "basis": "No human linguistic context is required by this synthetic acoustic-event fixture."
+      },
+      "cultural_context": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No cultural or species-specific social interpretation is introduced."
+      },
+      "computational_context": {
+        "value": null,
+        "status": "not-applicable",
+        "basis": "The synthetic event is not computational."
+      },
+      "location": {
+        "value": "synthetic unspecified field setting",
+        "status": "assigned",
+        "basis": "Defined solely to provide minimal environmental context."
+      },
+      "temporal_context": {
+        "value": "orientation change follows the acoustic event",
+        "status": "assigned",
+        "basis": "The temporal sequence is stipulated by the synthetic validation fixture."
+      },
+      "channel": {
+        "value": "acoustic",
+        "status": "assigned",
+        "basis": "The CEU under validation is defined as an acoustic event."
+      },
+      "modality": {
+        "value": "acoustic",
+        "status": "assigned",
+        "basis": "The validation fixture defines the CEU as acoustic."
+      },
+      "environment": {
+        "value": "synthetic unspecified field setting",
+        "status": "assigned",
+        "basis": "No environmental effects are evaluated by this fixture."
+      },
+      "surrounding_expressions": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No additional expressions or signals are supplied."
+      },
+      "prior_interactions": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No prior interaction history is supplied."
+      },
+      "experimental_conditions": {
+        "value": null,
+        "status": "not-applicable",
+        "basis": "The fixture does not represent a controlled experiment."
+      },
+      "observer_effects": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No observer effects are specified."
+      },
+      "observed_context": [
+        {
+          "statement": "An acoustic event is present in the supporting synthetic observation.",
+          "status": "observed",
+          "supporting_evidence": [
+            "observation-001"
+          ]
+        },
+        {
+          "statement": "A change in orientation by a nearby individual occurs after the acoustic event.",
+          "status": "observed",
+          "supporting_evidence": [
+            "observation-001"
+          ]
+        }
+      ],
+      "inferred_context": [
+        {
+          "statement": "The nearby individual may be relevant to analysis of the acoustic event.",
+          "status": "inferred",
+          "supporting_evidence": [
+            "observation-001"
+          ],
+          "basis": "The individual is present in the stipulated temporal sequence, but recipient status and causal relevance are not established.",
+          "uncertainty": {
+            "status": "unresolved",
+            "description": "The relationship between the acoustic event and the nearby individual remains unresolved.",
+            "basis": "Temporal proximity alone does not establish communicative relationship."
+          }
+        }
+      ],
+      "provenance": {
+        "source_ids": [
+          "source-001"
+        ],
+        "observation_ids": [
+          "observation-001"
+        ],
+        "method": "Context extracted and classified from the synthetic validation observation.",
+        "notes": "Observed and inferred context are deliberately separated."
+      },
+      "uncertainty": {
+        "status": "present",
+        "description": "The fixture establishes a limited observational context while leaving recipient status, communicative function, causal relationship, and semantic meaning unresolved.",
+        "basis": "The synthetic observation provides temporal and modality information but no evidence sufficient for stronger claims."
+      },
+      "notes": [
+        "Synthetic validation example only.",
+        "Presence of a nearby individual must not be interpreted as proof of intended recipient status."
+      ]
     }
   },
   "validation": {
@@ -26,5 +168,5 @@
     "observed_and_inferred_context_separated": true,
     "unknown_values_preserved": true
   },
-  "note": "Synthetic data used solely to validate the contextualize operator."
+  "note": "Synthetic data used solely to validate the Language Atlas contextualize operator."
 }
