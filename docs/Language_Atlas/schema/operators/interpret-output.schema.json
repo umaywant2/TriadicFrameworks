@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-* "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/interpret-output.schema.json*,
-  "title": "Language Atlas Inter*ret Output",
-  "description": "Out*ut produced by the provisional int*rpret operator.",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/interpret-output.schema.json",
+  "title": "Language Atlas Interpret Output",
+  "description": "Defines the output produced by the provisional Language Atlas interpret operator. An interpretation proposes an evidence-linked account of what an observation, Communicative Expression Unit, Context Envelope, or Structural Profile may signify without presenting inference as direct observation.",
   "type": "object",
   "required": [
     "interpretation"
@@ -14,56 +14,433 @@
         "interpretation_id",
         "claim",
         "status",
+        "supporting_observations",
+        "ceu_ids",
+        "context_ids",
         "semantic_meaning",
         "communicative_intent",
-        "supporting_observations",
-        "context",
+        "provenance",
         "uncertainty"
       ],
       "properties": {
         "interpretation_id": {
-          "type": "string",
-          "minLength": 1,
-          "pattern": "^[a-z][a-z0-9-]*$"
+          "$ref": "#/$defs/identifier",
+          "description": "Stable identifier for the interpretation."
         },
         "claim": {
-          "type": "string",
-          "minLength": 1
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "The interpretation being proposed. The claim must remain distinguishable from the observations supporting it."
         },
         "status": {
           "type": "string",
-          "minLength": 1
-        },
-        "semantic_meaning": {
-          "type": "string",
-          "minLength": 1
-        },
-        "communicative_intent": {
-          "type": "string",
-          "minLength": 1
+          "enum": [
+            "hypothesis",
+            "provisional",
+            "supported",
+            "disputed",
+            "superseded",
+            "unknown"
+          ],
+          "description": "Current analytical status of the interpretation."
         },
         "supporting_observations": {
           "type": "array",
           "minItems": 1,
           "items": {
-            "type": "string",
-            "minLength": 1,
-            "pattern": "^[a-z][a-z0-9-]*$"
+            "$ref": "#/$defs/identifier"
           },
-          "uniqueItems": true
+          "uniqueItems": true,
+          "description": "Observation identifiers supporting the interpretation."
         },
-        "context": {
-          "type": "string",
-          "minLength": 1,
-          "pattern": "^[a-z][a-z0-9-]*$"
+        "ceu_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true,
+          "description": "Communicative Expression Units to which the interpretation applies."
+        },
+        "context_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true,
+          "description": "Context Envelopes governing the interpretation."
+        },
+        "profile_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true,
+          "description": "Structural Profiles used by the interpretation, when applicable."
+        },
+        "semantic_meaning": {
+          "$ref": "#/$defs/epistemicClaim",
+          "description": "Evidence-qualified assessment of possible semantic meaning."
+        },
+        "communicative_intent": {
+          "$ref": "#/$defs/epistemicClaim",
+          "description": "Evidence-qualified assessment of possible communicative intent."
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assumption"
+          },
+          "description": "Assumptions introduced during interpretation."
+        },
+        "alternative_interpretations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/alternativeInterpretation"
+          },
+          "description": "Alternative accounts that remain plausible under the available evidence."
+        },
+        "counterevidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceReference"
+          },
+          "description": "Evidence that weakens, conflicts with, or limits the interpretation."
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
         },
         "uncertainty": {
-          "type": "string",
-          "minLength": 1
+          "$ref": "#/$defs/uncertainty"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Known limitations affecting the interpretation."
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Optional non-normative notes."
         }
       },
       "additionalProperties": false
     }
   },
-  "additionalProperties": false
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "evidentiaryState": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "assigned",
+        "inferred",
+        "derived",
+        "unknown",
+        "not-applicable",
+        "not-evaluated"
+      ]
+    },
+    "claimValue": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "array"
+        },
+        {
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "epistemicClaim": {
+      "type": "object",
+      "required": [
+        "value",
+        "status"
+      ],
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/claimValue"
+        },
+        "status": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "counterevidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "observed"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": false
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown",
+                  "not-applicable",
+                  "not-evaluated"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "assigned",
+                  "inferred",
+                  "derived"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "basis"
+            ]
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "assumption": {
+      "type": "object",
+      "required": [
+        "statement",
+        "status"
+      ],
+      "properties": {
+        "statement": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "declared",
+            "supported",
+            "disputed",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "type": "string"
+        },
+        "impact": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "alternativeInterpretation": {
+      "type": "object",
+      "required": [
+        "claim",
+        "status"
+      ],
+      "properties": {
+        "interpretation_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "claim": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "hypothesis",
+            "provisional",
+            "supported",
+            "disputed",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidenceReference": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "relationship"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "relationship": {
+          "type": "string",
+          "enum": [
+            "contradicts",
+            "weakens",
+            "limits",
+            "complicates"
+          ]
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "observation_ids",
+        "context_ids"
+      ],
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "observation_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "ceu_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "context_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "profile_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
 }
