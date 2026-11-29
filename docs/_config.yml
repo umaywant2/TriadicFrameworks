@@ -1,18 +1,21 @@
----
+title: TriadicFrameworks
+url: "https://www.triadicframeworks.org"
+baseurl: ""
 
-title: TriadicFrameworks Docs
-description: AI Resonance Seed · FFF Emitters · RTT-Inside
-theme: jekyll-theme-primer
+encoding: utf-8
 
-# Enable Jekyll processing
 markdown: kramdown
 
-# Load navigation from _data/navigation.yml
-collections:
-  docs:
-    output: true
+include:
+  - .well-known
 
-# Allow relative links
-relative_links:
-  enabled: true
-  collections: true
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+defaults:
+  - scope:
+      path: "rels"
+    values:
+      layout: null
