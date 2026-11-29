@@ -1,1 +1,62 @@
-
+{
+  "example_id": "validation-profile-001",
+  "operator": "profile",
+  "status": "validation-example",
+  "input": {
+    "ceu_id": "ceu-001",
+    "context_id": "context-001"
+  },
+  "output": {
+    "structural_profile": {
+      "semantic_orientation": {
+        "being": {
+          "value": "unknown",
+          "status": "unknown"
+        },
+        "knowing": {
+          "value": "unknown",
+          "status": "unknown"
+        },
+        "meaning": {
+          "value": "unknown",
+          "status": "unknown"
+        }
+      },
+      "realization_structure": {
+        "expression": {
+          "value": "acoustic",
+          "status": "observed"
+        },
+        "representation": {
+          "value": "descriptive-record",
+          "status": "assigned"
+        },
+        "relation": {
+          "value": "followed-by-observed-behavioral-change",
+          "status": "observed"
+        }
+      },
+      "signal_condition": {
+        "clarity": {
+          "value": "signal-detected",
+          "status": "observed"
+        },
+        "noise": {
+          "value": "unknown",
+          "status": "unknown"
+        },
+        "resonance": {
+          "value": "not-evaluated",
+          "status": "not-applicable"
+        }
+      }
+    }
+  },
+  "validation": {
+    "unsupported_axes_forced": false,
+    "observed_and_assigned_values_distinguished": true,
+    "unknown_values_preserved": true,
+    "derived_values_presented_as_observed": false
+  },
+  "note": "Synthetic data used solely to validate the profile operator."
+}
