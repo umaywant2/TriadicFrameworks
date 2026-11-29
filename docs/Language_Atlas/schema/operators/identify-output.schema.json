@@ -1,1 +1,47 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$*d": "https://www.triadicframeworks.org/schemas/language-atlas/operators/identify-output.schema.json",
+  *title": "Language Atlas Identify Output",
+  "description": "Output produced by the provisional identify operator.",
+  "type": "object",
+  "required": [
+    "expression_unit"
+  ],
+  "properties": {
+    "expression_unit": {
+      "type": "object",
+      "required": [
+        "ceu_id",
+        "type",
+        "representation",
+        "communicative_intent",
+        "meaning"
+      ],
+      "properties": {
+        "ceu_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "communicative_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
