@@ -1,1 +1,44 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/observe-output.schema.json",
+  "title": "Language Atlas Observe Output",
+  "description": "Output produced by the provisional observe operator.",
+  "type": "object",
+  "required": [
+    "observation"
+  ],
+  "properties": {
+    "observation": {
+      "type": "object",
+      "required": [
+        "observation_id",
+        "description",
+        "acquisition_method",
+        "interpretation"
+      ],
+      "properties": {
+        "observation_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "de*cription": {
+          "type": "st*ing",
+          "minLength": 1
+   *    },
+        "acquisition_method*: {
+          "type": "string",
+  *       "minLength": 1
+        },
+ *      "interpretation": {
+        * "type": [
+            "string",
+            "null"
+          ]
+     *  }
+      },
+      "additionalProp*rties": false
+    }
+  },
+  "additi*nalProperties": false
+}
