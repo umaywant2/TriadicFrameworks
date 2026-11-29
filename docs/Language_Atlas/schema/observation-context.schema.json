@@ -1,1 +1,306 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/observation-context.schema.json",
+  "title": "Language Atlas Observation Context Envelope",
+  "description": "Defines the Context Envelope associated with an observation and Communicative Expression Unit (CEU) in the provisional Language Atlas grammar.",
+  "type": "object",
+  "required": [
+    "context_id",
+    "observation_ids",
+    "ceu_ids",
+    "scope",
+    "observed_context",
+    "inferred_context"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context_id": {
+      "$ref": "#/$defs/identifier",
+      "description": "Stable identifier for this Context Envelope."
+    },
+    "observation_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/identifier"
+      },
+      "uniqueItems": true,
+      "description": "Observations to which this Context Envelope applies."
+    },
+    "ceu_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/identifier"
+      },
+      "uniqueItems": true,
+      "description": "Communicative Expression Units associated with this Context Envelope."
+    },
+    "scope": {
+      "$ref": "#/$defs/contextField",
+      "description": "Declared observational or analytical scope of this Context Envelope."
+    },
+    "source_or_producer": {
+      "$ref": "#/$defs/contextField"
+    },
+    "observer": {
+      "$ref": "#/$defs/contextField"
+    },
+    "recipient": {
+      "$ref": "#/$defs/contextField"
+    },
+    "audience": {
+      "$ref": "#/$defs/contextField"
+    },
+    "affected_system": {
+      "$ref": "#/$defs/contextField"
+    },
+    "species": {
+      "$ref": "#/$defs/contextField"
+    },
+    "linguistic_context": {
+      "$ref": "#/$defs/contextField"
+    },
+    "cultural_context": {
+      "$ref": "#/$defs/contextField"
+    },
+    "computational_context": {
+      "$ref": "#/$defs/contextField"
+    },
+    "location": {
+      "$ref": "#/$defs/contextField"
+    },
+    "temporal_context": {
+      "$ref": "#/$defs/contextField"
+    },
+    "channel": {
+      "$ref": "#/$defs/contextField"
+    },
+    "modality": {
+      "$ref": "#/$defs/contextField"
+    },
+    "environment": {
+      "$ref": "#/$defs/contextField"
+    },
+    "surrounding_expressions": {
+      "$ref": "#/$defs/contextField"
+    },
+    "prior_interactions": {
+      "$ref": "#/$defs/contextField"
+    },
+    "experimental_conditions": {
+      "$ref": "#/$defs/contextField"
+    },
+    "observer_effects": {
+      "$ref": "#/$defs/contextField"
+    },
+    "observed_context": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contextStatement"
+      },
+      "description": "Contextual statements directly supported by available observation or evidence."
+    },
+    "inferred_context": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/contextStatement"
+      },
+      "description": "Contextual statements introduced through inference, reconstruction, hypothesis, or other indirect reasoning."
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "uncertainty": {
+      "$ref": "#/$defs/uncertainty"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "description": "Optional non-normative notes associated with the Context Envelope."
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "contextState": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "assigned",
+        "inferred",
+        "unknown",
+        "not-applicable",
+        "not-evaluated"
+      ]
+    },
+    "contextValue": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "array"
+        },
+        {
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "contextField": {
+      "type": "object",
+      "required": [
+        "value",
+        "status"
+      ],
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/contextValue"
+        },
+        "status": {
+          "$ref": "#/$defs/contextState"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown",
+                  "not-applicable",
+                  "not-evaluated"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "contextStatement": {
+      "type": "object",
+      "required": [
+        "statement",
+        "status"
+      ],
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "$ref": "#/$defs/contextState"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "basis": {
+          "type": "string"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "observation_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
