@@ -1,1 +1,24 @@
-
+{
+  "example_id": "validation-identify-001",
+  "operator": "identify",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "observed_element": "short acoustic signal"
+  },
+  "output": {
+    "expression_unit": {
+      "ceu_id": "ceu-001",
+      "type": "acoustic-signal",
+      "representation": "short acoustic signal",
+      "communicative_intent": "unknown",
+      "meaning": "unknown"
+    }
+  },
+  "validation": {
+    "stable_identifier_present": true,
+    "semantic_interpretation_required": false,
+    "communicative_intent_assumed": false
+  },
+  "note": "Synthetic data used solely to validate the identify operator."
+}
