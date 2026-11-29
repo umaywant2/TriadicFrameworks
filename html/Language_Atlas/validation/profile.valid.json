@@ -1,0 +1,159 @@
+{
+  "$schema": "schema/operator-example.schema.json",
+  "example_id": "validation-profile-001",
+  "operator": "profile",
+  "status": "validation-example",
+  "input": {
+    "ceu_id": "ceu-001",
+    "context_id": "context-001"
+  },
+  "output": {
+    "structural_profile": {
+      "profile_id": "profile-001",
+      "ceu_ids": [
+        "ceu-001"
+      ],
+      "context_ids": [
+        "context-001"
+      ],
+      "semantic_orientation": {
+        "being": {
+          "value": "short acoustic event",
+          "status": "observed",
+          "basis": "The acoustic event is present in the supporting synthetic observation.",
+          "supporting_evidence": [
+            "observation-001"
+          ],
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "Occurrence of the synthetic acoustic event is stipulated by the validation fixture."
+          }
+        },
+        "knowing": {
+          "value": null,
+          "status": "not-evaluated",
+          "basis": "The validation fixture does not evaluate information, recognition, belief, comprehension, or another Knowing relationship."
+        },
+        "meaning": {
+          "value": null,
+          "status": "unknown",
+          "basis": "The observed acoustic event and subsequent behavioral change do not establish semantic meaning.",
+          "supporting_evidence": [
+            "observation-001"
+          ],
+          "uncertainty": {
+            "status": "unresolved",
+            "description": "No semantic meaning is established.",
+            "basis": "The fixture supplies an observed temporal relationship without semantic evidence."
+          }
+        }
+      },
+      "realization_structure": {
+        "expression": {
+          "value": "acoustic",
+          "status": "observed",
+          "basis": "The CEU is identified from an observed acoustic event.",
+          "supporting_evidence": [
+            "observation-001"
+          ],
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "The acoustic modality is stipulated by the synthetic fixture."
+          }
+        },
+        "representation": {
+          "value": "textual descriptive record",
+          "status": "assigned",
+          "basis": "The acoustic event is represented textually in the validation artifact.",
+          "supporting_evidence": [
+            "ceu-001"
+          ],
+          "method": "descriptive representation",
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "The representational form is explicitly declared by the fixture."
+          }
+        },
+        "relation": {
+          "value": "temporally precedes observed orientation change",
+          "status": "observed",
+          "basis": "The supporting synthetic observation stipulates that the orientation change follows the acoustic event.",
+          "supporting_evidence": [
+            "observation-001"
+          ],
+          "uncertainty": {
+            "status": "present",
+            "description": "Temporal ordering is represented, while causal and semantic relationships remain unresolved.",
+            "basis": "Sequence alone does not establish causation or meaning."
+          }
+        }
+      },
+      "signal_condition": {
+        "clarity": {
+          "value": "acoustic event distinguishable for analysis",
+          "status": "assigned",
+          "basis": "The synthetic event is defined as sufficiently bounded and distinguishable for CEU identification.",
+          "supporting_evidence": [
+            "observation-001",
+            "ceu-001"
+          ],
+          "method": "synthetic analytical classification",
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "Clarity here concerns analytical distinguishability of the stipulated event, not semantic clarity."
+          }
+        },
+        "noise": {
+          "value": null,
+          "status": "not-evaluated",
+          "basis": "No physical, environmental, instrumental, representational, or interpretive noise model is provided by this fixture."
+        },
+        "resonance": {
+          "value": null,
+          "status": "not-evaluated",
+          "basis": "No Resonance relationship is evaluated. A single temporal association is insufficient to assign one."
+        }
+      },
+      "provenance": {
+        "source_ids": [
+          "source-001"
+        ],
+        "observation_ids": [
+          "observation-001"
+        ],
+        "ceu_ids": [
+          "ceu-001"
+        ],
+        "context_ids": [
+          "context-001"
+        ],
+        "method": "Synthetic Language Atlas profile annotation.",
+        "notes": "The profile intentionally leaves unsupported axes unknown or not evaluated."
+      },
+      "uncertainty": {
+        "status": "present",
+        "description": "Expression and temporal Relation are represented from stipulated evidence, while Knowing, Meaning, Noise, Resonance, causation, and communicative intent remain unresolved or unevaluated.",
+        "basis": "The fixture intentionally supplies only enough evidence to validate conservative profiling behavior."
+      },
+      "limitations": [
+        "Synthetic validation example only.",
+        "No semantic meaning is established.",
+        "No communicative intent is established.",
+        "No causal relationship is established.",
+        "Knowing is not evaluated.",
+        "Noise is not evaluated.",
+        "Resonance is not evaluated."
+      ],
+      "notes": [
+        "All nine axis slots are present without requiring all nine axes to contain substantive values."
+      ]
+    }
+  },
+  "validation": {
+    "unsupported_axes_forced": false,
+    "observed_and_assigned_values_distinguished": true,
+    "unknown_values_preserved": true,
+    "derived_values_presented_as_observed": false
+  },
+  "note": "Synthetic data used solely to validate the Language Atlas profile operator."
+}

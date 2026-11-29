@@ -1,0 +1,123 @@
+{
+  "$schema": "schema/operator-example.schema.json",
+  "example_id": "validation-interpret-001",
+  "operator": "interpret",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "ceu_id": "ceu-001",
+    "context_id": "context-001"
+  },
+  "output": {
+    "interpretation": {
+      "interpretation_id": "interpretation-001",
+      "claim": "The acoustic event may be associated with the subsequently observed behavioral change, but the available synthetic evidence does not establish causation, communicative intent, or semantic meaning.",
+      "status": "hypothesis",
+      "supporting_observations": [
+        "observation-001"
+      ],
+      "ceu_ids": [
+        "ceu-001"
+      ],
+      "context_ids": [
+        "context-001"
+      ],
+      "profile_ids": [
+        "profile-001"
+      ],
+      "semantic_meaning": {
+        "value": null,
+        "status": "unknown",
+        "basis": "Temporal association between the acoustic event and behavioral change does not establish semantic meaning.",
+        "supporting_evidence": [
+          "observation-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "No semantic interpretation is established by the available synthetic evidence.",
+          "basis": "The fixture provides a temporal sequence without evidence sufficient to establish meaning."
+        }
+      },
+      "communicative_intent": {
+        "value": null,
+        "status": "unknown",
+        "basis": "Occurrence of the acoustic event and subsequent behavioral change do not establish intentional communication.",
+        "supporting_evidence": [
+          "observation-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "Communicative intent remains unresolved.",
+          "basis": "No evidence specifically establishing intention is supplied."
+        }
+      },
+      "assumptions": [
+        {
+          "statement": "The temporal ordering represented by the synthetic observation is accurate.",
+          "status": "declared",
+          "basis": "The temporal sequence is stipulated by the validation fixture.",
+          "impact": "Supports consideration of a possible association but does not establish causation, intent, or meaning."
+        }
+      ],
+      "alternative_interpretations": [
+        {
+          "claim": "The observed behavioral change may be unrelated to the acoustic event.",
+          "status": "hypothesis",
+          "basis": "Temporal sequence alone does not establish a causal or communicative relationship.",
+          "supporting_evidence": [
+            "observation-001"
+          ],
+          "uncertainty": {
+            "status": "unresolved",
+            "description": "The fixture supplies no repeated observations or controlled comparison.",
+            "basis": "Only one synthetic temporal sequence is represented."
+          }
+        }
+      ],
+      "counterevidence": [],
+      "provenance": {
+        "source_ids": [
+          "source-001"
+        ],
+        "observation_ids": [
+          "observation-001"
+        ],
+        "ceu_ids": [
+          "ceu-001"
+        ],
+        "context_ids": [
+          "context-001"
+        ],
+        "profile_ids": [
+          "profile-001"
+        ],
+        "method": "Conservative interpretation of the synthetic observation, CEU, Context Envelope, and available Structural Profile.",
+        "notes": "The interpretation deliberately preserves unknown semantic meaning and communicative intent."
+      },
+      "uncertainty": {
+        "status": "unresolved",
+        "description": "Association, causation, communicative intent, and semantic meaning are not established.",
+        "basis": "The fixture provides only a synthetic temporal relationship and no controlled or repeated evidence."
+      },
+      "limitations": [
+        "Synthetic validation example only.",
+        "No repeated observations are represented.",
+        "No controlled comparison is represented.",
+        "No causal relationship is established.",
+        "No communicative intent is established.",
+        "No semantic meaning is established."
+      ],
+      "notes": [
+        "This fixture tests interpretation boundaries rather than a scientific hypothesis."
+      ]
+    }
+  },
+  "validation": {
+    "references_observation": true,
+    "references_context": true,
+    "hypothesis_identified": true,
+    "response_equated_with_meaning": false,
+    "intent_assumed": false
+  },
+  "note": "Synthetic data used solely to validate the Language Atlas interpret operator."
+}

@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Language_Atlas/validation/README.md">
+  <title>Language Atlas — Validation</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Language_Atlas/validation/README.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Language_Atlas/validation/README.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="language-atlas-validation">Language Atlas — Validation</h1>
+<blockquote>
+<p><strong>Status:</strong> Provisional validation framework under development and review.</p>
+</blockquote>
+<p>The Language Atlas validation layer tests whether module artifacts conform to the structural, evidentiary, and interpretive boundaries defined by the working grammar.</p>
+<p>Validation is designed to catch problems such as:</p>
+<ul>
+<li>missing required structure,</li>
+<li>unsupported operator outputs,</li>
+<li>loss of provenance,</li>
+<li>collapsed uncertainty,</li>
+<li>observation presented as interpretation,</li>
+<li>interpretation presented as observation,</li>
+<li>derived values presented as direct observations,</li>
+<li>comparisons lacking declared alignment criteria,</li>
+<li>revisions that erase lineage,</li>
+<li>artificial completion of unknown values.</li>
+</ul>
+<p>Validation does <strong>not</strong> establish that an interpretation is true.</p>
+<p>A structurally valid artifact may still contain a hypothesis that requires scientific, linguistic, behavioral, cultural, or domain-specific review.</p>
+<hr>
+<h1 id="1-validation-goals">1. Validation Goals</h1>
+<p>The validation system has four primary goals.</p>
+<h2 id="structural-integrity">Structural integrity</h2>
+<p>Determine whether machine-readable artifacts conform to their declared schemas and expected object structures.</p>
+<h2 id="grammar-integrity">Grammar integrity</h2>
+<p>Determine whether an artifact respects the objects, operators, transitions, and invariants defined in <code>grammar.md</code>.</p>
+<h2 id="evidentiary-integrity">Evidentiary integrity</h2>
+<p>Determine whether provenance, uncertainty, evidentiary state, and observation/interpretation boundaries remain visible.</p>
+<h2 id="review-readiness">Review readiness</h2>
+<p>Provide repeatable checks that help determine whether an artifact is sufficiently coherent for human or automated review.</p>
+<p>These goals complement one another.</p>
+<p>Passing one does not imply passing the others.</p>
+<hr>
+<h1 id="2-validation-layers">2. Validation Layers</h1>
+<p>Language Atlas validation is organized into several layers.</p>
+<h2 id="layer-1-syntax">Layer 1 — Syntax</h2>
+<p>Tests whether an artifact is structurally readable.</p>
+<p>Examples include:</p>
+<ul>
+<li>valid JSON,</li>
+<li>valid JSON Schema,</li>
+<li>required identifiers present,</li>
+<li>expected object types present.</li>
+</ul>
+<p>Syntax validation answers:</p>
+<blockquote>
+<p>Can this artifact be processed according to its declared format?</p>
+</blockquote>
+<p>It does not answer whether the artifact is meaningful or correct.</p>
+<h2 id="layer-2-schema">Layer 2 — Schema</h2>
+<p>Tests whether machine-readable artifacts conform to declared contracts.</p>
+<p>Examples include:</p>
+<ul>
+<li>required fields,</li>
+<li>allowed evidentiary states,</li>
+<li>operator output structures,</li>
+<li>permitted value forms,</li>
+<li>prohibited additional properties where defined.</li>
+</ul>
+<p>Schema validation answers:</p>
+<blockquote>
+<p>Does this artifact have a permitted structure?</p>
+</blockquote>
+<p>It does not establish the truth of its content.</p>
+<h2 id="layer-3-grammar">Layer 3 — Grammar</h2>
+<p>Tests whether an artifact respects the current Language Atlas grammar.</p>
+<p>Examples include:</p>
+<ul>
+<li>an Observation remains distinguishable from an Interpretation;</li>
+<li>a CEU does not automatically establish communicative intent;</li>
+<li>a Context Envelope distinguishes observed and inferred context;</li>
+<li>a Structural Profile preserves evidentiary states;</li>
+<li>a Revision preserves lineage.</li>
+</ul>
+<p>Grammar validation answers:</p>
+<blockquote>
+<p>Does this artifact behave consistently with the module's declared analytical rules?</p>
+</blockquote>
+<h2 id="layer-4-evidence">Layer 4 — Evidence</h2>
+<p>Tests whether claims remain appropriately connected to supporting observations and provenance.</p>
+<p>Examples include:</p>
+<ul>
+<li>an Interpretation references its supporting Observation;</li>
+<li>a Meaning annotation does not exceed its evidence;</li>
+<li>a derived value identifies its inputs;</li>
+<li>an annotation retains relevant uncertainty.</li>
+</ul>
+<p>Evidence validation asks:</p>
+<blockquote>
+<p>Can the analytical claim be traced to what supports it?</p>
+</blockquote>
+<h2 id="layer-5-domain-review">Layer 5 — Domain Review</h2>
+<p>Tests whether an artifact is defensible within the domain in which it is being used.</p>
+<p>Examples may involve:</p>
+<ul>
+<li>linguistic review,</li>
+<li>animal-behavior review,</li>
+<li>translation review,</li>
+<li>computational semantics,</li>
+<li>symbolic-system analysis.</li>
+</ul>
+<p>Domain review asks:</p>
+<blockquote>
+<p>Is the use of the grammar appropriate and adequately supported in this domain?</p>
+</blockquote>
+<p>This layer cannot generally be reduced to JSON Schema.</p>
+<h2 id="layer-6-canon-review">Layer 6 — Canon Review</h2>
+<p>Tests whether the module and its artifacts remain aligned with the broader TriadicFrameworks canon.</p>
+<p>Canon review considers:</p>
+<ul>
+<li>terminology,</li>
+<li>operator meaning,</li>
+<li>invariants,</li>
+<li>provenance expectations,</li>
+<li>uncertainty handling,</li>
+<li>interaction with other modules,</li>
+<li>unresolved conceptual conflicts.</li>
+</ul>
+<p>Canon review is required before this module can move beyond provisional status.</p>
+<hr>
+<h1 id="3-validation-does-not-establish-truth">3. Validation Does Not Establish Truth</h1>
+<p>Machine-readable validation has deliberately limited authority.</p>
+<p>A schema may establish that:</p>
+<ul>
+<li>a required field exists;</li>
+<li>a value belongs to an allowed set;</li>
+<li>an operator output has the expected shape;</li>
+<li>an identifier follows the declared syntax.</li>
+</ul>
+<p>A schema cannot establish that:</p>
+<ul>
+<li>an interpretation is true;</li>
+<li>an animal signal means what an observer thinks it means;</li>
+<li>communicative intent exists;</li>
+<li>a translation preserves complete meaning;</li>
+<li>a Resonance claim is scientifically justified;</li>
+<li>two structurally similar expressions are semantically equivalent;</li>
+<li>a numerical score is epistemically warranted.</li>
+</ul>
+<p>Therefore:</p>
+<p><strong>Schema Conformance ≠ Evidentiary Adequacy</strong></p>
+<p>and:</p>
+<p><strong>Structural Validation ≠ Scientific Validation</strong></p>
+<hr>
+<h1 id="4-validation-resources">4. Validation Resources</h1>
+<p>The validation system currently uses the following resources.</p>
+<h2 id="validation-checklist">Validation checklist</h2>
+<p><code>starter-checks.md</code></p>
+<p>The checklist provides the broad human-readable review framework.</p>
+<p>It covers:</p>
+<ul>
+<li>module structure,</li>
+<li>provenance,</li>
+<li>observation,</li>
+<li>CEUs,</li>
+<li>Context Envelopes,</li>
+<li>Structural Profiles,</li>
+<li>Meaning,</li>
+<li>Signal Condition,</li>
+<li>uncertainty,</li>
+<li>operators,</li>
+<li>transitions,</li>
+<li>interpretation,</li>
+<li>comparison,</li>
+<li>revision,</li>
+<li>domain boundaries,</li>
+<li>schemas,</li>
+<li>examples,</li>
+<li>lineage,</li>
+<li>canon alignment.</li>
+</ul>
+<p>The checklist is provisional and should evolve with the grammar.</p>
+<h2 id="operator-validation-examples">Operator validation examples</h2>
+<p><code>examples/</code></p>
+<p>The operator examples provide synthetic fixtures for:</p>
+<ul>
+<li><code>observe</code></li>
+<li><code>identify</code></li>
+<li><code>contextualize</code></li>
+<li><code>profile</code></li>
+<li><code>interpret</code></li>
+<li><code>compare</code></li>
+<li><code>revise</code></li>
+</ul>
+<p>These examples are not scientific observations.</p>
+<p>They are synthetic records created specifically to test the grammar and validation contracts.</p>
+<h2 id="invalid-operator-cases">Invalid operator cases</h2>
+<p><code>examples/invalid-cases.md</code></p>
+<p>This document records operator behaviors that validation or review should reject.</p>
+<p>Invalid cases complement valid fixtures by documenting the boundaries of each operation.</p>
+<h2 id="operator-example-schema">Operator-example schema</h2>
+<p><code>schema/operator-example.schema.json</code></p>
+<p>This schema validates the common structure of synthetic operator fixtures.</p>
+<p>It selects the appropriate operator branch and delegates each operator output to the corresponding standalone output schema.</p>
+<hr>
+<h1 id="5-operator-output-schemas">5. Operator Output Schemas</h1>
+<p>Reusable operator output contracts are maintained under:</p>
+<p><code>../schema/operators/</code></p>
+<p>Current schemas are:</p>
+<ul>
+<li><code>observe-output.schema.json</code></li>
+<li><code>identify-output.schema.json</code></li>
+<li><code>contextualize-output.schema.json</code></li>
+<li><code>profile-output.schema.json</code></li>
+<li><code>interpret-output.schema.json</code></li>
+<li><code>compare-output.schema.json</code></li>
+<li><code>revise-output.schema.json</code></li>
+</ul>
+<p>These schemas define the expected machine-readable output of each provisional operator.</p>
+<p>They are separated from the validation-fixture schema so the same output contracts may later be reused outside synthetic tests.</p>
+<p>The architectural boundary is:</p>
+<p><code>operator-example.schema.json</code></p>
+<p>validates:</p>
+<p><code>input + selected operator + output + validation assertions</code></p>
+<p>while:</p>
+<p><code>*-output.schema.json</code></p>
+<p>validates:</p>
+<p><code>operator output contract</code></p>
+<p>This reduces duplication and gives each operator output one primary structural definition.</p>
+<hr>
+<h1 id="6-operator-validation">6. Operator Validation</h1>
+<p>Each operator has both structural expectations and semantic boundaries.</p>
+<h2 id="observe"><code>observe</code></h2>
+<p>Expected transition:</p>
+<p><code>Source → Observation</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>provenance is preserved;</li>
+<li>observed material is recorded;</li>
+<li>Meaning is not manufactured;</li>
+<li>communicative intent is not introduced without evidence.</li>
+</ul>
+<h2 id="identify"><code>identify</code></h2>
+<p>Expected transition:</p>
+<p><code>Observation → CEU</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>the CEU has stable identity;</li>
+<li>it remains connected to the Observation;</li>
+<li>identification does not require semantic interpretation;</li>
+<li>communicative intent is not assumed.</li>
+</ul>
+<h2 id="contextualize"><code>contextualize</code></h2>
+<p>Expected transition:</p>
+<p><code>Observation + CEU → Context Envelope</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>context is associated with the CEU;</li>
+<li>observed and inferred context remain distinguishable;</li>
+<li>unknown context remains representable.</li>
+</ul>
+<h2 id="profile"><code>profile</code></h2>
+<p>Expected transition:</p>
+<p><code>CEU + Context Envelope + Evidence → Structural Profile</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>supported annotations are represented;</li>
+<li>evidentiary states remain visible;</li>
+<li>unknown axes are not artificially filled;</li>
+<li>derived values are not presented as direct observations.</li>
+</ul>
+<h2 id="interpret"><code>interpret</code></h2>
+<p>Expected transition:</p>
+<p><code>Observation + CEU + Context Envelope + Profile → Interpretation</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>supporting observations are referenced;</li>
+<li>context is referenced;</li>
+<li>hypotheses remain identifiable;</li>
+<li>response is not automatically equated with Meaning;</li>
+<li>communicative intent is not silently assumed.</li>
+</ul>
+<h2 id="compare"><code>compare</code></h2>
+<p>Expected transition:</p>
+<p><code>Compatible Artifacts + Alignment Criteria → Comparison</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>alignment criteria are declared;</li>
+<li>similarities and differences remain distinguishable;</li>
+<li>missing values are not fabricated;</li>
+<li>structural similarity is not automatically converted into semantic equivalence.</li>
+</ul>
+<h2 id="revise"><code>revise</code></h2>
+<p>Expected transition:</p>
+<p><code>Existing Analytical Artifact + Evidence → Revised Artifact + Lineage</code></p>
+<p>Validation should confirm that:</p>
+<ul>
+<li>previous state remains traceable;</li>
+<li>reason for change is recorded;</li>
+<li>source observations remain preserved;</li>
+<li>inference is not silently promoted to observation.</li>
+</ul>
+<hr>
+<h1 id="7-valid-and-invalid-cases">7. Valid and Invalid Cases</h1>
+<p>A useful validation system requires both positive and negative cases.</p>
+<h2 id="valid-fixtures">Valid fixtures</h2>
+<p>A valid fixture demonstrates a permitted structure and explicitly records the expected invariant behavior.</p>
+<p>For example:</p>
+<ul>
+<li>an acoustic signal may be identified as a CEU;</li>
+<li>its Meaning may remain unknown;</li>
+<li>its communicative intent may remain unknown;</li>
+<li>an observed behavioral change may be recorded as a Relation;</li>
+<li>a later Interpretation may cautiously propose an association.</li>
+</ul>
+<h2 id="invalid-cases">Invalid cases</h2>
+<p>An invalid case documents behavior the grammar rejects.</p>
+<p>Examples include:</p>
+<ul>
+<li><code>observe</code> assigning Meaning unsupported by its Source;</li>
+<li><code>identify</code> treating CEU selection as proof of communicative intent;</li>
+<li><code>contextualize</code> silently representing inferred context as observed;</li>
+<li><code>profile</code> inventing values merely to fill all nine axes;</li>
+<li><code>interpret</code> treating behavioral response as proof of semantic Meaning;</li>
+<li><code>compare</code> converting structural similarity into semantic equivalence;</li>
+<li><code>revise</code> deleting or rewriting the earlier analytical state.</li>
+</ul>
+<p>Invalid cases should remain understandable to humans even when automated enforcement is not yet available.</p>
+<hr>
+<h1 id="8-synthetic-validation-data">8. Synthetic Validation Data</h1>
+<p>The operator examples use synthetic data.</p>
+<p>This is deliberate.</p>
+<p>Their purpose is to test:</p>
+<ul>
+<li>structure,</li>
+<li>transitions,</li>
+<li>invariants,</li>
+<li>schemas,</li>
+<li>validation logic.</li>
+</ul>
+<p>They should not accidentally be treated as claims about:</p>
+<ul>
+<li>actual animal behavior,</li>
+<li>experimental findings,</li>
+<li>linguistic evidence,</li>
+<li>communication science,</li>
+<li>specific species,</li>
+<li>real-world semantic relationships.</li>
+</ul>
+<p>Synthetic fixtures should always remain identifiable as synthetic.</p>
+<hr>
+<h1 id="9-validation-of-the-structural-profile">9. Validation of the Structural Profile</h1>
+<p>The provisional Structural Profile contains nine axes.</p>
+<h2 id="semantic-orientation">Semantic Orientation</h2>
+<ul>
+<li>Being</li>
+<li>Knowing</li>
+<li>Meaning</li>
+</ul>
+<h2 id="realization-structure">Realization Structure</h2>
+<ul>
+<li>Expression</li>
+<li>Representation</li>
+<li>Relation</li>
+</ul>
+<h2 id="signal-condition">Signal Condition</h2>
+<ul>
+<li>Clarity</li>
+<li>Noise</li>
+<li>Resonance</li>
+</ul>
+<p>Validation should confirm that:</p>
+<ul>
+<li>axis names match the current grammar;</li>
+<li>annotations carry appropriate evidentiary states;</li>
+<li>absent values are not fabricated;</li>
+<li>Meaning claims remain evidence-bound;</li>
+<li>Resonance declares the relationship being evaluated;</li>
+<li>Context Envelope information remains associated with the profile.</li>
+</ul>
+<p>Validation does not require every axis to contain a substantive value.</p>
+<hr>
+<h1 id="10-missing-state-validation">10. Missing-State Validation</h1>
+<p>The grammar distinguishes:</p>
+<ul>
+<li>unknown,</li>
+<li>absent,</li>
+<li>zero,</li>
+<li>not applicable,</li>
+<li>not evaluated.</li>
+</ul>
+<p>Validation should reject silent substitution among these states where the distinction matters.</p>
+<p>For example:</p>
+<p><code>unknown</code></p>
+<p>must not be converted to:</p>
+<p><code>0</code></p>
+<p>merely because a numerical field is convenient.</p>
+<p>Likewise:</p>
+<p><code>not evaluated</code></p>
+<p>must not be represented as:</p>
+<p><code>absent</code></p>
+<p>because no assessment took place.</p>
+<hr>
+<h1 id="11-uncertainty-validation">11. Uncertainty Validation</h1>
+<p>Validation should preserve uncertainty rather than attempting to eliminate it.</p>
+<p>Where an input carries relevant uncertainty, a downstream result should retain or explicitly transform that uncertainty.</p>
+<p>Conceptually:</p>
+<p><code>Uncertain Input → Derived Result carrying relevant uncertainty</code></p>
+<p>A downstream result may become more or less certain when new evidence justifies the change.</p>
+<p>That change should have an identifiable basis.</p>
+<p>A validator should not assume that later analytical stages are inherently more certain than earlier stages.</p>
+<hr>
+<h1 id="12-provenance-validation">12. Provenance Validation</h1>
+<p>Every analytical layer should remain traceable toward evidence.</p>
+<p>The desired provenance chain is:</p>
+<p><code>Interpretation → Profile → Context → CEU → Observation → Source</code></p>
+<p>Comparison may maintain several such chains.</p>
+<p>Revision may introduce new evidence while preserving prior provenance.</p>
+<p>Derived structures may add transformations without severing their inputs.</p>
+<p>Where the full chain cannot be established, the limitation should remain explicit.</p>
+<hr>
+<h1 id="13-animal-communication-boundary-validation">13. Animal Communication Boundary Validation</h1>
+<p>Animal communication acts as a primary stress test for the module.</p>
+<p>Validation should ensure that the grammar can represent:</p>
+<ul>
+<li>vocalizations,</li>
+<li>gestures,</li>
+<li>posture,</li>
+<li>visual displays,</li>
+<li>chemical signals,</li>
+<li>tactile signals,</li>
+<li>acoustic patterns,</li>
+<li>behavioral sequences,</li>
+<li>multimodal events,</li>
+</ul>
+<p>without requiring human-language translation.</p>
+<p>The validation boundary is:</p>
+<p><strong>Observed Signal ≠ Human Translation</strong></p>
+<p><strong>Observed Response ≠ Proven Meaning</strong></p>
+<p><strong>Correlation ≠ Proven Communicative Intent</strong></p>
+<p>A valid record may end with:</p>
+<p><code>Meaning: unknown</code></p>
+<p>That is not a failed analysis.</p>
+<p>It may be the most accurate result supported by the evidence.</p>
+<hr>
+<h1 id="14-human-language-boundary-validation">14. Human-Language Boundary Validation</h1>
+<p>Human-language validation should preserve distinctions among:</p>
+<ul>
+<li>source expression,</li>
+<li>transcription,</li>
+<li>translation,</li>
+<li>representation,</li>
+<li>grammatical structure,</li>
+<li>interpretation.</li>
+</ul>
+<p>Validation should not assume:</p>
+<p><code>Translation = Source Expression</code></p>
+<p>or:</p>
+<p><code>Translation = Complete Semantic Identity</code></p>
+<p>Human language is a supported domain, not the template every other system must imitate.</p>
+<hr>
+<h1 id="15-programming-and-symbolic-system-boundary-validation">15. Programming and Symbolic-System Boundary Validation</h1>
+<p>Validation for programming and symbolic systems should distinguish:</p>
+<ul>
+<li>syntax,</li>
+<li>formal semantics,</li>
+<li>execution behavior,</li>
+<li>representation,</li>
+<li>documentation,</li>
+<li>human interpretation,</li>
+<li>inferred author intent.</li>
+</ul>
+<p>Structural similarity with human or animal communication should not be treated as evidence that the systems are the same kind of phenomenon.</p>
+<p>The governing boundary is:</p>
+<p><strong>Shared Structure ≠ Shared Kind</strong></p>
+<hr>
+<h1 id="16-derived-interaction-validation">16. Derived Interaction Validation</h1>
+<p>The proposed 27-cell interaction layer remains optional and experimental.</p>
+<p>If used, validation should require each populated interaction to identify:</p>
+<ul>
+<li>Semantic Orientation input;</li>
+<li>Realization Structure input;</li>
+<li>Signal Condition input;</li>
+<li>interaction operation;</li>
+<li>resulting value;</li>
+<li>relevant provenance;</li>
+<li>relevant uncertainty.</li>
+</ul>
+<p>Validation should reject a derived interaction represented as a direct observation.</p>
+<p>The current invariant is:</p>
+<p><strong>27 Interaction Cells ≠ 27 Observed Dimensions</strong></p>
+<p>No canonical interaction operation is defined in version 0.1.0.</p>
+<hr>
+<h1 id="17-validation-workflow">17. Validation Workflow</h1>
+<p>A provisional validation sequence is:</p>
+<p><code>Artifact</code></p>
+<p>↓</p>
+<p><code>Syntax Validation</code></p>
+<p>↓</p>
+<p><code>Schema Validation</code></p>
+<p>↓</p>
+<p><code>Grammar Validation</code></p>
+<p>↓</p>
+<p><code>Evidence / Provenance Review</code></p>
+<p>↓</p>
+<p><code>Domain Review</code></p>
+<p>↓</p>
+<p><code>Canon Review</code></p>
+<p>Failure at one stage should not be silently normalized by a later stage.</p>
+<p>For example, a schema-valid Meaning annotation that exceeds its evidence remains invalid at the evidentiary-review layer.</p>
+<hr>
+<h1 id="18-failure-is-informative">18. Failure Is Informative</h1>
+<p>Validation failure is not automatically a defect in the underlying observation.</p>
+<p>A failure may indicate:</p>
+<ul>
+<li>missing evidence;</li>
+<li>incomplete context;</li>
+<li>schema mismatch;</li>
+<li>unsupported interpretation;</li>
+<li>undefined operator behavior;</li>
+<li>incompatible comparison;</li>
+<li>unresolved uncertainty;</li>
+<li>a weakness in the current grammar itself.</li>
+</ul>
+<p>The final possibility is important.</p>
+<p>The validation framework exists to test the Language Atlas, not merely to force data to conform to it.</p>
+<p>A recurring valid observation that cannot be represented cleanly may indicate that the grammar should change.</p>
+<hr>
+<h1 id="19-validator-discipline">19. Validator Discipline</h1>
+<p>Automated validators should prefer explicit failure over silent repair.</p>
+<p>A validator should not:</p>
+<ul>
+<li>invent missing values;</li>
+<li>assign Meaning;</li>
+<li>infer communicative intent;</li>
+<li>change evidentiary states;</li>
+<li>discard uncertainty;</li>
+<li>create alignment criteria;</li>
+<li>rewrite provenance;</li>
+<li>silently repair a malformed analytical claim.</li>
+</ul>
+<p>A tool may propose a correction separately.</p>
+<p>The original failure should remain visible.</p>
+<hr>
+<h1 id="20-review-checklist">20. Review Checklist</h1>
+<p>The primary human-readable checklist is:</p>
+<p><code>starter-checks.md</code></p>
+<p>It currently covers:</p>
+<ul>
+<li>structure,</li>
+<li>provenance,</li>
+<li>observation,</li>
+<li>CEU identity,</li>
+<li>Context Envelope,</li>
+<li>observation/interpretation boundary,</li>
+<li>Structural Profile grammar,</li>
+<li>Meaning,</li>
+<li>Signal Condition,</li>
+<li>uncertainty,</li>
+<li>transitions,</li>
+<li>operators,</li>
+<li>comparison,</li>
+<li>revision,</li>
+<li>domain boundary tests,</li>
+<li>derived interactions,</li>
+<li>schema validation,</li>
+<li>examples,</li>
+<li>lineage,</li>
+<li>canon alignment.</li>
+</ul>
+<p>The checklist should be audited whenever the grammar materially changes.</p>
+<hr>
+<h1 id="21-validation-success">21. Validation Success</h1>
+<p>A validation pass means only that the artifact passed the checks actually performed.</p>
+<p>For example:</p>
+<h3 id="schema-pass">Schema pass</h3>
+<p>Means:</p>
+<blockquote>
+<p>The artifact conforms to the declared machine-readable structure.</p>
+</blockquote>
+<p>It does not mean:</p>
+<blockquote>
+<p>The interpretation is true.</p>
+</blockquote>
+<h3 id="grammar-pass">Grammar pass</h3>
+<p>Means:</p>
+<blockquote>
+<p>The artifact obeys the declared Language Atlas analytical rules.</p>
+</blockquote>
+<p>It does not mean:</p>
+<blockquote>
+<p>The grammar itself is scientifically validated.</p>
+</blockquote>
+<h3 id="domain-review-pass">Domain-review pass</h3>
+<p>Means:</p>
+<blockquote>
+<p>The artifact survived the specified domain review.</p>
+</blockquote>
+<p>It should identify what review occurred rather than implying universal acceptance.</p>
+<p>Validation status should therefore remain specific about its scope.</p>
+<hr>
+<h1 id="22-current-validation-principles">22. Current Validation Principles</h1>
+<p>The validation layer currently adopts these working principles:</p>
+<p><strong>Validate structure without pretending to validate truth.</strong></p>
+<p><strong>Preserve provenance through every transformation.</strong></p>
+<p><strong>Preserve uncertainty unless evidence justifies changing it.</strong></p>
+<p><strong>Reject unsupported promotion from inference to observation.</strong></p>
+<p><strong>Reject forced completion of unknown values.</strong></p>
+<p><strong>Require declared alignment before comparison.</strong></p>
+<p><strong>Keep derived values distinguishable from observations.</strong></p>
+<p><strong>Treat invalid cases as useful tests of the grammar.</strong></p>
+<p><strong>Allow the grammar itself to fail a boundary test.</strong></p>
+<p><strong>Unknown remains a valid result.</strong></p>
+<hr>
+<h1 id="23-current-limitations">23. Current Limitations</h1>
+<p>The validation framework is still provisional.</p>
+<p>It does not yet provide complete automated enforcement for:</p>
+<ul>
+<li>grammar transition sequences;</li>
+<li>provenance-chain integrity;</li>
+<li>semantic claim adequacy;</li>
+<li>uncertainty propagation;</li>
+<li>Resonance semantics;</li>
+<li>domain-specific CEU qualification;</li>
+<li>cross-domain alignment quality;</li>
+<li>scientific validity;</li>
+<li>canon consistency.</li>
+</ul>
+<p>Some of these may later become machine-testable.</p>
+<p>Others require human or domain-specific review by design.</p>
+<hr>
+<h1 id="24-review-requirement">24. Review Requirement</h1>
+<p>Before the validation framework moves beyond provisional status, review should verify:</p>
+<ol>
+<li>consistency with <code>grammar.md</code>;</li>
+<li>consistency with <code>scoring-rubric.md</code>;</li>
+<li>consistency with <code>module.json</code>;</li>
+<li>operator-schema correctness;</li>
+<li>valid-example conformance;</li>
+<li>invalid-case coverage;</li>
+<li>missing-state behavior;</li>
+<li>uncertainty handling;</li>
+<li>provenance behavior;</li>
+<li>animal-communication boundary behavior;</li>
+<li>human-language boundary behavior;</li>
+<li>programming and symbolic-system boundary behavior;</li>
+<li>optional interaction-layer behavior;</li>
+<li>lineage consistency;</li>
+<li>broader TriadicFrameworks canon alignment.</li>
+</ol>
+<p>Material changes should be recorded in <code>LINEAGE.md</code>.</p>
+  </main>
+</body>
+</html>

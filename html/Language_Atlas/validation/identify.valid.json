@@ -1,0 +1,83 @@
+{
+  "$schema": "schema/operator-example.schema.json",
+  "example_id": "validation-identify-001",
+  "operator": "identify",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "observed_element": "short acoustic event"
+  },
+  "output": {
+    "expression_unit": {
+      "ceu_id": "ceu-001",
+      "type": "acoustic-signal",
+      "representation": {
+        "value": "short acoustic event",
+        "kind": "descriptive-record",
+        "source_is_original_expression": false,
+        "transformation": "The observed acoustic event is represented textually for this synthetic validation fixture."
+      },
+      "source_observations": [
+        "observation-001"
+      ],
+      "communicative_intent": {
+        "value": null,
+        "status": "unknown",
+        "basis": "Identification of the acoustic event as a bounded CEU does not establish that it was produced with communicative intent.",
+        "supporting_evidence": [
+          "observation-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "No evidence sufficient to establish communicative intent is supplied.",
+          "basis": "The fixture provides only an observed acoustic event."
+        }
+      },
+      "meaning": {
+        "value": null,
+        "status": "unknown",
+        "basis": "Identification of the acoustic event does not establish semantic meaning.",
+        "supporting_evidence": [
+          "observation-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "No semantic interpretation is established by the identify operator.",
+          "basis": "The fixture supplies an observable event but no evidence sufficient to assign meaning."
+        }
+      },
+      "modalities": [
+        "acoustic"
+      ],
+      "boundaries": {
+        "method": "Select the distinguishable short acoustic event from the supporting observation as the unit for structural analysis.",
+        "basis": "The event is sufficiently bounded in the synthetic observation for identification as one analytical unit."
+      },
+      "provenance": {
+        "source_ids": [
+          "source-001"
+        ],
+        "observation_ids": [
+          "observation-001"
+        ],
+        "method": "CEU identified from a bounded observed element in the synthetic observation.",
+        "notes": "Identification establishes an analytical unit, not proven communication or meaning."
+      },
+      "uncertainty": {
+        "status": "present",
+        "description": "The acoustic event is treated as sufficiently bounded for analysis while its communicative function, intent, and meaning remain unresolved.",
+        "basis": "Only event identification is exercised by this validation fixture."
+      },
+      "notes": [
+        "Synthetic validation example only.",
+        "CEU qualification is methodological and does not establish communicative intent."
+      ]
+    }
+  },
+  "validation": {
+    "stable_identifier_present": true,
+    "semantic_interpretation_required": false,
+    "communicative_intent_assumed": false
+  },
+  "note": "Synthetic data used solely to validate the Language Atlas identify operator."
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://docs.triadicframeworks.org/schemas/language-atlas/operators/contextualize-output.schema.json",
+  "title": "Language Atlas Contextualize Output",
+  "description": "Defines the output produced by the provisional Language Atlas contextualize operator. The operator associates an observation and Communicative Expression Unit (CEU) with a Context Envelope while preserving the distinction between observed, inferred, unknown, and unevaluated context.",
+  "type": "object",
+  "required": [
+    "context_envelope"
+  ],
+  "properties": {
+    "context_envelope": {
+      "$ref": "../observation-context.schema.json"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,551 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://docs.triadicframeworks.org/schemas/language-atlas/operator-example.schema.json",
+  "title": "Language Atlas Operator Validation Example",
+  "description": "Validates synthetic examples for the provisional Language Atlas operators.",
+  "type": "object",
+  "required": [
+    "example_id",
+    "operator",
+    "status",
+    "input",
+    "output",
+    "validation",
+    "note"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "example_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^validation-[a-z-]+-[0-9]{3}$"
+    },
+    "operator": {
+      "type": "string",
+      "enum": [
+        "observe",
+        "identify",
+        "contextualize",
+        "profile",
+        "interpret",
+        "compare",
+        "revise"
+      ]
+    },
+    "status": {
+      "const": "validation-example"
+    },
+    "input": {
+      "type": "object"
+    },
+    "output": {
+      "type": "object"
+    },
+    "validation": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "boolean"
+      }
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "observe"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/observeExample"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "identify"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/identifyExample"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "contextualize"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/contextualizeExample"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "profile"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/profileExample"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "interpret"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/interpretExample"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "compare"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/compareExample"
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operator": {
+            "const": "revise"
+          }
+        },
+        "required": [
+          "operator"
+        ]
+      },
+      "then": {
+        "$ref": "#/$defs/reviseExample"
+      }
+    }
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "uniqueItems": true
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "type",
+        "provenance"
+      ],
+      "properties": {
+        "source_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "provenance": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      },
+      "additionalProperties": false
+    },
+    "comparisonUnit": {
+      "type": "object",
+      "required": [
+        "ceu_id",
+        "modality"
+      ],
+      "properties": {
+        "ceu_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "modality": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      },
+      "additionalProperties": false
+    },
+    "observeExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "source"
+          ],
+          "properties": {
+            "source": {
+              "$ref": "#/$defs/source"
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/observe-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "preserves_provenance",
+            "manufactures_meaning"
+          ],
+          "properties": {
+            "preserves_provenance": {
+              "const": true
+            },
+            "manufactures_meaning": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "identifyExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "observation_id",
+            "observed_element"
+          ],
+          "properties": {
+            "observation_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "observed_element": {
+              "$ref": "#/$defs/nonEmptyString"
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/identify-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "stable_identifier_present",
+            "semantic_interpretation_required",
+            "communicative_intent_assumed"
+          ],
+          "properties": {
+            "stable_identifier_present": {
+              "const": true
+            },
+            "semantic_interpretation_required": {
+              "const": false
+            },
+            "communicative_intent_assumed": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "contextualizeExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "observation_id",
+            "ceu_id"
+          ],
+          "properties": {
+            "observation_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "ceu_id": {
+              "$ref": "#/$defs/identifier"
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/contextualize-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "context_associated_with_ceu",
+            "observed_and_inferred_context_separated",
+            "unknown_values_preserved"
+          ],
+          "properties": {
+            "context_associated_with_ceu": {
+              "const": true
+            },
+            "observed_and_inferred_context_separated": {
+              "const": true
+            },
+            "unknown_values_preserved": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "profileExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "ceu_id",
+            "context_id"
+          ],
+          "properties": {
+            "ceu_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "context_id": {
+              "$ref": "#/$defs/identifier"
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/profile-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "unsupported_axes_forced",
+            "observed_and_assigned_values_distinguished",
+            "unknown_values_preserved",
+            "derived_values_presented_as_observed"
+          ],
+          "properties": {
+            "unsupported_axes_forced": {
+              "const": false
+            },
+            "observed_and_assigned_values_distinguished": {
+              "const": true
+            },
+            "unknown_values_preserved": {
+              "const": true
+            },
+            "derived_values_presented_as_observed": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "interpretExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "observation_id",
+            "ceu_id",
+            "context_id"
+          ],
+          "properties": {
+            "observation_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "ceu_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "context_id": {
+              "$ref": "#/$defs/identifier"
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/interpret-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "references_observation",
+            "references_context",
+            "hypothesis_identified",
+            "response_equated_with_meaning",
+            "intent_assumed"
+          ],
+          "properties": {
+            "references_observation": {
+              "const": true
+            },
+            "references_context": {
+              "const": true
+            },
+            "hypothesis_identified": {
+              "const": true
+            },
+            "response_equated_with_meaning": {
+              "const": false
+            },
+            "intent_assumed": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "compareExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "left",
+            "right",
+            "alignment_criteria"
+          ],
+          "properties": {
+            "left": {
+              "$ref": "#/$defs/comparisonUnit"
+            },
+            "right": {
+              "$ref": "#/$defs/comparisonUnit"
+            },
+            "alignment_criteria": {
+              "$ref": "#/$defs/stringArray"
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/compare-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "alignment_criteria_declared",
+            "structural_similarity_equated_with_meaning",
+            "unknown_values_fabricated"
+          ],
+          "properties": {
+            "alignment_criteria_declared": {
+              "const": true
+            },
+            "structural_similarity_equated_with_meaning": {
+              "const": false
+            },
+            "unknown_values_fabricated": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    "reviseExample": {
+      "properties": {
+        "input": {
+          "type": "object",
+          "required": [
+            "interpretation_id",
+            "revision_evidence"
+          ],
+          "properties": {
+            "interpretation_id": {
+              "$ref": "#/$defs/identifier"
+            },
+            "revision_evidence": {
+              "type": "object",
+              "required": [
+                "source",
+                "description"
+              ],
+              "properties": {
+                "source": {
+                  "$ref": "#/$defs/nonEmptyString"
+                },
+                "description": {
+                  "$ref": "#/$defs/nonEmptyString"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "output": {
+          "$ref": "../../schema/operators/revise-output.schema.json"
+        },
+        "validation": {
+          "type": "object",
+          "required": [
+            "previous_state_traceable",
+            "change_reason_recorded",
+            "source_observation_preserved",
+            "inference_promoted_to_observation"
+          ],
+          "properties": {
+            "previous_state_traceable": {
+              "const": true
+            },
+            "change_reason_recorded": {
+              "const": true
+            },
+            "source_observation_preserved": {
+              "const": true
+            },
+            "inference_promoted_to_observation": {
+              "const": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  }
+}

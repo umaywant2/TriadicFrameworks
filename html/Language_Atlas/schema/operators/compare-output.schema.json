@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://docs.triadicframeworks.org/schemas/language-atlas/operators/compare-output.schema.json",
+  "title": "Language Atlas Compare Output",
+  "description": "Defines the output produced by the provisional Language Atlas compare operator. A comparison records declared alignment criteria, similarities, differences, unresolved properties, provenance, uncertainty, and any evidence-bound semantic-equivalence assessment.",
+  "type": "object",
+  "required": [
+    "comparison"
+  ],
+  "properties": {
+    "comparison": {
+      "type": "object",
+      "required": [
+        "comparison_id",
+        "compared_artifacts",
+        "alignment_criteria",
+        "aligned_properties",
+        "differences",
+        "non_comparable_properties",
+        "unresolved_properties",
+        "semantic_equivalence",
+        "provenance",
+        "uncertainty"
+      ],
+      "properties": {
+        "comparison_id": {
+          "$ref": "#/$defs/identifier",
+          "description": "Stable identifier for the comparison."
+        },
+        "compared_artifacts": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/comparedArtifact"
+          },
+          "description": "Two or more analytical artifacts participating in the comparison."
+        },
+        "alignment_criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/alignmentCriterion"
+          },
+          "description": "Criteria explicitly declared before or during comparison."
+        },
+        "aligned_properties": {
+          "$ref": "#/$defs/comparisonFindingSet",
+          "description": "Properties for which the comparison establishes a declared structural alignment."
+        },
+        "differences": {
+          "$ref": "#/$defs/comparisonFindingSet",
+          "description": "Properties for which relevant differences were identified."
+        },
+        "non_comparable_properties": {
+          "$ref": "#/$defs/comparisonFindingSet",
+          "description": "Properties judged unsuitable for meaningful comparison under the declared alignment criteria."
+        },
+        "unresolved_properties": {
+          "$ref": "#/$defs/comparisonFindingSet",
+          "description": "Properties for which available evidence does not support a resolved comparison."
+        },
+        "semantic_equivalence": {
+          "$ref": "#/$defs/semanticEquivalence"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Known limitations affecting interpretation of the comparison."
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Optional non-normative notes."
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "evidentiaryState": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "assigned",
+        "inferred",
+        "derived",
+        "unknown",
+        "not-applicable",
+        "not-evaluated"
+      ]
+    },
+    "comparedArtifact": {
+      "type": "object",
+      "required": [
+        "artifact_id",
+        "artifact_type"
+      ],
+      "properties": {
+        "artifact_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "artifact_type": {
+          "type": "string",
+          "enum": [
+            "observation",
+            "communicative-expression-unit",
+            "structural-profile",
+            "interpretation",
+            "comparison",
+            "derived-artifact"
+          ]
+        },
+        "context_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "domain": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      },
+      "additionalProperties": false
+    },
+    "alignmentCriterion": {
+      "type": "object",
+      "required": [
+        "property",
+        "basis"
+      ],
+      "properties": {
+        "property": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "basis": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "definition": {
+          "type": "string"
+        },
+        "limitations": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "comparisonFinding": {
+      "type": "object",
+      "required": [
+        "property",
+        "finding",
+        "status"
+      ],
+      "properties": {
+        "property": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "finding": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "status": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "comparisonFindingSet": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/comparisonFinding"
+      }
+    },
+    "semanticEquivalence": {
+      "type": "object",
+      "required": [
+        "assessment",
+        "status"
+      ],
+      "properties": {
+        "assessment": {
+          "type": "string",
+          "enum": [
+            "established",
+            "not-established",
+            "unknown",
+            "not-applicable"
+          ]
+        },
+        "status": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "assessment": {
+                "enum": [
+                  "not-established",
+                  "unknown",
+                  "not-applicable"
+                ]
+              }
+            },
+            "required": [
+              "assessment"
+            ]
+          },
+          "then": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "assigned",
+                  "inferred",
+                  "derived",
+                  "unknown",
+                  "not-applicable",
+                  "not-evaluated"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "assessment": {
+                "const": "established"
+              }
+            },
+            "required": [
+              "assessment"
+            ]
+          },
+          "then": {
+            "required": [
+              "basis",
+              "supporting_evidence"
+            ],
+            "properties": {
+              "supporting_evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "artifact_ids"
+      ],
+      "properties": {
+        "artifact_ids": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "observation_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

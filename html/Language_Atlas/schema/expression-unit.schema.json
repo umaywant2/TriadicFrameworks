@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://docs.triadicframeworks.org/schemas/language-atlas/expression-unit.schema.json",
+  "title": "Language Atlas Communicative Expression Unit",
+  "description": "Defines a Communicative Expression Unit (CEU), the bounded expression, signal, structure, or event selected for analysis by the provisional Language Atlas grammar.",
+  "type": "object",
+  "required": [
+    "ceu_id",
+    "type",
+    "representation",
+    "source_observations",
+    "communicative_intent",
+    "meaning"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ceu_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "description": "Stable identifier for the Communicative Expression Unit."
+    },
+    "type": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Declared type of expression unit. The base schema leaves the vocabulary open so domain-specific CEU types can be represented without changing the core grammar."
+    },
+    "representation": {
+      "$ref": "#/$defs/representation"
+    },
+    "source_observations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/identifier"
+      },
+      "uniqueItems": true,
+      "description": "Identifiers of observations supporting identification of this CEU."
+    },
+    "communicative_intent": {
+      "$ref": "#/$defs/epistemicClaim"
+    },
+    "meaning": {
+      "$ref": "#/$defs/epistemicClaim"
+    },
+    "modalities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "uniqueItems": true,
+      "description": "Declared modalities through which the CEU is expressed or observed."
+    },
+    "boundaries": {
+      "$ref": "#/$defs/boundaries"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "uncertainty": {
+      "$ref": "#/$defs/uncertainty"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonEmptyString"
+      },
+      "description": "Optional non-normative notes associated with the CEU."
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "evidentiaryState": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "assigned",
+        "inferred",
+        "derived",
+        "unknown",
+        "not-applicable",
+        "not-evaluated"
+      ]
+    },
+    "claimValue": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "epistemicClaim": {
+      "type": "object",
+      "required": [
+        "value",
+        "status"
+      ],
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/claimValue"
+        },
+        "status": {
+          "$ref": "#/$defs/evidentiaryState"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown",
+                  "not-applicable",
+                  "not-evaluated"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "representation": {
+      "type": "object",
+      "required": [
+        "value",
+        "kind"
+      ],
+      "properties": {
+        "value": {
+          "description": "The available representation of the CEU. This field represents the unit for analysis and is not necessarily the original expression.",
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "object"
+            },
+            {
+              "type": "array"
+            }
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Representation form, such as text, transcription, symbolic encoding, descriptive record, or another domain-defined form."
+        },
+        "source_is_original_expression": {
+          "type": "boolean",
+          "description": "Indicates whether this representation is itself the observed expression rather than a later representation of it."
+        },
+        "transformation": {
+          "type": "string",
+          "description": "Description of transcription, translation, encoding, normalization, or other transformation applied to produce this representation."
+        }
+      },
+      "additionalProperties": false
+    },
+    "boundaries": {
+      "type": "object",
+      "description": "Documents how the CEU was bounded or selected from its supporting observation.",
+      "properties": {
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "description": "Optional domain-specific start boundary.",
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "end": {
+          "description": "Optional domain-specific end boundary.",
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "observation_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

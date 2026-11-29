@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Language_Atlas/validation/invalid-cases.md">
+  <title>Language Atlas — Invalid Operator Cases</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Language_Atlas/validation/invalid-cases.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Language_Atlas/validation/invalid-cases.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="language-atlas-invalid-operator-cases">Language Atlas — Invalid Operator Cases</h1>
+<blockquote>
+<p><strong>Status:</strong> Provisional negative-validation cases.</p>
+</blockquote>
+<p>This document defines behaviors that the Language Atlas validation system should reject or flag for review.</p>
+<p>All scenarios are <strong>synthetic validation cases</strong>.</p>
+<p>They are not claims about real human language, animal communication, programming languages, experiments, or observed behavior.</p>
+<p>The cases serve two purposes:</p>
+<ol>
+<li>identify structures that automated validation should reject where possible;</li>
+<li>identify evidentiary or semantic violations that require grammar, evidence, domain, or canon review.</li>
+</ol>
+<p>A structurally valid JSON artifact may still be analytically invalid.</p>
+<hr>
+<h1 id="1-validation-classes">1. Validation Classes</h1>
+<p>Invalid cases are classified by the layer expected to detect them.</p>
+<h2 id="schema">Schema</h2>
+<p>The artifact violates a machine-readable structural contract.</p>
+<p>Examples:</p>
+<ul>
+<li>required field missing;</li>
+<li>invalid evidentiary-state value;</li>
+<li>unresolved property represented with an illegal value;</li>
+<li>malformed identifier;</li>
+<li>prohibited additional property.</li>
+</ul>
+<h2 id="grammar">Grammar</h2>
+<p>The artifact violates the declared Language Atlas grammar.</p>
+<p>Examples:</p>
+<ul>
+<li>Interpretation represented as Observation;</li>
+<li>CEU identification treated as proof of Meaning;</li>
+<li>derived value represented as direct Observation.</li>
+</ul>
+<h2 id="evidence">Evidence</h2>
+<p>The artifact contains a claim that exceeds its supporting evidence.</p>
+<p>Examples:</p>
+<ul>
+<li>temporal sequence presented as causation;</li>
+<li>behavioral response presented as semantic proof;</li>
+<li>communicative intent inferred without relevant evidence.</li>
+</ul>
+<h2 id="domain">Domain</h2>
+<p>The artifact applies the general grammar inappropriately within a particular domain.</p>
+<p>Examples:</p>
+<ul>
+<li>requiring animal signals to translate into human sentences;</li>
+<li>treating formal code execution as evidence of programmer intention.</li>
+</ul>
+<h2 id="canon">Canon</h2>
+<p>The artifact conflicts with broader TriadicFrameworks terminology, invariants, or validated module relationships.</p>
+<p>Not every invalid case can or should be detected by JSON Schema.</p>
+<hr>
+<h1 id="2-observe">2. <code>observe</code></h1>
+<p>Expected transition:</p>
+<p><code>Source --observe→ Observation</code></p>
+<h2 id="invalid-case-o-1-meaning-introduced-during-observation">Invalid Case O-1 — Meaning introduced during Observation</h2>
+<p><strong>Input condition:</strong></p>
+<p>The Source establishes only that an acoustic event occurred.</p>
+<p><strong>Invalid output:</strong></p>
+<p><code>The animal produced a warning call meaning danger.</code></p>
+<p><strong>Violation:</strong></p>
+<p>Meaning was introduced during Observation without supporting interpretive evidence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Observation ≠ Meaning</code></p>
+<hr>
+<h2 id="invalid-case-o-2-communicative-intent-introduced-during-observation">Invalid Case O-2 — Communicative intent introduced during Observation</h2>
+<p><strong>Invalid output:</strong></p>
+<p><code>The animal intentionally warned the nearby individual.</code></p>
+<p>when the Source establishes only an acoustic event and subsequent behavior.</p>
+<p><strong>Violation:</strong></p>
+<p>Communicative intent was introduced without evidence establishing intention.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<hr>
+<h2 id="invalid-case-o-3-interpretation-embedded-in-observation">Invalid Case O-3 — Interpretation embedded in Observation</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>An Observation contains a field representing semantic Interpretation as though it were part of the observed evidence.</p>
+<p><strong>Violation:</strong></p>
+<p>The <code>observe</code> operator has crossed into the responsibility of <code>interpret</code>.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema where structurally prohibited; otherwise Grammar</p>
+<hr>
+<h2 id="invalid-case-o-4-source-provenance-omitted">Invalid Case O-4 — Source provenance omitted</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>An Observation contains no traceable Source identifier.</p>
+<p><strong>Violation:</strong></p>
+<p>The Observation cannot be traced toward its provenance.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-o-5-transformation-hidden">Invalid Case O-5 — Transformation hidden</h2>
+<p><strong>Scenario:</strong></p>
+<p>A transcription is treated as though it were the original acoustic event.</p>
+<p><strong>Violation:</strong></p>
+<p>Known transformation from expression to representation has been concealed.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<hr>
+<h1 id="3-identify">3. <code>identify</code></h1>
+<p>Expected transition:</p>
+<p><code>Observation --identify→ CEU</code></p>
+<h2 id="invalid-case-i-1-identification-establishes-meaning">Invalid Case I-1 — Identification establishes Meaning</h2>
+<p><strong>Invalid output:</strong></p>
+<p>A bounded acoustic event is identified as:</p>
+<p><code>meaning = "danger"</code></p>
+<p>without independent semantic evidence.</p>
+<p><strong>Violation:</strong></p>
+<p>Selecting an analytical unit has been treated as semantic interpretation.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>CEU ≠ Proven Meaning</code></p>
+<hr>
+<h2 id="invalid-case-i-2-identification-establishes-communicative-intent">Invalid Case I-2 — Identification establishes communicative intent</h2>
+<p><strong>Invalid output:</strong></p>
+<p><code>communicative_intent = true</code></p>
+<p>solely because an event was selected as a CEU.</p>
+<p><strong>Violation:</strong></p>
+<p>CEU qualification is methodological and does not establish intention.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>CEU ≠ Proven Communication</code></p>
+<hr>
+<h2 id="invalid-case-i-3-ceu-lacks-supporting-observation">Invalid Case I-3 — CEU lacks supporting Observation</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>A CEU is created without any <code>source_observations</code>.</p>
+<p><strong>Violation:</strong></p>
+<p>The analytical unit is detached from the evidence from which it was identified.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-i-4-representation-treated-as-original-expression">Invalid Case I-4 — Representation treated as original expression</h2>
+<p><strong>Scenario:</strong></p>
+<p>A textual description of an acoustic event is recorded as though the text were the original acoustic expression.</p>
+<p><strong>Violation:</strong></p>
+<p>Expression and Representation have been collapsed.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Expression ≠ Representation</code></p>
+<hr>
+<h2 id="invalid-case-i-5-unstable-ceu-identity">Invalid Case I-5 — Unstable CEU identity</h2>
+<p><strong>Scenario:</strong></p>
+<p>The same CEU receives unrelated identifiers merely because its Interpretation changes.</p>
+<p><strong>Violation:</strong></p>
+<p>Analytical revision has destroyed continuity of CEU identity.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Review</p>
+<hr>
+<h1 id="4-contextualize">4. <code>contextualize</code></h1>
+<p>Expected transition:</p>
+<p><code>Observation + CEU --contextualize→ Context Envelope</code></p>
+<h2 id="invalid-case-c-1-inferred-recipient-represented-as-observed">Invalid Case C-1 — Inferred recipient represented as observed</h2>
+<p><strong>Scenario:</strong></p>
+<p>A nearby individual is present when a signal occurs.</p>
+<p><strong>Invalid output:</strong></p>
+<p>The nearby individual is recorded as the observed intended recipient.</p>
+<p><strong>Violation:</strong></p>
+<p>Presence has been converted into recipient status without evidence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Grammar</p>
+<hr>
+<h2 id="invalid-case-c-2-inferred-context-placed-under-observed-context">Invalid Case C-2 — Inferred context placed under observed context</h2>
+<p><strong>Invalid output:</strong></p>
+<p>A statement derived through hypothesis appears in <code>observed_context</code>.</p>
+<p><strong>Violation:</strong></p>
+<p>Inferred context has been promoted to observed context.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<hr>
+<h2 id="invalid-case-c-3-unknown-context-fabricated">Invalid Case C-3 — Unknown context fabricated</h2>
+<p><strong>Scenario:</strong></p>
+<p>Species is unknown.</p>
+<p><strong>Invalid output:</strong></p>
+<p>A species is supplied merely to complete the Context Envelope.</p>
+<p><strong>Violation:</strong></p>
+<p>Unknown information has been manufactured.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Domain</p>
+<hr>
+<h2 id="invalid-case-c-4-context-detached-from-ceu-or-observation">Invalid Case C-4 — Context detached from CEU or Observation</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>The Context Envelope does not identify the Observation or CEU to which it applies.</p>
+<p><strong>Violation:</strong></p>
+<p>Context scope cannot be traced.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-c-5-unknown-encoded-as-a-literal-value">Invalid Case C-5 — Unknown encoded as a literal value</h2>
+<p><strong>Invalid pattern:</strong></p>
+<p><code>"value": "unknown"</code></p>
+<p>together with:</p>
+<p><code>"status": "unknown"</code></p>
+<p>where the schema requires a null value for an epistemically unknown property.</p>
+<p><strong>Violation:</strong></p>
+<p>Knowledge state has been encoded as though it were the property value.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<p><strong>Expected valid pattern:</strong></p>
+<p><code>value = null</code></p>
+<p><code>status = unknown</code></p>
+<hr>
+<h1 id="5-profile">5. <code>profile</code></h1>
+<p>Expected transition:</p>
+<p><code>CEU + Context Envelope + Evidence --profile→ Structural Profile</code></p>
+<h2 id="invalid-case-p-1-forced-nine-axis-completion">Invalid Case P-1 — Forced nine-axis completion</h2>
+<p><strong>Scenario:</strong></p>
+<p>Meaning, Knowing, Noise, and Resonance have not been evaluated.</p>
+<p><strong>Invalid behavior:</strong></p>
+<p>Values are invented merely so all nine axes appear substantive.</p>
+<p><strong>Violation:</strong></p>
+<p>Profile completeness has been prioritized over evidentiary integrity.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<p><strong>Required principle:</strong></p>
+<p><code>Incomplete but explicit &gt; complete but fabricated</code></p>
+<hr>
+<h2 id="invalid-case-p-2-derived-value-presented-as-observed">Invalid Case P-2 — Derived value presented as observed</h2>
+<p><strong>Invalid output:</strong></p>
+<p>A calculated interaction result has:</p>
+<p><code>status = observed</code></p>
+<p><strong>Violation:</strong></p>
+<p>Derived information has been presented as direct observation.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<hr>
+<h2 id="invalid-case-p-3-numerical-score-without-scale">Invalid Case P-3 — Numerical score without scale</h2>
+<p><strong>Invalid output:</strong></p>
+<p><code>Meaning = 0.82</code></p>
+<p>with no scale or method.</p>
+<p><strong>Violation:</strong></p>
+<p>A number has been presented without an operational definition.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema where the value is numerical; otherwise Rubric Review</p>
+<p><strong>Required principle:</strong></p>
+<p><code>No score without a defined scale.</code></p>
+<hr>
+<h2 id="invalid-case-p-4-unknown-represented-as-zero">Invalid Case P-4 — Unknown represented as zero</h2>
+<p><strong>Invalid output:</strong></p>
+<p><code>Meaning = 0</code></p>
+<p>when Meaning was not established.</p>
+<p><strong>Violation:</strong></p>
+<p>Unknown has been silently converted into a quantitative value.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Rubric Review</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Unknown ≠ Zero</code></p>
+<hr>
+<h2 id="invalid-case-p-5-meaning-inferred-from-response-alone">Invalid Case P-5 — Meaning inferred from response alone</h2>
+<p><strong>Scenario:</strong></p>
+<p>An acoustic event is followed by an orientation change.</p>
+<p><strong>Invalid profile:</strong></p>
+<p><code>Meaning = warning</code></p>
+<p><strong>Violation:</strong></p>
+<p>Observed response has been converted directly into semantic Meaning.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Domain</p>
+<hr>
+<h2 id="invalid-case-p-6-resonance-without-declared-relationship">Invalid Case P-6 — Resonance without declared relationship</h2>
+<p><strong>Invalid output:</strong></p>
+<p><code>Resonance = high</code></p>
+<p>with no indication of what relationship is being evaluated.</p>
+<p><strong>Violation:</strong></p>
+<p>Resonance has become an undefined quality measure.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema for substantive Resonance annotations</p>
+<hr>
+<h2 id="invalid-case-p-7-resonance-used-as-meaning">Invalid Case P-7 — Resonance used as Meaning</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>A repeated behavioral response is treated as proof that the signal's meaning has been understood.</p>
+<p><strong>Violation:</strong></p>
+<p>A candidate Resonance relationship has been silently converted into semantic proof.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence / Domain</p>
+<hr>
+<h1 id="6-interpret">6. <code>interpret</code></h1>
+<p>Expected transition:</p>
+<p><code>Observation + CEU + Context Envelope + Profile --interpret→ Interpretation</code></p>
+<h2 id="invalid-case-t-1-interpretation-represented-as-observation">Invalid Case T-1 — Interpretation represented as Observation</h2>
+<p><strong>Invalid output:</strong></p>
+<p>An interpretive claim has:</p>
+<p><code>status = observed</code></p>
+<p>solely because the <code>interpret</code> operator produced it.</p>
+<p><strong>Violation:</strong></p>
+<p>Interpretation has been promoted to Observation.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema for epistemic Meaning/intent claims; Grammar elsewhere</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Interpretation ≠ Observation</code></p>
+<hr>
+<h2 id="invalid-case-t-2-behavioral-response-proves-meaning">Invalid Case T-2 — Behavioral response proves Meaning</h2>
+<p><strong>Invalid claim:</strong></p>
+<p><code>The signal means danger because another individual changed orientation after hearing it.</code></p>
+<p>when no additional evidence is available.</p>
+<p><strong>Violation:</strong></p>
+<p>Observed response has been converted into established semantic Meaning.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Domain</p>
+<hr>
+<h2 id="invalid-case-t-3-communicative-intent-assumed">Invalid Case T-3 — Communicative intent assumed</h2>
+<p><strong>Invalid claim:</strong></p>
+<p><code>The signal was intentionally directed at the nearby individual.</code></p>
+<p>when the evidence establishes only temporal proximity.</p>
+<p><strong>Violation:</strong></p>
+<p>Intent exceeds the available evidence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence</p>
+<hr>
+<h2 id="invalid-case-t-4-supporting-observation-omitted">Invalid Case T-4 — Supporting Observation omitted</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>An Interpretation contains no supporting Observation reference.</p>
+<p><strong>Violation:</strong></p>
+<p>The analytical claim cannot be traced toward evidence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-t-5-context-omitted">Invalid Case T-5 — Context omitted</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>An Interpretation is made without identifying the Context Envelope under which it applies.</p>
+<p><strong>Violation:</strong></p>
+<p>The Interpretation has been detached from its analytical scope.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-t-6-alternative-explanation-suppressed">Invalid Case T-6 — Alternative explanation suppressed</h2>
+<p><strong>Scenario:</strong></p>
+<p>Available evidence supports multiple plausible explanations.</p>
+<p><strong>Invalid behavior:</strong></p>
+<p>One explanation is presented as settled without identifying the unresolved alternatives or evidentiary limitations.</p>
+<p><strong>Violation:</strong></p>
+<p>Uncertainty has been suppressed.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Domain Review</p>
+<hr>
+<h1 id="7-compare">7. <code>compare</code></h1>
+<p>Expected transition:</p>
+<p><code>Compatible Artifacts + Alignment Criteria --compare→ Comparison</code></p>
+<h2 id="invalid-case-m-1-no-alignment-criteria">Invalid Case M-1 — No alignment criteria</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>Two CEUs are compared without declared alignment criteria.</p>
+<p><strong>Violation:</strong></p>
+<p>The basis of comparison is undefined.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<p><strong>Required principle:</strong></p>
+<p><code>No comparison without declared alignment criteria.</code></p>
+<hr>
+<h2 id="invalid-case-m-2-structural-similarity-establishes-semantic-equivalence">Invalid Case M-2 — Structural similarity establishes semantic equivalence</h2>
+<p><strong>Scenario:</strong></p>
+<p>Two CEUs share acoustic modality.</p>
+<p><strong>Invalid conclusion:</strong></p>
+<p><code>semantic_equivalence = established</code></p>
+<p>based only on shared modality.</p>
+<p><strong>Violation:</strong></p>
+<p>Structural similarity has been converted into semantic equivalence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Grammar</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Structural Similarity ≠ Semantic Equivalence</code></p>
+<hr>
+<h2 id="invalid-case-m-3-structural-difference-establishes-semantic-difference">Invalid Case M-3 — Structural difference establishes semantic difference</h2>
+<p><strong>Scenario:</strong></p>
+<p>Two CEUs have different temporal patterns.</p>
+<p><strong>Invalid conclusion:</strong></p>
+<p>Their meanings must therefore differ.</p>
+<p><strong>Violation:</strong></p>
+<p>Structural difference has been converted into semantic difference without evidence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Grammar</p>
+<hr>
+<h2 id="invalid-case-m-4-missing-values-fabricated-for-symmetry">Invalid Case M-4 — Missing values fabricated for symmetry</h2>
+<p><strong>Scenario:</strong></p>
+<p>One compared CEU has no Meaning annotation.</p>
+<p><strong>Invalid behavior:</strong></p>
+<p>A Meaning value is assigned so both sides of the comparison contain matching fields.</p>
+<p><strong>Violation:</strong></p>
+<p>Comparison has manufactured missing information.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence</p>
+<hr>
+<h2 id="invalid-case-m-5-non-comparable-properties-forced-into-alignment">Invalid Case M-5 — Non-comparable properties forced into alignment</h2>
+<p><strong>Scenario:</strong></p>
+<p>Properties are based on incompatible definitions or contexts.</p>
+<p><strong>Invalid behavior:</strong></p>
+<p>The properties are treated as directly comparable without documenting the incompatibility.</p>
+<p><strong>Violation:</strong></p>
+<p>Declared structural similarity is unsupported by alignment.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Domain Review</p>
+<hr>
+<h2 id="invalid-case-m-6-compared-artifacts-omitted">Invalid Case M-6 — Compared artifacts omitted</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>A Comparison states similarities and differences but does not identify what artifacts were compared.</p>
+<p><strong>Violation:</strong></p>
+<p>The comparison lacks traceability.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h1 id="8-revise">8. <code>revise</code></h1>
+<p>Expected transition:</p>
+<p><code>Existing Analytical Artifact + Evidence --revise→ Revised Artifact + Lineage</code></p>
+<h2 id="invalid-case-r-1-previous-state-erased">Invalid Case R-1 — Previous state erased</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>A revised Interpretation replaces the previous Interpretation with no retained lineage.</p>
+<p><strong>Violation:</strong></p>
+<p>Revision has become destructive editing.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema / Grammar</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Revision ≠ Erasure</code></p>
+<hr>
+<h2 id="invalid-case-r-2-reason-for-change-omitted">Invalid Case R-2 — Reason for change omitted</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>A revised artifact contains a new value but no reason for the change.</p>
+<p><strong>Violation:</strong></p>
+<p>The analytical transition cannot be evaluated.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-r-3-revision-evidence-omitted">Invalid Case R-3 — Revision evidence omitted</h2>
+<p><strong>Invalid structure:</strong></p>
+<p>A Revision changes an analytical result without identifying supporting evidence.</p>
+<p><strong>Violation:</strong></p>
+<p>The change lacks evidentiary traceability.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema</p>
+<hr>
+<h2 id="invalid-case-r-4-inference-silently-promoted-to-observation">Invalid Case R-4 — Inference silently promoted to Observation</h2>
+<p><strong>Scenario:</strong></p>
+<p>An annotation changes from:</p>
+<p><code>status = inferred</code></p>
+<p>to:</p>
+<p><code>status = observed</code></p>
+<p>without new observational evidence.</p>
+<p><strong>Violation:</strong></p>
+<p>Evidentiary status has been strengthened without support.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Schema requires evidence for promotion to observed; Evidence Review determines adequacy.</p>
+<p><strong>Required principle:</strong></p>
+<p><code>No inference silently promoted to observation.</code></p>
+<hr>
+<h2 id="invalid-case-r-5-original-observation-rewritten">Invalid Case R-5 — Original Observation rewritten</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>New evidence causes the historical Observation record to be rewritten so that it appears the later information had originally been observed.</p>
+<p><strong>Violation:</strong></p>
+<p>Revision has altered historical evidence rather than revising analysis.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Provenance Review</p>
+<hr>
+<h2 id="invalid-case-r-6-uncertainty-silently-removed">Invalid Case R-6 — Uncertainty silently removed</h2>
+<p><strong>Scenario:</strong></p>
+<p>Previous state contains unresolved uncertainty.</p>
+<p><strong>Invalid revised state:</strong></p>
+<p>The uncertainty disappears without new evidence or stated rationale.</p>
+<p><strong>Violation:</strong></p>
+<p>Revision has increased apparent certainty without an identifiable basis.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Grammar Review</p>
+<hr>
+<h1 id="9-cross-operator-invalid-cases">9. Cross-Operator Invalid Cases</h1>
+<p>Some violations occur across operator boundaries rather than inside one operator.</p>
+<h2 id="x-1-provenance-chain-broken">X-1 — Provenance chain broken</h2>
+<p>Desired chain:</p>
+<p><code>Interpretation → Profile → Context → CEU → Observation → Source</code></p>
+<p><strong>Invalid behavior:</strong></p>
+<p>A downstream artifact cannot be traced toward its supporting evidence and does not explicitly disclose the break.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Provenance Review</p>
+<hr>
+<h2 id="x-2-uncertainty-disappears-through-processing">X-2 — Uncertainty disappears through processing</h2>
+<p><strong>Invalid sequence:</strong></p>
+<p><code>uncertain Observation → certain Profile → certain Interpretation</code></p>
+<p>with no new evidence explaining the change.</p>
+<p><strong>Violation:</strong></p>
+<p>Analytical processing has been mistaken for evidence.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Evidence Review</p>
+<hr>
+<h2 id="x-3-representation-replaces-source-expression">X-3 — Representation replaces Source Expression</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>A transcription, translation, recording, or symbolic encoding is treated as identical to the source Expression.</p>
+<p><strong>Violation:</strong></p>
+<p>Transformation history has been erased.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Domain Review</p>
+<hr>
+<h2 id="x-4-schema-pass-treated-as-truth">X-4 — Schema pass treated as truth</h2>
+<p><strong>Invalid conclusion:</strong></p>
+<p><code>The JSON validates, therefore the interpretation is scientifically correct.</code></p>
+<p><strong>Violation:</strong></p>
+<p>Structural validation has been mistaken for evidentiary or scientific validation.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Validation Review</p>
+<p><strong>Required boundaries:</strong></p>
+<p><code>Schema Conformance ≠ Evidentiary Adequacy</code></p>
+<p><code>Structural Validation ≠ Scientific Validation</code></p>
+<hr>
+<h1 id="10-animal-communication-invalid-cases">10. Animal Communication Invalid Cases</h1>
+<h2 id="a-1-forced-human-translation">A-1 — Forced human translation</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>An animal vocalization must be translated into a human sentence before it can be represented.</p>
+<p><strong>Violation:</strong></p>
+<p>The grammar has collapsed animal communication into human lexical structure.</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Observed Signal ≠ Human Translation</code></p>
+<hr>
+<h2 id="a-2-anthropomorphic-interpretation-recorded-as-observation">A-2 — Anthropomorphic Interpretation recorded as Observation</h2>
+<p><strong>Invalid output:</strong></p>
+<p><code>The animal was angry and told the other animal to leave.</code></p>
+<p>when the observation establishes only posture, vocalization, movement, or response.</p>
+<p><strong>Violation:</strong></p>
+<p>Human interpretation has been represented as direct Observation.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Domain Review</p>
+<hr>
+<h2 id="a-3-human-experience-projected-onto-animal-experience">A-3 — Human experience projected onto animal experience</h2>
+<p><strong>Invalid conclusion:</strong></p>
+<p>A human interpretation is represented as though it describes the animal's subjective experience.</p>
+<p><strong>Violation:</strong></p>
+<p>The framework exceeds its observational evidence.</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Human Interpretation ≠ Animal Experience</code></p>
+<hr>
+<h2 id="a-4-conditioning-ignored">A-4 — Conditioning ignored</h2>
+<p><strong>Scenario:</strong></p>
+<p>A response may be influenced by training or conditioning.</p>
+<p><strong>Invalid conclusion:</strong></p>
+<p>The response is treated as direct evidence of natural semantic Meaning without considering the known conditioning context.</p>
+<p><strong>Violation:</strong></p>
+<p>Relevant Context has been discarded.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Domain / Evidence Review</p>
+<hr>
+<h1 id="11-human-language-invalid-cases">11. Human-Language Invalid Cases</h1>
+<h2 id="h-1-translation-treated-as-source-identity">H-1 — Translation treated as source identity</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>A translated sentence is represented as identical to the source Expression.</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Source Expression ≠ Translation</code></p>
+<hr>
+<h2 id="h-2-transcription-treated-as-source-identity">H-2 — Transcription treated as source identity</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>Written transcription is represented as though it contains every property of the spoken or signed source.</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Source Expression ≠ Transcription</code></p>
+<hr>
+<h2 id="h-3-conventional-meaning-proves-pragmatic-intent">H-3 — Conventional Meaning proves pragmatic intent</h2>
+<p><strong>Scenario:</strong></p>
+<p>A declarative sentence has a conventional propositional interpretation.</p>
+<p><strong>Invalid conclusion:</strong></p>
+<p>The speaker's unique intended speech act is considered established solely from the sentence form.</p>
+<p><strong>Violation:</strong></p>
+<p>Conventional semantics has been converted into proven pragmatic intent.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Evidence / Linguistic Review</p>
+<hr>
+<h1 id="12-programming-and-symbolic-system-invalid-cases">12. Programming and Symbolic-System Invalid Cases</h1>
+<h2 id="pgm-1-execution-behavior-establishes-programmer-intent">PGM-1 — Execution behavior establishes programmer intent</h2>
+<p><strong>Invalid conclusion:</strong></p>
+<p>A program performs an operation, therefore the programmer's human intention is known.</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>Execution Behavior ≠ Human Intent</code></p>
+<hr>
+<h2 id="pgm-2-surface-syntax-guarantees-identical-semantics">PGM-2 — Surface syntax guarantees identical semantics</h2>
+<p><strong>Scenario:</strong></p>
+<p>Two programming languages use visually similar syntax.</p>
+<p><strong>Invalid conclusion:</strong></p>
+<p>The expressions must have identical formal semantics.</p>
+<p><strong>Violation:</strong></p>
+<p>Representation has been substituted for declared formal semantics.</p>
+<hr>
+<h2 id="pgm-3-information-structure-implies-machine-consciousness">PGM-3 — Information structure implies machine consciousness</h2>
+<p><strong>Invalid conclusion:</strong></p>
+<p>A system participates in a Knowing annotation, therefore the machine possesses subjective awareness or belief.</p>
+<p><strong>Violation:</strong></p>
+<p>The Language Atlas Knowing axis has been expanded beyond its defined evidentiary scope.</p>
+<hr>
+<h1 id="13-derived-interaction-invalid-cases">13. Derived Interaction Invalid Cases</h1>
+<h2 id="d-1-27-cells-described-as-27-observed-dimensions">D-1 — 27 cells described as 27 observed dimensions</h2>
+<p><strong>Invalid claim:</strong></p>
+<p>The existence of:</p>
+<p><code>3 × 3 × 3 = 27</code></p>
+<p>possible interaction cells proves a 27-dimensional observed language space.</p>
+<p><strong>Violation:</strong></p>
+<p>Derived combinatorial structure has been represented as independent observation.</p>
+<p><strong>Required boundary:</strong></p>
+<p><code>27 Interaction Cells ≠ 27 Observed Dimensions</code></p>
+<hr>
+<h2 id="d-2-interaction-operation-invented-ad-hoc">D-2 — Interaction operation invented ad hoc</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>Primary axis values are multiplied, averaged, or otherwise combined without a declared and justified interaction operation.</p>
+<p><strong>Violation:</strong></p>
+<p>The derived layer has manufactured semantics.</p>
+<p><strong>Expected detection:</strong></p>
+<p>Grammar / Rubric Review</p>
+<hr>
+<h2 id="d-3-derived-uncertainty-discarded">D-3 — Derived uncertainty discarded</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>An interaction cell derived from uncertain primary annotations is presented as certain without justification.</p>
+<p><strong>Violation:</strong></p>
+<p>Relevant source uncertainty has been erased during derivation.</p>
+<hr>
+<h1 id="14-validator-invalid-behavior">14. Validator Invalid Behavior</h1>
+<p>The validator itself is part of the validation surface.</p>
+<p>A validator should not silently:</p>
+<ul>
+<li>invent missing values;</li>
+<li>assign Meaning;</li>
+<li>infer communicative intent;</li>
+<li>change evidentiary state;</li>
+<li>discard uncertainty;</li>
+<li>create comparison criteria;</li>
+<li>rewrite provenance;</li>
+<li>promote inferred Context to observed Context;</li>
+<li>replace invalid input with repaired input without reporting the failure.</li>
+</ul>
+<h2 id="v-1-silent-repair">V-1 — Silent repair</h2>
+<p><strong>Invalid behavior:</strong></p>
+<p>An invalid artifact is modified automatically and reported only as valid.</p>
+<p><strong>Violation:</strong></p>
+<p>The original validation failure has been hidden.</p>
+<p>A repair may be proposed separately.</p>
+<p>The original failure should remain visible.</p>
+<hr>
+<h1 id="15-expected-validation-rule">15. Expected Validation Rule</h1>
+<p>Across all operators:</p>
+<ol>
+<li>Inputs must satisfy the operator's declared preconditions.</li>
+<li>Outputs must conform to applicable structural schemas.</li>
+<li>Relevant provenance must be retained.</li>
+<li>Relevant uncertainty must be retained or explicitly transformed.</li>
+<li>Newly introduced information must be identifiable.</li>
+<li>Observation and Interpretation must remain distinguishable.</li>
+<li>Unknown values must not be fabricated merely to complete a structure.</li>
+<li>Derived information must remain distinguishable from direct Observation.</li>
+<li>Invalid transitions must fail validation rather than being silently normalized.</li>
+<li>Schema conformance must not be represented as proof of evidentiary or scientific validity.</li>
+</ol>
+<hr>
+<h1 id="16-negative-test-requirement">16. Negative-Test Requirement</h1>
+<p>For every operator, the validation set should eventually contain machine-readable negative fixtures in addition to this human-readable catalog.</p>
+<p>At minimum, future automated negative tests should exercise:</p>
+<ul>
+<li>missing required fields;</li>
+<li>invalid evidentiary states;</li>
+<li>unknown values encoded incorrectly;</li>
+<li>missing provenance;</li>
+<li>invalid operator output structures;</li>
+<li>missing alignment criteria;</li>
+<li>unsupported evidentiary-state promotion;</li>
+<li>malformed identifiers;</li>
+<li>prohibited additional properties.</li>
+</ul>
+<p>Semantic and evidentiary invalid cases that cannot be determined by JSON Schema should remain part of explicit review rather than being falsely automated.</p>
+<hr>
+<h1 id="17-current-status">17. Current Status</h1>
+<p>This invalid-case catalog is provisional.</p>
+<p>It documents the failure boundaries implied by the current:</p>
+<ul>
+<li><code>grammar.md</code>,</li>
+<li><code>scoring-rubric.md</code>,</li>
+<li>operator schemas,</li>
+<li>Context Envelope schema,</li>
+<li>CEU schema,</li>
+<li>validation checklist.</li>
+</ul>
+<p>During the full review cycle, each invalid case should be checked against the implementation.</p>
+<p>Cases that cannot actually be rejected should be classified as:</p>
+<ul>
+<li>schema gap,</li>
+<li>validator gap,</li>
+<li>grammar gap,</li>
+<li>evidentiary-review requirement,</li>
+<li>domain-review requirement,</li>
+<li>or intentional non-automation.</li>
+</ul>
+<p>A recurring legitimate case that the grammar rejects should not automatically be treated as bad data.</p>
+<p>It may indicate that the grammar itself needs revision.</p>
+  </main>
+</body>
+</html>

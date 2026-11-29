@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://docs.triadicframeworks.org/schemas/language-atlas/operators/identify-output.schema.json",
+  "title": "Language Atlas Identify Output",
+  "description": "Defines the output produced by the provisional Language Atlas identify operator. The operator identifies a bounded Communicative Expression Unit (CEU) from an observation without requiring semantic meaning or communicative intent to be established.",
+  "type": "object",
+  "required": [
+    "expression_unit"
+  ],
+  "properties": {
+    "expression_unit": {
+      "$ref": "../expression-unit.schema.json"
+    }
+  },
+  "additionalProperties": false
+}

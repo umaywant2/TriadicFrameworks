@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/Language_Atlas/README.md">
-  <title>README</title>
+  <title>Language Atlas</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -92,7 +92,306 @@
   </aside>
 
   <main>
-
+<h1 id="language-atlas">Language Atlas</h1>
+<blockquote>
+<p><strong>Status:</strong> Provisional module under development and review.</p>
+</blockquote>
+<p>The <strong>Language Atlas</strong> is a TriadicFrameworks module for describing, annotating, and comparing communicative expression across different forms, contexts, and domains.</p>
+<p>Its central premise is intentionally modest:</p>
+<p><strong>Communication can be examined structurally without assuming that every expression is a word, that every signal has a known meaning, or that structurally similar systems are semantically equivalent.</strong></p>
+<p>The module provides a common grammar for preserving observations, context, provenance, uncertainty, structural annotations, interpretations, comparisons, and revisions.</p>
+<p>It is designed to support exploration while keeping the boundary between <strong>what was observed</strong> and <strong>what was inferred</strong> visible.</p>
+<hr>
+<h2 id="purpose">Purpose</h2>
+<p>The Language Atlas began with questions about whether language and communication could be examined through recurring structural relationships rather than vocabulary alone.</p>
+<p>Early work focused heavily on words, human language, and a proposed multidimensional scoring model. Animal communication also emerged as an important early example because it exposed a fundamental limitation in treating the <em>word</em> as the universal unit of analysis.</p>
+<p>The current module generalizes that idea.</p>
+<p>Instead of beginning with a word, the Language Atlas begins with a:</p>
+<p><strong>Communicative Expression Unit (CEU)</strong></p>
+<p>A CEU may be a:</p>
+<ul>
+<li>word,</li>
+<li>morpheme,</li>
+<li>phrase,</li>
+<li>utterance,</li>
+<li>vocalization,</li>
+<li>call,</li>
+<li>gesture,</li>
+<li>posture,</li>
+<li>sign,</li>
+<li>symbol,</li>
+<li>chemical or tactile signal,</li>
+<li>token,</li>
+<li>instruction,</li>
+<li>sequence,</li>
+<li>or multimodal event.</li>
+</ul>
+<p>Calling something a Communicative Expression Unit identifies it as an object of analysis. It does <strong>not</strong> automatically establish communicative intent or semantic meaning.</p>
+<hr>
+<h2 id="scope">Scope</h2>
+<p>The module is intended to support structural examination of domains such as:</p>
+<h3 id="human-language">Human language</h3>
+<p>Spoken, signed, written, transcribed, translated, grammatical, symbolic, and contextual forms may be examined while preserving distinctions between the original expression and later representations or interpretations.</p>
+<h3 id="animal-communication">Animal communication</h3>
+<p>Calls, gestures, posture, chemical signals, tactile signals, behavioral sequences, and multimodal events may be represented without requiring translation into human sentences.</p>
+<p>Observed response is not automatically treated as proof of meaning.</p>
+<p>Human interpretation remains identifiable as interpretation.</p>
+<h3 id="symbolic-systems">Symbolic systems</h3>
+<p>Symbols and structured symbolic relationships may be examined when their source, representation, relations, and interpretive context are declared.</p>
+<h3 id="programming-languages">Programming languages</h3>
+<p>Tokens, syntax, formal semantics, instructions, execution behavior, and programmer interpretation may be examined structurally without asserting that computational and biological communication are the same kind of phenomenon.</p>
+<hr>
+<h2 id="what-the-language-atlas-does-not-assume">What the Language Atlas Does Not Assume</h2>
+<p>The Language Atlas does not assume:</p>
+<ul>
+<li>every expression has a known meaning;</li>
+<li>every observed signal is intentional communication;</li>
+<li>every domain possesses human-like grammar;</li>
+<li>an observed response proves semantic understanding;</li>
+<li>translation establishes complete semantic equivalence;</li>
+<li>structural similarity establishes shared meaning;</li>
+<li>every structural axis must have a value;</li>
+<li>every annotation must be numerical;</li>
+<li>uncertainty is a defect that must be eliminated.</li>
+</ul>
+<p><strong>Unknown is a valid result.</strong></p>
+<p>So are unresolved, disputed, absent, and not-applicable states when they are appropriately distinguished.</p>
+<hr>
+<h2 id="processing-grammar">Processing Grammar</h2>
+<p>The current provisional processing sequence is:</p>
+<p><code>Source → Observation → Expression Unit → Context Envelope → Structural Profile → Interpretation → Comparison → Revision</code></p>
+<p>Each stage adds a different kind of information.</p>
+<h3 id="source">Source</h3>
+<p>Identifies where the evidence originated.</p>
+<h3 id="observation">Observation</h3>
+<p>Records what was observed, measured, detected, recorded, or otherwise available before interpretive claims are applied.</p>
+<h3 id="expression-unit">Expression Unit</h3>
+<p>Identifies the bounded expression or event selected for structural examination.</p>
+<h3 id="context-envelope">Context Envelope</h3>
+<p>Records the circumstances within which the unit was observed or evaluated.</p>
+<h3 id="structural-profile">Structural Profile</h3>
+<p>Records documented structural annotations associated with the expression and its context.</p>
+<h3 id="interpretation">Interpretation</h3>
+<p>Proposes an evidence-linked account of what the observed structure may signify.</p>
+<h3 id="comparison">Comparison</h3>
+<p>Examines compatible observations, profiles, or interpretations according to explicitly declared alignment criteria.</p>
+<h3 id="revision">Revision</h3>
+<p>Updates an analytical result while preserving its earlier state, provenance, and relevant uncertainty.</p>
+<p>An analysis does not need to reach every stage.</p>
+<p>Stopping because the available evidence is insufficient is preferable to manufacturing missing structure.</p>
+<hr>
+<h2 id="structural-profile_1">Structural Profile</h2>
+<p>The current proposed Structural Profile contains three triads and nine primary axes.</p>
+<h3 id="semantic-orientation">Semantic Orientation</h3>
+<ul>
+<li><strong>Being</strong></li>
+<li><strong>Knowing</strong></li>
+<li><strong>Meaning</strong></li>
+</ul>
+<h3 id="realization-structure">Realization Structure</h3>
+<ul>
+<li><strong>Expression</strong></li>
+<li><strong>Representation</strong></li>
+<li><strong>Relation</strong></li>
+</ul>
+<h3 id="signal-condition">Signal Condition</h3>
+<ul>
+<li><strong>Clarity</strong></li>
+<li><strong>Noise</strong></li>
+<li><strong>Resonance</strong></li>
+</ul>
+<p>These axes are currently <strong>provisional</strong>.</p>
+<p>They provide annotation perspectives rather than nine presumed numerical measurements.</p>
+<p>The grammar permits qualitative, categorical, quantitative, unknown, inferred, and not-applicable values where appropriate.</p>
+<p>Their detailed definitions and constraints belong in <code>grammar.md</code>.</p>
+<hr>
+<h2 id="the-27-cell-interaction-layer">The 27-Cell Interaction Layer</h2>
+<p>The historical Language Atlas concept proposed a 27-part construction from three groups of three values.</p>
+<p>The current module makes an important distinction:</p>
+<p><strong>Nine axes form the primary Structural Profile.</strong></p>
+<p>A possible:</p>
+<p><code>3 × 3 × 3 = 27</code></p>
+<p>construction is treated as an <strong>optional derived interaction layer</strong>, not automatically as 27 independently observed dimensions.</p>
+<p>Conceptually:</p>
+<p><code>Semantic Orientation ⊗ Realization Structure ⊗ Signal Condition</code></p>
+<p>may produce up to 27 interaction cells.</p>
+<p>No canonical interaction function or numerical scoring rule is currently defined.</p>
+<p>The interaction layer therefore remains experimental and optional.</p>
+<hr>
+<h2 id="operators">Operators</h2>
+<p>The current provisional operator set is:</p>
+<ul>
+<li><code>observe</code></li>
+<li><code>identify</code></li>
+<li><code>contextualize</code></li>
+<li><code>profile</code></li>
+<li><code>interpret</code></li>
+<li><code>compare</code></li>
+<li><code>revise</code></li>
+</ul>
+<p>These operators correspond to transitions through the processing grammar.</p>
+<p>They are intended to make analytical transformations explicit.</p>
+<p>For example:</p>
+<p><code>Source --observe→ Observation</code></p>
+<p><code>Observation --identify→ CEU</code></p>
+<p><code>Observation + CEU --contextualize→ Context Envelope</code></p>
+<p><code>CEU + Context Envelope --profile→ Structural Profile</code></p>
+<p><code>Observation + CEU + Context Envelope + Profile --interpret→ Interpretation</code></p>
+<p><code>Compatible Artifacts + Alignment Criteria --compare→ Comparison</code></p>
+<p><code>Existing Analytical Artifact + Evidence --revise→ Revised Artifact</code></p>
+<p>Operator definitions, inputs, outputs, and invariants are specified in <code>grammar.md</code>.</p>
+<p>Machine-readable output contracts are maintained under <code>schema/operators/</code>.</p>
+<hr>
+<h2 id="observation-before-interpretation">Observation Before Interpretation</h2>
+<p>A central rule of the Language Atlas is that observation and interpretation remain distinguishable.</p>
+<p>For example, an observation may establish that:</p>
+<blockquote>
+<p>an acoustic signal occurred and was followed by a behavioral change.</p>
+</blockquote>
+<p>That observation does not by itself establish that:</p>
+<blockquote>
+<p>the signal meant danger.</p>
+</blockquote>
+<p>The second statement is an interpretation requiring additional evidence.</p>
+<p>This distinction is especially important when working across species, cultures, languages, symbolic systems, or computational environments.</p>
+<hr>
+<h2 id="context-matters">Context Matters</h2>
+<p>A structural annotation is evaluated within a declared <strong>Context Envelope</strong>.</p>
+<p>Relevant context may include:</p>
+<ul>
+<li>source or producer,</li>
+<li>observer,</li>
+<li>recipient or audience,</li>
+<li>species,</li>
+<li>linguistic or cultural community,</li>
+<li>environment,</li>
+<li>time,</li>
+<li>modality,</li>
+<li>communication channel,</li>
+<li>surrounding expressions,</li>
+<li>prior interactions,</li>
+<li>computational environment.</li>
+</ul>
+<p>The same apparent expression may reasonably receive different annotations in different contexts.</p>
+<p>Context recorded from evidence should remain distinguishable from context inferred during analysis.</p>
+<hr>
+<h2 id="provenance-and-uncertainty">Provenance and Uncertainty</h2>
+<p>Every analytical layer should retain a traceable path toward its supporting evidence.</p>
+<p>Conceptually:</p>
+<p><code>Interpretation → Profile → Context → CEU → Observation → Source</code></p>
+<p>Derived structures may add transformations, but they should not sever that chain.</p>
+<p>Uncertainty is also allowed to propagate.</p>
+<p>An uncertain observation does not become certain simply because additional analytical operations have been performed on it.</p>
+<p>The module therefore treats provenance and uncertainty as structural information rather than optional commentary.</p>
+<hr>
+<h2 id="animal-communication-as-a-boundary-test">Animal Communication as a Boundary Test</h2>
+<p>Animal communication is more than an example for the Language Atlas. It is an important boundary test.</p>
+<p>A useful general communication grammar should be able to represent an observed:</p>
+<ul>
+<li>call,</li>
+<li>gesture,</li>
+<li>posture,</li>
+<li>visual display,</li>
+<li>chemical signal,</li>
+<li>tactile signal,</li>
+<li>acoustic pattern,</li>
+<li>behavioral response,</li>
+<li>or multimodal event</li>
+</ul>
+<p>without first converting it into a human sentence.</p>
+<p>The module therefore preserves several important distinctions:</p>
+<p><code>Observed Signal ≠ Human Translation</code></p>
+<p><code>Observed Response ≠ Proven Meaning</code></p>
+<p><code>Correlation ≠ Proven Communicative Intent</code></p>
+<p>An interpretation may eventually propose a communicative function or meaning, but the interpretation must remain traceable to its evidence and context.</p>
+<p>Unknown communicative function remains a legitimate result.</p>
+<hr>
+<h2 id="cross-domain-comparison">Cross-Domain Comparison</h2>
+<p>A common grammar allows different kinds of systems to be examined through common structural questions.</p>
+<p>It does not make those systems equivalent.</p>
+<p>Before comparison, the analyst should declare:</p>
+<ul>
+<li>what is being compared,</li>
+<li>which properties are considered alignable,</li>
+<li>why those properties are being aligned,</li>
+<li>what contextual differences matter,</li>
+<li>which properties cannot reasonably be compared.</li>
+</ul>
+<p>A comparison may conclude that meaningful alignment cannot be established.</p>
+<p>That is a valid outcome.</p>
+<hr>
+<h2 id="validation-principles">Validation Principles</h2>
+<p>The module currently adopts the following working constraints:</p>
+<p><strong>No annotation or score without context.</strong></p>
+<p><strong>No interpretation without provenance.</strong></p>
+<p><strong>No comparison without declared alignment criteria.</strong></p>
+<p><strong>No derived value presented as direct observation.</strong></p>
+<p><strong>No semantic claim beyond the available evidence.</strong></p>
+<p><strong>No structural similarity presumed to establish semantic equivalence.</strong></p>
+<p><strong>No forced completion of an incomplete profile.</strong></p>
+<p><strong>No revision by erasure.</strong></p>
+<p><strong>Unknown remains a valid result.</strong></p>
+<hr>
+<h2 id="module-structure">Module Structure</h2>
+<p>The working module is organized around human-readable grammar, machine-readable schemas, examples, validation, and preserved lineage.</p>
+<p><code>README.md</code><br>
+Module overview and entry point.</p>
+<p><code>grammar.md</code><br>
+Definitions of the processing grammar, structural axes, operators, and invariants.</p>
+<p><code>scoring-rubric.md</code><br>
+Annotation and scoring conventions, including uncertainty and the proposed derived interaction layer.</p>
+<p><code>module.json</code><br>
+Machine-readable module identity, scope, status, and resource map.</p>
+<p><code>l_Source.md</code><br>
+Preserved historical source material from the early Language Atlas concept.</p>
+<p><code>LINEAGE.md</code><br>
+Documents how the historical concept developed into the current module.</p>
+<p><code>schema/</code><br>
+Machine-readable data and operator contracts.</p>
+<p><code>examples/</code><br>
+Domain examples illustrating use of the grammar.</p>
+<p><code>validation/</code><br>
+Validation examples, schemas, checks, and review criteria.</p>
+<hr>
+<h2 id="historical-source">Historical Source</h2>
+<p>The original Language Atlas material is preserved in <code>l_Source.md</code>.</p>
+<p>It should be treated as <strong>historical lineage</strong>, not as the current canonical specification.</p>
+<p>Earlier terminology, dimensional claims, scoring ideas, and interpretations may differ from the current module.</p>
+<p>Significant changes between the historical concept and the evolving grammar should be documented in <code>LINEAGE.md</code> rather than rewriting the source retrospectively.</p>
+<hr>
+<h2 id="current-status">Current Status</h2>
+<p>The Language Atlas is currently <strong>provisional and experimental</strong>.</p>
+<p>In particular, the following remain under review:</p>
+<ul>
+<li>the names and boundaries of the nine primary axes;</li>
+<li>the operational definition of Resonance;</li>
+<li>annotation and scoring scales;</li>
+<li>the optional 27-cell interaction operation;</li>
+<li>domain-specific adaptations;</li>
+<li>machine-readable operator contracts;</li>
+<li>schema alignment;</li>
+<li>example coverage;</li>
+<li>broader TriadicFrameworks canon alignment.</li>
+</ul>
+<p>The current files should therefore be read as a testable proposal rather than as a settled scientific model.</p>
+<hr>
+<h2 id="review-path">Review Path</h2>
+<p>Before the module is considered complete, it should undergo a full review of:</p>
+<ol>
+<li>grammar and terminology;</li>
+<li>operator definitions and transitions;</li>
+<li>annotation and scoring semantics;</li>
+<li>schemas;</li>
+<li>validation behavior;</li>
+<li>human-language examples;</li>
+<li>animal-communication examples;</li>
+<li>programming and symbolic-system examples;</li>
+<li>cross-domain comparison;</li>
+<li>lineage;</li>
+<li>broader TriadicFrameworks canon alignment.</li>
+</ol>
+<p>The goal is not merely to make the pieces internally consistent.</p>
+<p>The final review should also ask whether the grammar is <strong>useful, falsifiable where appropriate, transparent about uncertainty, and disciplined enough to prevent the framework from claiming more than its evidence supports</strong>.</p>
   </main>
 </body>
 </html>

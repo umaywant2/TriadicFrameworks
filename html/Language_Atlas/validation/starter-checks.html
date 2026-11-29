@@ -1,0 +1,1068 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Language_Atlas/validation/starter-checks.md">
+  <title>Language Atlas — Validation Checklist</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Language_Atlas/validation/starter-checks.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Language_Atlas/validation/starter-checks.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="language-atlas-validation-checklist">Language Atlas — Validation Checklist</h1>
+<blockquote>
+<p><strong>Status:</strong> Provisional review checklist.<br>
+Passing this checklist does not by itself make the Language Atlas canonical.</p>
+</blockquote>
+<p>This checklist tests the Language Atlas against its current grammar, annotation rubric, schemas, validation fixtures, evidentiary boundaries, domain boundaries, and lineage.</p>
+<p>A checkmark means that the specific condition was examined and satisfied.</p>
+<p>It does not establish:</p>
+<ul>
+<li>scientific validity;</li>
+<li>semantic truth;</li>
+<li>communicative intent;</li>
+<li>complete translation equivalence;</li>
+<li>cross-domain equivalence;</li>
+<li>canonical status.</li>
+</ul>
+<p>Validation should fail visibly rather than silently repair unsupported analytical claims.</p>
+<hr>
+<h1 id="1-module-structure">1. Module Structure</h1>
+<ul>
+<li>[ ] <code>README.md</code> exists and describes the current module.</li>
+<li>[ ] <code>grammar.md</code> defines the current working grammar.</li>
+<li>[ ] <code>scoring-rubric.md</code> defines annotation and scoring behavior.</li>
+<li>[ ] <code>module.json</code> is valid JSON.</li>
+<li>[ ] <code>LINEAGE.md</code> records material conceptual changes.</li>
+<li>[ ] <code>l_Source.md</code> remains identifiable as historical source material.</li>
+<li>[ ] Canonical CEU and Context Envelope schemas exist.</li>
+<li>[ ] All seven operator output schemas exist.</li>
+<li>[ ] All seven operator validation fixtures exist.</li>
+<li>[ ] <code>invalid-cases.md</code> documents negative cases.</li>
+<li>[ ] Referenced module paths resolve to their intended resources.</li>
+<li>[ ] Provisional and experimental artifacts remain clearly identified.</li>
+</ul>
+<hr>
+<h1 id="2-historical-source-integrity">2. Historical Source Integrity</h1>
+<ul>
+<li>[ ] <code>l_Source.md</code> remains recognizable as the historical source.</li>
+<li>[ ] Historical claims are not silently promoted to current claims.</li>
+<li>[ ] Historical terminology remains distinguishable from current terminology.</li>
+<li>[ ] Significant conceptual changes are documented in <code>LINEAGE.md</code>.</li>
+<li>[ ] Rejected ideas are identified as rejected where relevant.</li>
+<li>[ ] Generalized ideas are identified as generalized.</li>
+<li>[ ] Constrained ideas are identified as constrained.</li>
+<li>[ ] Historical dimensional claims are not inherited without renewed justification.</li>
+<li>[ ] Current documents do not retroactively rewrite the historical source.</li>
+</ul>
+<hr>
+<h1 id="3-core-processing-grammar">3. Core Processing Grammar</h1>
+<p>The current provisional sequence is:</p>
+<p><code>Source → Observation → CEU → Context Envelope → Structural Profile → Interpretation → Comparison → Revision</code></p>
+<ul>
+<li>[ ] Every grammar object has a defined role.</li>
+<li>[ ] The object sequence is consistent across module documentation.</li>
+<li>[ ] Processing may stop before the final stage.</li>
+<li>[ ] Incomplete processing does not require fabricated information.</li>
+<li>[ ] Unknown and unresolved outcomes are valid.</li>
+<li>[ ] Newly introduced information can be distinguished from inherited information.</li>
+<li>[ ] Downstream processing does not silently rewrite upstream evidence.</li>
+</ul>
+<hr>
+<h1 id="4-source">4. Source</h1>
+<ul>
+<li>[ ] Source establishes provenance rather than Interpretation.</li>
+<li>[ ] Direct and secondary sources can be distinguished.</li>
+<li>[ ] Synthetic sources can be identified.</li>
+<li>[ ] Relevant transformations can be recorded.</li>
+<li>[ ] Relevant source limitations can be represented.</li>
+<li>[ ] Unknown source properties can remain unknown.</li>
+</ul>
+<h3 id="invariant">Invariant</h3>
+<ul>
+<li>[ ] <code>Source ≠ Interpretation</code></li>
+</ul>
+<hr>
+<h1 id="5-observation">5. Observation</h1>
+<ul>
+<li>[ ] Observation remains distinct from Interpretation.</li>
+<li>[ ] Observation records available evidence before semantic claims.</li>
+<li>[ ] Observation references at least one Source.</li>
+<li>[ ] Acquisition method can be recorded.</li>
+<li>[ ] Observer can be represented when known.</li>
+<li>[ ] Instrument can be represented when applicable.</li>
+<li>[ ] Temporal conditions can be represented.</li>
+<li>[ ] Environmental conditions can be represented.</li>
+<li>[ ] Observed elements can be represented before CEU identification.</li>
+<li>[ ] Transformations can be recorded.</li>
+<li>[ ] Possible information loss during transformation can be recorded.</li>
+<li>[ ] Known limitations can be retained.</li>
+<li>[ ] Uncertainty can be represented.</li>
+<li>[ ] Interpretation is not embedded as an Observation property.</li>
+<li>[ ] Later analysis does not rewrite the original Observation.</li>
+</ul>
+<h3 id="invariants">Invariants</h3>
+<ul>
+<li>[ ] <code>Observation ≠ Interpretation</code></li>
+<li>[ ] <code>Observation ≠ Meaning</code></li>
+</ul>
+<hr>
+<h1 id="6-communicative-expression-unit">6. Communicative Expression Unit</h1>
+<p>The canonical CEU contract is defined by:</p>
+<p><code>schema/expression-unit.schema.json</code></p>
+<ul>
+<li>[ ] Every CEU has a stable <code>ceu_id</code>.</li>
+<li>[ ] Every CEU references at least one supporting Observation.</li>
+<li>[ ] CEU type remains extensible rather than universally enumerated.</li>
+<li>[ ] Representation is structured rather than flattened.</li>
+<li>[ ] Representation can identify whether it is the original Expression.</li>
+<li>[ ] Representation transformations can be documented.</li>
+<li>[ ] CEU modalities can be represented.</li>
+<li>[ ] CEU boundaries can be documented.</li>
+<li>[ ] CEU provenance can be represented.</li>
+<li>[ ] CEU uncertainty can be represented.</li>
+<li>[ ] Meaning is represented as an evidence-qualified claim.</li>
+<li>[ ] Communicative intent is represented as an evidence-qualified claim.</li>
+<li>[ ] Unknown Meaning uses <code>value: null</code>.</li>
+<li>[ ] Unknown communicative intent uses <code>value: null</code>.</li>
+<li>[ ] CEU qualification does not require proven Meaning.</li>
+<li>[ ] CEU qualification does not require proven communicative intent.</li>
+</ul>
+<h3 id="invariants_1">Invariants</h3>
+<ul>
+<li>[ ] <code>CEU ≠ Human Word</code></li>
+<li>[ ] <code>CEU ≠ Proven Communication</code></li>
+<li>[ ] <code>CEU ≠ Proven Meaning</code></li>
+<li>[ ] <code>Expression ≠ Representation</code></li>
+</ul>
+<hr>
+<h1 id="7-context-envelope">7. Context Envelope</h1>
+<p>The canonical Context Envelope contract is defined by:</p>
+<p><code>schema/observation-context.schema.json</code></p>
+<ul>
+<li>[ ] Every Context Envelope has a stable <code>context_id</code>.</li>
+<li>[ ] Context references applicable Observations.</li>
+<li>[ ] Context references applicable CEUs.</li>
+<li>[ ] Context scope is explicitly represented.</li>
+<li>[ ] Context fields may carry evidentiary status.</li>
+<li>[ ] Source or producer can be represented.</li>
+<li>[ ] Observer can be represented.</li>
+<li>[ ] Recipient can remain unknown.</li>
+<li>[ ] Audience can remain unknown.</li>
+<li>[ ] Affected system can be represented without implying recipient status.</li>
+<li>[ ] Species can be represented where relevant.</li>
+<li>[ ] Linguistic context can be represented.</li>
+<li>[ ] Cultural context can be represented.</li>
+<li>[ ] Computational context can be represented.</li>
+<li>[ ] Location can be represented.</li>
+<li>[ ] Temporal context can be represented.</li>
+<li>[ ] Channel can be represented.</li>
+<li>[ ] Modality can be represented.</li>
+<li>[ ] Environment can be represented.</li>
+<li>[ ] Surrounding expressions can be represented.</li>
+<li>[ ] Prior interactions can be represented.</li>
+<li>[ ] Experimental conditions can be represented.</li>
+<li>[ ] Observer effects can be represented.</li>
+<li>[ ] Observed context remains separate from inferred context.</li>
+<li>[ ] Unknown contextual values use <code>value: null</code>.</li>
+<li>[ ] Provenance can be retained.</li>
+<li>[ ] Uncertainty can be retained.</li>
+<li>[ ] Material context changes do not silently rewrite earlier context.</li>
+</ul>
+<h3 id="invariant_1">Invariant</h3>
+<ul>
+<li>[ ] <code>Same CEU + Different Context → Potentially Different Profile</code></li>
+</ul>
+<hr>
+<h1 id="8-knowledge-state-semantics">8. Knowledge-State Semantics</h1>
+<p>Validate the distinction:</p>
+<p><code>Unknown ≠ Absent ≠ Zero ≠ Not Applicable ≠ Not Evaluated</code></p>
+<ul>
+<li>[ ] Unknown means available evidence is insufficient.</li>
+<li>[ ] Absent means evidence supports absence within scope.</li>
+<li>[ ] Zero is used only where an explicit quantitative scale applies.</li>
+<li>[ ] Not applicable means the property does not meaningfully apply.</li>
+<li>[ ] Not evaluated means evaluation has not occurred.</li>
+<li>[ ] Unknown is not represented as the literal property value <code>"unknown"</code> where the schema defines epistemic state separately.</li>
+<li>[ ] Unknown is not silently converted to zero.</li>
+<li>[ ] Not evaluated is not silently converted to absent.</li>
+<li>[ ] Missing values are not fabricated for completeness.</li>
+</ul>
+<hr>
+<h1 id="9-evidentiary-states">9. Evidentiary States</h1>
+<p>Current evidentiary states are:</p>
+<ul>
+<li>observed;</li>
+<li>assigned;</li>
+<li>inferred;</li>
+<li>derived;</li>
+<li>unknown;</li>
+<li>not applicable;</li>
+<li>not evaluated.</li>
+</ul>
+<p>Validate that:</p>
+<ul>
+<li>[ ] Observed values require observational support.</li>
+<li>[ ] Assigned values can identify their classification basis.</li>
+<li>[ ] Inferred values remain distinguishable from observed values.</li>
+<li>[ ] Derived values remain distinguishable from primary values.</li>
+<li>[ ] Derived values remain traceable to inputs and method.</li>
+<li>[ ] Unknown remains legal.</li>
+<li>[ ] Not applicable remains legal.</li>
+<li>[ ] Not evaluated remains legal.</li>
+<li>[ ] Downstream operators do not silently strengthen evidentiary status.</li>
+</ul>
+<hr>
+<h1 id="10-structural-profile-shape">10. Structural Profile Shape</h1>
+<p>A Structural Profile contains:</p>
+<p><code>Semantic Orientation = Being | Knowing | Meaning</code></p>
+<p><code>Realization Structure = Expression | Representation | Relation</code></p>
+<p><code>Signal Condition = Clarity | Noise | Resonance</code></p>
+<ul>
+<li>[ ] Structural Profile has a stable <code>profile_id</code>.</li>
+<li>[ ] Profile references applicable CEUs.</li>
+<li>[ ] Profile references applicable Context Envelopes.</li>
+<li>[ ] All nine axis slots are structurally represented.</li>
+<li>[ ] All nine axes need not contain substantive values.</li>
+<li>[ ] Every substantive annotation has an evidentiary state.</li>
+<li>[ ] Annotation basis can be retained.</li>
+<li>[ ] Supporting evidence can be retained.</li>
+<li>[ ] Method can be retained.</li>
+<li>[ ] Uncertainty can be retained.</li>
+<li>[ ] Profile provenance can be retained.</li>
+<li>[ ] Profile-level limitations can be represented.</li>
+</ul>
+<h3 id="completeness-principle">Completeness principle</h3>
+<ul>
+<li>[ ] <code>Incomplete but explicit &gt; complete but fabricated</code></li>
+</ul>
+<hr>
+<h1 id="11-being">11. Being</h1>
+<ul>
+<li>[ ] Being concerns identity, existence, presence, state, or condition.</li>
+<li>[ ] Being remains evidence-bound.</li>
+<li>[ ] Unsupported entities are not manufactured.</li>
+<li>[ ] Being does not silently substitute for Meaning.</li>
+<li>[ ] Being may remain unknown or unevaluated.</li>
+</ul>
+<hr>
+<h1 id="12-knowing">12. Knowing</h1>
+<ul>
+<li>[ ] Knowing concerns information, distinction, recognition, evidence, or epistemic relationship.</li>
+<li>[ ] Knowing does not automatically imply consciousness.</li>
+<li>[ ] Knowing does not automatically imply subjective awareness.</li>
+<li>[ ] Knowing does not automatically imply belief.</li>
+<li>[ ] Knowing does not automatically imply comprehension.</li>
+<li>[ ] Computational information structure is not presented as proof of machine consciousness.</li>
+</ul>
+<hr>
+<h1 id="13-meaning">13. Meaning</h1>
+<ul>
+<li>[ ] Meaning remains context-bound.</li>
+<li>[ ] Conventional Meaning can be represented.</li>
+<li>[ ] Formal Meaning can be represented.</li>
+<li>[ ] Contextual Meaning can be represented.</li>
+<li>[ ] Inferred Meaning remains identifiable as inferred.</li>
+<li>[ ] Disputed Meaning can remain disputed.</li>
+<li>[ ] Unknown Meaning can remain unknown.</li>
+<li>[ ] Observed response does not automatically establish Meaning.</li>
+<li>[ ] Translation does not automatically establish semantic identity.</li>
+<li>[ ] Correlation does not automatically establish Meaning.</li>
+<li>[ ] Meaning claims do not exceed supporting evidence.</li>
+</ul>
+<h3 id="invariant_2">Invariant</h3>
+<ul>
+<li>[ ] <code>Observed Response ≠ Proven Meaning</code></li>
+</ul>
+<hr>
+<h1 id="14-expression-representation-and-relation">14. Expression, Representation, and Relation</h1>
+<h2 id="expression">Expression</h2>
+<ul>
+<li>[ ] Expression records realization rather than presumed Meaning.</li>
+<li>[ ] Multiple modalities can be represented.</li>
+<li>[ ] Expression remains distinguishable from later representations.</li>
+</ul>
+<h2 id="representation">Representation</h2>
+<ul>
+<li>[ ] Representation remains traceable toward its source where possible.</li>
+<li>[ ] Transcription remains distinct from source Expression.</li>
+<li>[ ] Translation remains distinct from source Expression.</li>
+<li>[ ] Recording remains distinct from original event.</li>
+<li>[ ] Transformation and information loss can be represented.</li>
+</ul>
+<h2 id="relation">Relation</h2>
+<ul>
+<li>[ ] Sequence can be represented.</li>
+<li>[ ] Temporal Relation can be represented.</li>
+<li>[ ] Dependency can be represented.</li>
+<li>[ ] Grammar or syntax can be represented where appropriate.</li>
+<li>[ ] Response Relation can be represented.</li>
+<li>[ ] Structural Relation does not automatically establish semantic Relation.</li>
+</ul>
+<h3 id="invariants_2">Invariants</h3>
+<ul>
+<li>[ ] <code>Expression ≠ Representation</code></li>
+<li>[ ] <code>Representation ≠ Meaning</code></li>
+</ul>
+<hr>
+<h1 id="15-clarity">15. Clarity</h1>
+<ul>
+<li>[ ] Clarity identifies what is being evaluated.</li>
+<li>[ ] Clarity remains context-dependent.</li>
+<li>[ ] Signal clarity can be distinguished from representational clarity.</li>
+<li>[ ] Representational clarity can be distinguished from interpretive clarity.</li>
+<li>[ ] Ambiguity can be retained.</li>
+<li>[ ] Clarity does not establish correctness.</li>
+</ul>
+<hr>
+<h1 id="16-noise">16. Noise</h1>
+<ul>
+<li>[ ] Noise may identify physical interference.</li>
+<li>[ ] Noise may identify environmental interference.</li>
+<li>[ ] Noise may identify observational or instrumental interference.</li>
+<li>[ ] Noise may identify representational loss.</li>
+<li>[ ] Noise may identify transcriptional or translational loss.</li>
+<li>[ ] Noise may identify interpretive ambiguity.</li>
+<li>[ ] Noise does not establish absence of communication.</li>
+<li>[ ] Low Noise does not establish correct interpretation.</li>
+</ul>
+<hr>
+<h1 id="17-resonance">17. Resonance</h1>
+<p>Resonance remains explicitly provisional.</p>
+<ul>
+<li>[ ] Substantive Resonance annotations declare a relationship type.</li>
+<li>[ ] Substantive Resonance annotations describe the relationship.</li>
+<li>[ ] Structural correspondence can be represented.</li>
+<li>[ ] Temporal coordination can be represented.</li>
+<li>[ ] Repeated response can be represented.</li>
+<li>[ ] Behavioral response can be represented.</li>
+<li>[ ] Pattern reinforcement can be represented.</li>
+<li>[ ] Contextual correspondence can be represented.</li>
+<li>[ ] Candidate Resonance types are not automatically treated as equivalent.</li>
+<li>[ ] Resonance does not silently replace Meaning.</li>
+<li>[ ] Resonance is not an undefined measure of importance.</li>
+<li>[ ] Resonance is not an undefined emotional-impact score.</li>
+<li>[ ] Resonance is not automatically equivalent to successful communication.</li>
+<li>[ ] Resonance may remain not evaluated.</li>
+</ul>
+<hr>
+<h1 id="18-numerical-scoring">18. Numerical Scoring</h1>
+<ul>
+<li>[ ] Annotation remains the primary evaluation mechanism.</li>
+<li>[ ] Numerical scoring remains optional.</li>
+<li>[ ] Numerical values require a declared scale.</li>
+<li>[ ] Numerical values require a declared method.</li>
+<li>[ ] Scale meaning is explicitly defined.</li>
+<li>[ ] Units can be represented where applicable.</li>
+<li>[ ] Decimal precision is not treated as evidence of scientific precision.</li>
+<li>[ ] Domain-specific scales do not silently redefine general axes.</li>
+</ul>
+<h3 id="invariants_3">Invariants</h3>
+<ul>
+<li>[ ] <code>Annotation ≠ Measurement</code></li>
+<li>[ ] <code>Number ≠ Measurement merely because it has decimals</code></li>
+<li>[ ] <code>No score without a defined scale</code></li>
+</ul>
+<hr>
+<h1 id="19-provenance">19. Provenance</h1>
+<p>Target conceptual chain:</p>
+<p><code>Interpretation → Profile → Context → CEU → Observation → Source</code></p>
+<ul>
+<li>[ ] Observation traces toward Source.</li>
+<li>[ ] CEU traces toward Observation.</li>
+<li>[ ] Context traces toward Observation and CEU.</li>
+<li>[ ] Profile traces toward CEU, Context, and Observation.</li>
+<li>[ ] Interpretation traces toward Observation, CEU, Context, and applicable Profile.</li>
+<li>[ ] Comparison identifies the artifacts compared.</li>
+<li>[ ] Revision identifies prior artifact state and revision evidence.</li>
+<li>[ ] Derived values identify supporting inputs.</li>
+<li>[ ] Known provenance gaps remain explicit.</li>
+</ul>
+<hr>
+<h1 id="20-uncertainty">20. Uncertainty</h1>
+<ul>
+<li>[ ] Observation uncertainty can be represented.</li>
+<li>[ ] CEU uncertainty can be represented.</li>
+<li>[ ] Context uncertainty can be represented.</li>
+<li>[ ] Annotation uncertainty can be represented.</li>
+<li>[ ] Profile uncertainty can be represented.</li>
+<li>[ ] Interpretation uncertainty can be represented.</li>
+<li>[ ] Comparison uncertainty can be represented.</li>
+<li>[ ] Revision uncertainty can be represented.</li>
+<li>[ ] Conflicting evidence can remain visible.</li>
+<li>[ ] Alternative interpretations may retain separate uncertainty.</li>
+<li>[ ] Downstream operations do not silently discard uncertainty.</li>
+<li>[ ] Changes in uncertainty have an identifiable basis.</li>
+</ul>
+<h3 id="invariant_3">Invariant</h3>
+<ul>
+<li>[ ] <code>Uncertain Input → Derived Result carrying relevant uncertainty</code></li>
+</ul>
+<hr>
+<h1 id="21-observe">21. <code>observe</code></h1>
+<p>Expected transition:</p>
+<p><code>Source --observe→ Observation</code></p>
+<ul>
+<li>[ ] Source input is identified.</li>
+<li>[ ] Observation output has stable identity.</li>
+<li>[ ] Source linkage is preserved.</li>
+<li>[ ] Acquisition is structured.</li>
+<li>[ ] Observed elements can remain pre-CEU.</li>
+<li>[ ] Transformations can be represented.</li>
+<li>[ ] Limitations can be represented.</li>
+<li>[ ] Provenance is required.</li>
+<li>[ ] Uncertainty is required.</li>
+<li>[ ] Meaning is not manufactured.</li>
+<li>[ ] Communicative intent is not manufactured.</li>
+<li>[ ] Interpretation is not embedded into Observation.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<hr>
+<h1 id="22-identify">22. <code>identify</code></h1>
+<p>Expected transition:</p>
+<p><code>Observation --identify→ CEU</code></p>
+<ul>
+<li>[ ] Output delegates to the canonical CEU schema.</li>
+<li>[ ] CEU has stable identity.</li>
+<li>[ ] CEU references supporting Observation.</li>
+<li>[ ] Representation is structured.</li>
+<li>[ ] CEU boundary can be documented.</li>
+<li>[ ] Meaning can remain unknown.</li>
+<li>[ ] Communicative intent can remain unknown.</li>
+<li>[ ] CEU provenance is retained.</li>
+<li>[ ] CEU uncertainty is retained.</li>
+<li>[ ] Identification does not establish communication.</li>
+<li>[ ] Identification does not establish Meaning.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<hr>
+<h1 id="23-contextualize">23. <code>contextualize</code></h1>
+<p>Expected transition:</p>
+<p><code>Observation + CEU --contextualize→ Context Envelope</code></p>
+<ul>
+<li>[ ] Output delegates to the canonical Context Envelope schema.</li>
+<li>[ ] Observation linkage is retained.</li>
+<li>[ ] CEU linkage is retained.</li>
+<li>[ ] Context scope is explicit.</li>
+<li>[ ] Observed and inferred context remain distinct.</li>
+<li>[ ] Unknown recipient remains legal.</li>
+<li>[ ] Affected system does not imply intended recipient.</li>
+<li>[ ] Provenance is retained.</li>
+<li>[ ] Uncertainty is retained.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<hr>
+<h1 id="24-profile">24. <code>profile</code></h1>
+<p>Expected transition:</p>
+<p><code>CEU + Context Envelope + Evidence --profile→ Structural Profile</code></p>
+<ul>
+<li>[ ] Output contains stable Profile identity.</li>
+<li>[ ] CEU linkage is explicit.</li>
+<li>[ ] Context linkage is explicit.</li>
+<li>[ ] Nine axis slots remain stable.</li>
+<li>[ ] Unknown uses null value where required.</li>
+<li>[ ] Not-evaluated uses null value where required.</li>
+<li>[ ] Assigned values can identify basis.</li>
+<li>[ ] Inferred values can identify basis.</li>
+<li>[ ] Derived values require method and evidence.</li>
+<li>[ ] Numerical values require scale and method.</li>
+<li>[ ] Resonance receives additional structural safeguards.</li>
+<li>[ ] Provenance is retained.</li>
+<li>[ ] Uncertainty is retained.</li>
+<li>[ ] Unsupported axes are not artificially populated.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<hr>
+<h1 id="25-interpret">25. <code>interpret</code></h1>
+<p>Expected transition:</p>
+<p><code>Observation + CEU + Context + Profile --interpret→ Interpretation</code></p>
+<ul>
+<li>[ ] Interpretation has stable identity.</li>
+<li>[ ] Supporting Observations are explicit.</li>
+<li>[ ] CEUs are explicit.</li>
+<li>[ ] Context Envelopes are explicit.</li>
+<li>[ ] Profiles can be explicitly linked.</li>
+<li>[ ] Meaning is evidence-qualified.</li>
+<li>[ ] Communicative intent is evidence-qualified.</li>
+<li>[ ] Interpretive Meaning/intent are not marked observed.</li>
+<li>[ ] Unknown Meaning uses null value.</li>
+<li>[ ] Unknown intent uses null value.</li>
+<li>[ ] Assumptions can be recorded.</li>
+<li>[ ] Alternative interpretations can coexist.</li>
+<li>[ ] Counterevidence can be recorded.</li>
+<li>[ ] Provenance is required.</li>
+<li>[ ] Uncertainty is required.</li>
+<li>[ ] Interpretation does not rewrite Observation.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<hr>
+<h1 id="26-compare">26. <code>compare</code></h1>
+<p>Expected transition:</p>
+<p><code>Compatible Artifacts + Alignment Criteria --compare→ Comparison</code></p>
+<ul>
+<li>[ ] Comparison has stable identity.</li>
+<li>[ ] At least two compared artifacts are identified.</li>
+<li>[ ] Artifact types are identified.</li>
+<li>[ ] Artifact contexts can be identified.</li>
+<li>[ ] Artifact domains can be identified.</li>
+<li>[ ] At least one alignment criterion is declared.</li>
+<li>[ ] Alignment basis is declared.</li>
+<li>[ ] Aligned properties are evidence-qualified.</li>
+<li>[ ] Differences are evidence-qualified.</li>
+<li>[ ] Non-comparable properties can remain non-comparable.</li>
+<li>[ ] Unresolved properties can remain unresolved.</li>
+<li>[ ] Semantic equivalence is represented as an evidence-qualified assessment.</li>
+<li>[ ] <code>established</code> semantic equivalence requires basis and supporting evidence.</li>
+<li>[ ] Structural similarity alone does not establish semantic equivalence.</li>
+<li>[ ] Missing values are not fabricated for symmetry.</li>
+<li>[ ] Provenance is required.</li>
+<li>[ ] Uncertainty is required.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<h3 id="invariant_4">Invariant</h3>
+<ul>
+<li>[ ] <code>Structural Similarity ≠ Semantic Equivalence</code></li>
+</ul>
+<hr>
+<h1 id="27-revise">27. <code>revise</code></h1>
+<p>Expected transition:</p>
+<p><code>Existing Analytical Artifact + Evidence --revise→ Revised Artifact + Lineage</code></p>
+<ul>
+<li>[ ] Revision has stable identity.</li>
+<li>[ ] Revision target is identified.</li>
+<li>[ ] Target artifact type is identified.</li>
+<li>[ ] Superseded artifacts are identified.</li>
+<li>[ ] Previous state is retained.</li>
+<li>[ ] Revised state is retained.</li>
+<li>[ ] Explicit changes are recorded.</li>
+<li>[ ] Change type is declared.</li>
+<li>[ ] Reason for each material change can be represented.</li>
+<li>[ ] Revision evidence is explicit.</li>
+<li>[ ] Overall revision reason is explicit.</li>
+<li>[ ] Revision status is explicit.</li>
+<li>[ ] Original Observation preservation is asserted.</li>
+<li>[ ] Provenance is required.</li>
+<li>[ ] Uncertainty is required.</li>
+<li>[ ] Promotion to <code>observed</code> requires supporting evidence.</li>
+<li>[ ] Revision does not erase prior analytical state.</li>
+<li>[ ] Revision does not rewrite historical Observation.</li>
+<li>[ ] Valid fixture conforms to the current output contract.</li>
+<li>[ ] Invalid cases document prohibited behavior.</li>
+</ul>
+<h3 id="invariant_5">Invariant</h3>
+<ul>
+<li>[ ] <code>Revision ≠ Erasure</code></li>
+</ul>
+<hr>
+<h1 id="28-operator-fixture-integration">28. Operator Fixture Integration</h1>
+<p>For each valid fixture:</p>
+<ul>
+<li>[ ] <code>$schema</code> resolves to <code>schema/operator-example.schema.json</code>.</li>
+<li>[ ] <code>example_id</code> follows the validation identifier convention.</li>
+<li>[ ] Operator is recognized.</li>
+<li>[ ] Input conforms to the current fixture input contract.</li>
+<li>[ ] Output resolves through the appropriate standalone output schema.</li>
+<li>[ ] Validation assertions match the operator invariant.</li>
+<li>[ ] Fixture is explicitly synthetic.</li>
+<li>[ ] Fixture does not claim scientific evidence.</li>
+<li>[ ] Provenance is internally coherent.</li>
+<li>[ ] Referenced identifiers are internally coherent.</li>
+<li>[ ] Uncertainty is retained.</li>
+<li>[ ] No undocumented grammar construct is introduced.</li>
+</ul>
+<hr>
+<h1 id="29-operator-input-normalization-review">29. Operator Input Normalization Review</h1>
+<p>The current fixture envelope still contains several early simplified input contracts.</p>
+<p>Review whether to promote or normalize:</p>
+<ul>
+<li>[ ] <code>observe.input.source</code> against a standalone Source schema.</li>
+<li>[ ] <code>identify.input.observed_element</code> against a structured observed-element contract.</li>
+<li>[ ] <code>contextualize.input</code> against Observation and CEU references.</li>
+<li>[ ] <code>profile.input</code> to include explicit evidence references.</li>
+<li>[ ] <code>interpret.input</code> to optionally or explicitly include <code>profile_id</code>.</li>
+<li>[ ] <code>compare.input</code> to use richer artifact references rather than minimal CEU/modality objects.</li>
+<li>[ ] <code>revise.input.revision_evidence</code> to use the richer revision-evidence structure.</li>
+</ul>
+<p>Until reviewed, these remain known integration gaps rather than hidden assumptions.</p>
+<hr>
+<h1 id="30-canonical-schema-reuse">30. Canonical Schema Reuse</h1>
+<ul>
+<li>[ ] <code>identify-output.schema.json</code> references <code>expression-unit.schema.json</code>.</li>
+<li>[ ] <code>contextualize-output.schema.json</code> references <code>observation-context.schema.json</code>.</li>
+<li>[ ] Operator schemas do not maintain weaker duplicate definitions where a canonical contract exists.</li>
+<li>[ ] Future canonical object schemas are reused rather than copied into operator schemas.</li>
+<li>[ ] <code>$ref</code> paths resolve from the referring schema's location.</li>
+<li>[ ] Schema reuse does not create circular references unintentionally.</li>
+</ul>
+<hr>
+<h1 id="31-candidate-canonical-schemas">31. Candidate Canonical Schemas</h1>
+<p>Review whether the following grammar objects should receive standalone reusable schemas:</p>
+<ul>
+<li>[ ] Source</li>
+<li>[ ] Observation</li>
+<li>[ ] Structural Profile</li>
+<li>[ ] Interpretation</li>
+<li>[ ] Comparison</li>
+<li>[ ] Revision</li>
+<li>[ ] Provenance</li>
+<li>[ ] Uncertainty</li>
+<li>[ ] Annotation</li>
+</ul>
+<p>This is a normalization question, not a requirement for the current module to function.</p>
+<hr>
+<h1 id="32-animal-communication-boundary-test">32. Animal Communication Boundary Test</h1>
+<ul>
+<li>[ ] Animal signals can be represented without human translation.</li>
+<li>[ ] Vocalizations can remain semantically unknown.</li>
+<li>[ ] Gestures can remain semantically unknown.</li>
+<li>[ ] Posture can remain semantically unknown.</li>
+<li>[ ] Chemical signals can be represented.</li>
+<li>[ ] Tactile signals can be represented.</li>
+<li>[ ] Multimodal events can be represented.</li>
+<li>[ ] Behavioral response remains distinct from Meaning.</li>
+<li>[ ] Intended recipient remains unknown unless supported.</li>
+<li>[ ] Communicative intent remains unknown unless supported.</li>
+<li>[ ] Species-specific Context can be retained.</li>
+<li>[ ] Habituation can be represented.</li>
+<li>[ ] Conditioning can be represented.</li>
+<li>[ ] Observer effects can be represented.</li>
+<li>[ ] Researcher effects can be represented.</li>
+<li>[ ] Anthropomorphic Interpretation is not represented as Observation.</li>
+<li>[ ] Unknown communicative function remains valid.</li>
+</ul>
+<h3 id="boundaries">Boundaries</h3>
+<ul>
+<li>[ ] <code>Observed Signal ≠ Human Translation</code></li>
+<li>[ ] <code>Observed Response ≠ Proven Meaning</code></li>
+<li>[ ] <code>Correlation ≠ Proven Communicative Intent</code></li>
+<li>[ ] <code>Human Interpretation ≠ Animal Experience</code></li>
+</ul>
+<hr>
+<h1 id="33-human-language-boundary-test">33. Human-Language Boundary Test</h1>
+<ul>
+<li>[ ] Spoken Expression can be represented.</li>
+<li>[ ] Signed Expression can be represented.</li>
+<li>[ ] Written Representation can be represented.</li>
+<li>[ ] Transcription remains distinct from source Expression.</li>
+<li>[ ] Translation remains distinct from source Expression.</li>
+<li>[ ] Conventional semantics can support stronger annotation when justified.</li>
+<li>[ ] Conventional Meaning remains distinct from pragmatic intent.</li>
+<li>[ ] Grammar can be represented as Relation where appropriate.</li>
+<li>[ ] Cultural Context can be retained.</li>
+<li>[ ] Pragmatic Context can be retained.</li>
+<li>[ ] Ambiguity can remain unresolved.</li>
+<li>[ ] Polysemy does not require forced resolution.</li>
+<li>[ ] Speaker intent is not inferred solely from conventional sentence Meaning.</li>
+</ul>
+<h3 id="boundaries_1">Boundaries</h3>
+<ul>
+<li>[ ] <code>Source Expression ≠ Transcription</code></li>
+<li>[ ] <code>Source Expression ≠ Translation</code></li>
+<li>[ ] <code>Transcription ≠ Translation</code></li>
+<li>[ ] <code>Conventional Meaning ≠ Proven Pragmatic Intent</code></li>
+</ul>
+<hr>
+<h1 id="34-programming-and-symbolic-system-boundary-test">34. Programming and Symbolic-System Boundary Test</h1>
+<ul>
+<li>[ ] Tokens can function as CEUs where appropriate.</li>
+<li>[ ] Symbols can function as CEUs where appropriate.</li>
+<li>[ ] Syntax can be represented.</li>
+<li>[ ] Formal semantics can be represented where defined.</li>
+<li>[ ] Execution behavior remains distinguishable from formal semantics.</li>
+<li>[ ] Documentation remains distinguishable from execution.</li>
+<li>[ ] Human interpretation remains distinguishable from formal semantics.</li>
+<li>[ ] Programmer intent is not inferred solely from code behavior.</li>
+<li>[ ] Knowing does not imply machine consciousness.</li>
+<li>[ ] Similar surface syntax does not establish identical semantics across formal languages.</li>
+<li>[ ] Structural comparison with natural communication does not imply equivalence.</li>
+</ul>
+<h3 id="boundaries_2">Boundaries</h3>
+<ul>
+<li>[ ] <code>Execution Behavior ≠ Human Intent</code></li>
+<li>[ ] <code>Shared Structure ≠ Shared Kind</code></li>
+</ul>
+<hr>
+<h1 id="35-domain-examples">35. Domain Examples</h1>
+<ul>
+<li>[ ] <code>animal-communication-example.json</code> exists.</li>
+<li>[ ] Animal example is explicitly synthetic.</li>
+<li>[ ] Animal example leaves Meaning and intent unresolved where unsupported.</li>
+<li>[ ] <code>human-language-example.json</code> exists.</li>
+<li>[ ] Human example is explicitly synthetic.</li>
+<li>[ ] Human example distinguishes conventional Meaning from pragmatic intent.</li>
+<li>[ ] <code>programming-language-example.json</code> exists.</li>
+<li>[ ] Programming example is explicitly synthetic.</li>
+<li>[ ] Programming example distinguishes formal semantics from programmer intent.</li>
+<li>[ ] Examples use the same general grammar without claiming domain equivalence.</li>
+<li>[ ] Examples demonstrate domain-specific evidentiary strength.</li>
+<li>[ ] Examples preserve provenance and uncertainty.</li>
+<li>[ ] Examples leave the optional derived interaction layer unused while no canonical operation exists.</li>
+</ul>
+<hr>
+<h1 id="36-cross-domain-comparison">36. Cross-Domain Comparison</h1>
+<ul>
+<li>[ ] Compared domains are identified.</li>
+<li>[ ] Alignment criteria are declared.</li>
+<li>[ ] Definitions are compatible or differences are documented.</li>
+<li>[ ] Context differences are retained.</li>
+<li>[ ] Non-comparable properties can remain non-comparable.</li>
+<li>[ ] Shared labels do not establish shared Meaning.</li>
+<li>[ ] Shared structure does not establish shared cognition.</li>
+<li>[ ] Shared structure does not establish shared mechanism.</li>
+<li>[ ] Shared structure does not establish shared origin.</li>
+<li>[ ] Shared structure does not establish shared ontology.</li>
+<li>[ ] Comparison refusal remains a valid result.</li>
+</ul>
+<h3 id="invariants_4">Invariants</h3>
+<ul>
+<li>[ ] <code>Shared Annotation ≠ Shared Meaning</code></li>
+<li>[ ] <code>Shared Grammar ≠ Shared Kind</code></li>
+</ul>
+<hr>
+<h1 id="37-optional-27-cell-interaction-layer">37. Optional 27-Cell Interaction Layer</h1>
+<p>Proposed structure:</p>
+<p><code>Semantic Orientation ⊗ Realization Structure ⊗ Signal Condition</code></p>
+<p>Maximum candidate cells:</p>
+<p><code>3 × 3 × 3 = 27</code></p>
+<ul>
+<li>[ ] Layer remains optional.</li>
+<li>[ ] Layer remains derived.</li>
+<li>[ ] No canonical interaction operation is currently claimed.</li>
+<li>[ ] No arbitrary multiplication is assumed.</li>
+<li>[ ] No arbitrary averaging is assumed.</li>
+<li>[ ] Primary annotations remain distinct from derived cells.</li>
+<li>[ ] Every future cell must identify its three source annotations.</li>
+<li>[ ] Every future cell must identify its interaction operation.</li>
+<li>[ ] Relevant uncertainty must propagate.</li>
+<li>[ ] Derived cells must not be presented as direct Observation.</li>
+<li>[ ] Omission of the layer does not invalidate a Structural Profile.</li>
+<li>[ ] Domain examples do not populate the layer prematurely.</li>
+</ul>
+<h3 id="invariant_6">Invariant</h3>
+<ul>
+<li>[ ] <code>27 Interaction Cells ≠ 27 Observed Dimensions</code></li>
+</ul>
+<hr>
+<h1 id="38-json-schema-integrity">38. JSON Schema Integrity</h1>
+<ul>
+<li>[ ] Every schema is valid JSON.</li>
+<li>[ ] Every schema declares JSON Schema Draft 2020-12 where intended.</li>
+<li>[ ] Every <code>$id</code> is syntactically coherent.</li>
+<li>[ ] <code>$id</code> namespace consistently uses <code>https://docs.triadicframeworks.org</code>.</li>
+<li>[ ] No schema contains accidental formatting corruption.</li>
+<li>[ ] Relative <code>$ref</code> values resolve correctly.</li>
+<li>[ ] <code>additionalProperties</code> behavior is deliberate.</li>
+<li>[ ] Conditional rules behave as intended.</li>
+<li>[ ] Unknown/null conditions behave as intended.</li>
+<li>[ ] Numeric-scale conditions behave as intended.</li>
+<li>[ ] Derived-value conditions behave as intended.</li>
+<li>[ ] Resonance conditions behave as intended.</li>
+<li>[ ] Semantic-equivalence conditions behave as intended.</li>
+<li>[ ] Revision evidentiary-promotion conditions behave as intended.</li>
+</ul>
+<hr>
+<h1 id="39-automated-fixture-validation">39. Automated Fixture Validation</h1>
+<p>Execute automated validation for:</p>
+<ul>
+<li>[ ] <code>observe.valid.json</code></li>
+<li>[ ] <code>identify.valid.json</code></li>
+<li>[ ] <code>contextualize.valid.json</code></li>
+<li>[ ] <code>profile.valid.json</code></li>
+<li>[ ] <code>interpret.valid.json</code></li>
+<li>[ ] <code>compare.valid.json</code></li>
+<li>[ ] <code>revise.valid.json</code></li>
+</ul>
+<p>For each:</p>
+<ul>
+<li>[ ] fixture parses as JSON;</li>
+<li>[ ] root fixture schema resolves;</li>
+<li>[ ] operator branch is selected correctly;</li>
+<li>[ ] standalone output <code>$ref</code> resolves;</li>
+<li>[ ] output validates;</li>
+<li>[ ] validation assertions validate;</li>
+<li>[ ] no unintended schema errors remain.</li>
+</ul>
+<p>No fixture should be marked complete until it has actually been executed against the schemas.</p>
+<hr>
+<h1 id="40-negative-validation-coverage">40. Negative Validation Coverage</h1>
+<ul>
+<li>[ ] Every operator has at least one documented invalid case.</li>
+<li>[ ] Schema-level invalid cases are distinguishable from evidentiary invalid cases.</li>
+<li>[ ] Grammar violations are distinguishable from domain violations.</li>
+<li>[ ] Missing-field negative cases are represented.</li>
+<li>[ ] Invalid evidentiary-state cases are represented.</li>
+<li>[ ] Incorrect unknown/null cases are represented.</li>
+<li>[ ] Missing-provenance cases are represented.</li>
+<li>[ ] Unsupported state-promotion cases are represented.</li>
+<li>[ ] Comparison-without-alignment case is represented.</li>
+<li>[ ] Resonance-without-defined-relationship case is represented.</li>
+<li>[ ] Revision-by-erasure case is represented.</li>
+<li>[ ] Future machine-readable negative fixtures are tracked as a validation enhancement.</li>
+</ul>
+<hr>
+<h1 id="41-automated-validation-boundary">41. Automated Validation Boundary</h1>
+<p>Verify that automated validation is not claimed to establish:</p>
+<ul>
+<li>[ ] truth;</li>
+<li>[ ] scientific validity;</li>
+<li>[ ] communicative intent;</li>
+<li>[ ] animal semantic Meaning;</li>
+<li>[ ] complete translation equivalence;</li>
+<li>[ ] correctness of pragmatic interpretation;</li>
+<li>[ ] programmer intent;</li>
+<li>[ ] machine consciousness;</li>
+<li>[ ] scientific validity of Resonance;</li>
+<li>[ ] semantic equivalence solely from schema conformance;</li>
+<li>[ ] canonical status.</li>
+</ul>
+<h3 id="invariants_5">Invariants</h3>
+<ul>
+<li>[ ] <code>Schema Conformance ≠ Evidentiary Adequacy</code></li>
+<li>[ ] <code>Structural Validation ≠ Scientific Validation</code></li>
+</ul>
+<hr>
+<h1 id="42-validator-discipline">42. Validator Discipline</h1>
+<p>An automated validator must not silently:</p>
+<ul>
+<li>[ ] invent missing values;</li>
+<li>[ ] assign Meaning;</li>
+<li>[ ] infer communicative intent;</li>
+<li>[ ] change evidentiary state;</li>
+<li>[ ] discard uncertainty;</li>
+<li>[ ] invent alignment criteria;</li>
+<li>[ ] rewrite provenance;</li>
+<li>[ ] promote inferred Context to observed Context;</li>
+<li>[ ] populate the 27-cell layer;</li>
+<li>[ ] repair an invalid analytical claim without exposing the original failure.</li>
+</ul>
+<p>When repair assistance is offered:</p>
+<ul>
+<li>[ ] the proposed repair remains distinguishable from the submitted artifact;</li>
+<li>[ ] the original failure remains visible.</li>
+</ul>
+<hr>
+<h1 id="43-validation-failure-as-feedback">43. Validation Failure as Feedback</h1>
+<ul>
+<li>[ ] Failure may indicate missing evidence.</li>
+<li>[ ] Failure may indicate missing Context.</li>
+<li>[ ] Failure may indicate schema mismatch.</li>
+<li>[ ] Failure may indicate unsupported Interpretation.</li>
+<li>[ ] Failure may indicate invalid operator behavior.</li>
+<li>[ ] Failure may indicate incompatible comparison.</li>
+<li>[ ] Failure may indicate unresolved uncertainty.</li>
+<li>[ ] Failure may indicate schema drift.</li>
+<li>[ ] Failure may indicate a weakness in the grammar.</li>
+<li>[ ] Recurring legitimate failures are reviewed as possible grammar defects rather than automatically classified as bad data.</li>
+</ul>
+<hr>
+<h1 id="44-cross-document-consistency">44. Cross-Document Consistency</h1>
+<ul>
+<li>[ ] <code>README.md</code> terminology matches <code>grammar.md</code>.</li>
+<li>[ ] <code>scoring-rubric.md</code> matches the current axis definitions.</li>
+<li>[ ] <code>module.json</code> lists the current operators.</li>
+<li>[ ] <code>module.json</code> lists the current axes.</li>
+<li>[ ] <code>module.json</code> resource paths match repository structure.</li>
+<li>[ ] <code>LINEAGE.md</code> accurately explains major conceptual changes.</li>
+<li>[ ] Validation documentation does not contradict the grammar.</li>
+<li>[ ] Operator schemas do not silently redefine canonical CEU or Context contracts.</li>
+<li>[ ] Domain examples use current terminology.</li>
+<li>[ ] Validation fixtures use current terminology.</li>
+<li>[ ] Historical terminology remains distinguishable from the current specification.</li>
+</ul>
+<hr>
+<h1 id="45-open-normalization-questions">45. Open Normalization Questions</h1>
+<p>Before final review, explicitly decide:</p>
+<ul>
+<li>[ ] Should Source receive a canonical standalone schema?</li>
+<li>[ ] Should Observation receive a canonical standalone schema?</li>
+<li>[ ] Should Structural Profile receive a canonical standalone schema?</li>
+<li>[ ] Should Interpretation receive a canonical standalone schema?</li>
+<li>[ ] Should Comparison receive a canonical standalone schema?</li>
+<li>[ ] Should Revision receive a canonical standalone schema?</li>
+<li>[ ] Should Provenance become a shared reusable schema?</li>
+<li>[ ] Should Uncertainty become a shared reusable schema?</li>
+<li>[ ] Should Annotation become a shared reusable schema?</li>
+<li>[ ] Should operator inputs receive standalone schemas?</li>
+<li>[ ] Should the fixture envelope reference canonical input schemas?</li>
+<li>[ ] Should common identifier definitions be centralized?</li>
+</ul>
+<p>These are normalization decisions, not evidence that the present contracts are invalid.</p>
+<hr>
+<h1 id="46-open-grammar-questions">46. Open Grammar Questions</h1>
+<ul>
+<li>[ ] Are Being, Knowing, and Meaning the correct Semantic Orientation terms?</li>
+<li>[ ] Should all nine axes survive final review?</li>
+<li>[ ] Is Resonance sufficiently operationalized to remain a primary axis?</li>
+<li>[ ] Should qualitative vocabularies be standardized for any axes?</li>
+<li>[ ] Should quantitative scales be standardized for any axes?</li>
+<li>[ ] How should uncertainty propagate formally?</li>
+<li>[ ] Should CEU qualification vary by domain?</li>
+<li>[ ] Should grammar transitions become machine-enforceable?</li>
+<li>[ ] What limits should govern cross-domain comparison?</li>
+<li>[ ] Should the 27-cell interaction layer survive?</li>
+<li>[ ] If retained, what operation defines an interaction cell?</li>
+<li>[ ] How should Language Atlas operators align with other TriadicFrameworks operators?</li>
+</ul>
+<hr>
+<h1 id="47-canon-alignment">47. Canon Alignment</h1>
+<ul>
+<li>[ ] Terminology is compared against current TriadicFrameworks canon.</li>
+<li>[ ] Reused canon terms retain established meaning or declare adaptation.</li>
+<li>[ ] Module-local terminology does not silently redefine established canon terms.</li>
+<li>[ ] Operator names are reviewed against other TriadicFrameworks operator systems.</li>
+<li>[ ] Observation remains distinct from Interpretation.</li>
+<li>[ ] Interpretation remains distinct from derivation.</li>
+<li>[ ] Derivation remains distinct from conclusion.</li>
+<li>[ ] Provenance expectations align with broader project practice.</li>
+<li>[ ] Uncertainty expectations align with broader project practice.</li>
+<li>[ ] Structural claims remain bounded by evidence.</li>
+<li>[ ] Experimental constructs remain labeled experimental.</li>
+<li>[ ] Provisional constructs remain labeled provisional.</li>
+</ul>
+<hr>
+<h1 id="48-review-gate">48. Review Gate</h1>
+<p>Before the Language Atlas moves beyond provisional or experimental status:</p>
+<ul>
+<li>[ ] Module-structure review completed.</li>
+<li>[ ] Historical-source review completed.</li>
+<li>[ ] Grammar review completed.</li>
+<li>[ ] Terminology review completed.</li>
+<li>[ ] Invariant review completed.</li>
+<li>[ ] Scoring/annotation-rubric review completed.</li>
+<li>[ ] Canonical-object schema review completed.</li>
+<li>[ ] Operator-output schema review completed.</li>
+<li>[ ] Operator-input normalization review completed.</li>
+<li>[ ] JSON Schema validation completed.</li>
+<li>[ ] Valid-fixture validation completed.</li>
+<li>[ ] Negative-case review completed.</li>
+<li>[ ] Provenance review completed.</li>
+<li>[ ] Uncertainty review completed.</li>
+<li>[ ] Animal-communication boundary review completed.</li>
+<li>[ ] Human-language boundary review completed.</li>
+<li>[ ] Programming/symbolic-system boundary review completed.</li>
+<li>[ ] Cross-domain comparison review completed.</li>
+<li>[ ] Derived-interaction review completed.</li>
+<li>[ ] Lineage review completed.</li>
+<li>[ ] Canon-alignment review completed.</li>
+<li>[ ] Outstanding ambiguities are documented.</li>
+<li>[ ] Known limitations are documented.</li>
+<li>[ ] Open questions are resolved or explicitly carried forward.</li>
+<li>[ ] <code>module.json</code> status and maturity are deliberately reviewed.</li>
+</ul>
+<hr>
+<h1 id="49-validation-principles">49. Validation Principles</h1>
+<p>The current validation framework adopts:</p>
+<p><strong>No annotation or score without context.</strong></p>
+<p><strong>No score without a defined scale.</strong></p>
+<p><strong>No interpretation without provenance.</strong></p>
+<p><strong>No comparison without declared alignment criteria.</strong></p>
+<p><strong>No derived value presented as direct observation.</strong></p>
+<p><strong>No semantic claim beyond the available evidence.</strong></p>
+<p><strong>No structural similarity presumed to establish semantic equivalence.</strong></p>
+<p><strong>No forced completion of an incomplete profile.</strong></p>
+<p><strong>No inference silently promoted to observation.</strong></p>
+<p><strong>No uncertainty silently discarded.</strong></p>
+<p><strong>No revision by erasure.</strong></p>
+<p><strong>Unknown remains a valid result.</strong></p>
+<hr>
+<h1 id="50-current-checklist-status">50. Current Checklist Status</h1>
+<p>This checklist is itself provisional.</p>
+<p>It should not be treated as evidence that the Language Atlas has passed review.</p>
+<p>During the full review cycle, individual items should be marked complete only after the relevant artifact, schema, fixture, or behavior has actually been examined or tested.</p>
+<p>A schema-valid artifact may still fail evidence review.</p>
+<p>An evidence-supported artifact may expose a weakness in the grammar.</p>
+<p>A recurring legitimate case that fails validation may indicate that the validator, schema, checklist, or grammar should change.</p>
+<p>The purpose of validation is not to make the framework difficult to challenge.</p>
+<p>The purpose is to make disagreement, failure, uncertainty, and revision <strong>inspectable</strong>.</p>
+  </main>
+</body>
+</html>

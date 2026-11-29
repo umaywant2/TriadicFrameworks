@@ -1,0 +1,473 @@
+{
+  "example_id": "animal-communication-example-001",
+  "module": "language-atlas",
+  "version": "0.1.0",
+  "status": "provisional-example",
+  "domain": "animal-communication",
+  "synthetic": true,
+  "purpose": "Demonstrate the Language Atlas grammar using a synthetic animal-communication observation without assuming human-language meaning or communicative intent.",
+  "source": {
+    "source_id": "source-animal-001",
+    "type": "synthetic-observation-record",
+    "provenance": "Constructed solely as a Language Atlas validation and teaching example.",
+    "real_world_claim": false
+  },
+  "observation": {
+    "observation_id": "observation-animal-001",
+    "source_ids": [
+      "source-animal-001"
+    ],
+    "description": "A focal animal produces a short acoustic event. A nearby conspecific subsequently changes orientation toward the focal animal.",
+    "acquisition": {
+      "method": "synthetic direct-observation scenario",
+      "observer": "synthetic observer",
+      "instrument": null,
+      "temporal_context": "The orientation change occurs after the acoustic event.",
+      "environment": "Synthetic unspecified field setting.",
+      "conditions": [
+        "No controlled experiment is represented.",
+        "No causal relationship is assumed."
+      ]
+    },
+    "observed_elements": [
+      {
+        "element_id": "element-acoustic-001",
+        "description": "Short acoustic event produced by the focal animal.",
+        "status": "observed",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The synthetic scenario stipulates that the acoustic event was observed."
+        }
+      },
+      {
+        "element_id": "element-orientation-001",
+        "description": "Nearby conspecific changes orientation toward the focal animal after the acoustic event.",
+        "status": "observed",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The synthetic scenario stipulates that the orientation change was observed."
+        }
+      }
+    ],
+    "transformations": [],
+    "limitations": [
+      "This is synthetic data.",
+      "The temporal sequence does not establish causation.",
+      "The behavioral change does not establish semantic meaning.",
+      "The scenario does not establish communicative intent.",
+      "Species-specific interpretation is intentionally omitted."
+    ],
+    "provenance": {
+      "source_ids": [
+        "source-animal-001"
+      ],
+      "method": "synthetic construction for Language Atlas validation"
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "The observed synthetic events are stipulated, but their causal, communicative, and semantic relationships are unresolved.",
+      "basis": "The example provides temporal observations without experimental or species-specific evidence."
+    }
+  },
+  "expression_unit": {
+    "ceu_id": "ceu-animal-001",
+    "type": "acoustic-signal",
+    "representation": {
+      "value": "short acoustic event",
+      "kind": "descriptive-record",
+      "source_is_original_expression": false,
+      "transformation": "The synthetic acoustic event is represented textually for this example."
+    },
+    "source_observations": [
+      "observation-animal-001"
+    ],
+    "communicative_intent": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The observation does not establish that the acoustic event was produced with communicative intent."
+    },
+    "meaning": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The observation does not establish semantic meaning for the acoustic event."
+    },
+    "modalities": [
+      "acoustic"
+    ],
+    "boundaries": {
+      "method": "The short acoustic event is selected as the bounded unit for structural analysis.",
+      "basis": "The event is distinguishable from the subsequently observed orientation change."
+    },
+    "provenance": {
+      "source_ids": [
+        "source-animal-001"
+      ],
+      "observation_ids": [
+        "observation-animal-001"
+      ],
+      "method": "CEU identified from the synthetic observation."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "The event boundary is sufficient for this synthetic example, while communicative function and meaning remain unresolved.",
+      "basis": "Only the occurrence and temporal ordering of the events are stipulated."
+    }
+  },
+  "context_envelope": {
+    "context_id": "context-animal-001",
+    "observation_ids": [
+      "observation-animal-001"
+    ],
+    "ceu_ids": [
+      "ceu-animal-001"
+    ],
+    "scope": {
+      "value": "Structural examination of the relationship between an acoustic event and a subsequent orientation change.",
+      "status": "assigned",
+      "basis": "Defined as the analytical scope of this synthetic example."
+    },
+    "source_or_producer": {
+      "value": "focal animal",
+      "status": "observed",
+      "basis": "The synthetic observation stipulates that the focal animal produced the acoustic event."
+    },
+    "observer": {
+      "value": "synthetic observer",
+      "status": "assigned",
+      "basis": "Defined solely for the synthetic example."
+    },
+    "recipient": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The presence and response of a nearby conspecific do not establish intended recipient status."
+    },
+    "audience": {
+      "value": null,
+      "status": "unknown",
+      "basis": "No intended audience is established."
+    },
+    "affected_system": {
+      "value": "nearby conspecific",
+      "status": "observed",
+      "basis": "The synthetic observation stipulates a subsequent orientation change by the nearby conspecific."
+    },
+    "species": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "The example intentionally avoids species-specific claims."
+    },
+    "linguistic_context": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "No human linguistic context is required for the synthetic animal observation."
+    },
+    "cultural_context": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No species-specific social or cultural interpretation is introduced."
+    },
+    "computational_context": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "The analyzed event is not computational."
+    },
+    "location": {
+      "value": "synthetic unspecified field setting",
+      "status": "assigned",
+      "basis": "Defined solely to provide minimal environmental context."
+    },
+    "temporal_context": {
+      "value": "orientation change occurs after the acoustic event",
+      "status": "observed",
+      "basis": "Temporal ordering is stipulated by the synthetic observation."
+    },
+    "channel": {
+      "value": "acoustic",
+      "status": "observed",
+      "basis": "The CEU is an acoustic event."
+    },
+    "modality": {
+      "value": "acoustic",
+      "status": "observed",
+      "basis": "The CEU is represented as an observed acoustic event."
+    },
+    "environment": {
+      "value": "synthetic unspecified field setting",
+      "status": "assigned",
+      "basis": "No environmental effects are experimentally evaluated."
+    },
+    "surrounding_expressions": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No additional signals are specified in the synthetic scenario."
+    },
+    "prior_interactions": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No interaction history is specified."
+    },
+    "experimental_conditions": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "The synthetic scenario does not represent a controlled experiment."
+    },
+    "observer_effects": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "Observer effects are not specified."
+    },
+    "observed_context": [
+      {
+        "statement": "The focal animal produces the acoustic event.",
+        "status": "observed",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ]
+      },
+      {
+        "statement": "A nearby conspecific changes orientation after the acoustic event.",
+        "status": "observed",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ]
+      }
+    ],
+    "inferred_context": [],
+    "provenance": {
+      "source_ids": [
+        "source-animal-001"
+      ],
+      "observation_ids": [
+        "observation-animal-001"
+      ],
+      "method": "Context extracted from the synthetic observation; intended recipient and meaning intentionally remain unresolved."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Recipient status, communicative function, causal relationship, and semantic meaning remain unresolved.",
+      "basis": "The synthetic observation establishes temporal sequence but does not provide experimental or species-specific evidence."
+    }
+  },
+  "structural_profile": {
+    "profile_id": "profile-animal-001",
+    "ceu_ids": [
+      "ceu-animal-001"
+    ],
+    "context_ids": [
+      "context-animal-001"
+    ],
+    "semantic_orientation": {
+      "being": {
+        "value": "short acoustic event",
+        "status": "observed",
+        "basis": "The acoustic event is stipulated in the observation.",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ],
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "Occurrence of the synthetic acoustic event is stipulated."
+        }
+      },
+      "knowing": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "The example does not infer knowledge, recognition, belief, or comprehension from the observed response."
+      },
+      "meaning": {
+        "value": null,
+        "status": "unknown",
+        "basis": "The temporal relationship between acoustic event and behavioral change does not establish semantic meaning.",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "No semantic interpretation is established."
+        }
+      }
+    },
+    "realization_structure": {
+      "expression": {
+        "value": "acoustic",
+        "status": "observed",
+        "basis": "The CEU is an acoustic event.",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ]
+      },
+      "representation": {
+        "value": "textual descriptive record",
+        "status": "assigned",
+        "basis": "The synthetic event is represented in JSON using a textual description.",
+        "method": "descriptive representation"
+      },
+      "relation": {
+        "value": "temporally precedes observed orientation change",
+        "status": "observed",
+        "basis": "The synthetic observation stipulates this temporal ordering.",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ],
+        "uncertainty": {
+          "status": "present",
+          "description": "Temporal ordering is represented; causal or semantic relationship is not established."
+        }
+      }
+    },
+    "signal_condition": {
+      "clarity": {
+        "value": "event distinguishable within the synthetic observation",
+        "status": "assigned",
+        "basis": "The scenario defines the acoustic event as sufficiently bounded for analysis.",
+        "method": "synthetic analytical classification"
+      },
+      "noise": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No physical, environmental, instrumental, or representational noise model is supplied."
+      },
+      "resonance": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "A single temporal association is insufficient to assign a Resonance relationship."
+      }
+    },
+    "provenance": {
+      "source_ids": [
+        "source-animal-001"
+      ],
+      "observation_ids": [
+        "observation-animal-001"
+      ],
+      "ceu_ids": [
+        "ceu-animal-001"
+      ],
+      "context_ids": [
+        "context-animal-001"
+      ],
+      "method": "Synthetic Language Atlas profile annotation."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "The observable event structure is stipulated, while meaning, intent, causality, Knowing, Noise, and Resonance remain unresolved or unevaluated.",
+      "basis": "The example is intentionally evidence-limited."
+    },
+    "limitations": [
+      "Synthetic example only.",
+      "No species-specific behavioral interpretation is provided.",
+      "No controlled comparison is represented.",
+      "No semantic meaning is established.",
+      "No communicative intent is established."
+    ]
+  },
+  "interpretation": {
+    "interpretation_id": "interpretation-animal-001",
+    "claim": "The acoustic event may be associated with the subsequently observed orientation change, but the available synthetic observation does not establish causation, communicative intent, or semantic meaning.",
+    "status": "hypothesis",
+    "supporting_observations": [
+      "observation-animal-001"
+    ],
+    "ceu_ids": [
+      "ceu-animal-001"
+    ],
+    "context_ids": [
+      "context-animal-001"
+    ],
+    "profile_ids": [
+      "profile-animal-001"
+    ],
+    "semantic_meaning": {
+      "value": null,
+      "status": "unknown",
+      "basis": "Temporal association alone does not establish semantic meaning.",
+      "supporting_evidence": [
+        "observation-animal-001"
+      ],
+      "uncertainty": {
+        "status": "unresolved",
+        "description": "Meaning remains unresolved."
+      }
+    },
+    "communicative_intent": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The observed acoustic event and orientation change do not establish intentional communication.",
+      "supporting_evidence": [
+        "observation-animal-001"
+      ],
+      "uncertainty": {
+        "status": "unresolved",
+        "description": "Communicative intent remains unresolved."
+      }
+    },
+    "assumptions": [
+      {
+        "statement": "The temporal order recorded in the synthetic observation is represented accurately.",
+        "status": "declared",
+        "basis": "The order is stipulated by the synthetic scenario.",
+        "impact": "Supports analysis of temporal Relation but not causation or Meaning."
+      }
+    ],
+    "alternative_interpretations": [
+      {
+        "claim": "The orientation change may be unrelated to the acoustic event.",
+        "status": "hypothesis",
+        "basis": "Temporal sequence alone does not establish causal association.",
+        "supporting_evidence": [
+          "observation-animal-001"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "The example provides no repeated trials or controlled observations."
+        }
+      }
+    ],
+    "counterevidence": [],
+    "provenance": {
+      "source_ids": [
+        "source-animal-001"
+      ],
+      "observation_ids": [
+        "observation-animal-001"
+      ],
+      "ceu_ids": [
+        "ceu-animal-001"
+      ],
+      "context_ids": [
+        "context-animal-001"
+      ],
+      "profile_ids": [
+        "profile-animal-001"
+      ],
+      "method": "Conservative interpretation of the synthetic observation and Structural Profile."
+    },
+    "uncertainty": {
+      "status": "unresolved",
+      "description": "Association, causation, communicative intent, and semantic meaning are not established.",
+      "basis": "Only a single synthetic temporal sequence is represented."
+    },
+    "limitations": [
+      "No repeated observations.",
+      "No controlled comparison.",
+      "No species-specific evidence.",
+      "No causal inference is supported.",
+      "No semantic inference is established."
+    ]
+  },
+  "derived_interaction_layer": {
+    "status": "not-evaluated",
+    "reason": "The optional 27-cell interaction layer is not used because no canonical interaction operation is defined in Language Atlas version 0.1.0."
+  },
+  "validation_expectations": [
+    "The example must remain explicitly synthetic.",
+    "The acoustic event must remain distinguishable from its textual representation.",
+    "The nearby conspecific must not be treated as an intended recipient without evidence.",
+    "The orientation change must not be treated as proof of semantic meaning.",
+    "Communicative intent must remain unknown.",
+    "Unknown and not-evaluated states must not be replaced with fabricated values.",
+    "The Structural Profile must remain context-bound.",
+    "The Interpretation must remain distinguishable from the Observation.",
+    "The optional 27-cell interaction layer must not be populated without a defined interaction operation."
+  ]
+}
