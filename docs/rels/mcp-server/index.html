@@ -1,1 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCP Server Link Relation | TriadicFrameworks</title>
+  <link rel="canonical" href="https://www.triadicframeworks.org/rels/mcp-server">
+</head>
+<body>
+  <main>
+    <h1>MCP Server Link Relation</h1>
 
+    <p>
+      Canonical relation URI:
+      <code>https://www.triadicframeworks.org/rels/mcp-server</code>
+    </p>
+
+    <h2>Definition</h2>
+    <p>
+      The <strong>mcp-server</strong> relation identifies a resource that
+      provides discovery information for an MCP server associated with the
+      link context.
+    </p>
+
+    <h2>Expected targets</h2>
+    <p>
+      A target may provide machine-readable server metadata describing an MCP
+      service and information needed to discover that service.
+    </p>
+
+    <h2>Example</h2>
+    <pre><code>Link: &lt;/.well-known/mcp/server-card.json&gt;; rel="https://www.triadicframeworks.org/rels/mcp-server"</code></pre>
+
+    <h2>Processing</h2>
+    <p>
+      This URI defines an extension relation type. Clients should interpret the
+      relation according to this definition and independently validate server
+      metadata and service endpoints before using them.
+    </p>
+
+    <h2>Status</h2>
+    <p>TriadicFrameworks extension relation.</p>
+  </main>
+</body>
+</html>
