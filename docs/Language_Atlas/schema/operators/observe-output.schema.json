@@ -2,43 +2,256 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/observe-output.schema.json",
   "title": "Language Atlas Observe Output",
-  "description": "Output produced by the provisional observe operator.",
+  "description": "Defines the output produced by the provisional Language Atlas observe operator. An Observation records available evidence from a Source while preserving provenance, acquisition conditions, uncertainty, and known limitations without introducing semantic interpretation or communicative intent.",
   "type": "object",
   "required": [
     "observation"
   ],
   "properties": {
     "observation": {
+      "$ref": "#/$defs/observation"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "observation": {
       "type": "object",
       "required": [
         "observation_id",
+        "source_ids",
         "description",
-        "acquisition_method",
-        "interpretation"
+        "acquisition",
+        "provenance",
+        "uncertainty"
       ],
       "properties": {
         "observation_id": {
-          "type": "string",
-          "minLength": 1,
-          "pattern": "^[a-z][a-z0-9-]*$"
+          "$ref": "#/$defs/identifier",
+          "description": "Stable identifier for the Observation."
         },
-        "de*cription": {
-          "type": "st*ing",
-          "minLength": 1
-   *    },
-        "acquisition_method*: {
-          "type": "string",
-  *       "minLength": 1
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true,
+          "description": "Source identifiers supporting this Observation."
         },
- *      "interpretation": {
-        * "type": [
+        "description": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Evidence-focused description of what was observed, measured, detected, recorded, or otherwise available. This field should not introduce unsupported semantic interpretation."
+        },
+        "acquisition": {
+          "$ref": "#/$defs/acquisition"
+        },
+        "observed_elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/observedElement"
+          },
+          "description": "Optional bounded elements explicitly recorded within the Observation before CEU identification."
+        },
+        "transformations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/transformation"
+          },
+          "description": "Known transformations applied between the Source and this Observation."
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Known limitations affecting the Observation."
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Optional non-normative notes."
+        }
+      },
+      "additionalProperties": false
+    },
+    "acquisition": {
+      "type": "object",
+      "required": [
+        "method"
+      ],
+      "properties": {
+        "method": {
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Method by which the Observation was obtained."
+        },
+        "observer": {
+          "type": [
             "string",
             "null"
-          ]
-     *  }
+          ],
+          "description": "Observer identity or role when known and appropriate."
+        },
+        "instrument": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Instrument or system used to obtain the Observation when applicable."
+        },
+        "temporal_context": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Time or temporal relationship associated with acquisition when known."
+        },
+        "environment": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relevant acquisition environment when known."
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          },
+          "description": "Additional relevant acquisition conditions."
+        }
       },
-      "additionalProp*rties": false
+      "additionalProperties": false
+    },
+    "observedElement": {
+      "type": "object",
+      "required": [
+        "element_id",
+        "description",
+        "status"
+      ],
+      "properties": {
+        "element_id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "description": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "status": {
+          "const": "observed"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        }
+      },
+      "additionalProperties": false
+    },
+    "transformation": {
+      "type": "object",
+      "required": [
+        "type",
+        "description"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "recording",
+            "sampling",
+            "filtering",
+            "normalization",
+            "transcription",
+            "translation",
+            "encoding",
+            "conversion",
+            "extraction",
+            "other"
+          ]
+        },
+        "description": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "method": {
+          "type": "string"
+        },
+        "information_loss_possible": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_ids"
+      ],
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "recorded_by": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
     }
-  },
-  "additi*nalProperties": false
+  }
 }
