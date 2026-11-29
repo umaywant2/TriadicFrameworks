@@ -442,3 +442,35 @@ If it can represent a call or gesture with context, uncertainty, observed respon
 So yes, this can honor where the idea began while becoming much more than the early example.
 
 My recommended next move is to replace README.md first, while preserving l_Source.md unchanged as lineage.
+
+---
+
+Absolutely. That sequence is right: scaffold first, populate second, review third. It keeps us from prematurely baking assumptions from l_Source.md into canon.
+
+For the scaffold pass, I’d create only the structure we agreed on, with minimal placeholders:
+```text
+docs/Language_Atlas/
+├── README.md
+├── LINEAGE.md
+├── l_Source.md                 # preserve existing source unchanged
+├── module.json
+├── grammar.md
+├── scoring-rubric.md
+│
+├── schema/
+│   ├── expression-unit.schema.json
+│   └── observation-context.schema.json
+│
+├── examples/
+│   ├── human-language-example.json
+│   ├── animal-communication-example.json
+│   └── programming-language-example.json
+│
+└── validation/
+    ├── README.md
+    └── starter-checks.md
+```
+
+And I agree with not calling anything done until the review cycle. In particular, that final pass should challenge the grammar itself, the 9-primary/27-derived distinction, the animal-communication boundary case, provenance and uncertainty handling, and alignment with the wider TriadicFrameworks canon.
+
+Ready to scaffold.
