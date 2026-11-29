@@ -474,3 +474,261 @@ docs/Language_Atlas/
 And I agree with not calling anything done until the review cycle. In particular, that final pass should challenge the grammar itself, the 9-primary/27-derived distinction, the animal-communication boundary case, provenance and uncertainty handling, and alignment with the wider TriadicFrameworks canon.
 
 Ready to scaffold.
+
+---
+
+Yes. For this scaffold stage, I’d keep the metadata deliberately provisional so we establish identity, scope, status, and lineage without prematurely canonizing the grammar.
+
+Add this to the scaffold.
+
+**docs/Language_Atlas/module.json**
+
+```json
+{
+  "module": {
+    "id": "language-atlas",
+    "name": "Language Atlas",
+    "version": "0.1.0",
+    "status": "scaffold",
+    "maturity": "experimental"
+  },
+  "description": "A structural framework for representing, annotating, and comparing communicative expression across multiple forms and contexts.",
+  "scope": {
+    "primary_unit": "communicative-expression-unit",
+    "domains": [
+      "human-language",
+      "animal-communication",
+      "symbolic-systems",
+      "programming-language"
+    ],
+    "comparison_mode": "context-bound",
+    "cross_domain_equivalence": false
+  },
+  "grammar": {
+    "status": "provisional",
+    "primary_axes": 9,
+    "interaction_layer": {
+      "status": "proposed",
+      "maximum_cells": 27,
+      "derived": true
+    }
+  },
+  "principles": {
+    "context_required": true,
+    "provenance_required": true,
+    "uncertainty_supported": true,
+    "observation_separated_from_interpretation": true,
+    "derived_values_identified": true
+  },
+  "files": {
+    "readme": "README.md",
+    "lineage": "LINEAGE.md",
+    "source": "l_Source.md",
+    "grammar": "grammar.md",
+    "scoring_rubric": "scoring-rubric.md",
+    "schemas": {
+      "expression_unit": "schema/expression-unit.schema.json",
+      "observation_context": "schema/observation-context.schema.json"
+    },
+    "examples": {
+      "human_language": "examples/human-language-example.json",
+      "animal_communication": "examples/animal-communication-example.json",
+      "programming_language": "examples/programming-language-example.json"
+    },
+    "validation": "validation/README.md"
+  },
+  "lineage": {
+    "source_preserved": true,
+    "source_file": "l_Source.md",
+    "source_role": "historical-origin",
+    "canonical_status": false
+  },
+  "provenance": {
+    "project": "TriadicFrameworks",
+    "repository": "umaywant2/TriadicFrameworks",
+    "path": "docs/Language_Atlas",
+    "authority": "https://www.triadicframeworks.org"
+  },
+  "review": {
+    "required_before_canonical": true,
+    "grammar_review": "pending",
+    "schema_review": "pending",
+    "example_review": "pending",
+    "validation_review": "pending",
+    "canon_alignment_review": "pending"
+  }
+}
+```
+
+Then I’d put a small, consistent metadata header in the Markdown scaffold files.
+
+**README.md**
+
+```markdown
+---
+module: language-atlas
+document: module-overview
+status: scaffold
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas
+
+> **Status:** Scaffold — content pending review.
+
+Module overview, scope, boundaries, and usage guidance will be developed here.
+```
+
+**LINEAGE.md**
+
+```markdown
+---
+module: language-atlas
+document: lineage
+status: scaffold
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Lineage
+
+> **Status:** Scaffold — lineage reconstruction pending.
+
+This document will record the development of the Language Atlas from its early source material into the current TriadicFrameworks grammar.
+
+The original material is preserved in `l_Source.md`.
+```
+
+**grammar.md**
+
+```markdown
+---
+module: language-atlas
+document: grammar
+status: provisional
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Grammar
+
+> **Status:** Provisional scaffold. Grammar has not completed canon review.
+
+## Primary Unit
+
+Communicative Expression Unit
+
+## Grammar
+
+To be developed.
+
+## Operators
+
+To be developed.
+
+## Invariants
+
+To be developed.
+
+## Derived Structures
+
+To be developed.
+```
+
+**scoring-rubric.md**
+
+```markdown
+---
+module: language-atlas
+document: scoring-rubric
+status: provisional
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Scoring Rubric
+
+> **Status:** Provisional scaffold. Scoring semantics have not completed review.
+
+## Primary Annotations
+
+Nine-axis model pending definition.
+
+## Derived Interaction Layer
+
+Proposed 27-cell interaction model pending definition and validation.
+
+## Context
+
+To be developed.
+
+## Uncertainty
+
+To be developed.
+
+## Provenance
+
+To be developed.
+```
+
+**validation/README.md**
+
+```markdown
+---
+module: language-atlas
+document: validation
+status: scaffold
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Validation
+
+> **Status:** Scaffold.
+
+Validation will test structural integrity, provenance, contextual completeness, uncertainty handling, and separation between observation, derivation, and interpretation.
+
+## Validation Areas
+
+- Grammar
+- Schemas
+- Context
+- Provenance
+- Uncertainty
+- Derived values
+- Cross-domain comparison
+- Examples
+- Canon alignment
+```
+
+**validation/starter-checks.md**
+
+```markdown
+---
+module: language-atlas
+document: starter-checks
+status: scaffold
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Starter Checks
+
+- [ ] Expression unit is explicitly identified.
+- [ ] Observation context is present.
+- [ ] Provenance is present.
+- [ ] Uncertainty can be represented.
+- [ ] Observation and interpretation are distinguishable.
+- [ ] Derived values are distinguishable from observed values.
+- [ ] Missing values can be represented without fabrication.
+- [ ] Cross-domain comparisons declare their alignment criteria.
+- [ ] Animal communication does not assume human-language equivalence.
+- [ ] Examples conform to schemas.
+- [ ] Grammar terminology aligns with TriadicFrameworks canon.
+- [ ] Historical source material is distinguishable from canonical material.
+```
+
+I would leave l_Source.md untouched, including its original metadata or lack thereof. That reinforces its function as preserved source lineage rather than quietly rewriting history.
+
+For the two schema files and three examples, I’d stop at valid empty structural placeholders during scaffolding, then fill them when we get to the schema pass. That gives us a clean boundary between “these artifacts exist” and “we have decided what they mean.”
