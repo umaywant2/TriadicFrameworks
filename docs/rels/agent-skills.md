@@ -3,6 +3,9 @@
 **Canonical relation URI:**  
 `https://www.triadicframeworks.org/rels/agent-skills`
 
+**Rendered definition:**  
+[https://www.triadicframeworks.org/rels/agent-skills](https://www.triadicframeworks.org/rels/agent-skills)
+
 ## Definition
 
 The **agent-skills** relation identifies a resource that describes agent skills or capabilities associated with the link context.
