@@ -1,24 +1,149 @@
 {
+  "$schema": "schema/operator-example.schema.json",
   "example_id": "validation-revise-001",
   "operator": "revise",
   "status": "validation-example",
   "input": {
     "interpretation_id": "interpretation-001",
     "revision_evidence": {
-      "source": "synthetic follow-up observation",
-      "description": "Additional observations did not consistently show the previously observed behavioral change."
+      "source": "synthetic follow-up observations",
+      "description": "Additional synthetic observations do not consistently reproduce the previously observed association between the acoustic event and the behavioral change."
     }
   },
   "output": {
     "revision": {
       "revision_id": "revision-001",
-      "supersedes": "interpretation-001",
-      "previous_claim": "The acoustic signal may be associated with the subsequently observed behavioral change.",
-      "revised_claim": "Available observations are insufficient to establish a consistent association between the acoustic signal and the behavioral change.",
-      "reason": "Additional synthetic observations did not reproduce the initial association.",
-      "status": "revised-hypothesis",
+      "target": {
+        "artifact_id": "interpretation-001",
+        "artifact_type": "interpretation",
+        "version": "1"
+      },
+      "supersedes": [
+        {
+          "artifact_id": "interpretation-001",
+          "artifact_type": "interpretation",
+          "version": "1"
+        }
+      ],
+      "previous_state": {
+        "artifact": {
+          "artifact_id": "interpretation-001",
+          "artifact_type": "interpretation",
+          "version": "1"
+        },
+        "content": {
+          "claim": "The acoustic event may be associated with the subsequently observed behavioral change.",
+          "status": "hypothesis"
+        },
+        "evidentiary_state": "inferred",
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "The initial synthetic observation provides only a temporal association.",
+          "basis": "No repeated or controlled observations were available in the previous analytical state."
+        }
+      },
+      "revised_state": {
+        "artifact": {
+          "artifact_id": "interpretation-001",
+          "artifact_type": "interpretation",
+          "version": "2"
+        },
+        "content": {
+          "claim": "Available synthetic observations are insufficient to establish a consistent association between the acoustic event and the behavioral change.",
+          "status": "provisional"
+        },
+        "evidentiary_state": "inferred",
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "The proposed association is less supported after consideration of additional synthetic observations.",
+          "basis": "The additional synthetic observations do not consistently reproduce the initial temporal association."
+        }
+      },
+      "changes": [
+        {
+          "path": "claim",
+          "change_type": "replace",
+          "previous_value": "The acoustic event may be associated with the subsequently observed behavioral change.",
+          "revised_value": "Available synthetic observations are insufficient to establish a consistent association between the acoustic event and the behavioral change.",
+          "previous_evidentiary_state": "inferred",
+          "revised_evidentiary_state": "inferred",
+          "reason": "Additional synthetic observations do not consistently reproduce the initially observed association.",
+          "supporting_evidence": [
+            "observation-002",
+            "observation-003"
+          ],
+          "uncertainty": {
+            "status": "unresolved",
+            "description": "The association remains unresolved rather than being treated as established or disproven.",
+            "basis": "The expanded synthetic evidence does not support a consistent pattern."
+          }
+        },
+        {
+          "path": "status",
+          "change_type": "reclassify",
+          "previous_value": "hypothesis",
+          "revised_value": "provisional",
+          "previous_evidentiary_state": "inferred",
+          "revised_evidentiary_state": "inferred",
+          "reason": "The interpretation remains analytically useful but is weakened by non-reproduction in additional synthetic observations.",
+          "supporting_evidence": [
+            "observation-002",
+            "observation-003"
+          ]
+        }
+      ],
+      "reason": "Additional synthetic evidence weakens the initially proposed association and requires a more conservative interpretation.",
+      "evidence": [
+        {
+          "evidence_id": "observation-002",
+          "relationship": "weakens",
+          "description": "Synthetic follow-up observation in which the acoustic event is not followed by the previously observed orientation change."
+        },
+        {
+          "evidence_id": "observation-003",
+          "relationship": "weakens",
+          "description": "Synthetic follow-up observation that does not reproduce the initial temporal association."
+        }
+      ],
+      "status": "accepted",
       "original_observation_preserved": true,
-      "uncertainty": "unresolved"
+      "provenance": {
+        "prior_artifact_ids": [
+          "interpretation-001"
+        ],
+        "source_ids": [
+          "source-001",
+          "source-002",
+          "source-003"
+        ],
+        "observation_ids": [
+          "observation-001",
+          "observation-002",
+          "observation-003"
+        ],
+        "evidence_ids": [
+          "observation-002",
+          "observation-003"
+        ],
+        "method": "Non-destructive revision of the synthetic interpretation in response to additional synthetic evidence.",
+        "notes": "The original observation and previous interpretation remain part of the lineage."
+      },
+      "uncertainty": {
+        "status": "unresolved",
+        "description": "The revised interpretation weakens the proposed association without claiming that no relationship can exist.",
+        "basis": "The additional synthetic evidence fails to consistently reproduce the original association but does not establish a universal absence of association."
+      },
+      "limitations": [
+        "Synthetic validation example only.",
+        "The follow-up observations are synthetic.",
+        "The revision does not establish semantic meaning.",
+        "The revision does not establish communicative intent.",
+        "Failure to reproduce the initial association is not represented as proof that an association can never occur."
+      ],
+      "notes": [
+        "The earlier interpretation remains traceable rather than being erased.",
+        "No inferred value is promoted to observed status."
+      ]
     }
   },
   "validation": {
@@ -27,5 +152,5 @@
     "source_observation_preserved": true,
     "inference_promoted_to_observation": false
   },
-  "note": "Synthetic data used solely to validate the revise operator."
+  "note": "Synthetic data used solely to validate the Language Atlas revise operator."
 }
