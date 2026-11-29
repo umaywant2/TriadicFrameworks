@@ -13,15 +13,14 @@ A target may provide machine-readable server metadata describing an MCP service 
 
 ## Example
 
-~~~http
-Link: </.well-known/mcp/ser~~r-card.json>; rel="https://www.triadicframeworks.org/rels/mcp-server~~~~~
+`Link: </.well-known/mcp/server-card.json>; rel="https://www.triadicframeworks.org/rels/mcp-server"`
 
 ## Processing
 
-This URI defi~~s an extension relation type.
+This URI defines a TriadicFrameworks extension relation type.
 
-Cl~~nts should interpret the relation~~ccording to this definition and i~~ependently validate server metada~~ and service endpoints before usi~~ them.
+Clients should interpret the relation according to this definition and independently validate server metadata and service endpoints before using them.
 
 ## Status
 
-TriadicFramewo~~s extension relation.
+TriadicFrameworks extension relation.
