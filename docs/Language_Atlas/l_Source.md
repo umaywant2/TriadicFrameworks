@@ -954,3 +954,1347 @@ The main change here is turning the earlier short checklist into an actual revie
 
 ---
 
+Yes. The next piece should be the actual grammar.md, because the checklist now deliberately depends on definitions that do not yet exist.
+
+Below is a complete first-pass grammar definition. I’ve kept the nine-axis model, the 27-cell construction, and the operators provisional rather than quietly promoting them to canon.
+
+```markdown
+---
+module: language-atlas
+document: grammar
+status: provisional
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Grammar
+
+> **Status:** Provisional grammar. This document defines the current working grammar of the Language Atlas and remains subject to validation and canon review.
+
+## 1. Purpose
+
+The Language Atlas provides a structural grammar for describing communicative expressions without requiring those expressions to be human words, sentences, or conventional linguistic objects.
+
+The grammar is intended to support observations drawn from multiple domains, including:
+
+- human language,
+- animal communication,
+- symbolic systems,
+- programming languages,
+- multimodal communication.
+
+Use of a common grammar does not assert that these domains are semantically equivalent.
+
+The grammar provides a shared structure for recording observations, context, annotations, interpretations, comparisons, uncertainty, provenance, and revision.
+
+---
+
+## 2. Core Processing Grammar
+
+The current processing sequence is:
+
+`Source → Observation → Expression Unit → Context Envelope → Structural Profile → Interpretation → Comparison → Revision`
+
+This sequence describes increasing layers of analysis.
+
+It does not mean that every artifact must populate every stage.
+
+A valid observation may remain unresolved.
+
+An expression may remain uninterpreted.
+
+A structural profile may remain incomplete.
+
+A comparison may determine that two expressions are not sufficiently aligned for meaningful comparison.
+
+Unknown, unresolved, disputed, and not-applicable states are valid outcomes.
+
+---
+
+## 3. Source
+
+A **Source** identifies the provenance from which an observation originates.
+
+A source may include:
+
+- direct observation,
+- recording,
+- transcript,
+- document,
+- dataset,
+- published research,
+- historical material,
+- computational output,
+- synthetic example,
+- other identified evidence.
+
+Source establishes provenance. It does not establish truth.
+
+A source record should preserve enough information to distinguish original evidence from later transformations.
+
+### Source invariant
+
+`Source ≠ Interpretation`
+
+The existence of a source does not validate an interpretation derived from it.
+
+---
+
+## 4. Observation
+
+An **Observation** records what was observed, detected, measured, recorded, or otherwise available from a source before interpretive claims are applied.
+
+An observation may contain uncertainty.
+
+An observation may also be incomplete.
+
+Where possible, an observation records:
+
+- acquisition method,
+- observer or instrument,
+- time,
+- environment,
+- source material,
+- known transformations,
+- relevant limitations.
+
+Observation should preserve the available evidence without forcing it into a semantic category.
+
+### Observation invariant
+
+`Observation ≠ Meaning`
+
+Observed behavior, correlation, response, repetition, or structure does not by itself establish communicative meaning.
+
+---
+
+## 5. Communicative Expression Unit
+
+The **Communicative Expression Unit**, abbreviated **CEU**, is the principal unit examined by the Language Atlas.
+
+A CEU is a bounded expression, signal, structure, or event selected for structural analysis.
+
+Possible CEUs include:
+
+- word,
+- morpheme,
+- phrase,
+- utterance,
+- vocalization,
+- call,
+- gesture,
+- posture,
+- sign,
+- symbol,
+- scent signal,
+- tactile signal,
+- token,
+- instruction,
+- syntactic structure,
+- sequence,
+- multimodal event.
+
+The use of the term *communicative* identifies the analytic scope of the module. It does not assert that communicative intent or semantic meaning has already been established.
+
+### CEU identity
+
+Each CEU should have a stable identifier.
+
+The identifier should remain stable as annotations and interpretations change so that revisions remain traceable to the same observed unit.
+
+### CEU invariant
+
+`Expression Unit ≠ Human Word`
+
+Human lexical structure is one supported case, not the universal model.
+
+---
+
+## 6. Context Envelope
+
+A **Context Envelope** records the circumstances within which a CEU was observed or evaluated.
+
+Context may include:
+
+- source or producer,
+- observer,
+- recipient or audience,
+- affected system,
+- species,
+- linguistic community,
+- cultural context,
+- computational environment,
+- location,
+- time,
+- channel,
+- modality,
+- surrounding expressions,
+- environmental conditions,
+- relevant prior interactions.
+
+Fields may remain unknown.
+
+The Context Envelope should distinguish observed context from inferred context.
+
+### Context invariant
+
+`Same Expression + Different Context → Potentially Different Profile`
+
+A structural annotation made in one context must not automatically be treated as context-independent.
+
+---
+
+## 7. Structural Profile
+
+A **Structural Profile** records the primary annotations associated with a CEU in a declared Context Envelope.
+
+The current proposed profile consists of three triads:
+
+`Semantic Orientation = Being | Knowing | Meaning`
+
+`Realization Structure = Expression | Representation | Relation`
+
+`Signal Condition = Clarity | Noise | Resonance`
+
+Together these produce nine primary axes.
+
+The nine axes are annotations.
+
+They are not automatically numerical dimensions.
+
+They do not require every axis to be populated.
+
+Each annotation should identify its evidentiary status where applicable:
+
+- observed,
+- assigned,
+- inferred,
+- derived,
+- unknown,
+- not applicable.
+
+---
+
+## 8. Semantic Orientation
+
+Semantic Orientation examines the relationship between an expression and what it may concern, establish, communicate, or signify.
+
+Its current proposed axes are:
+
+### 8.1 Being
+
+**Being** concerns reference to identity, existence, state, presence, or condition.
+
+Questions may include:
+
+- What is present?
+- What exists or is asserted to exist?
+- What state or identity is represented?
+- Is an entity or condition being distinguished?
+
+Being does not require a linguistic noun or explicit existential statement.
+
+A Being annotation should not manufacture an entity that is not supported by the observation.
+
+### 8.2 Knowing
+
+**Knowing** concerns information, distinction, recognition, evidence, or epistemic relation.
+
+Questions may include:
+
+- What information is available?
+- What distinction appears to be made?
+- What can an observer or participant reasonably infer?
+- What knowledge claim, if any, is represented?
+
+A Knowing annotation does not imply consciousness, belief, comprehension, or subjective awareness unless independent evidence supports such a claim.
+
+### 8.3 Meaning
+
+**Meaning** concerns an interpretation of what an expression signifies within a declared context.
+
+Meaning may be:
+
+- conventional,
+- inferred,
+- disputed,
+- contextual,
+- formal,
+- operational,
+- unknown.
+
+Observed response does not by itself prove semantic meaning.
+
+Translation does not by itself establish equivalence.
+
+A Meaning annotation must not exceed the evidence supporting the interpretation.
+
+### Semantic Orientation invariant
+
+`Being ≠ Knowing ≠ Meaning`
+
+The three axes may interact, but one must not silently substitute for another.
+
+---
+
+## 9. Realization Structure
+
+Realization Structure describes how a CEU is manifested, represented, and related to other structures.
+
+Its current proposed axes are:
+
+### 9.1 Expression
+
+**Expression** concerns how the CEU is physically, behaviorally, linguistically, digitally, or otherwise realized.
+
+Examples may include:
+
+- vocal production,
+- gesture,
+- posture,
+- writing,
+- signing,
+- symbol production,
+- token emission,
+- computational instruction.
+
+Expression describes realization rather than presumed meaning.
+
+### 9.2 Representation
+
+**Representation** concerns how the CEU is recorded, encoded, transcribed, symbolized, or otherwise represented for observation or analysis.
+
+Examples may include:
+
+- written text,
+- transcription,
+- phonetic notation,
+- audio recording,
+- video,
+- behavioral notation,
+- spectrogram,
+- symbolic encoding,
+- source code.
+
+Representation must remain distinguishable from the original expression.
+
+`Expression ≠ Representation`
+
+A transcription of a call is not the call itself.
+
+A written translation is not the original utterance.
+
+A recorded gesture is not the physical event that produced it.
+
+### 9.3 Relation
+
+**Relation** concerns the structural relationship between a CEU and surrounding units, sequences, rules, contexts, or systems.
+
+This may include:
+
+- grammatical relation,
+- sequence relation,
+- temporal ordering,
+- response pattern,
+- dependency,
+- syntax,
+- adjacency,
+- repetition,
+- structural constraint.
+
+Relation does not assume that all domains possess human-like grammar.
+
+### Realization Structure invariant
+
+`Expression ≠ Representation ≠ Relation`
+
+Each records a different structural property of the analyzed unit.
+
+---
+
+## 10. Signal Condition
+
+Signal Condition describes properties of the observed communication channel or interpretive relationship within a declared context.
+
+Its current proposed axes are:
+
+### 10.1 Clarity
+
+**Clarity** describes the degree to which an expression, distinction, representation, or interpretation is discernible within the declared context.
+
+Clarity is context-dependent.
+
+It may be affected by:
+
+- signal quality,
+- observational conditions,
+- shared conventions,
+- representation quality,
+- ambiguity,
+- available contextual evidence.
+
+Clarity should not be treated as an intrinsic permanent property of the CEU.
+
+### 10.2 Noise
+
+**Noise** describes interference, uncertainty, distortion, ambiguity, loss, or competing information affecting observation or interpretation.
+
+Noise may occur at different layers, including:
+
+- physical signal,
+- environment,
+- measurement,
+- recording,
+- transcription,
+- representation,
+- translation,
+- interpretation.
+
+Noise does not mean that communication is absent.
+
+### 10.3 Resonance
+
+**Resonance** is a provisional axis describing an identifiable relationship in which an expression corresponds with, evokes, reinforces, synchronizes with, or produces a measurable or documented response within the declared context.
+
+Because *resonance* can easily become overly broad, every Resonance annotation must state what kind of relationship is being evaluated.
+
+Possible forms may include:
+
+- structural correspondence,
+- repeated response,
+- behavioral response,
+- temporal coordination,
+- pattern reinforcement,
+- contextual correspondence.
+
+These forms are not assumed to be equivalent.
+
+Resonance must not be used as an undefined substitute for:
+
+- emotional impact,
+- semantic agreement,
+- popularity,
+- repetition,
+- synchronization,
+- successful communication.
+
+Those phenomena may provide evidence for a specifically defined Resonance relationship, but they are not automatically identical to Resonance.
+
+### Signal Condition invariant
+
+`Clarity ≠ Noise ≠ Resonance`
+
+The presence of one does not imply the absence or presence of another.
+
+---
+
+## 11. Unknown, Absent, Zero, and Not Applicable
+
+The grammar distinguishes at least four states:
+
+### Unknown
+
+The property may exist or be relevant, but available evidence does not determine its value.
+
+### Absent
+
+Available evidence supports that the property is not present in the evaluated context.
+
+### Zero
+
+A defined quantitative scale has been used and the evaluated value is zero.
+
+Zero is valid only where the relevant annotation defines a quantitative scale.
+
+### Not Applicable
+
+The property does not meaningfully apply to the evaluated CEU or context under the current grammar.
+
+These states must not be silently conflated.
+
+### Missing-value invariant
+
+`Unknown ≠ Absent ≠ Zero ≠ Not Applicable`
+
+---
+
+## 12. Annotation
+
+An **Annotation** assigns a documented structural value, category, description, or state to a CEU.
+
+An annotation should identify:
+
+- axis or property,
+- value,
+- context,
+- provenance,
+- evidentiary status,
+- uncertainty where relevant,
+- method or rationale where relevant.
+
+The grammar does not require annotations to be numerical.
+
+### Annotation invariant
+
+`Annotation ≠ Measurement`
+
+Some annotations may be measurements. Others may be categorical, descriptive, inferred, or unresolved.
+
+---
+
+## 13. Interpretation
+
+An **Interpretation** proposes an account of what an observation, CEU, profile, or pattern may signify.
+
+Interpretation is downstream from observation.
+
+An interpretation should reference:
+
+- supporting observation,
+- applicable Context Envelope,
+- relevant annotations,
+- assumptions,
+- provenance,
+- uncertainty.
+
+Multiple interpretations may coexist.
+
+An interpretation need not be resolved merely because alternatives exist.
+
+### Interpretation invariant
+
+`Interpretation ≠ Observation`
+
+---
+
+## 14. Comparison
+
+A **Comparison** evaluates two or more compatible observations, CEUs, profiles, or interpretations according to declared alignment criteria.
+
+Before comparison, the analyst should identify:
+
+- compared objects,
+- relevant domains,
+- comparable properties,
+- non-comparable properties,
+- alignment criteria,
+- contextual limitations.
+
+Structural similarity must not automatically be interpreted as semantic equivalence.
+
+### Comparison invariant
+
+`Structural Similarity ≠ Semantic Equivalence`
+
+A failed comparison is valid when appropriate alignment cannot be established.
+
+---
+
+## 15. Revision
+
+A **Revision** modifies an annotation, interpretation, comparison, or derived result while preserving the lineage of the earlier state.
+
+A revision should identify:
+
+- what changed,
+- why it changed,
+- supporting evidence,
+- previous state,
+- revised state,
+- revision identity or version where applicable.
+
+Revision must not silently rewrite an observation.
+
+Revision must not convert an inferred property into an observed property without new evidence establishing that change.
+
+### Revision invariant
+
+`Revision ≠ Erasure`
+
+Earlier evidence and relevant interpretive history remain traceable.
+
+---
+
+## 16. Operators
+
+The current provisional operator set is:
+
+`observe`
+
+`identify`
+
+`contextualize`
+
+`profile`
+
+`interpret`
+
+`compare`
+
+`revise`
+
+These operators describe transformations or analytical steps in the grammar.
+
+### 16.1 `observe`
+
+**Input:** Source  
+**Output:** Observation
+
+Purpose:
+
+Record available evidence from a source while preserving provenance and known observational limitations.
+
+Invariant:
+
+`observe` must not manufacture meaning.
+
+### 16.2 `identify`
+
+**Input:** Observation  
+**Output:** Communicative Expression Unit
+
+Purpose:
+
+Identify a bounded unit suitable for structural analysis.
+
+Invariant:
+
+`identify` must not imply semantic interpretation merely by selecting a unit.
+
+### 16.3 `contextualize`
+
+**Input:** Observation + CEU  
+**Output:** Context Envelope associated with the CEU
+
+Purpose:
+
+Record the known circumstances in which the CEU was observed or evaluated.
+
+Invariant:
+
+Observed context and inferred context must remain distinguishable.
+
+### 16.4 `profile`
+
+**Input:** CEU + Context Envelope + evidence  
+**Output:** Structural Profile
+
+Purpose:
+
+Apply documented structural annotations to the CEU.
+
+Invariant:
+
+`profile` must not require unsupported values merely to complete all nine axes.
+
+### 16.5 `interpret`
+
+**Input:** Observation + CEU + Context Envelope + available profile  
+**Output:** Interpretation
+
+Purpose:
+
+Develop an evidence-linked account of what the observed structure may signify.
+
+Invariant:
+
+`interpret` must preserve the distinction between evidence and inference.
+
+### 16.6 `compare`
+
+**Input:** Two or more compatible observations, CEUs, profiles, or interpretations + declared alignment criteria  
+**Output:** Comparison
+
+Purpose:
+
+Identify relevant similarity, difference, correspondence, incompatibility, or unresolved alignment.
+
+Invariant:
+
+`compare` must not manufacture equivalence.
+
+### 16.7 `revise`
+
+**Input:** Existing annotation, interpretation, comparison, or derived result + revision evidence  
+**Output:** Revised artifact with lineage
+
+Purpose:
+
+Update an analytical result while preserving its history.
+
+Invariant:
+
+`revise` must not erase provenance.
+
+---
+
+## 17. Grammar Transitions
+
+The normal analytical path is:
+
+`Source → Observation → CEU → Context Envelope → Structural Profile → Interpretation → Comparison → Revision`
+
+Equivalent operator form:
+
+`Source --observe→ Observation`
+
+`Observation --identify→ CEU`
+
+`Observation + CEU --contextualize→ Context Envelope`
+
+`CEU + Context Envelope --profile→ Structural Profile`
+
+`Observation + CEU + Context Envelope + Profile --interpret→ Interpretation`
+
+`Compatible Artifacts + Alignment Criteria --compare→ Comparison`
+
+`Existing Analytical Artifact + Evidence --revise→ Revised Artifact`
+
+Not every artifact must reach the final stage.
+
+An analysis may stop when:
+
+- evidence is insufficient,
+- context is unavailable,
+- profiling is inappropriate,
+- interpretation is unsupported,
+- comparison lacks alignment,
+- no revision is necessary.
+
+Stopping is preferable to fabricating missing structure.
+
+---
+
+## 18. Optional Derived Interaction Layer
+
+The original Language Atlas concept proposed a 27-part construction from three groups of three values.
+
+The current grammar does not treat these as 27 primary dimensions.
+
+Instead, the nine axes form the primary Structural Profile:
+
+`(B, K, M) + (E, P, R) + (C, N, Rₛ)`
+
+where:
+
+- `B` = Being
+- `K` = Knowing
+- `M` = Meaning
+- `E` = Expression
+- `P` = Representation
+- `R` = Relation
+- `C` = Clarity
+- `N` = Noise
+- `Rₛ` = Resonance
+
+The subscript on `Rₛ` distinguishes Resonance from Relation in compact notation.
+
+A future interaction layer may evaluate combinations of:
+
+`Semantic Orientation ⊗ Realization Structure ⊗ Signal Condition`
+
+This produces at most:
+
+`3 × 3 × 3 = 27`
+
+interaction cells.
+
+These cells are **derived interactions**, not automatically independent dimensions.
+
+No interaction function is canonical at this stage.
+
+Therefore:
+
+- the 27-cell layer is optional,
+- interaction values must be traceable to primary annotations,
+- derived uncertainty must preserve relevant source uncertainty,
+- interaction cells must not be presented as direct observations,
+- no numerical operation should be assumed until explicitly defined.
+
+### Derived-layer invariant
+
+`27 Interaction Cells ≠ 27 Observed Dimensions`
+
+---
+
+## 19. Animal Communication Boundary
+
+Animal communication is a primary boundary test for this grammar.
+
+The grammar must permit representation of:
+
+- vocalization,
+- gesture,
+- posture,
+- chemical signal,
+- tactile signal,
+- visual signal,
+- acoustic signal,
+- multimodal sequence,
+- behavioral response,
+
+without requiring translation into human sentences.
+
+For animal communication:
+
+`Observed Signal ≠ Human Translation`
+
+`Observed Response ≠ Proven Meaning`
+
+`Correlation ≠ Proven Communicative Intent`
+
+Human interpretation must remain identifiable as interpretation.
+
+Species-specific evidence and context should be retained.
+
+Habituation, conditioning, observer influence, and environmental effects may be relevant components of the Context Envelope.
+
+Unknown communicative function is a valid result.
+
+---
+
+## 20. Human Language Boundary
+
+Human language remains an important application of the grammar but does not define its universal structure.
+
+The grammar should preserve distinctions among:
+
+- source expression,
+- spoken or signed realization,
+- written representation,
+- transcription,
+- translation,
+- grammatical relation,
+- contextual interpretation.
+
+Therefore:
+
+`Source Expression ≠ Transcription ≠ Translation`
+
+Translation may support comparison but does not establish complete semantic equivalence.
+
+---
+
+## 21. Programming and Symbolic Systems Boundary
+
+Programming languages and formal symbolic systems may be analyzed structurally when appropriate.
+
+Possible CEUs include:
+
+- token,
+- symbol,
+- expression,
+- statement,
+- instruction,
+- production rule,
+- syntactic structure.
+
+The grammar must distinguish:
+
+- formal syntax,
+- formal semantics,
+- execution behavior,
+- documentation,
+- programmer interpretation,
+- inferred intent.
+
+Therefore:
+
+`Execution Behavior ≠ Human Intent`
+
+and:
+
+`Shared Structure ≠ Shared Kind`
+
+Using the same analytical grammar across systems does not assert that biological communication, human language, and computational languages are equivalent phenomena.
+
+---
+
+## 22. Provenance Invariant
+
+Every analytical layer should retain a traceable path toward its evidence.
+
+Conceptually:
+
+`Interpretation → Profile → Context → CEU → Observation → Source`
+
+A derived layer may add transformations, but it must not sever this chain.
+
+When the complete chain cannot be established, the limitation should be explicit.
+
+---
+
+## 23. Uncertainty Invariant
+
+Uncertainty is a property that may propagate through the grammar.
+
+Later analytical stages must not silently become more certain merely because additional transformations have occurred.
+
+Conceptually:
+
+`Uncertain Input → Derived Result carrying relevant uncertainty`
+
+Comparison or revision may increase, decrease, redistribute, or clarify uncertainty when supported by evidence.
+
+It must not simply erase it.
+
+---
+
+## 24. Core Grammar Constraints
+
+The current grammar adopts these working constraints:
+
+**No annotation or score without context.**
+
+**No interpretation without provenance.**
+
+**No comparison without declared alignment criteria.**
+
+**No derived value presented as direct observation.**
+
+**No semantic claim beyond the available evidence.**
+
+**No structural similarity presumed to establish semantic equivalence.**
+
+**No forced completion of an incomplete profile.**
+
+**No revision by erasure.**
+
+**Unknown remains a valid result.**
+
+---
+
+## 25. Provisional Elements
+
+The following remain explicitly provisional:
+
+1. The names and boundaries of the nine primary axes.
+2. Whether Being, Knowing, and Meaning are the best Semantic Orientation terms.
+3. The precise operational definition of Resonance.
+4. Quantitative or categorical scales for individual axes.
+5. The interaction operator for the proposed 27-cell layer.
+6. Rules governing when a CEU qualifies as communicative rather than merely observable.
+7. Domain-specific adaptations of the general grammar.
+8. Machine-readable operator representation.
+9. Formal validation of permitted and prohibited transition sequences.
+
+None of these should be treated as settled merely because they appear in this working grammar.
+
+---
+
+## 26. Review Requirement
+
+Before this grammar can be considered canonical, it should undergo:
+
+- terminology review,
+- operator review,
+- transition review,
+- schema alignment review,
+- example validation,
+- animal-communication boundary testing,
+- human-language boundary testing,
+- programming/symbolic-system boundary testing,
+- derived-interaction review,
+- lineage review,
+- comparison with the broader TriadicFrameworks canon.
+
+Any resulting changes should be recorded in `LINEAGE.md`.
+
+The historical `l_Source.md` should remain preserved as source lineage rather than being rewritten to match the later grammar.
+
+
+A couple of deliberate changes are worth flagging before we build the schemas:
+```
+
+I changed the old S-W-G generalization into Expression–Representation–Relation, while retaining the original concept through lineage rather than pretending it never existed.
+I used Rₛ for Resonance in compact notation so Relation and Resonance don't collide as R.
+Most importantly, Resonance is now constrained enough that it cannot quietly become a universal “goodness” score. It has to say what is resonating with what, and in what context.
+
+That gives the checklist something concrete to test now, while still making the unresolved parts unmistakably provisional.
+
+---
+
+Yes. With the seven operators now defined, the validation examples should exercise the transitions and invariants, not just show seven happy-path records. I’d scaffold one valid example per operator plus a small invalid-case set for the validator.
+
+I suggest:
+```text
+docs/Language_Atlas/validation/examples/
+├── observe.valid.json
+├── identify.valid.json
+├── contextualize.valid.json
+├── profile.valid.json
+├── interpret.valid.json
+├── compare.valid.json
+├── revise.valid.json
+└── invalid-cases.md
+```
+
+**observe.valid.json**
+
+```json
+{
+  "example_id": "validation-observe-001",
+  "operator": "observe",
+  "status": "validation-example",
+  "input": {
+    "source": {
+      "source_id": "source-001",
+      "type": "direct-observation",
+      "provenance": "synthetic validation example"
+    }
+  },
+  "output": {
+    "observation": {
+      "observation_id": "observation-001",
+      "description": "A short acoustic signal was detected followed by an observable change in behavior.",
+      "acquisition_method": "direct observation",
+      "interpretation": null
+    }
+  },
+  "validation": {
+    "preserves_provenance": true,
+    "manufactures_meaning": false
+  },
+  "note": "Synthetic data used solely to validate the observe operator."
+}
+```
+
+**identify.valid.json**
+
+```json
+{
+  "example_id": "validation-identify-001",
+  "operator": "identify",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "observed_element": "short acoustic signal"
+  },
+  "output": {
+    "expression_unit": {
+      "ceu_id": "ceu-001",
+      "type": "acoustic-signal",
+      "representation": "short acoustic signal",
+      "communicative_intent": "unknown",
+      "meaning": "unknown"
+    }
+  },
+  "validation": {
+    "stable_identifier_present": true,
+    "semantic_interpretation_required": false,
+    "communicative_intent_assumed": false
+  },
+  "note": "Synthetic data used solely to validate the identify operator."
+}
+```
+
+**contextualize.valid.json**
+
+```json
+{
+  "example_id": "validation-contextualize-001",
+  "operator": "contextualize",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "ceu_id": "ceu-001"
+  },
+  "output": {
+    "context_envelope": {
+      "context_id": "context-001",
+      "source_or_producer": "unknown",
+      "observer": "human observer",
+      "recipient": "unknown",
+      "modality": "acoustic",
+      "environment": "unspecified",
+      "temporal_context": "unspecified",
+      "observed_context": [
+        "acoustic signal detected"
+      ],
+      "inferred_context": []
+    }
+  },
+  "validation": {
+    "context_associated_with_ceu": true,
+    "observed_and_inferred_context_separated": true,
+    "unknown_values_preserved": true
+  },
+  "note": "Synthetic data used solely to validate the contextualize operator."
+}
+```
+
+**profile.valid.json**
+
+```json
+{
+  "example_id": "validation-profile-001",
+  "operator": "profile",
+  "status": "validation-example",
+  "input": {
+    "ceu_id": "ceu-001",
+    "context_id": "context-001"
+  },
+  "output": {
+    "structural_profile": {
+      "semantic_orientation": {
+        "being": {
+          "value": "unknown",
+          "status": "unknown"
+        },
+        "knowing": {
+          "value": "unknown",
+          "status": "unknown"
+        },
+        "meaning": {
+          "value": "unknown",
+          "status": "unknown"
+        }
+      },
+      "realization_structure": {
+        "expression": {
+          "value": "acoustic",
+          "status": "observed"
+        },
+        "representation": {
+          "value": "descriptive-record",
+          "status": "assigned"
+        },
+        "relation": {
+          "value": "followed-by-observed-behavioral-change",
+          "status": "observed"
+        }
+      },
+      "signal_condition": {
+        "clarity": {
+          "value": "signal-detected",
+          "status": "observed"
+        },
+        "noise": {
+          "value": "unknown",
+          "status": "unknown"
+        },
+        "resonance": {
+          "value": "not-evaluated",
+          "status": "not-applicable"
+        }
+      }
+    }
+  },
+  "validation": {
+    "unsupported_axes_forced": false,
+    "observed_and_assigned_values_distinguished": true,
+    "unknown_values_preserved": true,
+    "derived_values_presented_as_observed": false
+  },
+  "note": "Synthetic data used solely to validate the profile operator."
+}
+```
+
+**interpret.valid.json**
+
+```json
+{
+  "example_id": "validation-interpret-001",
+  "operator": "interpret",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "ceu_id": "ceu-001",
+    "context_id": "context-001"
+  },
+  "output": {
+    "interpretation": {
+      "interpretation_id": "interpretation-001",
+      "claim": "The acoustic signal may be associated with the subsequently observed behavioral change.",
+      "status": "hypothesis",
+      "semantic_meaning": "unknown",
+      "communicative_intent": "unknown",
+      "supporting_observations": [
+        "observation-001"
+      ],
+      "context": "context-001",
+      "uncertainty": "unresolved"
+    }
+  },
+  "validation": {
+    "references_observation": true,
+    "references_context": true,
+    "hypothesis_identified": true,
+    "response_equated_with_meaning": false,
+    "intent_assumed": false
+  },
+  "note": "Synthetic data used solely to validate the interpret operator."
+}
+```
+
+**compare.valid.json**
+
+```json
+{
+  "example_id": "validation-compare-001",
+  "operator": "compare",
+  "status": "validation-example",
+  "input": {
+    "left": {
+      "ceu_id": "ceu-001",
+      "modality": "acoustic"
+    },
+    "right": {
+      "ceu_id": "ceu-002",
+      "modality": "acoustic"
+    },
+    "alignment_criteria": [
+      "modality",
+      "temporal-pattern"
+    ]
+  },
+  "output": {
+    "comparison": {
+      "comparison_id": "comparison-001",
+      "aligned_properties": [
+        "modality"
+      ],
+      "differences": [
+        "temporal-pattern"
+      ],
+      "semantic_equivalence": "not-established",
+      "unresolved_properties": [
+        "meaning",
+        "communicative-intent"
+      ]
+    }
+  },
+  "validation": {
+    "alignment_criteria_declared": true,
+    "structural_similarity_equated_with_meaning": false,
+    "unknown_values_fabricated": false
+  },
+  "note": "Both comparison units are synthetic and exist solely to validate the compare operator."
+}
+```
+
+**revise.valid.json**
+
+```json
+{
+  "example_id": "validation-revise-001",
+  "operator": "revise",
+  "status": "validation-example",
+  "input": {
+    "interpretation_id": "interpretation-001",
+    "revision_evidence": {
+      "source": "synthetic follow-up observation",
+      "description": "Additional observations did not consistently show the previously observed behavioral change."
+    }
+  },
+  "output": {
+    "revision": {
+      "revision_id": "revision-001",
+      "supersedes": "interpretation-001",
+      "previous_claim": "The acoustic signal may be associated with the subsequently observed behavioral change.",
+      "revised_claim": "Available observations are insufficient to establish a consistent association between the acoustic signal and the behavioral change.",
+      "reason": "Additional synthetic observations did not reproduce the initial association.",
+      "status": "revised-hypothesis",
+      "original_observation_preserved": true,
+      "uncertainty": "unresolved"
+    }
+  },
+  "validation": {
+    "previous_state_traceable": true,
+    "change_reason_recorded": true,
+    "source_observation_preserved": true,
+    "inference_promoted_to_observation": false
+  },
+  "note": "Synthetic data used solely to validate the revise operator."
+}
+```
+
+**invalid-cases.md**
+
+```markdown
+---
+module: language-atlas
+document: operator-invalid-cases
+status: provisional
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Invalid Operator Cases
+
+These cases define behaviors that operator validation should reject.
+
+All scenarios are synthetic validation examples.
+
+## `observe`
+
+**Invalid:** An observation records that a signal "means danger" when the source only establishes that a signal occurred.
+
+**Violation:** Meaning was introduced during observation.
+
+---
+
+## `identify`
+
+**Invalid:** Selecting an acoustic signal as a CEU automatically labels it an intentional warning call.
+
+**Violation:** Unit identification introduced communicative intent and semantic interpretation.
+
+---
+
+## `contextualize`
+
+**Invalid:** An unknown recipient is silently assigned because a nearby individual was present.
+
+**Violation:** Inferred context was represented as observed context.
+
+---
+
+## `profile`
+
+**Invalid:** Unknown Being, Knowing, or Meaning values are populated merely so that all nine axes contain values.
+
+**Violation:** The profile manufactured unsupported annotations.
+
+---
+
+## `interpret`
+
+**Invalid:** A behavioral response following a signal is recorded as proof of the signal's semantic meaning.
+
+**Violation:** Observed response was converted into established meaning without sufficient evidence.
+
+---
+
+## `compare`
+
+**Invalid:** Two expressions with similar temporal structures are declared semantically equivalent.
+
+**Violation:** Structural similarity was treated as semantic equivalence without declared supporting evidence.
+
+---
+
+## `revise`
+
+**Invalid:** A revised interpretation overwrites the original observation or changes an inferred annotation to `observed` without new observational evidence.
+
+**Violation:** Revision erased lineage or changed evidentiary status without support.
+
+---
+
+# Expected Validation Rule
+
+For every operator:
+
+1. Inputs must satisfy the operator's declared preconditions.
+2. Outputs must retain relevant provenance.
+3. Outputs must retain relevant uncertainty.
+4. Newly introduced information must be identifiable.
+5. Observation and interpretation must remain distinguishable.
+6. Unknown values must not be fabricated merely to complete a structure.
+7. Invalid transitions must fail validation rather than being silently normalized.
+```
+
+I deliberately used synthetic data throughout. At this stage we're testing the grammar machinery, not making claims about an actual animal signal, language, or experiment.
+
+There is also a useful little progression hidden in the examples: the same synthetic observation flows through observe → identify → contextualize → profile → interpret → revise, while compare introduces a second synthetic CEU under explicitly declared alignment criteria. That gives us something close to a miniature integration test without prematurely turning the animal-communication origin story into scientific evidence.
