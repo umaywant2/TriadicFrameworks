@@ -13,13 +13,11 @@ A target may provide an agent-skills index, skill manifest, skill definition, or
 
 ## Example
 
-~~~http
-Link: </.well-known/agent-skills/index.json>; rel="https://www.triadicframeworks.org/rels/agent-skills"
-~~~
+`Link: </.well-known/agent-skills/index.json>; rel="https://www.triadicframeworks.org/rels/agent-skills"`
 
 ## Processing
 
-This URI defines an extension relation type.
+This URI defines a TriadicFrameworks extension relation type.
 
 Clients should interpret the relation according to this definition and independently validate any retrieved target before using it.
 
