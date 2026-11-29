@@ -1,1 +1,30 @@
-
+{
+  "example_id": "validation-contextualize-001",
+  "operator": "contextualize",
+  "status": "validation-example",
+  "input": {
+    "observation_id": "observation-001",
+    "ceu_id": "ceu-001"
+  },
+  "output": {
+    "context_envelope": {
+      "context_id": "context-001",
+      "source_or_producer": "unknown",
+      "observer": "human observer",
+      "recipient": "unknown",
+      "modality": "acoustic",
+      "environment": "unspecified",
+      "temporal_context": "unspecified",
+      "observed_context": [
+        "acoustic signal detected"
+      ],
+      "inferred_context": []
+    }
+  },
+  "validation": {
+    "context_associated_with_ceu": true,
+    "observed_and_inferred_context_separated": true,
+    "unknown_values_preserved": true
+  },
+  "note": "Synthetic data used solely to validate the contextualize operator."
+}
