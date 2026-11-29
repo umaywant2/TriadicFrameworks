@@ -1,1 +1,41 @@
-
+{
+  "example_id": "validation-compare-001",
+  "operator": "compare",
+  "status": "validation-example",
+  "input": {
+    "left": {
+      "ceu_id": "ceu-001",
+      "modality": "acoustic"
+    },
+    "right": {
+      "ceu_id": "ceu-002",
+      "modality": "acoustic"
+    },
+    "alignment_criteria": [
+      "modality",
+      "temporal-pattern"
+    ]
+  },
+  "output": {
+    "comparison": {
+      "comparison_id": "comparison-001",
+      "aligned_properties": [
+        "modality"
+      ],
+      "differences": [
+        "temporal-pattern"
+      ],
+      "semantic_equivalence": "not-established",
+      "unresolved_properties": [
+        "meaning",
+        "communicative-intent"
+      ]
+    }
+  },
+  "validation": {
+    "alignment_criteria_declared": true,
+    "structural_similarity_equated_with_meaning": false,
+    "unknown_values_fabricated": false
+  },
+  "note": "Both comparison units are synthetic and exist solely to validate the compare operator."
+}
