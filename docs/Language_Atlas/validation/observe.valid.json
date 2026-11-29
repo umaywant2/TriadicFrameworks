@@ -1,1 +1,25 @@
-
+{
+  "example_id": "validation-observe-001",
+  "operator": "observe",
+  "status": "validation-example",
+  "input": {
+    "source": {
+      "source_id": "source-001",
+      "type": "direct-observation",
+      "provenance": "synthetic validation example"
+    }
+  },
+  "output": {
+    "observation": {
+      "observation_id": "observation-001",
+      "description": "A short acoustic signal was detected followed by an observable change in behavior.",
+      "acquisition_method": "direct observation",
+      "interpretation": null
+    }
+  },
+  "validation": {
+    "preserves_provenance": true,
+    "manufactures_meaning": false
+  },
+  "note": "Synthetic data used solely to validate the observe operator."
+}
