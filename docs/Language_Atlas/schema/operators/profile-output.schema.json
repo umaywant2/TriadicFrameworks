@@ -1,127 +1,471 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/profile-output.schema.json",
-  "title": "Language Atl*s Profile Output",
-  "description"* "Output produced by the provision*l profile operator.",
-  "type": "o*ject",
+  "title": "Language Atlas Profile Output",
+  "description": "Defines the output produced by the provisional Language Atlas profile operator. A Structural Profile records evidence-qualified primary annotations for a Communicative Expression Unit (CEU) within a declared Context Envelope.",
+  "type": "object",
   "required": [
     "structural_profile"
   ],
-  "properties": *
+  "properties": {
     "structural_profile": {
-     *"type": "object",
-      "required"* [
-        "semantic_orientation",
-        "realization_structure",
-        "signal_condition"
-      ],
-*     "properties": {
-        "sema*tic_orientation": {
-          "$re*": "#/$defs/semanticOrientation"
- *      },
-        "realization_stru*ture": {
-          "$ref": "#/$def*/realizationStructure"
-        },
-*       "signal_condition": {
-     *    "$ref": "#/$defs/signalConditi*n"
-        }
-      },
-      "addit*onalProperties": false
+      "$ref": "#/$defs/structuralProfile"
     }
   },
-* "additionalProperties": false,
-  *$defs": {
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identifier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "evidentiaryState": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "assigned",
+        "inferred",
+        "derived",
+        "unknown",
+        "not-applicable",
+        "not-evaluated"
+      ]
+    },
+    "annotationValue": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "array"
+        },
+        {
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "uncertainty": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "none-declared",
+            "present",
+            "unresolved",
+            "unknown",
+            "not-evaluated"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
     "annotation": {
-    * "type": "object",
-      "required*: [
+      "type": "object",
+      "required": [
         "value",
         "status"
       ],
       "properties": {
-*       "value": {
-          "type"* "string",
-          "minLength": *
+        "value": {
+          "$ref": "#/$defs/annotationValue"
         },
         "status": {
-  *       "type": "string",
-         *"enum": [
-            "observed",
-            "assigned",
-            "inferred",
-            "derived",
-            "unknown",
-            "not-applicable",
-            "not-evaluated"
-          ]
+          "$ref": "#/$defs/evidentiaryState"
         },
-*       "basis": {
-          "type"* "string"
+        "basis": {
+          "type": "string",
+          "description": "Rationale, classification rule, observation basis, or derivation supporting the annotation."
         },
-        "unce*tainty": {
-          "type": "stri*g"
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string",
+          "description": "Method or rubric used to produce the annotation when applicable."
+        },
+        "scale": {
+          "$ref": "#/$defs/scale"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
         }
       },
-      "addit*onalProperties": false
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown",
+                  "not-applicable",
+                  "not-evaluated"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "assigned",
+                  "inferred",
+                  "derived"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "basis"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "derived"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "supporting_evidence",
+              "method"
+            ],
+            "properties": {
+              "supporting_evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "value": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "value"
+            ]
+          },
+          "then": {
+            "required": [
+              "scale",
+              "method"
+            ]
+          }
+        }
+      ],
+      "additionalProperties": false
     },
-    *semanticOrientation": {
-      "typ*": "object",
+    "scale": {
+      "type": "object",
+      "required": [
+        "name",
+        "definition"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "definition": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "minimum": {
+          "type": "number"
+        },
+        "maximum": {
+          "type": "number"
+        },
+        "units": {
+          "type": "string"
+        },
+        "reference": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "resonanceAnnotation": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/annotation"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "relationship_type": {
+              "type": "string",
+              "enum": [
+                "structural-correspondence",
+                "temporal-coordination",
+                "repeated-response",
+                "behavioral-response",
+                "pattern-reinforcement",
+                "contextual-correspondence",
+                "other"
+              ]
+            },
+            "relationship_description": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "observed",
+                      "assigned",
+                      "inferred",
+                      "derived"
+                    ]
+                  }
+                },
+                "required": [
+                  "status"
+                ]
+              },
+              "then": {
+                "required": [
+                  "relationship_type",
+                  "relationship_description"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "semanticOrientation": {
+      "type": "object",
       "required": [
         "being",
         "knowing",
         "meaning"
       ],
-      "p*operties": {
+      "properties": {
         "being": {
-  *       "$ref": "#/$defs/annotation*
+          "$ref": "#/$defs/annotation"
         },
         "knowing": {
- *        "$ref": "#/$defs/annotatio*"
+          "$ref": "#/$defs/annotation"
         },
         "meaning": {
-*         "$ref": "#/$defs/annotati*n"
+          "$ref": "#/$defs/annotation"
         }
       },
-      "addit*onalProperties": false
+      "additionalProperties": false
     },
-    *realizationStructure": {
-      "ty*e": "object",
+    "realizationStructure": {
+      "type": "object",
       "required": [
         "expression",
         "representation",
         "relation"
       ],
       "properties": {
-       *"expression": {
-          "$ref": *#/$defs/annotation"
+        "expression": {
+          "$ref": "#/$defs/annotation"
         },
-   *    "representation": {
-          *$ref": "#/$defs/annotation"
-      * },
+        "representation": {
+          "$ref": "#/$defs/annotation"
+        },
         "relation": {
-        * "$ref": "#/$defs/annotation"
-    *   }
+          "$ref": "#/$defs/annotation"
+        }
       },
-      "additionalPro*erties": false
+      "additionalProperties": false
     },
-    "signalC*ndition": {
-      "type": "object"*
+    "signalCondition": {
+      "type": "object",
       "required": [
         "clarity",
         "noise",
         "resonance"
       ],
-      "properties"* {
+      "properties": {
         "clarity": {
-          *$ref": "#/$defs/annotation"
-      * },
+          "$ref": "#/$defs/annotation"
+        },
         "noise": {
-          "*ref": "#/$defs/annotation"
-       *},
+          "$ref": "#/$defs/annotation"
+        },
         "resonance": {
-        * "$ref": "#/$defs/annotation"
-    *   }
+          "$ref": "#/$defs/resonanceAnnotation"
+        }
       },
-      "additionalPro*erties": false
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "observation_ids",
+        "ceu_ids",
+        "context_ids"
+      ],
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "observation_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "ceu_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "context_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true
+        },
+        "method": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "structuralProfile": {
+      "type": "object",
+      "required": [
+        "profile_id",
+        "ceu_ids",
+        "context_ids",
+        "semantic_orientation",
+        "realization_structure",
+        "signal_condition",
+        "provenance",
+        "uncertainty"
+      ],
+      "properties": {
+        "profile_id": {
+          "$ref": "#/$defs/identifier",
+          "description": "Stable identifier for this Structural Profile."
+        },
+        "ceu_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true,
+          "description": "CEUs evaluated by this Structural Profile."
+        },
+        "context_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/identifier"
+          },
+          "uniqueItems": true,
+          "description": "Context Envelopes under which the annotations apply."
+        },
+        "semantic_orientation": {
+          "$ref": "#/$defs/semanticOrientation"
+        },
+        "realization_structure": {
+          "$ref": "#/$defs/realizationStructure"
+        },
+        "signal_condition": {
+          "$ref": "#/$defs/signalCondition"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "uncertainty": {
+          "$ref": "#/$defs/uncertainty"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      },
+      "additionalProperties": false
     }
   }
 }
