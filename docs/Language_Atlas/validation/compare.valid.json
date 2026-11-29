@@ -1,4 +1,5 @@
 {
+  "$schema": "schema/operator-example.schema.json",
   "example_id": "validation-compare-001",
   "operator": "compare",
   "status": "validation-example",
@@ -19,16 +20,134 @@
   "output": {
     "comparison": {
       "comparison_id": "comparison-001",
+      "compared_artifacts": [
+        {
+          "artifact_id": "ceu-001",
+          "artifact_type": "communicative-expression-unit",
+          "context_id": "context-001",
+          "domain": "synthetic-animal-communication"
+        },
+        {
+          "artifact_id": "ceu-002",
+          "artifact_type": "communicative-expression-unit",
+          "context_id": "context-002",
+          "domain": "synthetic-animal-communication"
+        }
+      ],
+      "alignment_criteria": [
+        {
+          "property": "modality",
+          "basis": "Both synthetic CEUs are represented as acoustic signals.",
+          "definition": "Compare the declared expression modality of each CEU."
+        },
+        {
+          "property": "temporal-pattern",
+          "basis": "Both synthetic CEUs contain sufficient temporal description for structural comparison.",
+          "definition": "Compare the ordering and duration pattern declared for each synthetic signal.",
+          "limitations": "Temporal similarity or difference does not establish semantic similarity or difference."
+        }
+      ],
       "aligned_properties": [
-        "modality"
+        {
+          "property": "modality",
+          "finding": "Both synthetic CEUs use the acoustic modality.",
+          "status": "assigned",
+          "basis": "The declared modality of both comparison inputs is acoustic.",
+          "supporting_evidence": [
+            "ceu-001",
+            "ceu-002"
+          ],
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "The modalities are stipulated by the synthetic validation fixture."
+          }
+        }
       ],
       "differences": [
-        "temporal-pattern"
+        {
+          "property": "temporal-pattern",
+          "finding": "The synthetic CEUs are stipulated to have different temporal patterns.",
+          "status": "assigned",
+          "basis": "The validation scenario defines the two temporal patterns as structurally different.",
+          "supporting_evidence": [
+            "ceu-001",
+            "ceu-002"
+          ],
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "The difference is stipulated solely for validation."
+          }
+        }
       ],
-      "semantic_equivalence": "not-established",
+      "non_comparable_properties": [],
       "unresolved_properties": [
-        "meaning",
-        "communicative-intent"
+        {
+          "property": "meaning",
+          "finding": "Semantic meaning cannot be compared from the available synthetic structural information.",
+          "status": "unknown",
+          "basis": "Neither modality nor temporal pattern establishes semantic meaning.",
+          "supporting_evidence": [
+            "ceu-001",
+            "ceu-002"
+          ],
+          "uncertainty": {
+            "status": "unresolved",
+            "description": "No semantic evidence is supplied."
+          }
+        },
+        {
+          "property": "communicative-intent",
+          "finding": "Communicative intent cannot be compared from the available synthetic structural information.",
+          "status": "unknown",
+          "basis": "No evidence establishing communicative intent is supplied for either CEU.",
+          "supporting_evidence": [
+            "ceu-001",
+            "ceu-002"
+          ],
+          "uncertainty": {
+            "status": "unresolved",
+            "description": "Intent remains unknown for both synthetic CEUs."
+          }
+        }
+      ],
+      "semantic_equivalence": {
+        "assessment": "not-established",
+        "status": "unknown",
+        "basis": "Shared acoustic modality and structural comparison of temporal pattern do not establish semantic equivalence.",
+        "supporting_evidence": [
+          "ceu-001",
+          "ceu-002"
+        ],
+        "uncertainty": {
+          "status": "unresolved",
+          "description": "The fixture contains no evidence sufficient to evaluate semantic equivalence."
+        }
+      },
+      "provenance": {
+        "artifact_ids": [
+          "ceu-001",
+          "ceu-002"
+        ],
+        "observation_ids": [
+          "observation-001",
+          "observation-002"
+        ],
+        "method": "Synthetic structural comparison using explicitly declared alignment criteria.",
+        "notes": "All values in this fixture are synthetic and exist only to validate the compare operator."
+      },
+      "uncertainty": {
+        "status": "present",
+        "description": "Structural modality and temporal-pattern comparison is stipulated; semantic meaning and communicative intent remain unresolved.",
+        "basis": "The fixture intentionally supplies structural information without semantic evidence."
+      },
+      "limitations": [
+        "Synthetic validation example only.",
+        "Structural similarity does not establish semantic equivalence.",
+        "Structural difference does not establish semantic difference.",
+        "No real animal, human, or computational communication is represented."
+      ],
+      "notes": [
+        "This fixture tests the compare operator rather than a scientific hypothesis."
       ]
     }
   },
@@ -37,5 +156,5 @@
     "structural_similarity_equated_with_meaning": false,
     "unknown_values_fabricated": false
   },
-  "note": "Both comparison units are synthetic and exist solely to validate the compare operator."
+  "note": "Synthetic data used solely to validate the Language Atlas compare operator."
 }
