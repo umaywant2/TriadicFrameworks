@@ -1,1 +1,31 @@
-
+{
+  "example_id": "validation-revise-001",
+  "operator": "revise",
+  "status": "validation-example",
+  "input": {
+    "interpretation_id": "interpretation-001",
+    "revision_evidence": {
+      "source": "synthetic follow-up observation",
+      "description": "Additional observations did not consistently show the previously observed behavioral change."
+    }
+  },
+  "output": {
+    "revision": {
+      "revision_id": "revision-001",
+      "supersedes": "interpretation-001",
+      "previous_claim": "The acoustic signal may be associated with the subsequently observed behavioral change.",
+      "revised_claim": "Available observations are insufficient to establish a consistent association between the acoustic signal and the behavioral change.",
+      "reason": "Additional synthetic observations did not reproduce the initial association.",
+      "status": "revised-hypothesis",
+      "original_observation_preserved": true,
+      "uncertainty": "unresolved"
+    }
+  },
+  "validation": {
+    "previous_state_traceable": true,
+    "change_reason_recorded": true,
+    "source_observation_preserved": true,
+    "inference_promoted_to_observation": false
+  },
+  "note": "Synthetic data used solely to validate the revise operator."
+}
