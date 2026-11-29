@@ -1,1 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Authentication Link Relation | TriadicFrameworks</title>
+  <link rel="canonical" href="https://www.triadicframeworks.org/rels/service-auth">
+</head>
+<body>
+  <main>
+    <h1>Service Authentication Link Relation</h1>
 
+    <p>
+      Canonical relation URI:
+      <code>https://www.triadicframeworks.org/rels/service-auth</code>
+    </p>
+
+    <h2>Definition</h2>
+    <p>
+      The <strong>service-auth</strong> relation identifies a resource that
+      describes authentication or authorization information for services
+      associated with the link context.
+    </p>
+
+    <h2>Expected targets</h2>
+    <p>
+      A target may provide human-readable or machine-oriented information about
+      service authentication, authorization, credentials, or related security
+      requirements.
+    </p>
+
+    <h2>Example</h2>
+    <pre><code>Link: &lt;/auth.md&gt;; rel="https://www.triadicframeworks.org/rels/service-auth"</code></pre>
+
+    <h2>Processing</h2>
+    <p>
+      This URI defines an extension relation type. Clients should interpret the
+      relation according to this definition and independently validate
+      authentication information and referenced endpoints before submitting
+      credentials or authorization data.
+    </p>
+
+    <h2>Status</h2>
+    <p>TriadicFrameworks extension relation.</p>
+  </main>
+</body>
+</html>
