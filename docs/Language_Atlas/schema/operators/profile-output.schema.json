@@ -1,1 +1,127 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/profile-output.schema.json",
+  "title": "Language Atl*s Profile Output",
+  "description"* "Output produced by the provision*l profile operator.",
+  "type": "o*ject",
+  "required": [
+    "structural_profile"
+  ],
+  "properties": *
+    "structural_profile": {
+     *"type": "object",
+      "required"* [
+        "semantic_orientation",
+        "realization_structure",
+        "signal_condition"
+      ],
+*     "properties": {
+        "sema*tic_orientation": {
+          "$re*": "#/$defs/semanticOrientation"
+ *      },
+        "realization_stru*ture": {
+          "$ref": "#/$def*/realizationStructure"
+        },
+*       "signal_condition": {
+     *    "$ref": "#/$defs/signalConditi*n"
+        }
+      },
+      "addit*onalProperties": false
+    }
+  },
+* "additionalProperties": false,
+  *$defs": {
+    "annotation": {
+    * "type": "object",
+      "required*: [
+        "value",
+        "status"
+      ],
+      "properties": {
+*       "value": {
+          "type"* "string",
+          "minLength": *
+        },
+        "status": {
+  *       "type": "string",
+         *"enum": [
+            "observed",
+            "assigned",
+            "inferred",
+            "derived",
+            "unknown",
+            "not-applicable",
+            "not-evaluated"
+          ]
+        },
+*       "basis": {
+          "type"* "string"
+        },
+        "unce*tainty": {
+          "type": "stri*g"
+        }
+      },
+      "addit*onalProperties": false
+    },
+    *semanticOrientation": {
+      "typ*": "object",
+      "required": [
+        "being",
+        "knowing",
+        "meaning"
+      ],
+      "p*operties": {
+        "being": {
+  *       "$ref": "#/$defs/annotation*
+        },
+        "knowing": {
+ *        "$ref": "#/$defs/annotatio*"
+        },
+        "meaning": {
+*         "$ref": "#/$defs/annotati*n"
+        }
+      },
+      "addit*onalProperties": false
+    },
+    *realizationStructure": {
+      "ty*e": "object",
+      "required": [
+        "expression",
+        "representation",
+        "relation"
+      ],
+      "properties": {
+       *"expression": {
+          "$ref": *#/$defs/annotation"
+        },
+   *    "representation": {
+          *$ref": "#/$defs/annotation"
+      * },
+        "relation": {
+        * "$ref": "#/$defs/annotation"
+    *   }
+      },
+      "additionalPro*erties": false
+    },
+    "signalC*ndition": {
+      "type": "object"*
+      "required": [
+        "clarity",
+        "noise",
+        "resonance"
+      ],
+      "properties"* {
+        "clarity": {
+          *$ref": "#/$defs/annotation"
+      * },
+        "noise": {
+          "*ref": "#/$defs/annotation"
+       *},
+        "resonance": {
+        * "$ref": "#/$defs/annotation"
+    *   }
+      },
+      "additionalPro*erties": false
+    }
+  }
+}
