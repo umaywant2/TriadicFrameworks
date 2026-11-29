@@ -1,1 +1,505 @@
-
+{
+  "example_id": "programming-language-example-001",
+  "module": "language-atlas",
+  "version": "0.1.0",
+  "status": "provisional-example",
+  "domain": "programming-language",
+  "synthetic": true,
+  "purpose": "Demonstrate the Language Atlas grammar using a synthetic programming-language expression while preserving distinctions among source representation, formal structure, execution behavior, interpretation, and programmer intent.",
+  "source": {
+    "source_id": "source-programming-001",
+    "type": "synthetic-source-code-record",
+    "provenance": "Constructed solely as a Language Atlas validation and teaching example.",
+    "real_world_claim": false
+  },
+  "observation": {
+    "observation_id": "observation-programming-001",
+    "source_ids": [
+      "source-programming-001"
+    ],
+    "description": "A synthetic source expression assigns the result of adding two numeric literals to an identifier: total = 2 + 3.",
+    "acquisition": {
+      "method": "synthetic source inspection",
+      "observer": "synthetic observer",
+      "instrument": null,
+      "temporal_context": null,
+      "environment": "synthetic unspecified programming environment",
+      "conditions": [
+        "No real compiler or interpreter execution is represented.",
+        "No real programmer is represented.",
+        "The example stipulates simple assignment and addition semantics for teaching purposes."
+      ]
+    },
+    "observed_elements": [
+      {
+        "element_id": "element-assignment-001",
+        "description": "The source expression contains an assignment form with identifier total on the left side.",
+        "status": "observed",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The source form is stipulated by the synthetic example."
+        }
+      },
+      {
+        "element_id": "element-addition-001",
+        "description": "The right side contains numeric literals 2 and 3 joined by an addition operator.",
+        "status": "observed",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The token sequence is stipulated by the synthetic example."
+        }
+      }
+    ],
+    "transformations": [],
+    "limitations": [
+      "This is synthetic data.",
+      "No particular real programming language is claimed.",
+      "No actual execution trace is supplied.",
+      "No programmer intent is established.",
+      "The formal behavior is stipulated for purposes of the example."
+    ],
+    "provenance": {
+      "source_ids": [
+        "source-programming-001"
+      ],
+      "method": "synthetic construction for Language Atlas validation"
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "The source structure and stipulated formal interpretation are defined, while programmer intent and real execution behavior are not independently observed.",
+      "basis": "The example is synthetic and intentionally language-neutral."
+    }
+  },
+  "expression_unit": {
+    "ceu_id": "ceu-programming-001",
+    "type": "source-code-expression",
+    "representation": {
+      "value": "total = 2 + 3",
+      "kind": "synthetic-source-text",
+      "source_is_original_expression": true
+    },
+    "source_observations": [
+      "observation-programming-001"
+    ],
+    "communicative_intent": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The source expression does not establish the intention of any programmer or author."
+    },
+    "meaning": {
+      "value": "Evaluate the stipulated addition expression 2 + 3 and associate the resulting value with the identifier total.",
+      "status": "assigned",
+      "basis": "The synthetic example explicitly defines assignment and numeric addition as its formal semantics.",
+      "supporting_evidence": [
+        "observation-programming-001"
+      ],
+      "uncertainty": {
+        "status": "none-declared",
+        "description": "The formal semantics are stipulated by the synthetic example; no claim is made about semantics of a particular real language."
+      }
+    },
+    "modalities": [
+      "symbolic",
+      "textual",
+      "computational"
+    ],
+    "boundaries": {
+      "method": "The complete assignment expression is selected as one CEU.",
+      "basis": "The expression forms the bounded synthetic source construct under analysis."
+    },
+    "provenance": {
+      "source_ids": [
+        "source-programming-001"
+      ],
+      "observation_ids": [
+        "observation-programming-001"
+      ],
+      "method": "CEU identified from synthetic source text."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Formal structure is stipulated while programmer intent and real-world purpose remain unresolved.",
+      "basis": "No author or surrounding program is represented."
+    }
+  },
+  "context_envelope": {
+    "context_id": "context-programming-001",
+    "observation_ids": [
+      "observation-programming-001"
+    ],
+    "ceu_ids": [
+      "ceu-programming-001"
+    ],
+    "scope": {
+      "value": "Structural examination of a synthetic assignment and arithmetic expression.",
+      "status": "assigned",
+      "basis": "Defined as the analytical scope of this example."
+    },
+    "source_or_producer": {
+      "value": null,
+      "status": "unknown",
+      "basis": "No real programmer or generating system is represented."
+    },
+    "observer": {
+      "value": "synthetic observer",
+      "status": "assigned",
+      "basis": "Defined solely for the synthetic example."
+    },
+    "recipient": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "No message recipient is required by the stipulated formal expression."
+    },
+    "audience": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No human audience is specified."
+    },
+    "affected_system": {
+      "value": "synthetic evaluation environment",
+      "status": "assigned",
+      "basis": "The formal semantics are defined relative to a hypothetical evaluation system."
+    },
+    "species": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "Species is not a relevant property of the computational expression."
+    },
+    "linguistic_context": {
+      "value": {
+        "kind": "synthetic programming language",
+        "construct": "assignment expression",
+        "operators": [
+          "assignment",
+          "numeric addition"
+        ]
+      },
+      "status": "assigned",
+      "basis": "The example defines a minimal formal-language context."
+    },
+    "cultural_context": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No cultural interpretation is required for the formal example."
+    },
+    "computational_context": {
+      "value": {
+        "evaluation_model": "synthetic deterministic evaluation",
+        "addition": "numeric addition",
+        "assignment": "associate evaluated result with identifier"
+      },
+      "status": "assigned",
+      "basis": "Defined explicitly for the synthetic example."
+    },
+    "location": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "Physical location is not relevant to the stipulated formal analysis."
+    },
+    "temporal_context": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No execution timeline is represented."
+    },
+    "channel": {
+      "value": "source text",
+      "status": "assigned",
+      "basis": "The CEU is represented directly as synthetic source text."
+    },
+    "modality": {
+      "value": "textual-symbolic",
+      "status": "assigned",
+      "basis": "The CEU is a textual symbolic expression."
+    },
+    "environment": {
+      "value": "synthetic evaluation environment",
+      "status": "assigned",
+      "basis": "Defined only to establish the formal interpretation of the expression."
+    },
+    "surrounding_expressions": {
+      "value": null,
+      "status": "not-evaluated",
+      "basis": "No surrounding program is supplied."
+    },
+    "prior_interactions": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "No interaction history is relevant to the stipulated expression."
+    },
+    "experimental_conditions": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "The example does not represent an experiment."
+    },
+    "observer_effects": {
+      "value": null,
+      "status": "not-applicable",
+      "basis": "Observer effects are not part of the stipulated formal semantics."
+    },
+    "observed_context": [
+      {
+        "statement": "The expression is represented as total = 2 + 3.",
+        "status": "observed",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ]
+      }
+    ],
+    "inferred_context": [],
+    "provenance": {
+      "source_ids": [
+        "source-programming-001"
+      ],
+      "observation_ids": [
+        "observation-programming-001"
+      ],
+      "method": "Context constructed from the explicitly stipulated synthetic formal system."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Formal semantics are stipulated, while real execution environment, author identity, programmer intent, and broader program purpose remain unresolved.",
+      "basis": "The example intentionally models only the local formal expression."
+    }
+  },
+  "structural_profile": {
+    "profile_id": "profile-programming-001",
+    "ceu_ids": [
+      "ceu-programming-001"
+    ],
+    "context_ids": [
+      "context-programming-001"
+    ],
+    "semantic_orientation": {
+      "being": {
+        "value": "identifier total and numeric values are represented within the synthetic formal expression",
+        "status": "assigned",
+        "basis": "The example stipulates the identifier and numeric literals as elements of the formal expression.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ],
+        "method": "synthetic formal-structure annotation",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "The symbolic elements are stipulated by the example."
+        }
+      },
+      "knowing": {
+        "value": "the formal expression makes an evaluable arithmetic and assignment relationship available to the stipulated evaluation system",
+        "status": "assigned",
+        "basis": "The synthetic computational context defines addition and assignment operations.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ],
+        "method": "synthetic formal-semantics annotation",
+        "uncertainty": {
+          "status": "present",
+          "description": "This annotation concerns available formal information and makes no claim about machine consciousness, awareness, belief, or comprehension.",
+          "basis": "Language Atlas Knowing does not imply subjective knowledge."
+        }
+      },
+      "meaning": {
+        "value": "evaluate 2 + 3 and associate the result with total",
+        "status": "assigned",
+        "basis": "The formal interpretation is stipulated by the synthetic programming-language context.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ],
+        "method": "synthetic formal-semantics annotation",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "Formal meaning is stipulated locally; human purpose or programmer intent is not included."
+        }
+      }
+    },
+    "realization_structure": {
+      "expression": {
+        "value": "textual symbolic source expression",
+        "status": "observed",
+        "basis": "The CEU is directly supplied as source-like text.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ]
+      },
+      "representation": {
+        "value": "total = 2 + 3",
+        "status": "observed",
+        "basis": "The supplied representation is itself the synthetic expression being analyzed.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ]
+      },
+      "relation": {
+        "value": "assignment relates identifier total to the result of the addition relation between numeric literals 2 and 3",
+        "status": "assigned",
+        "basis": "The synthetic formal grammar defines these structural relations.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ],
+        "method": "synthetic syntax annotation"
+      }
+    },
+    "signal_condition": {
+      "clarity": {
+        "value": "token sequence and stipulated formal structure are explicit",
+        "status": "assigned",
+        "basis": "The source expression and local formal rules are explicitly supplied.",
+        "method": "synthetic structural assessment",
+        "uncertainty": {
+          "status": "none-declared",
+          "description": "Clarity here concerns the stipulated formal structure, not programmer purpose."
+        }
+      },
+      "noise": {
+        "value": "surrounding program context and implementation-specific semantics are absent",
+        "status": "assigned",
+        "basis": "The example intentionally omits external program state and real-language implementation details.",
+        "method": "context-limitation assessment",
+        "uncertainty": {
+          "status": "present",
+          "description": "The impact of omitted context on any real program interpretation cannot be evaluated because no real program is represented."
+        }
+      },
+      "resonance": {
+        "value": null,
+        "status": "not-evaluated",
+        "basis": "No structural correspondence, repeated response, temporal coordination, pattern reinforcement, or other declared Resonance relationship is evaluated."
+      }
+    },
+    "provenance": {
+      "source_ids": [
+        "source-programming-001"
+      ],
+      "observation_ids": [
+        "observation-programming-001"
+      ],
+      "ceu_ids": [
+        "ceu-programming-001"
+      ],
+      "context_ids": [
+        "context-programming-001"
+      ],
+      "method": "Synthetic Language Atlas programming-language profile annotation."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Local formal structure and semantics are stipulated, while real execution behavior, programmer intent, broader program purpose, and Resonance remain unresolved or unevaluated.",
+      "basis": "The example is deliberately limited to a synthetic local expression."
+    },
+    "limitations": [
+      "Synthetic example only.",
+      "No particular real programming language is represented.",
+      "No compiler or interpreter behavior is observed.",
+      "No programmer intent is established.",
+      "No broader program is supplied."
+    ]
+  },
+  "interpretation": {
+    "interpretation_id": "interpretation-programming-001",
+    "claim": "Within the stipulated synthetic formal system, the expression directs evaluation of numeric addition and association of the result with the identifier total. The expression alone does not establish why an author chose the operation or what broader human purpose it serves.",
+    "status": "provisional",
+    "supporting_observations": [
+      "observation-programming-001"
+    ],
+    "ceu_ids": [
+      "ceu-programming-001"
+    ],
+    "context_ids": [
+      "context-programming-001"
+    ],
+    "profile_ids": [
+      "profile-programming-001"
+    ],
+    "semantic_meaning": {
+      "value": "evaluate 2 + 3 and associate the result with total",
+      "status": "assigned",
+      "basis": "The example explicitly stipulates the local formal semantics.",
+      "supporting_evidence": [
+        "observation-programming-001"
+      ],
+      "uncertainty": {
+        "status": "none-declared",
+        "description": "The local formal meaning is stipulated by the example."
+      }
+    },
+    "communicative_intent": {
+      "value": null,
+      "status": "unknown",
+      "basis": "The source expression does not establish an author's communicative or programming intent.",
+      "supporting_evidence": [
+        "observation-programming-001"
+      ],
+      "uncertainty": {
+        "status": "unresolved",
+        "description": "No author or surrounding development context is represented."
+      }
+    },
+    "assumptions": [
+      {
+        "statement": "The symbols = and + have the formal assignment and numeric-addition semantics stipulated by this synthetic example.",
+        "status": "declared",
+        "basis": "The example defines these semantics explicitly.",
+        "impact": "Supports formal interpretation without claiming compatibility with every real programming language."
+      }
+    ],
+    "alternative_interpretations": [
+      {
+        "claim": "In a different formal language, similar surface syntax could have different semantics.",
+        "status": "provisional",
+        "basis": "The Language Atlas distinguishes representation from meaning and requires semantics to be evaluated within a declared formal context.",
+        "supporting_evidence": [
+          "observation-programming-001"
+        ],
+        "uncertainty": {
+          "status": "present",
+          "description": "No alternate real language is evaluated in this example."
+        }
+      }
+    ],
+    "counterevidence": [],
+    "provenance": {
+      "source_ids": [
+        "source-programming-001"
+      ],
+      "observation_ids": [
+        "observation-programming-001"
+      ],
+      "ceu_ids": [
+        "ceu-programming-001"
+      ],
+      "context_ids": [
+        "context-programming-001"
+      ],
+      "profile_ids": [
+        "profile-programming-001"
+      ],
+      "method": "Conservative interpretation of the stipulated synthetic formal system."
+    },
+    "uncertainty": {
+      "status": "present",
+      "description": "Local formal meaning is stipulated; real execution behavior, author intent, and broader purpose remain unresolved.",
+      "basis": "No real implementation, execution trace, author, or containing program is supplied."
+    },
+    "limitations": [
+      "No real programming language is claimed.",
+      "No execution trace is available.",
+      "No programmer intent is established.",
+      "No broader program purpose is inferred."
+    ]
+  },
+  "derived_interaction_layer": {
+    "status": "not-evaluated",
+    "reason": "The optional 27-cell interaction layer is not used because no canonical interaction operation is defined in Language Atlas version 0.1.0."
+  },
+  "validation_expectations": [
+    "The example must remain explicitly synthetic.",
+    "Formal syntax must remain distinguishable from formal semantics.",
+    "Formal semantics must remain distinguishable from programmer intent.",
+    "Execution behavior must not be invented because no execution trace is supplied.",
+    "Knowing must not be interpreted as machine consciousness or subjective knowledge.",
+    "The source representation must not be assumed to have identical semantics in every programming language.",
+    "Unknown and not-evaluated states must not be replaced with fabricated values.",
+    "The Structural Profile must remain context-bound.",
+    "The Interpretation must remain distinguishable from the Observation.",
+    "The optional 27-cell interaction layer must not be populated without a defined interaction operation."
+  ]
+}
