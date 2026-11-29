@@ -13,13 +13,11 @@ A target may provide human-readable or machine-oriented information about servic
 
 ## Example
 
-~~~http
-Link: </auth.md>; rel="https://www.triadicframeworks.org/rels/service-auth"
-~~~
+`Link: </auth.md>; rel="https://www.triadicframeworks.org/rels/service-auth"`
 
 ## Processing
 
-This URI defines an extension relation type.
+This URI defines a TriadicFrameworks extension relation type.
 
 Clients should interpret the relation according to this definition and independently validate authentication information and referenced endpoints before submitting credentials or authorization data.
 
