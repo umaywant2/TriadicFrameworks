@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/CLOUDFLARE_BUILD.md">
+  <title>Cloudflare Pages Build Configuration</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/CLOUDFLARE_BUILD.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/CLOUDFLARE_BUILD.md</code>
+    &middot;
+    <a href="sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="cloudflare-pages-build-configuration">Cloudflare Pages Build Configuration</h1>
+<h2 id="overview">Overview</h2>
+<p>TriadicFrameworks uses a lightweight custom build step for the <code>docs.triadicframeworks.org</code> static site.</p>
+<p>The source site is maintained under the repository's <code>docs/</code> directory. During deployment, <code>build.py</code> copies the static site into <code>docs/_site/</code> and performs the small number of build-time transformations required by the site.</p>
+<p>The generated <code>_site/</code> directory is the deployable Cloudflare Pages output.</p>
+<h2 id="cloudflare-pages-settings">Cloudflare Pages Settings</h2>
+<p>Configure the Pages project with:</p>
+<ul>
+<li><strong>Production branch:</strong> <code>main</code></li>
+<li><strong>Root directory:</strong> <code>docs</code></li>
+<li><strong>Build command:</strong> <code>python3 build.py</code></li>
+<li><strong>Build output directory:</strong> <code>_site</code></li>
+</ul>
+<p>The build command is executed relative to the configured <code>docs</code> root directory.</p>
+<h2 id="build-pipeline">Build Pipeline</h2>
+<p>The deployment flow is:</p>
+<p><code>Git repository → docs/ → build.py → docs/_site/ → Cloudflare Pages → docs.triadicframeworks.org</code></p>
+<p><code>build.py</code> preserves the existing static site while applying explicit build-time transformations.</p>
+<p>The current transformation injects a shared navigation footer into the Link Relation definition pages.</p>
+<h2 id="link-relation-pages">Link Relation Pages</h2>
+<p>The relation sources are:</p>
+<ul>
+<li><code>rels/agent-skills/index.html</code></li>
+<li><code>rels/mcp-server/index.html</code></li>
+<li><code>rels/service-auth/index.html</code></li>
+</ul>
+<p>Each source page contains exactly one build marker:</p>
+<p><code>&lt;!-- RELS_FOOTER --&gt;</code></p>
+<p>The shared footer source is:</p>
+<p><code>rels/_includes/footer.html</code></p>
+<p>During the build, the marker in each relation page is replaced with the shared footer.</p>
+<p>The <code>_includes</code> directory is source-only and is not copied into the generated site.</p>
+<h2 id="build-validation">Build Validation</h2>
+<p>Before generating <code>_site/</code>, <code>build.py</code> validates that:</p>
+<ol>
+<li>The shared footer exists.</li>
+<li>The shared footer is not empty.</li>
+<li>Every configured relation page exists.</li>
+<li>Every relation page contains exactly one <code>&lt;!-- RELS_FOOTER --&gt;</code> marker.</li>
+</ol>
+<p>After generation, the script validates that:</p>
+<ol>
+<li>Every expected relation page exists in <code>_site/</code>.</li>
+<li>No unresolved footer marker remains.</li>
+<li>Every generated relation page contains a <code>&lt;footer&gt;</code> element.</li>
+</ol>
+<p>A validation failure terminates the build with a nonzero exit status.</p>
+<p>This is intentional. An invalid source tree should fail the Cloudflare Pages build rather than publish an incomplete discovery surface.</p>
+<h2 id="local-build">Local Build</h2>
+<p>From the repository <code>docs</code> directory:</p>
+<p><code>python build.py</code></p>
+<p>A successful build reports validation, generation, and output-validation success before creating:</p>
+<p><code>docs/_site/</code></p>
+<p>The generated <code>_site/</code> directory can then be inspected locally before deployment.</p>
+<h2 id="generated-output">Generated Output</h2>
+<p><code>_site/</code> is build output.</p>
+<p>Changes should be made to the source files under <code>docs/</code>, not directly to generated files under <code>_site/</code>.</p>
+<p>A subsequent build may delete and regenerate the entire <code>_site/</code> directory.</p>
+<h2 id="agent-discovery-authority">Agent Discovery Authority</h2>
+<p>The public agent-facing authority is:</p>
+<p><code>https://docs.triadicframeworks.org</code></p>
+<p>Agent discovery resources, API descriptions, Link headers, and TriadicFrameworks extension-relation identifiers should use this authority when an absolute production URL is required.</p>
+<p>The bare apex <code>triadicframeworks.org</code> is not used as the agent-facing HTTP origin.</p>
+<h2 id="link-relation-namespace">Link Relation Namespace</h2>
+<p>TriadicFrameworks-defined RFC 8288 extension relations use the <code>www</code> namespace:</p>
+<ul>
+<li><code>https://docs.triadicframeworks.org/rels/agent-skills</code></li>
+<li><code>https://docs.triadicframeworks.org/rels/mcp-server</code></li>
+<li><code>https://docs.triadicframeworks.org/rels/service-auth</code></li>
+</ul>
+<p>Their rendered definitions are generated from:</p>
+<ul>
+<li><code>rels/agent-skills/index.html</code></li>
+<li><code>rels/mcp-server/index.html</code></li>
+<li><code>rels/service-auth/index.html</code></li>
+</ul>
+<p>Markdown counterparts are maintained at:</p>
+<ul>
+<li><code>rels/agent-skills.md</code></li>
+<li><code>rels/mcp-server.md</code></li>
+<li><code>rels/service-auth.md</code></li>
+</ul>
+<p>Navigation inside the relation-definition layer uses document-relative paths so the pages remain usable in local and alternate hosting contexts.</p>
+<h2 id="deployment-principle">Deployment Principle</h2>
+<p>Keep the build deliberately small.</p>
+<p>TriadicFrameworks remains primarily a static site. Build-time processing should be introduced only when it provides a clear benefit that cannot be achieved cleanly with static files alone.</p>
+<p>The build process should remain:</p>
+<ul>
+<li>deterministic,</li>
+<li>dependency-light,</li>
+<li>locally reproducible,</li>
+<li>validation-first,</li>
+<li>and safe to fail before deployment.</li>
+</ul>
+  </main>
+</body>
+</html>

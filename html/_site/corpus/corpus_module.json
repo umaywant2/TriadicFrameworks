@@ -1,0 +1,3079 @@
+{
+  "corpus_module": {
+    "version": "4.0.0",
+    "id": "corpus-v4",
+    "name": "TriadicFrameworks Corpus",
+    "description": "Canonical v4 knowledge substrate and navigation manifest for the active docs/corpus root. Documents remain independently readable while the manifest provides stable DOC_MAP identifiers, layered taxonomy, analyzer hints, and hash navigation.",
+    "state": {
+      "rtt": 1,
+      "coherence": "stable",
+      "drift": "minimal",
+      "paradox": "structural",
+      "regime": "structural",
+      "status": "v4-complete"
+    },
+    "generated_at": "2026-11-19T18:57:47-05:00",
+    "source_repo": "https://github.com/umaywant2/TriadicFrameworks",
+    "source_branch": "main",
+    "source_path": "docs/corpus",
+    "index_path": "docs/corpus/index.html",
+    "total_documents": 200,
+    "total_bundles": 16,
+    "lineage": {
+      "version": "4.0.0",
+      "previous_version": "3.0.0",
+      "v3_path": "docs/corpus/v3/",
+      "v3_module_ref": "docs/corpus/v3/corpus_module.json",
+      "promoted_at": "2026-11-19T18:57:47-05:00",
+      "architecture": "canonical-doc-map-plus-layered-taxonomy",
+      "note": "v3 is preserved as frozen lineage. v4 replaces stale proxy-only bundle membership with the active root inventory and uppercase hash-key navigation."
+    },
+    "ai_metadata": {
+      "schema_version": "4.0.0",
+      "embedding_strategy": "per-document-standalone",
+      "chunk_boundary": "section-heading",
+      "context_window_advisory": "adaptive",
+      "injection_pattern": "hash-key-first-then-bundle",
+      "retrieval_hint": "Resolve the uppercase DOC_MAP key first. Use bundle and analyzer_layers for semantic narrowing. Treat file values as case-sensitive canonical paths.",
+      "standalone_mode": true,
+      "cross_document_navigation": true,
+      "navigation_contract": "DOC_MAP + URL hash",
+      "semantic_tags": [
+        "triadic-frameworks",
+        "corpus-v4",
+        "rtt",
+        "substrate",
+        "resonance",
+        "structural-detection",
+        "drift",
+        "regime",
+        "ai-vst",
+        "governance",
+        "education",
+        "science",
+        "runtime",
+        "canon",
+        "lineage"
+      ]
+    },
+    "identifier_policy": {
+      "key_format": "UPPER_SNAKE_CASE",
+      "hash_format": "#UPPER_SNAKE_CASE",
+      "filename_case_sensitive": true,
+      "source_of_truth": "doc_map",
+      "fallback_key": "README"
+    },
+    "roles": [
+      {
+        "id": "anchor",
+        "label": "Corpus Anchor"
+      },
+      {
+        "id": "substrate",
+        "label": "Substrate Model"
+      },
+      {
+        "id": "framework",
+        "label": "Framework / Theory"
+      },
+      {
+        "id": "ai",
+        "label": "AI / Intelligence Layer"
+      },
+      {
+        "id": "research",
+        "label": "Education / Research"
+      },
+      {
+        "id": "governance",
+        "label": "Governance / Human Systems"
+      },
+      {
+        "id": "runtime",
+        "label": "API / Code / Runtime"
+      },
+      {
+        "id": "media",
+        "label": "Media / Publishing"
+      },
+      {
+        "id": "reference",
+        "label": "External Reference"
+      }
+    ],
+    "analyzer_layers": [
+      {
+        "id": "general",
+        "label": "General Retrieval"
+      },
+      {
+        "id": "structural",
+        "label": "Structural Detection"
+      },
+      {
+        "id": "resonance",
+        "label": "Resonance Analysis"
+      },
+      {
+        "id": "drift",
+        "label": "Drift Calibration"
+      },
+      {
+        "id": "regime",
+        "label": "Regime Scanning"
+      },
+      {
+        "id": "substrate",
+        "label": "Substrate Parsing"
+      },
+      {
+        "id": "lineage",
+        "label": "Lineage & Provenance"
+      }
+    ],
+    "bundles": [
+      {
+        "id": "corpus-hub",
+        "label": "Corpus Hub & Canon",
+        "members": [
+          "README",
+          "CANON",
+          "CONCEPTS",
+          "CORPUS_MODULE",
+          "DOCS",
+          "FOUNDATIONS",
+          "FRAMEWORKS",
+          "LIBRARY",
+          "LINEAGE",
+          "MAIN",
+          "MODULES",
+          "REFERENCE",
+          "REGISTRIES",
+          "REGISTRY"
+        ],
+        "count": 14
+      },
+      {
+        "id": "substrates",
+        "label": "Foundational Substrates & Regime Models",
+        "members": [
+          "ARRIVAL_SUBSTRATE_MODEL",
+          "BOSON_SUBSTRATE_MODEL",
+          "CONDITIONS_SUBSTRATE_MODEL",
+          "CONSCIOUSNESS_SUBSTRATE_MODEL",
+          "GOVERNANCE_SUBSTRATE_MODEL",
+          "INCIDENT_SUBSTRATE_MODEL",
+          "MANUFACTURING_SUBSTRATE_REGIME_MODEL",
+          "MEDIA_SUBSTRATE_MODEL",
+          "QUANTUM_SUBSTRATE_MODEL",
+          "RELIGIOUS_SUBSTRATE_GRAMMAR_MODEL",
+          "RESONANCE_SUBSTRATE_MODEL",
+          "STRUCTURAL_LIFE_REGIME_PROFILES",
+          "SUBSTRATE",
+          "SUBSTRATE_COMMUNICATIONS",
+          "SUBSTRATE_EXPOSURE_ASSAY",
+          "SUBSTRATE_MIND_SCIENCE"
+        ],
+        "count": 16
+      },
+      {
+        "id": "triadic-core",
+        "label": "TriadicFrameworks Core",
+        "members": [
+          "COEUS",
+          "FRAMEWORK_FIELD_THEORY",
+          "LIGHT",
+          "MODE",
+          "NOS",
+          "RTT",
+          "SARG",
+          "SPINE",
+          "TEL",
+          "THEOGNOSIS",
+          "TRIADIC",
+          "TRIADIC_COORDINATION_SUBSTRATE",
+          "TRIADIC_DETECTION",
+          "TRIADIC_OBSERVER_LAYER",
+          "TRIADIC_RE_IGNITION",
+          "UNIFIED_RESONANCE"
+        ],
+        "count": 16
+      },
+      {
+        "id": "resonance-detection",
+        "label": "Resonance, Drift & Structural Detection",
+        "members": [
+          "AI_DRIFT_CALIBRATION",
+          "AI_RESONANCE_SEED",
+          "COUPLING",
+          "DRIFT_TAXONOMY",
+          "FEEDBACK",
+          "QUAD_ENGINE",
+          "REGIME_BLINDNESS_CHECKLIST",
+          "RESILIENCE_CHECKER",
+          "RESONANCE",
+          "RESONANCE_ATLAS",
+          "RESONANCE_TRUTH",
+          "SPECTRAL_CLARITY",
+          "STRUCTURAL_DETECTION_ENGINE",
+          "STRUCTURAL_INTEGRATION_ENGINE",
+          "STRUCTURAL_DETECTION"
+        ],
+        "count": 15
+      },
+      {
+        "id": "physics-dimensional",
+        "label": "Physics, Cosmology & Dimensional Structures",
+        "members": [
+          "ATMOSPHERE",
+          "ATOMIC_CLOCKS",
+          "COSMOLOGY",
+          "DIMENSIONAL_SUBSTRATE_REGIME_SCANNING_PROTOCOL",
+          "DIMENSIONAL_SUBSTRATE_STRUCTURES",
+          "ENERGY",
+          "FFF_GRAVITY",
+          "GLOBAL_ENERGY_REGIME_AWARENESS",
+          "INVERTED_STAR_ONTOLOGY",
+          "LOW_DIMENSIONAL_STRUCTURES",
+          "MATERIALS",
+          "METROLOGY",
+          "SCIENTIFIC_INSTRUMENT_REVIEW",
+          "SPACETIME_MICRO_AGENT_VALIDATIONS",
+          "SPACETIME_VALIDATION_AND_REGIME_INVARIANT_DIMENSIONAL_CORES",
+          "SPECTRUM_STANDARDS_REVIEWED"
+        ],
+        "count": 16
+      },
+      {
+        "id": "ai-vst",
+        "label": "AI, Models & VST",
+        "members": [
+          "AI",
+          "ALPHAFOLD_SUBSTRATE_ALIGNMENTS",
+          "BOTS",
+          "LONG_HORIZON_CONTINUITY_AGENTS",
+          "PROMPTS",
+          "VST_FOR_EMBEDDING_STORES_VECTOR_DATABASES",
+          "VST_FOR_GENERATIVE_MODELS",
+          "VST_FOR_LARGE_LANGUAGE_MODELS",
+          "VST_FOR_MULTI_MODEL_ALIGNMENT",
+          "VST_FOR_PROTEIN_LANGUAGE_MODELS",
+          "VST_FOR_ROBOTICS_AND_CONTROL_POLICIES",
+          "VST_FOR_SCIENTIFIC_SIMULATORS"
+        ],
+        "count": 12
+      },
+      {
+        "id": "governance-human",
+        "label": "Governance, Society & Human Systems",
+        "members": [
+          "CHOSEN_ONES",
+          "ENTERPRISE_STRUCTURAL_AWARENESS",
+          "EXPECTATIONS",
+          "GOVERNANCE",
+          "HIGH_STAKES_OPERATIONAL_CORRIDORS",
+          "HUMAN_RESOURCES",
+          "INVERTED_ECONOMICS",
+          "LAW",
+          "LEGAL",
+          "OPACITY",
+          "OPENWARDEN",
+          "PHILANTHROPY",
+          "PUBLIC_SUPPORT",
+          "SECURITY",
+          "STRUCTURAL_LOVE",
+          "TAXES"
+        ],
+        "count": 16
+      },
+      {
+        "id": "mind-meaning",
+        "label": "Mind, Medicine, Media & Meaning",
+        "members": [
+          "DIAGNOSING_MEDIA_THERAPY",
+          "GLYPHIC_RESONANCE",
+          "GLYPHS",
+          "LANGUAGE_ATLAS",
+          "MEDICINE",
+          "MYTHMATICAL",
+          "PANTHEONS",
+          "PARADOXES_CANON",
+          "RADIOLOGY",
+          "RITUALS",
+          "ROCK_PAPER_SCISSORS",
+          "STRUCTURING_MATHEMATICS"
+        ],
+        "count": 12
+      },
+      {
+        "id": "education-research",
+        "label": "Education, Research & Discovery",
+        "members": [
+          "CONTRIBUTORS",
+          "CURRICULUM",
+          "DISCOVERY",
+          "DOMAIN_TOOL_PRIMERS",
+          "EDUCATION",
+          "HONOR_ROLL",
+          "ONBOARDING",
+          "PAPERS",
+          "REPORTS",
+          "RESEARCH",
+          "RFC",
+          "THEORIES",
+          "WEEKLY_CHECKINS"
+        ],
+        "count": 13
+      },
+      {
+        "id": "infrastructure",
+        "label": "Infrastructure, Hardware & Applied Systems",
+        "members": [
+          "DATACENTER_REPORTS",
+          "FAB",
+          "FACILITIES",
+          "GAMES",
+          "HARDWARE",
+          "LABS",
+          "LACTOS",
+          "POST_ASML_ERA",
+          "TFT_OPENGPU_STACK_MODULE",
+          "TFT_3PACK_V1_3"
+        ],
+        "count": 10
+      },
+      {
+        "id": "runtime",
+        "label": "APIs, Code & Runtime",
+        "members": [
+          "API",
+          "CLIENTS",
+          "CODE",
+          "CONFIGS",
+          "DATA_FORMATS",
+          "DATA",
+          "HOOKS",
+          "INTEGRATIONS",
+          "MCP",
+          "METADATA",
+          "OPENAPI",
+          "PACKAGES",
+          "PIPELINE",
+          "RUNTIME",
+          "SCHEMAS",
+          "SCRIPTS",
+          "SRC",
+          "TOOLS",
+          "VALIDATION",
+          "VALIDATORS",
+          "WORKFLOWS"
+        ],
+        "count": 21
+      },
+      {
+        "id": "media-publishing",
+        "label": "Media, Design & Publishing",
+        "members": [
+          "ARTIFACTS",
+          "ASSETS",
+          "AUDIO_INDUSTRY_REVIEWED",
+          "BADGES",
+          "BOOK",
+          "BRAND",
+          "CHARTS",
+          "DESIGN",
+          "DIAGRAMS",
+          "GALLERY",
+          "IMAGES",
+          "STYLES",
+          "VOICE"
+        ],
+        "count": 13
+      },
+      {
+        "id": "bridges-open",
+        "label": "Bridges, Overlays & Open Systems",
+        "members": [
+          "ARCHITECTURE",
+          "BRIDGES",
+          "ECOECHOSYSTEM",
+          "EDA",
+          "KIT",
+          "OPENLOOP",
+          "OVERLAYS",
+          "PROJECTS",
+          "STARTER"
+        ],
+        "count": 9
+      },
+      {
+        "id": "external",
+        "label": "External Knowledge & Archives",
+        "members": [
+          "ARCHIVE_ORG",
+          "NIST",
+          "SOURCES",
+          "WIKIPEDIA",
+          "WIKI_SCROLLS"
+        ],
+        "count": 5
+      },
+      {
+        "id": "internals",
+        "label": "Corpus Internals & Authoring",
+        "members": [
+          "WELL_KNOWN",
+          "INDEX",
+          "IDEAS",
+          "SHARED",
+          "SNIPPETS",
+          "SPECS",
+          "SPEECHES",
+          "TEMPLATE"
+        ],
+        "count": 8
+      },
+      {
+        "id": "corpus-support",
+        "label": "Corpus Support & Cross-Cutting",
+        "members": [
+          "OPERATORS",
+          "SIMULATIONS",
+          "SNAPSHOTS",
+          "UNIFIEDFIELD"
+        ],
+        "count": 4
+      }
+    ],
+    "doc_map": {
+      "README": {
+        "id": "README",
+        "file": "README.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#README",
+        "standalone": true,
+        "indexed": true
+      },
+      "WELL_KNOWN": {
+        "id": "WELL_KNOWN",
+        "file": ".well-known.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#WELL_KNOWN",
+        "standalone": true,
+        "indexed": true
+      },
+      "AI_DRIFT_CALIBRATION": {
+        "id": "AI_DRIFT_CALIBRATION",
+        "file": "ai-drift-calibration.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "drift"
+        ],
+        "anchor": "#AI_DRIFT_CALIBRATION",
+        "standalone": true,
+        "indexed": true
+      },
+      "AI": {
+        "id": "AI",
+        "file": "ai.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#AI",
+        "standalone": true,
+        "indexed": true
+      },
+      "AI_RESONANCE_SEED": {
+        "id": "AI_RESONANCE_SEED",
+        "file": "AI_Resonance_Seed.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#AI_RESONANCE_SEED",
+        "standalone": true,
+        "indexed": true
+      },
+      "ALPHAFOLD_SUBSTRATE_ALIGNMENTS": {
+        "id": "ALPHAFOLD_SUBSTRATE_ALIGNMENTS",
+        "file": "alphafold_substrate_alignments.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#ALPHAFOLD_SUBSTRATE_ALIGNMENTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "API": {
+        "id": "API",
+        "file": "api.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#API",
+        "standalone": true,
+        "indexed": true
+      },
+      "ARCHITECTURE": {
+        "id": "ARCHITECTURE",
+        "file": "architecture.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ARCHITECTURE",
+        "standalone": true,
+        "indexed": true
+      },
+      "ARCHIVE_ORG": {
+        "id": "ARCHIVE_ORG",
+        "file": "archive_org.md",
+        "bundle": "external",
+        "role": "reference",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ARCHIVE_ORG",
+        "standalone": true,
+        "indexed": true
+      },
+      "ARRIVAL_SUBSTRATE_MODEL": {
+        "id": "ARRIVAL_SUBSTRATE_MODEL",
+        "file": "arrival_substrate_model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#ARRIVAL_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "ARTIFACTS": {
+        "id": "ARTIFACTS",
+        "file": "Artifacts.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ARTIFACTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "ASSETS": {
+        "id": "ASSETS",
+        "file": "assets.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ASSETS",
+        "standalone": true,
+        "indexed": true
+      },
+      "ATMOSPHERE": {
+        "id": "ATMOSPHERE",
+        "file": "atmosphere.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ATMOSPHERE",
+        "standalone": true,
+        "indexed": true
+      },
+      "ATOMIC_CLOCKS": {
+        "id": "ATOMIC_CLOCKS",
+        "file": "atomic_clocks.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ATOMIC_CLOCKS",
+        "standalone": true,
+        "indexed": true
+      },
+      "AUDIO_INDUSTRY_REVIEWED": {
+        "id": "AUDIO_INDUSTRY_REVIEWED",
+        "file": "audio_industry_reviewed.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#AUDIO_INDUSTRY_REVIEWED",
+        "standalone": true,
+        "indexed": true
+      },
+      "BADGES": {
+        "id": "BADGES",
+        "file": "badges.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#BADGES",
+        "standalone": true,
+        "indexed": true
+      },
+      "BOOK": {
+        "id": "BOOK",
+        "file": "book.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#BOOK",
+        "standalone": true,
+        "indexed": true
+      },
+      "BOSON_SUBSTRATE_MODEL": {
+        "id": "BOSON_SUBSTRATE_MODEL",
+        "file": "boson-substrate-model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#BOSON_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "BOTS": {
+        "id": "BOTS",
+        "file": "bots.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#BOTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "BRAND": {
+        "id": "BRAND",
+        "file": "brand.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#BRAND",
+        "standalone": true,
+        "indexed": true
+      },
+      "BRIDGES": {
+        "id": "BRIDGES",
+        "file": "bridges.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#BRIDGES",
+        "standalone": true,
+        "indexed": true
+      },
+      "CANON": {
+        "id": "CANON",
+        "file": "Canon.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CANON",
+        "standalone": true,
+        "indexed": true
+      },
+      "CHARTS": {
+        "id": "CHARTS",
+        "file": "charts.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CHARTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "CHOSEN_ONES": {
+        "id": "CHOSEN_ONES",
+        "file": "Chosen_Ones.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CHOSEN_ONES",
+        "standalone": true,
+        "indexed": true
+      },
+      "CLIENTS": {
+        "id": "CLIENTS",
+        "file": "clients.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CLIENTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "CODE": {
+        "id": "CODE",
+        "file": "CODE.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CODE",
+        "standalone": true,
+        "indexed": true
+      },
+      "COEUS": {
+        "id": "COEUS",
+        "file": "Coeus.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#COEUS",
+        "standalone": true,
+        "indexed": true
+      },
+      "CONCEPTS": {
+        "id": "CONCEPTS",
+        "file": "concepts.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CONCEPTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "CONDITIONS_SUBSTRATE_MODEL": {
+        "id": "CONDITIONS_SUBSTRATE_MODEL",
+        "file": "Conditions_Substrate_Model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#CONDITIONS_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "CONFIGS": {
+        "id": "CONFIGS",
+        "file": "configs.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CONFIGS",
+        "standalone": true,
+        "indexed": true
+      },
+      "CONSCIOUSNESS_SUBSTRATE_MODEL": {
+        "id": "CONSCIOUSNESS_SUBSTRATE_MODEL",
+        "file": "consciousness_substrate_model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#CONSCIOUSNESS_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "CONTRIBUTORS": {
+        "id": "CONTRIBUTORS",
+        "file": "contributors.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CONTRIBUTORS",
+        "standalone": true,
+        "indexed": true
+      },
+      "CORPUS_MODULE": {
+        "id": "CORPUS_MODULE",
+        "file": "corpus_module.json",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CORPUS_MODULE",
+        "standalone": true,
+        "indexed": false
+      },
+      "COSMOLOGY": {
+        "id": "COSMOLOGY",
+        "file": "cosmology.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#COSMOLOGY",
+        "standalone": true,
+        "indexed": true
+      },
+      "COUPLING": {
+        "id": "COUPLING",
+        "file": "coupling.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#COUPLING",
+        "standalone": true,
+        "indexed": true
+      },
+      "CURRICULUM": {
+        "id": "CURRICULUM",
+        "file": "curriculum.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#CURRICULUM",
+        "standalone": true,
+        "indexed": true
+      },
+      "DATA_FORMATS": {
+        "id": "DATA_FORMATS",
+        "file": "data-formats.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DATA_FORMATS",
+        "standalone": true,
+        "indexed": true
+      },
+      "DATA": {
+        "id": "DATA",
+        "file": "data.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DATA",
+        "standalone": true,
+        "indexed": true
+      },
+      "DATACENTER_REPORTS": {
+        "id": "DATACENTER_REPORTS",
+        "file": "datacenter_reports.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DATACENTER_REPORTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "DESIGN": {
+        "id": "DESIGN",
+        "file": "design.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DESIGN",
+        "standalone": true,
+        "indexed": true
+      },
+      "DIAGNOSING_MEDIA_THERAPY": {
+        "id": "DIAGNOSING_MEDIA_THERAPY",
+        "file": "diagnosing_media_therapy.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DIAGNOSING_MEDIA_THERAPY",
+        "standalone": true,
+        "indexed": true
+      },
+      "DIAGRAMS": {
+        "id": "DIAGRAMS",
+        "file": "diagrams.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DIAGRAMS",
+        "standalone": true,
+        "indexed": true
+      },
+      "DIMENSIONAL_SUBSTRATE_REGIME_SCANNING_PROTOCOL": {
+        "id": "DIMENSIONAL_SUBSTRATE_REGIME_SCANNING_PROTOCOL",
+        "file": "dimensional_substrate_regime_scanning_protocol.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "regime",
+          "substrate"
+        ],
+        "anchor": "#DIMENSIONAL_SUBSTRATE_REGIME_SCANNING_PROTOCOL",
+        "standalone": true,
+        "indexed": true
+      },
+      "DIMENSIONAL_SUBSTRATE_STRUCTURES": {
+        "id": "DIMENSIONAL_SUBSTRATE_STRUCTURES",
+        "file": "dimensional_substrate_structures.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#DIMENSIONAL_SUBSTRATE_STRUCTURES",
+        "standalone": true,
+        "indexed": true
+      },
+      "DISCOVERY": {
+        "id": "DISCOVERY",
+        "file": "discovery.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DISCOVERY",
+        "standalone": true,
+        "indexed": true
+      },
+      "DOCS": {
+        "id": "DOCS",
+        "file": "docs.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DOCS",
+        "standalone": true,
+        "indexed": true
+      },
+      "DOMAIN_TOOL_PRIMERS": {
+        "id": "DOMAIN_TOOL_PRIMERS",
+        "file": "domain_tool_primers.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#DOMAIN_TOOL_PRIMERS",
+        "standalone": true,
+        "indexed": true
+      },
+      "DRIFT_TAXONOMY": {
+        "id": "DRIFT_TAXONOMY",
+        "file": "Drift_Taxonomy.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "drift"
+        ],
+        "anchor": "#DRIFT_TAXONOMY",
+        "standalone": true,
+        "indexed": true
+      },
+      "ECOECHOSYSTEM": {
+        "id": "ECOECHOSYSTEM",
+        "file": "ecoechosystem.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ECOECHOSYSTEM",
+        "standalone": true,
+        "indexed": true
+      },
+      "EDA": {
+        "id": "EDA",
+        "file": "eda.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#EDA",
+        "standalone": true,
+        "indexed": true
+      },
+      "EDUCATION": {
+        "id": "EDUCATION",
+        "file": "education.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#EDUCATION",
+        "standalone": true,
+        "indexed": true
+      },
+      "ENERGY": {
+        "id": "ENERGY",
+        "file": "energy.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ENERGY",
+        "standalone": true,
+        "indexed": true
+      },
+      "ENTERPRISE_STRUCTURAL_AWARENESS": {
+        "id": "ENTERPRISE_STRUCTURAL_AWARENESS",
+        "file": "enterprise_structural_awareness.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#ENTERPRISE_STRUCTURAL_AWARENESS",
+        "standalone": true,
+        "indexed": true
+      },
+      "EXPECTATIONS": {
+        "id": "EXPECTATIONS",
+        "file": "Expectations.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#EXPECTATIONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "FAB": {
+        "id": "FAB",
+        "file": "fab.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FAB",
+        "standalone": true,
+        "indexed": true
+      },
+      "FACILITIES": {
+        "id": "FACILITIES",
+        "file": "facilities.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FACILITIES",
+        "standalone": true,
+        "indexed": true
+      },
+      "FEEDBACK": {
+        "id": "FEEDBACK",
+        "file": "feedback.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FEEDBACK",
+        "standalone": true,
+        "indexed": true
+      },
+      "FFF_GRAVITY": {
+        "id": "FFF_GRAVITY",
+        "file": "FFF_Gravity.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FFF_GRAVITY",
+        "standalone": true,
+        "indexed": true
+      },
+      "FOUNDATIONS": {
+        "id": "FOUNDATIONS",
+        "file": "foundations.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FOUNDATIONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "FRAMEWORKS": {
+        "id": "FRAMEWORKS",
+        "file": "frameworks.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FRAMEWORKS",
+        "standalone": true,
+        "indexed": true
+      },
+      "FRAMEWORK_FIELD_THEORY": {
+        "id": "FRAMEWORK_FIELD_THEORY",
+        "file": "Framework_Field_Theory.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#FRAMEWORK_FIELD_THEORY",
+        "standalone": true,
+        "indexed": true
+      },
+      "GALLERY": {
+        "id": "GALLERY",
+        "file": "gallery.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#GALLERY",
+        "standalone": true,
+        "indexed": true
+      },
+      "GAMES": {
+        "id": "GAMES",
+        "file": "games.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#GAMES",
+        "standalone": true,
+        "indexed": true
+      },
+      "GLOBAL_ENERGY_REGIME_AWARENESS": {
+        "id": "GLOBAL_ENERGY_REGIME_AWARENESS",
+        "file": "global_energy_regime_awareness.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "regime"
+        ],
+        "anchor": "#GLOBAL_ENERGY_REGIME_AWARENESS",
+        "standalone": true,
+        "indexed": true
+      },
+      "GLYPHIC_RESONANCE": {
+        "id": "GLYPHIC_RESONANCE",
+        "file": "glyphic_resonance.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#GLYPHIC_RESONANCE",
+        "standalone": true,
+        "indexed": true
+      },
+      "GLYPHS": {
+        "id": "GLYPHS",
+        "file": "glyphs.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#GLYPHS",
+        "standalone": true,
+        "indexed": true
+      },
+      "GOVERNANCE": {
+        "id": "GOVERNANCE",
+        "file": "governance.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#GOVERNANCE",
+        "standalone": true,
+        "indexed": true
+      },
+      "GOVERNANCE_SUBSTRATE_MODEL": {
+        "id": "GOVERNANCE_SUBSTRATE_MODEL",
+        "file": "Governance_Substrate_Model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#GOVERNANCE_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "HARDWARE": {
+        "id": "HARDWARE",
+        "file": "hardware.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#HARDWARE",
+        "standalone": true,
+        "indexed": true
+      },
+      "HIGH_STAKES_OPERATIONAL_CORRIDORS": {
+        "id": "HIGH_STAKES_OPERATIONAL_CORRIDORS",
+        "file": "High_Stakes_Operational_Corridors.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#HIGH_STAKES_OPERATIONAL_CORRIDORS",
+        "standalone": true,
+        "indexed": true
+      },
+      "HONOR_ROLL": {
+        "id": "HONOR_ROLL",
+        "file": "honor_roll.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#HONOR_ROLL",
+        "standalone": true,
+        "indexed": true
+      },
+      "HOOKS": {
+        "id": "HOOKS",
+        "file": "hooks.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#HOOKS",
+        "standalone": true,
+        "indexed": true
+      },
+      "HUMAN_RESOURCES": {
+        "id": "HUMAN_RESOURCES",
+        "file": "Human_Resources.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#HUMAN_RESOURCES",
+        "standalone": true,
+        "indexed": true
+      },
+      "IMAGES": {
+        "id": "IMAGES",
+        "file": "images.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#IMAGES",
+        "standalone": true,
+        "indexed": true
+      },
+      "INCIDENT_SUBSTRATE_MODEL": {
+        "id": "INCIDENT_SUBSTRATE_MODEL",
+        "file": "Incident_Substrate_Model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#INCIDENT_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "INDEX": {
+        "id": "INDEX",
+        "file": "index.html",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#INDEX",
+        "standalone": true,
+        "indexed": true
+      },
+      "INTEGRATIONS": {
+        "id": "INTEGRATIONS",
+        "file": "Integrations.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#INTEGRATIONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "INVERTED_ECONOMICS": {
+        "id": "INVERTED_ECONOMICS",
+        "file": "Inverted_Economics.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#INVERTED_ECONOMICS",
+        "standalone": true,
+        "indexed": true
+      },
+      "INVERTED_STAR_ONTOLOGY": {
+        "id": "INVERTED_STAR_ONTOLOGY",
+        "file": "inverted_star_ontology.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#INVERTED_STAR_ONTOLOGY",
+        "standalone": true,
+        "indexed": true
+      },
+      "KIT": {
+        "id": "KIT",
+        "file": "kit.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#KIT",
+        "standalone": true,
+        "indexed": true
+      },
+      "LABS": {
+        "id": "LABS",
+        "file": "labs.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LABS",
+        "standalone": true,
+        "indexed": true
+      },
+      "LACTOS": {
+        "id": "LACTOS",
+        "file": "lactos.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LACTOS",
+        "standalone": true,
+        "indexed": true
+      },
+      "LANGUAGE_ATLAS": {
+        "id": "LANGUAGE_ATLAS",
+        "file": "Language_Atlas.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LANGUAGE_ATLAS",
+        "standalone": true,
+        "indexed": true
+      },
+      "LAW": {
+        "id": "LAW",
+        "file": "Law.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LAW",
+        "standalone": true,
+        "indexed": true
+      },
+      "LEGAL": {
+        "id": "LEGAL",
+        "file": "legal.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LEGAL",
+        "standalone": true,
+        "indexed": true
+      },
+      "LIBRARY": {
+        "id": "LIBRARY",
+        "file": "library.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LIBRARY",
+        "standalone": true,
+        "indexed": true
+      },
+      "LIGHT": {
+        "id": "LIGHT",
+        "file": "Light.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LIGHT",
+        "standalone": true,
+        "indexed": true
+      },
+      "LINEAGE": {
+        "id": "LINEAGE",
+        "file": "LINEAGE.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "lineage"
+        ],
+        "anchor": "#LINEAGE",
+        "standalone": true,
+        "indexed": true
+      },
+      "LONG_HORIZON_CONTINUITY_AGENTS": {
+        "id": "LONG_HORIZON_CONTINUITY_AGENTS",
+        "file": "Long_Horizon_Continuity_Agents.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LONG_HORIZON_CONTINUITY_AGENTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "LOW_DIMENSIONAL_STRUCTURES": {
+        "id": "LOW_DIMENSIONAL_STRUCTURES",
+        "file": "Low_Dimensional_Structures.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#LOW_DIMENSIONAL_STRUCTURES",
+        "standalone": true,
+        "indexed": true
+      },
+      "MAIN": {
+        "id": "MAIN",
+        "file": "main.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MAIN",
+        "standalone": true,
+        "indexed": true
+      },
+      "MANUFACTURING_SUBSTRATE_REGIME_MODEL": {
+        "id": "MANUFACTURING_SUBSTRATE_REGIME_MODEL",
+        "file": "manufacturing_substrate_regime_model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "regime",
+          "substrate"
+        ],
+        "anchor": "#MANUFACTURING_SUBSTRATE_REGIME_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "MATERIALS": {
+        "id": "MATERIALS",
+        "file": "materials.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MATERIALS",
+        "standalone": true,
+        "indexed": true
+      },
+      "MCP": {
+        "id": "MCP",
+        "file": "MCP.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MCP",
+        "standalone": true,
+        "indexed": true
+      },
+      "MEDIA_SUBSTRATE_MODEL": {
+        "id": "MEDIA_SUBSTRATE_MODEL",
+        "file": "media_substrate_model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#MEDIA_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "MEDICINE": {
+        "id": "MEDICINE",
+        "file": "medicine.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MEDICINE",
+        "standalone": true,
+        "indexed": true
+      },
+      "METADATA": {
+        "id": "METADATA",
+        "file": "metadata.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#METADATA",
+        "standalone": true,
+        "indexed": true
+      },
+      "METROLOGY": {
+        "id": "METROLOGY",
+        "file": "metrology.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#METROLOGY",
+        "standalone": true,
+        "indexed": true
+      },
+      "MODE": {
+        "id": "MODE",
+        "file": "Mode.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MODE",
+        "standalone": true,
+        "indexed": true
+      },
+      "MODULES": {
+        "id": "MODULES",
+        "file": "modules.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MODULES",
+        "standalone": true,
+        "indexed": true
+      },
+      "MYTHMATICAL": {
+        "id": "MYTHMATICAL",
+        "file": "mythmatical.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#MYTHMATICAL",
+        "standalone": true,
+        "indexed": true
+      },
+      "NIST": {
+        "id": "NIST",
+        "file": "nist.md",
+        "bundle": "external",
+        "role": "reference",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#NIST",
+        "standalone": true,
+        "indexed": true
+      },
+      "NOS": {
+        "id": "NOS",
+        "file": "NoS.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#NOS",
+        "standalone": true,
+        "indexed": true
+      },
+      "ONBOARDING": {
+        "id": "ONBOARDING",
+        "file": "onboarding.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ONBOARDING",
+        "standalone": true,
+        "indexed": true
+      },
+      "OPACITY": {
+        "id": "OPACITY",
+        "file": "Opacity.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#OPACITY",
+        "standalone": true,
+        "indexed": true
+      },
+      "OPENAPI": {
+        "id": "OPENAPI",
+        "file": "openapi.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#OPENAPI",
+        "standalone": true,
+        "indexed": true
+      },
+      "OPENLOOP": {
+        "id": "OPENLOOP",
+        "file": "openloop.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#OPENLOOP",
+        "standalone": true,
+        "indexed": true
+      },
+      "OPENWARDEN": {
+        "id": "OPENWARDEN",
+        "file": "OpenWarden.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#OPENWARDEN",
+        "standalone": true,
+        "indexed": true
+      },
+      "OPERATORS": {
+        "id": "OPERATORS",
+        "file": "operators.md",
+        "bundle": "corpus-support",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#OPERATORS",
+        "standalone": true,
+        "indexed": true
+      },
+      "OVERLAYS": {
+        "id": "OVERLAYS",
+        "file": "overlays.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#OVERLAYS",
+        "standalone": true,
+        "indexed": true
+      },
+      "PACKAGES": {
+        "id": "PACKAGES",
+        "file": "packages.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PACKAGES",
+        "standalone": true,
+        "indexed": true
+      },
+      "PANTHEONS": {
+        "id": "PANTHEONS",
+        "file": "pantheons.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PANTHEONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "PAPERS": {
+        "id": "PAPERS",
+        "file": "papers.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PAPERS",
+        "standalone": true,
+        "indexed": true
+      },
+      "PARADOXES_CANON": {
+        "id": "PARADOXES_CANON",
+        "file": "Paradoxes_canon.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PARADOXES_CANON",
+        "standalone": true,
+        "indexed": true
+      },
+      "PHILANTHROPY": {
+        "id": "PHILANTHROPY",
+        "file": "Philanthropy.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PHILANTHROPY",
+        "standalone": true,
+        "indexed": true
+      },
+      "PIPELINE": {
+        "id": "PIPELINE",
+        "file": "pipeline.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PIPELINE",
+        "standalone": true,
+        "indexed": true
+      },
+      "POST_ASML_ERA": {
+        "id": "POST_ASML_ERA",
+        "file": "post-ASML_era.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#POST_ASML_ERA",
+        "standalone": true,
+        "indexed": true
+      },
+      "PROJECTS": {
+        "id": "PROJECTS",
+        "file": "projects.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PROJECTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "PROMPTS": {
+        "id": "PROMPTS",
+        "file": "prompts.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PROMPTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "PUBLIC_SUPPORT": {
+        "id": "PUBLIC_SUPPORT",
+        "file": "public_support.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#PUBLIC_SUPPORT",
+        "standalone": true,
+        "indexed": true
+      },
+      "QUAD_ENGINE": {
+        "id": "QUAD_ENGINE",
+        "file": "quad-engine.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#QUAD_ENGINE",
+        "standalone": true,
+        "indexed": true
+      },
+      "QUANTUM_SUBSTRATE_MODEL": {
+        "id": "QUANTUM_SUBSTRATE_MODEL",
+        "file": "quantum-substrate-model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#QUANTUM_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "RADIOLOGY": {
+        "id": "RADIOLOGY",
+        "file": "Radiology.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RADIOLOGY",
+        "standalone": true,
+        "indexed": true
+      },
+      "REFERENCE": {
+        "id": "REFERENCE",
+        "file": "reference.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#REFERENCE",
+        "standalone": true,
+        "indexed": true
+      },
+      "REGIME_BLINDNESS_CHECKLIST": {
+        "id": "REGIME_BLINDNESS_CHECKLIST",
+        "file": "regime_blindness_checklist.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "regime"
+        ],
+        "anchor": "#REGIME_BLINDNESS_CHECKLIST",
+        "standalone": true,
+        "indexed": true
+      },
+      "REGISTRIES": {
+        "id": "REGISTRIES",
+        "file": "registries.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#REGISTRIES",
+        "standalone": true,
+        "indexed": true
+      },
+      "REGISTRY": {
+        "id": "REGISTRY",
+        "file": "registry.md",
+        "bundle": "corpus-hub",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#REGISTRY",
+        "standalone": true,
+        "indexed": true
+      },
+      "RELIGIOUS_SUBSTRATE_GRAMMAR_MODEL": {
+        "id": "RELIGIOUS_SUBSTRATE_GRAMMAR_MODEL",
+        "file": "religious_substrate_grammar_model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#RELIGIOUS_SUBSTRATE_GRAMMAR_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "REPORTS": {
+        "id": "REPORTS",
+        "file": "reports.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#REPORTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "RESEARCH": {
+        "id": "RESEARCH",
+        "file": "Research.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RESEARCH",
+        "standalone": true,
+        "indexed": true
+      },
+      "RESILIENCE_CHECKER": {
+        "id": "RESILIENCE_CHECKER",
+        "file": "Resilience_Checker.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RESILIENCE_CHECKER",
+        "standalone": true,
+        "indexed": true
+      },
+      "RESONANCE_SUBSTRATE_MODEL": {
+        "id": "RESONANCE_SUBSTRATE_MODEL",
+        "file": "resonance-substrate-model.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "resonance",
+          "substrate"
+        ],
+        "anchor": "#RESONANCE_SUBSTRATE_MODEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "RESONANCE": {
+        "id": "RESONANCE",
+        "file": "resonance.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#RESONANCE",
+        "standalone": true,
+        "indexed": true
+      },
+      "RESONANCE_ATLAS": {
+        "id": "RESONANCE_ATLAS",
+        "file": "resonance_atlas.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#RESONANCE_ATLAS",
+        "standalone": true,
+        "indexed": true
+      },
+      "RESONANCE_TRUTH": {
+        "id": "RESONANCE_TRUTH",
+        "file": "Resonance_Truth.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#RESONANCE_TRUTH",
+        "standalone": true,
+        "indexed": true
+      },
+      "RFC": {
+        "id": "RFC",
+        "file": "rfc.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RFC",
+        "standalone": true,
+        "indexed": true
+      },
+      "RITUALS": {
+        "id": "RITUALS",
+        "file": "rituals.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RITUALS",
+        "standalone": true,
+        "indexed": true
+      },
+      "ROCK_PAPER_SCISSORS": {
+        "id": "ROCK_PAPER_SCISSORS",
+        "file": "Rock_Paper_Scissors.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#ROCK_PAPER_SCISSORS",
+        "standalone": true,
+        "indexed": true
+      },
+      "RTT": {
+        "id": "RTT",
+        "file": "rtt.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RTT",
+        "standalone": true,
+        "indexed": true
+      },
+      "RUNTIME": {
+        "id": "RUNTIME",
+        "file": "runtime.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#RUNTIME",
+        "standalone": true,
+        "indexed": true
+      },
+      "SARG": {
+        "id": "SARG",
+        "file": "SARG.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#SARG",
+        "standalone": true,
+        "indexed": true
+      },
+      "SCHEMAS": {
+        "id": "SCHEMAS",
+        "file": "schemas.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SCHEMAS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SCIENTIFIC_INSTRUMENT_REVIEW": {
+        "id": "SCIENTIFIC_INSTRUMENT_REVIEW",
+        "file": "scientific_instrument_review.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SCIENTIFIC_INSTRUMENT_REVIEW",
+        "standalone": true,
+        "indexed": true
+      },
+      "SCRIPTS": {
+        "id": "SCRIPTS",
+        "file": "scripts.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SCRIPTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SECURITY": {
+        "id": "SECURITY",
+        "file": "security.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SECURITY",
+        "standalone": true,
+        "indexed": true
+      },
+      "SIMULATIONS": {
+        "id": "SIMULATIONS",
+        "file": "simulations.md",
+        "bundle": "corpus-support",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SIMULATIONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SNAPSHOTS": {
+        "id": "SNAPSHOTS",
+        "file": "snapshots.md",
+        "bundle": "corpus-support",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SNAPSHOTS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SOURCES": {
+        "id": "SOURCES",
+        "file": "sources.md",
+        "bundle": "external",
+        "role": "reference",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SOURCES",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPACETIME_MICRO_AGENT_VALIDATIONS": {
+        "id": "SPACETIME_MICRO_AGENT_VALIDATIONS",
+        "file": "spacetime_micro_agent_validations.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SPACETIME_MICRO_AGENT_VALIDATIONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPACETIME_VALIDATION_AND_REGIME_INVARIANT_DIMENSIONAL_CORES": {
+        "id": "SPACETIME_VALIDATION_AND_REGIME_INVARIANT_DIMENSIONAL_CORES",
+        "file": "spacetime_validation_and_regime_invariant_dimensional_cores.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "regime"
+        ],
+        "anchor": "#SPACETIME_VALIDATION_AND_REGIME_INVARIANT_DIMENSIONAL_CORES",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPECTRAL_CLARITY": {
+        "id": "SPECTRAL_CLARITY",
+        "file": "spectral_clarity.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#SPECTRAL_CLARITY",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPECTRUM_STANDARDS_REVIEWED": {
+        "id": "SPECTRUM_STANDARDS_REVIEWED",
+        "file": "spectrum_standards_reviewed.md",
+        "bundle": "physics-dimensional",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SPECTRUM_STANDARDS_REVIEWED",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPINE": {
+        "id": "SPINE",
+        "file": "spine.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SPINE",
+        "standalone": true,
+        "indexed": true
+      },
+      "SRC": {
+        "id": "SRC",
+        "file": "src.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SRC",
+        "standalone": true,
+        "indexed": true
+      },
+      "STARTER": {
+        "id": "STARTER",
+        "file": "starter.md",
+        "bundle": "bridges-open",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#STARTER",
+        "standalone": true,
+        "indexed": true
+      },
+      "STRUCTURAL_DETECTION_ENGINE": {
+        "id": "STRUCTURAL_DETECTION_ENGINE",
+        "file": "structural-detection-engine.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#STRUCTURAL_DETECTION_ENGINE",
+        "standalone": true,
+        "indexed": true
+      },
+      "STRUCTURAL_INTEGRATION_ENGINE": {
+        "id": "STRUCTURAL_INTEGRATION_ENGINE",
+        "file": "structural-integration-engine.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#STRUCTURAL_INTEGRATION_ENGINE",
+        "standalone": true,
+        "indexed": true
+      },
+      "STRUCTURAL_DETECTION": {
+        "id": "STRUCTURAL_DETECTION",
+        "file": "Structural_Detection.md",
+        "bundle": "resonance-detection",
+        "role": "framework",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#STRUCTURAL_DETECTION",
+        "standalone": true,
+        "indexed": true
+      },
+      "STRUCTURAL_LIFE_REGIME_PROFILES": {
+        "id": "STRUCTURAL_LIFE_REGIME_PROFILES",
+        "file": "structural_life_regime_profiles.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "structural",
+          "regime"
+        ],
+        "anchor": "#STRUCTURAL_LIFE_REGIME_PROFILES",
+        "standalone": true,
+        "indexed": true
+      },
+      "STRUCTURAL_LOVE": {
+        "id": "STRUCTURAL_LOVE",
+        "file": "Structural_Love.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#STRUCTURAL_LOVE",
+        "standalone": true,
+        "indexed": true
+      },
+      "STRUCTURING_MATHEMATICS": {
+        "id": "STRUCTURING_MATHEMATICS",
+        "file": "structuring_mathematics.md",
+        "bundle": "mind-meaning",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#STRUCTURING_MATHEMATICS",
+        "standalone": true,
+        "indexed": true
+      },
+      "STYLES": {
+        "id": "STYLES",
+        "file": "styles.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#STYLES",
+        "standalone": true,
+        "indexed": true
+      },
+      "SUBSTRATE": {
+        "id": "SUBSTRATE",
+        "file": "substrate.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#SUBSTRATE",
+        "standalone": true,
+        "indexed": true
+      },
+      "SUBSTRATE_COMMUNICATIONS": {
+        "id": "SUBSTRATE_COMMUNICATIONS",
+        "file": "substrate_communications.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#SUBSTRATE_COMMUNICATIONS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SUBSTRATE_EXPOSURE_ASSAY": {
+        "id": "SUBSTRATE_EXPOSURE_ASSAY",
+        "file": "substrate_exposure_assay.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#SUBSTRATE_EXPOSURE_ASSAY",
+        "standalone": true,
+        "indexed": true
+      },
+      "SUBSTRATE_MIND_SCIENCE": {
+        "id": "SUBSTRATE_MIND_SCIENCE",
+        "file": "substrate_mind_science.md",
+        "bundle": "substrates",
+        "role": "substrate",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#SUBSTRATE_MIND_SCIENCE",
+        "standalone": true,
+        "indexed": true
+      },
+      "TAXES": {
+        "id": "TAXES",
+        "file": "taxes.md",
+        "bundle": "governance-human",
+        "role": "governance",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TAXES",
+        "standalone": true,
+        "indexed": true
+      },
+      "TEL": {
+        "id": "TEL",
+        "file": "TEL.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TEL",
+        "standalone": true,
+        "indexed": true
+      },
+      "TFT_OPENGPU_STACK_MODULE": {
+        "id": "TFT_OPENGPU_STACK_MODULE",
+        "file": "TFT.OpenGPU.Stack.Module.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TFT_OPENGPU_STACK_MODULE",
+        "standalone": true,
+        "indexed": true
+      },
+      "TFT_3PACK_V1_3": {
+        "id": "TFT_3PACK_V1_3",
+        "file": "TFT_3Pack_v1.3.md",
+        "bundle": "infrastructure",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TFT_3PACK_V1_3",
+        "standalone": true,
+        "indexed": true
+      },
+      "THEOGNOSIS": {
+        "id": "THEOGNOSIS",
+        "file": "Theognosis.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#THEOGNOSIS",
+        "standalone": true,
+        "indexed": true
+      },
+      "THEORIES": {
+        "id": "THEORIES",
+        "file": "theories.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#THEORIES",
+        "standalone": true,
+        "indexed": true
+      },
+      "TOOLS": {
+        "id": "TOOLS",
+        "file": "tools.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TOOLS",
+        "standalone": true,
+        "indexed": true
+      },
+      "TRIADIC": {
+        "id": "TRIADIC",
+        "file": "triadic.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TRIADIC",
+        "standalone": true,
+        "indexed": true
+      },
+      "TRIADIC_COORDINATION_SUBSTRATE": {
+        "id": "TRIADIC_COORDINATION_SUBSTRATE",
+        "file": "triadic_coordination_substrate.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "substrate"
+        ],
+        "anchor": "#TRIADIC_COORDINATION_SUBSTRATE",
+        "standalone": true,
+        "indexed": true
+      },
+      "TRIADIC_DETECTION": {
+        "id": "TRIADIC_DETECTION",
+        "file": "triadic_detection.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "structural"
+        ],
+        "anchor": "#TRIADIC_DETECTION",
+        "standalone": true,
+        "indexed": true
+      },
+      "TRIADIC_OBSERVER_LAYER": {
+        "id": "TRIADIC_OBSERVER_LAYER",
+        "file": "triadic_observer_layer.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TRIADIC_OBSERVER_LAYER",
+        "standalone": true,
+        "indexed": true
+      },
+      "TRIADIC_RE_IGNITION": {
+        "id": "TRIADIC_RE_IGNITION",
+        "file": "Triadic_Re-Ignition.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TRIADIC_RE_IGNITION",
+        "standalone": true,
+        "indexed": true
+      },
+      "UNIFIEDFIELD": {
+        "id": "UNIFIEDFIELD",
+        "file": "UnifiedField.md",
+        "bundle": "corpus-support",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#UNIFIEDFIELD",
+        "standalone": true,
+        "indexed": true
+      },
+      "UNIFIED_RESONANCE": {
+        "id": "UNIFIED_RESONANCE",
+        "file": "unified_resonance.md",
+        "bundle": "triadic-core",
+        "role": "framework",
+        "analyzer_layers": [
+          "resonance"
+        ],
+        "anchor": "#UNIFIED_RESONANCE",
+        "standalone": true,
+        "indexed": true
+      },
+      "VALIDATION": {
+        "id": "VALIDATION",
+        "file": "validation.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VALIDATION",
+        "standalone": true,
+        "indexed": true
+      },
+      "VALIDATORS": {
+        "id": "VALIDATORS",
+        "file": "validators.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VALIDATORS",
+        "standalone": true,
+        "indexed": true
+      },
+      "VOICE": {
+        "id": "VOICE",
+        "file": "voice.md",
+        "bundle": "media-publishing",
+        "role": "media",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VOICE",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_EMBEDDING_STORES_VECTOR_DATABASES": {
+        "id": "VST_FOR_EMBEDDING_STORES_VECTOR_DATABASES",
+        "file": "vst_for_embedding_stores_vector_databases.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_EMBEDDING_STORES_VECTOR_DATABASES",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_GENERATIVE_MODELS": {
+        "id": "VST_FOR_GENERATIVE_MODELS",
+        "file": "vst_for_generative_models.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_GENERATIVE_MODELS",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_LARGE_LANGUAGE_MODELS": {
+        "id": "VST_FOR_LARGE_LANGUAGE_MODELS",
+        "file": "vst_for_large_language_models.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_LARGE_LANGUAGE_MODELS",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_MULTI_MODEL_ALIGNMENT": {
+        "id": "VST_FOR_MULTI_MODEL_ALIGNMENT",
+        "file": "vst_for_multi_model_alignment.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_MULTI_MODEL_ALIGNMENT",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_PROTEIN_LANGUAGE_MODELS": {
+        "id": "VST_FOR_PROTEIN_LANGUAGE_MODELS",
+        "file": "vst_for_protein_language_models.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_PROTEIN_LANGUAGE_MODELS",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_ROBOTICS_AND_CONTROL_POLICIES": {
+        "id": "VST_FOR_ROBOTICS_AND_CONTROL_POLICIES",
+        "file": "vst_for_robotics_and_control_policies.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_ROBOTICS_AND_CONTROL_POLICIES",
+        "standalone": true,
+        "indexed": true
+      },
+      "VST_FOR_SCIENTIFIC_SIMULATORS": {
+        "id": "VST_FOR_SCIENTIFIC_SIMULATORS",
+        "file": "vst_for_scientific_simulators.md",
+        "bundle": "ai-vst",
+        "role": "ai",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#VST_FOR_SCIENTIFIC_SIMULATORS",
+        "standalone": true,
+        "indexed": true
+      },
+      "WEEKLY_CHECKINS": {
+        "id": "WEEKLY_CHECKINS",
+        "file": "WEEKLY_CHECKINS.md",
+        "bundle": "education-research",
+        "role": "research",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#WEEKLY_CHECKINS",
+        "standalone": true,
+        "indexed": true
+      },
+      "WIKIPEDIA": {
+        "id": "WIKIPEDIA",
+        "file": "wikipedia.md",
+        "bundle": "external",
+        "role": "reference",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#WIKIPEDIA",
+        "standalone": true,
+        "indexed": true
+      },
+      "WIKI_SCROLLS": {
+        "id": "WIKI_SCROLLS",
+        "file": "wiki_scrolls.md",
+        "bundle": "external",
+        "role": "reference",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#WIKI_SCROLLS",
+        "standalone": true,
+        "indexed": true
+      },
+      "WORKFLOWS": {
+        "id": "WORKFLOWS",
+        "file": "workflows.md",
+        "bundle": "runtime",
+        "role": "runtime",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#WORKFLOWS",
+        "standalone": true,
+        "indexed": true
+      },
+      "IDEAS": {
+        "id": "IDEAS",
+        "file": "_ideas.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#IDEAS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SHARED": {
+        "id": "SHARED",
+        "file": "_shared.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SHARED",
+        "standalone": true,
+        "indexed": true
+      },
+      "SNIPPETS": {
+        "id": "SNIPPETS",
+        "file": "_snippets.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SNIPPETS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPECS": {
+        "id": "SPECS",
+        "file": "_specs.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SPECS",
+        "standalone": true,
+        "indexed": true
+      },
+      "SPEECHES": {
+        "id": "SPEECHES",
+        "file": "_speeches.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#SPEECHES",
+        "standalone": true,
+        "indexed": true
+      },
+      "TEMPLATE": {
+        "id": "TEMPLATE",
+        "file": "_template.md",
+        "bundle": "internals",
+        "role": "anchor",
+        "analyzer_layers": [
+          "general"
+        ],
+        "anchor": "#TEMPLATE",
+        "standalone": true,
+        "indexed": true
+      }
+    },
+    "navigation": {
+      "index_path": "docs/corpus/index.html",
+      "default_anchor": "#README",
+      "bundle_anchors": {
+        "corpus-hub": "#corpus-hub",
+        "substrates": "#substrates",
+        "triadic-core": "#triadic-core",
+        "resonance-detection": "#resonance-detection",
+        "physics-dimensional": "#physics-dimensional",
+        "ai-vst": "#ai-vst",
+        "governance-human": "#governance-human",
+        "mind-meaning": "#mind-meaning",
+        "education-research": "#education-research",
+        "infrastructure": "#infrastructure",
+        "runtime": "#runtime",
+        "media-publishing": "#media-publishing",
+        "bridges-open": "#bridges-open",
+        "external": "#external",
+        "internals": "#internals",
+        "corpus-support": "#corpus-support"
+      },
+      "doc_anchors": {
+        "README": "#README",
+        "WELL_KNOWN": "#WELL_KNOWN",
+        "AI_DRIFT_CALIBRATION": "#AI_DRIFT_CALIBRATION",
+        "AI": "#AI",
+        "AI_RESONANCE_SEED": "#AI_RESONANCE_SEED",
+        "ALPHAFOLD_SUBSTRATE_ALIGNMENTS": "#ALPHAFOLD_SUBSTRATE_ALIGNMENTS",
+        "API": "#API",
+        "ARCHITECTURE": "#ARCHITECTURE",
+        "ARCHIVE_ORG": "#ARCHIVE_ORG",
+        "ARRIVAL_SUBSTRATE_MODEL": "#ARRIVAL_SUBSTRATE_MODEL",
+        "ARTIFACTS": "#ARTIFACTS",
+        "ASSETS": "#ASSETS",
+        "ATMOSPHERE": "#ATMOSPHERE",
+        "ATOMIC_CLOCKS": "#ATOMIC_CLOCKS",
+        "AUDIO_INDUSTRY_REVIEWED": "#AUDIO_INDUSTRY_REVIEWED",
+        "BADGES": "#BADGES",
+        "BOOK": "#BOOK",
+        "BOSON_SUBSTRATE_MODEL": "#BOSON_SUBSTRATE_MODEL",
+        "BOTS": "#BOTS",
+        "BRAND": "#BRAND",
+        "BRIDGES": "#BRIDGES",
+        "CANON": "#CANON",
+        "CHARTS": "#CHARTS",
+        "CHOSEN_ONES": "#CHOSEN_ONES",
+        "CLIENTS": "#CLIENTS",
+        "CODE": "#CODE",
+        "COEUS": "#COEUS",
+        "CONCEPTS": "#CONCEPTS",
+        "CONDITIONS_SUBSTRATE_MODEL": "#CONDITIONS_SUBSTRATE_MODEL",
+        "CONFIGS": "#CONFIGS",
+        "CONSCIOUSNESS_SUBSTRATE_MODEL": "#CONSCIOUSNESS_SUBSTRATE_MODEL",
+        "CONTRIBUTORS": "#CONTRIBUTORS",
+        "CORPUS_MODULE": "#CORPUS_MODULE",
+        "COSMOLOGY": "#COSMOLOGY",
+        "COUPLING": "#COUPLING",
+        "CURRICULUM": "#CURRICULUM",
+        "DATA_FORMATS": "#DATA_FORMATS",
+        "DATA": "#DATA",
+        "DATACENTER_REPORTS": "#DATACENTER_REPORTS",
+        "DESIGN": "#DESIGN",
+        "DIAGNOSING_MEDIA_THERAPY": "#DIAGNOSING_MEDIA_THERAPY",
+        "DIAGRAMS": "#DIAGRAMS",
+        "DIMENSIONAL_SUBSTRATE_REGIME_SCANNING_PROTOCOL": "#DIMENSIONAL_SUBSTRATE_REGIME_SCANNING_PROTOCOL",
+        "DIMENSIONAL_SUBSTRATE_STRUCTURES": "#DIMENSIONAL_SUBSTRATE_STRUCTURES",
+        "DISCOVERY": "#DISCOVERY",
+        "DOCS": "#DOCS",
+        "DOMAIN_TOOL_PRIMERS": "#DOMAIN_TOOL_PRIMERS",
+        "DRIFT_TAXONOMY": "#DRIFT_TAXONOMY",
+        "ECOECHOSYSTEM": "#ECOECHOSYSTEM",
+        "EDA": "#EDA",
+        "EDUCATION": "#EDUCATION",
+        "ENERGY": "#ENERGY",
+        "ENTERPRISE_STRUCTURAL_AWARENESS": "#ENTERPRISE_STRUCTURAL_AWARENESS",
+        "EXPECTATIONS": "#EXPECTATIONS",
+        "FAB": "#FAB",
+        "FACILITIES": "#FACILITIES",
+        "FEEDBACK": "#FEEDBACK",
+        "FFF_GRAVITY": "#FFF_GRAVITY",
+        "FOUNDATIONS": "#FOUNDATIONS",
+        "FRAMEWORKS": "#FRAMEWORKS",
+        "FRAMEWORK_FIELD_THEORY": "#FRAMEWORK_FIELD_THEORY",
+        "GALLERY": "#GALLERY",
+        "GAMES": "#GAMES",
+        "GLOBAL_ENERGY_REGIME_AWARENESS": "#GLOBAL_ENERGY_REGIME_AWARENESS",
+        "GLYPHIC_RESONANCE": "#GLYPHIC_RESONANCE",
+        "GLYPHS": "#GLYPHS",
+        "GOVERNANCE": "#GOVERNANCE",
+        "GOVERNANCE_SUBSTRATE_MODEL": "#GOVERNANCE_SUBSTRATE_MODEL",
+        "HARDWARE": "#HARDWARE",
+        "HIGH_STAKES_OPERATIONAL_CORRIDORS": "#HIGH_STAKES_OPERATIONAL_CORRIDORS",
+        "HONOR_ROLL": "#HONOR_ROLL",
+        "HOOKS": "#HOOKS",
+        "HUMAN_RESOURCES": "#HUMAN_RESOURCES",
+        "IMAGES": "#IMAGES",
+        "INCIDENT_SUBSTRATE_MODEL": "#INCIDENT_SUBSTRATE_MODEL",
+        "INDEX": "#INDEX",
+        "INTEGRATIONS": "#INTEGRATIONS",
+        "INVERTED_ECONOMICS": "#INVERTED_ECONOMICS",
+        "INVERTED_STAR_ONTOLOGY": "#INVERTED_STAR_ONTOLOGY",
+        "KIT": "#KIT",
+        "LABS": "#LABS",
+        "LACTOS": "#LACTOS",
+        "LANGUAGE_ATLAS": "#LANGUAGE_ATLAS",
+        "LAW": "#LAW",
+        "LEGAL": "#LEGAL",
+        "LIBRARY": "#LIBRARY",
+        "LIGHT": "#LIGHT",
+        "LINEAGE": "#LINEAGE",
+        "LONG_HORIZON_CONTINUITY_AGENTS": "#LONG_HORIZON_CONTINUITY_AGENTS",
+        "LOW_DIMENSIONAL_STRUCTURES": "#LOW_DIMENSIONAL_STRUCTURES",
+        "MAIN": "#MAIN",
+        "MANUFACTURING_SUBSTRATE_REGIME_MODEL": "#MANUFACTURING_SUBSTRATE_REGIME_MODEL",
+        "MATERIALS": "#MATERIALS",
+        "MCP": "#MCP",
+        "MEDIA_SUBSTRATE_MODEL": "#MEDIA_SUBSTRATE_MODEL",
+        "MEDICINE": "#MEDICINE",
+        "METADATA": "#METADATA",
+        "METROLOGY": "#METROLOGY",
+        "MODE": "#MODE",
+        "MODULES": "#MODULES",
+        "MYTHMATICAL": "#MYTHMATICAL",
+        "NIST": "#NIST",
+        "NOS": "#NOS",
+        "ONBOARDING": "#ONBOARDING",
+        "OPACITY": "#OPACITY",
+        "OPENAPI": "#OPENAPI",
+        "OPENLOOP": "#OPENLOOP",
+        "OPENWARDEN": "#OPENWARDEN",
+        "OPERATORS": "#OPERATORS",
+        "OVERLAYS": "#OVERLAYS",
+        "PACKAGES": "#PACKAGES",
+        "PANTHEONS": "#PANTHEONS",
+        "PAPERS": "#PAPERS",
+        "PARADOXES_CANON": "#PARADOXES_CANON",
+        "PHILANTHROPY": "#PHILANTHROPY",
+        "PIPELINE": "#PIPELINE",
+        "POST_ASML_ERA": "#POST_ASML_ERA",
+        "PROJECTS": "#PROJECTS",
+        "PROMPTS": "#PROMPTS",
+        "PUBLIC_SUPPORT": "#PUBLIC_SUPPORT",
+        "QUAD_ENGINE": "#QUAD_ENGINE",
+        "QUANTUM_SUBSTRATE_MODEL": "#QUANTUM_SUBSTRATE_MODEL",
+        "RADIOLOGY": "#RADIOLOGY",
+        "REFERENCE": "#REFERENCE",
+        "REGIME_BLINDNESS_CHECKLIST": "#REGIME_BLINDNESS_CHECKLIST",
+        "REGISTRIES": "#REGISTRIES",
+        "REGISTRY": "#REGISTRY",
+        "RELIGIOUS_SUBSTRATE_GRAMMAR_MODEL": "#RELIGIOUS_SUBSTRATE_GRAMMAR_MODEL",
+        "REPORTS": "#REPORTS",
+        "RESEARCH": "#RESEARCH",
+        "RESILIENCE_CHECKER": "#RESILIENCE_CHECKER",
+        "RESONANCE_SUBSTRATE_MODEL": "#RESONANCE_SUBSTRATE_MODEL",
+        "RESONANCE": "#RESONANCE",
+        "RESONANCE_ATLAS": "#RESONANCE_ATLAS",
+        "RESONANCE_TRUTH": "#RESONANCE_TRUTH",
+        "RFC": "#RFC",
+        "RITUALS": "#RITUALS",
+        "ROCK_PAPER_SCISSORS": "#ROCK_PAPER_SCISSORS",
+        "RTT": "#RTT",
+        "RUNTIME": "#RUNTIME",
+        "SARG": "#SARG",
+        "SCHEMAS": "#SCHEMAS",
+        "SCIENTIFIC_INSTRUMENT_REVIEW": "#SCIENTIFIC_INSTRUMENT_REVIEW",
+        "SCRIPTS": "#SCRIPTS",
+        "SECURITY": "#SECURITY",
+        "SIMULATIONS": "#SIMULATIONS",
+        "SNAPSHOTS": "#SNAPSHOTS",
+        "SOURCES": "#SOURCES",
+        "SPACETIME_MICRO_AGENT_VALIDATIONS": "#SPACETIME_MICRO_AGENT_VALIDATIONS",
+        "SPACETIME_VALIDATION_AND_REGIME_INVARIANT_DIMENSIONAL_CORES": "#SPACETIME_VALIDATION_AND_REGIME_INVARIANT_DIMENSIONAL_CORES",
+        "SPECTRAL_CLARITY": "#SPECTRAL_CLARITY",
+        "SPECTRUM_STANDARDS_REVIEWED": "#SPECTRUM_STANDARDS_REVIEWED",
+        "SPINE": "#SPINE",
+        "SRC": "#SRC",
+        "STARTER": "#STARTER",
+        "STRUCTURAL_DETECTION_ENGINE": "#STRUCTURAL_DETECTION_ENGINE",
+        "STRUCTURAL_INTEGRATION_ENGINE": "#STRUCTURAL_INTEGRATION_ENGINE",
+        "STRUCTURAL_DETECTION": "#STRUCTURAL_DETECTION",
+        "STRUCTURAL_LIFE_REGIME_PROFILES": "#STRUCTURAL_LIFE_REGIME_PROFILES",
+        "STRUCTURAL_LOVE": "#STRUCTURAL_LOVE",
+        "STRUCTURING_MATHEMATICS": "#STRUCTURING_MATHEMATICS",
+        "STYLES": "#STYLES",
+        "SUBSTRATE": "#SUBSTRATE",
+        "SUBSTRATE_COMMUNICATIONS": "#SUBSTRATE_COMMUNICATIONS",
+        "SUBSTRATE_EXPOSURE_ASSAY": "#SUBSTRATE_EXPOSURE_ASSAY",
+        "SUBSTRATE_MIND_SCIENCE": "#SUBSTRATE_MIND_SCIENCE",
+        "TAXES": "#TAXES",
+        "TEL": "#TEL",
+        "TFT_OPENGPU_STACK_MODULE": "#TFT_OPENGPU_STACK_MODULE",
+        "TFT_3PACK_V1_3": "#TFT_3PACK_V1_3",
+        "THEOGNOSIS": "#THEOGNOSIS",
+        "THEORIES": "#THEORIES",
+        "TOOLS": "#TOOLS",
+        "TRIADIC": "#TRIADIC",
+        "TRIADIC_COORDINATION_SUBSTRATE": "#TRIADIC_COORDINATION_SUBSTRATE",
+        "TRIADIC_DETECTION": "#TRIADIC_DETECTION",
+        "TRIADIC_OBSERVER_LAYER": "#TRIADIC_OBSERVER_LAYER",
+        "TRIADIC_RE_IGNITION": "#TRIADIC_RE_IGNITION",
+        "UNIFIEDFIELD": "#UNIFIEDFIELD",
+        "UNIFIED_RESONANCE": "#UNIFIED_RESONANCE",
+        "VALIDATION": "#VALIDATION",
+        "VALIDATORS": "#VALIDATORS",
+        "VOICE": "#VOICE",
+        "VST_FOR_EMBEDDING_STORES_VECTOR_DATABASES": "#VST_FOR_EMBEDDING_STORES_VECTOR_DATABASES",
+        "VST_FOR_GENERATIVE_MODELS": "#VST_FOR_GENERATIVE_MODELS",
+        "VST_FOR_LARGE_LANGUAGE_MODELS": "#VST_FOR_LARGE_LANGUAGE_MODELS",
+        "VST_FOR_MULTI_MODEL_ALIGNMENT": "#VST_FOR_MULTI_MODEL_ALIGNMENT",
+        "VST_FOR_PROTEIN_LANGUAGE_MODELS": "#VST_FOR_PROTEIN_LANGUAGE_MODELS",
+        "VST_FOR_ROBOTICS_AND_CONTROL_POLICIES": "#VST_FOR_ROBOTICS_AND_CONTROL_POLICIES",
+        "VST_FOR_SCIENTIFIC_SIMULATORS": "#VST_FOR_SCIENTIFIC_SIMULATORS",
+        "WEEKLY_CHECKINS": "#WEEKLY_CHECKINS",
+        "WIKIPEDIA": "#WIKIPEDIA",
+        "WIKI_SCROLLS": "#WIKI_SCROLLS",
+        "WORKFLOWS": "#WORKFLOWS",
+        "IDEAS": "#IDEAS",
+        "SHARED": "#SHARED",
+        "SNIPPETS": "#SNIPPETS",
+        "SPECS": "#SPECS",
+        "SPEECHES": "#SPEECHES",
+        "TEMPLATE": "#TEMPLATE"
+      }
+    }
+  }
+}
