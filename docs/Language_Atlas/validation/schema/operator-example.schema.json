@@ -14,6 +14,10 @@
     "note"
   ],
   "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
     "example_id": {
       "type": "string",
       "minLength": 1,
@@ -177,44 +181,6 @@
       },
       "uniqueItems": true
     },
-    "knownOrUnknownString": {
-      "type": "string",
-      "minLength": 1
-    },
-    "evidentiaryStatus": {
-      "type": "string",
-      "enum": [
-        "observed",
-        "assigned",
-        "inferred",
-        "derived",
-        "unknown",
-        "not-applicable",
-        "not-evaluated"
-      ]
-    },
-    "annotation": {
-      "type": "object",
-      "required": [
-        "value",
-        "status"
-      ],
-      "properties": {
-        "value": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "status": {
-          "$ref": "#/$defs/evidentiaryStatus"
-        },
-        "basis": {
-          "type": "string"
-        },
-        "uncertainty": {
-          "type": "string"
-        }
-      },
-      "additionalProperties": false
-    },
     "source": {
       "type": "object",
       "required": [
@@ -235,172 +201,18 @@
       },
       "additionalProperties": false
     },
-    "observation": {
-      "type": "object",
-      "required": [
-        "observation_id",
-        "description",
-        "acquisition_method",
-        "interpretation"
-      ],
-      "properties": {
-        "observation_id": {
-          "$ref": "#/$defs/identifier"
-        },
-        "description": {
-          "$ref": "#/$defs/nonEmptyString"
-        },
-        "acquisition_method": {
-          "$ref": "#/$defs/nonEmptyString"
-        },
-        "interpretation": {
-          "type": [
-            "string",
-            "null"
-          ]
-        }
-      },
-      "additionalProperties": false
-    },
-    "expressionUnit": {
+    "comparisonUnit": {
       "type": "object",
       "required": [
         "ceu_id",
-        "type",
-        "representation",
-        "communicative_intent",
-        "meaning"
+        "modality"
       ],
       "properties": {
         "ceu_id": {
           "$ref": "#/$defs/identifier"
         },
-        "type": {
-          "$ref": "#/$defs/nonEmptyString"
-        },
-        "representation": {
-          "$ref": "#/$defs/nonEmptyString"
-        },
-        "communicative_intent": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "meaning": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        }
-      },
-      "additionalProperties": false
-    },
-    "contextEnvelope": {
-      "type": "object",
-      "required": [
-        "context_id",
-        "source_or_producer",
-        "observer",
-        "recipient",
-        "modality",
-        "environment",
-        "temporal_context",
-        "observed_context",
-        "inferred_context"
-      ],
-      "properties": {
-        "context_id": {
-          "$ref": "#/$defs/identifier"
-        },
-        "source_or_producer": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "observer": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "recipient": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
         "modality": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "environment": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "temporal_context": {
-          "$ref": "#/$defs/knownOrUnknownString"
-        },
-        "observed_context": {
-          "$ref": "#/$defs/stringArray"
-        },
-        "inferred_context": {
-          "$ref": "#/$defs/stringArray"
-        }
-      },
-      "additionalProperties": false
-    },
-    "structuralProfile": {
-      "type": "object",
-      "required": [
-        "semantic_orientation",
-        "realization_structure",
-        "signal_condition"
-      ],
-      "properties": {
-        "semantic_orientation": {
-          "type": "object",
-          "required": [
-            "being",
-            "knowing",
-            "meaning"
-          ],
-          "properties": {
-            "being": {
-              "$ref": "#/$defs/annotation"
-            },
-            "knowing": {
-              "$ref": "#/$defs/annotation"
-            },
-            "meaning": {
-              "$ref": "#/$defs/annotation"
-            }
-          },
-          "additionalProperties": false
-        },
-        "realization_structure": {
-          "type": "object",
-          "required": [
-            "expression",
-            "representation",
-            "relation"
-          ],
-          "properties": {
-            "expression": {
-              "$ref": "#/$defs/annotation"
-            },
-            "representation": {
-              "$ref": "#/$defs/annotation"
-            },
-            "relation": {
-              "$ref": "#/$defs/annotation"
-            }
-          },
-          "additionalProperties": false
-        },
-        "signal_condition": {
-          "type": "object",
-          "required": [
-            "clarity",
-            "noise",
-            "resonance"
-          ],
-          "properties": {
-            "clarity": {
-              "$ref": "#/$defs/annotation"
-            },
-            "noise": {
-              "$ref": "#/$defs/annotation"
-            },
-            "resonance": {
-              "$ref": "#/$defs/annotation"
-            }
-          },
-          "additionalProperties": false
+          "$ref": "#/$defs/nonEmptyString"
         }
       },
       "additionalProperties": false
@@ -420,16 +232,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "observation"
-          ],
-          "properties": {
-            "observation": {
-              "$ref": "#/$defs/observation"
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/observe-output.schema.json"
         },
         "validation": {
           "type": "object",
@@ -468,16 +271,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "expression_unit"
-          ],
-          "properties": {
-            "expression_unit": {
-              "$ref": "#/$defs/expressionUnit"
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/identify-output.schema.json"
         },
         "validation": {
           "type": "object",
@@ -520,16 +314,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "context_envelope"
-          ],
-          "properties": {
-            "context_envelope": {
-              "$ref": "#/$defs/contextEnvelope"
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/contextualize-output.schema.json"
         },
         "validation": {
           "type": "object",
@@ -572,16 +357,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "structural_profile"
-          ],
-          "properties": {
-            "structural_profile": {
-              "$ref": "#/$defs/structuralProfile"
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/profile-output.schema.json"
         },
         "validation": {
           "type": "object",
@@ -632,53 +408,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "interpretation"
-          ],
-          "properties": {
-            "interpretation": {
-              "type": "object",
-              "required": [
-                "interpretation_id",
-                "claim",
-                "status",
-                "semantic_meaning",
-                "communicative_intent",
-                "supporting_observations",
-                "context",
-                "uncertainty"
-              ],
-              "properties": {
-                "interpretation_id": {
-                  "$ref": "#/$defs/identifier"
-                },
-                "claim": {
-                  "$ref": "#/$defs/nonEmptyString"
-                },
-                "status": {
-                  "$ref": "#/$defs/nonEmptyString"
-                },
-                "semantic_meaning": {
-                  "$ref": "#/$defs/knownOrUnknownString"
-                },
-                "communicative_intent": {
-                  "$ref": "#/$defs/knownOrUnknownString"
-                },
-                "supporting_observations": {
-                  "$ref": "#/$defs/stringArray"
-                },
-                "context": {
-                  "$ref": "#/$defs/identifier"
-                },
-                "uncertainty": {
-                  "$ref": "#/$defs/nonEmptyString"
-                }
-              },
-              "additionalProperties": false
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/interpret-output.schema.json"
         },
         "validation": {
           "type": "object",
@@ -733,41 +463,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "comparison"
-          ],
-          "properties": {
-            "comparison": {
-              "type": "object",
-              "required": [
-                "comparison_id",
-                "aligned_properties",
-                "differences",
-                "semantic_equivalence",
-                "unresolved_properties"
-              ],
-              "properties": {
-                "comparison_id": {
-                  "$ref": "#/$defs/identifier"
-                },
-                "aligned_properties": {
-                  "$ref": "#/$defs/stringArray"
-                },
-                "differences": {
-                  "$ref": "#/$defs/stringArray"
-                },
-                "semantic_equivalence": {
-                  "const": "not-established"
-                },
-                "unresolved_properties": {
-                  "$ref": "#/$defs/stringArray"
-                }
-              },
-              "additionalProperties": false
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/compare-output.schema.json"
         },
         "validation": {
           "type": "object",
@@ -790,22 +486,6 @@
           "additionalProperties": false
         }
       }
-    },
-    "comparisonUnit": {
-      "type": "object",
-      "required": [
-        "ceu_id",
-        "modality"
-      ],
-      "properties": {
-        "ceu_id": {
-          "$ref": "#/$defs/identifier"
-        },
-        "modality": {
-          "$ref": "#/$defs/nonEmptyString"
-        }
-      },
-      "additionalProperties": false
     },
     "reviseExample": {
       "properties": {
@@ -839,53 +519,7 @@
           "additionalProperties": false
         },
         "output": {
-          "type": "object",
-          "required": [
-            "revision"
-          ],
-          "properties": {
-            "revision": {
-              "type": "object",
-              "required": [
-                "revision_id",
-                "supersedes",
-                "previous_claim",
-                "revised_claim",
-                "reason",
-                "status",
-                "original_observation_preserved",
-                "uncertainty"
-              ],
-              "properties": {
-                "revision_id": {
-                  "$ref": "#/$defs/identifier"
-                },
-                "supersedes": {
-                  "$ref": "#/$defs/identifier"
-                },
-                "previous_claim": {
-                  "$ref": "#/$defs/nonEmptyString"
-                },
-                "revised_claim": {
-                  "$ref": "#/$defs/nonEmptyString"
-                },
-                "reason": {
-                  "$ref": "#/$defs/nonEmptyString"
-                },
-                "status": {
-                  "$ref": "#/$defs/nonEmptyString"
-                },
-                "original_observation_preserved": {
-                  "const": true
-                },
-                "uncertainty": {
-                  "$ref": "#/$defs/nonEmptyString"
-                }
-              },
-              "additionalProperties": false
-            }
-          },
-          "additionalProperties": false
+          "$ref": "../../schema/operators/revise-output.schema.json"
         },
         "validation": {
           "type": "object",
