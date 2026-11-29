@@ -3,6 +3,9 @@
 **Canonical relation URI:**  
 `https://www.triadicframeworks.org/rels/mcp-server`
 
+**Rendered definition:**  
+[https://www.triadicframeworks.org/rels/mcp-server](https://www.triadicframeworks.org/rels/mcp-server)
+
 ## Definition
 
 The **mcp-server** relation identifies a resource that provides discovery information for an MCP server associated with the link context.
