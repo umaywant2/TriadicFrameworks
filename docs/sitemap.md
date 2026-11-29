@@ -8,7 +8,7 @@
 
 _Alternate Site_ 🥈 [HTML mirror online](https://docs.triadicframeworks.org/sitemap.html) 
 
-_Inventory refresh: **2026-11-29** · **~480+** public URLs_
+_Inventory refresh: **2026-11-29** · **~400+** public URLs_
 
 ## 🔟 Ten‑in‑1 Theory Menu
 
