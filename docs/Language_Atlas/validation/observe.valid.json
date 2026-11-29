@@ -1,25 +1,86 @@
 {
+  "$schema": "schema/operator-example.schema.json",
   "example_id": "validation-observe-001",
   "operator": "observe",
   "status": "validation-example",
   "input": {
     "source": {
       "source_id": "source-001",
-      "type": "direct-observation",
-      "provenance": "synthetic validation example"
+      "type": "synthetic-observation-record",
+      "provenance": "Constructed solely as a Language Atlas validation example."
     }
   },
   "output": {
     "observation": {
       "observation_id": "observation-001",
-      "description": "A short acoustic signal was detected followed by an observable change in behavior.",
-      "acquisition_method": "direct observation",
-      "interpretation": null
+      "source_ids": [
+        "source-001"
+      ],
+      "description": "A short acoustic event is detected. A nearby individual subsequently changes orientation.",
+      "acquisition": {
+        "method": "synthetic direct-observation scenario",
+        "observer": "synthetic observer",
+        "instrument": null,
+        "temporal_context": "The orientation change occurs after the acoustic event.",
+        "environment": "synthetic unspecified field setting",
+        "conditions": [
+          "No controlled experiment is represented.",
+          "No causal relationship is assumed.",
+          "No semantic meaning is assigned."
+        ]
+      },
+      "observed_elements": [
+        {
+          "element_id": "element-acoustic-001",
+          "description": "Short acoustic event detected.",
+          "status": "observed",
+          "basis": "The acoustic event is stipulated by the synthetic validation scenario.",
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "Occurrence of the synthetic acoustic event is stipulated."
+          }
+        },
+        {
+          "element_id": "element-orientation-001",
+          "description": "Nearby individual changes orientation after the acoustic event.",
+          "status": "observed",
+          "basis": "The orientation change is stipulated by the synthetic validation scenario.",
+          "uncertainty": {
+            "status": "none-declared",
+            "description": "Occurrence and temporal ordering of the synthetic orientation change are stipulated."
+          }
+        }
+      ],
+      "transformations": [],
+      "limitations": [
+        "Synthetic validation example only.",
+        "Temporal ordering does not establish causation.",
+        "The orientation change does not establish semantic meaning.",
+        "The observation does not establish communicative intent.",
+        "No species-specific interpretation is introduced."
+      ],
+      "provenance": {
+        "source_ids": [
+          "source-001"
+        ],
+        "method": "Synthetic observation constructed for validation of the observe operator.",
+        "recorded_by": "Language Atlas synthetic validation fixture",
+        "notes": "The fixture records observable events without introducing an interpretation."
+      },
+      "uncertainty": {
+        "status": "present",
+        "description": "The synthetic events and their temporal sequence are stipulated, while causal, communicative, and semantic relationships remain unresolved.",
+        "basis": "The fixture supplies an event sequence without evidence sufficient for stronger claims."
+      },
+      "notes": [
+        "Observation is intentionally limited to the stipulated events.",
+        "Interpretation belongs to the interpret operator rather than this Observation."
+      ]
     }
   },
   "validation": {
     "preserves_provenance": true,
     "manufactures_meaning": false
   },
-  "note": "Synthetic data used solely to validate the observe operator."
+  "note": "Synthetic data used solely to validate the Language Atlas observe operator."
 }
