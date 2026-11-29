@@ -1,1 +1,62 @@
-
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.triadicframeworks.org/schemas/language-atlas/operators/revise-output.schema.json",
+  "title": "Language Atlas Revise Output",
+  "description": "Output produced by the provisional revise operator.",
+  "type": "object",
+  "required": [
+    "revision"
+  ],
+  "properties": {
+    "revision": {
+      "type": "object",
+      "required": [
+        "revision_id",
+        "supersedes",
+        "previous_claim",
+        "revised_claim",
+        "reason",
+        "status",
+        "original_observation_preserved",
+        "uncertainty"
+      ],
+      "properties": {
+        "revision_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "supersedes": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "previous_claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revised_claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_observation_preserved": {
+          "const": true
+        },
+        "uncertainty": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
