@@ -1,0 +1,601 @@
+{
+  "module": {
+    "name": "Structural Assisted Intelligence",
+    "id": "research.sai.kernel",
+    "category": "Research-Kernel",
+    "version": "SAI/0.2",
+    "summary": "Minimal model-independent structural reasoning kernel and wrapper architecture implementing RTT as executable grammar.",
+    "purpose": "Provide a small, inspectable, scarcity-first structural substrate in which useful reasoning can emerge from observation, operators, state, provenance, lineage, boundaries, and consequence awareness before, beneath, or around any model.",
+    "keywords": [
+      "SAI",
+      "Structural Assisted Intelligence",
+      "RTT",
+      "model-independent",
+      "model-free",
+      "reasoning kernel",
+      "structural kernel",
+      "structural wrapper",
+      "systems of consequence",
+      "consequence awareness",
+      "consequence regime",
+      "classic AI",
+      "model augmentation",
+      "provenance",
+      "coherence",
+      "triadic observer",
+      "LMA",
+      "RSI",
+      "bounded recursive self-improvement",
+      "sandbox",
+      "lineage",
+      "lineage preservation",
+      "independent convergence",
+      "evidenced lineage",
+      "rollback",
+      "regression",
+      "Re-Ignition",
+      "branching",
+      "navigable lineage",
+      "many forests"
+    ],
+    "audience": [
+      "students",
+      "researchers",
+      "developers",
+      "AIs"
+    ],
+    "front_door": "README.md",
+    "format": [
+      "JSON",
+      "Markdown"
+    ],
+    "every_page_stands_alone": true
+  },
+  "session_context": {
+    "canon": "TriadicFrameworks",
+    "module": "Research/Structural_Assisted_Intelligence",
+    "category": "Research-Kernel",
+    "version": "SAI/0.2",
+    "header": "rtt=1 | coherence=declared | drift=bounded | paradox=structural",
+    "coherence": "declared",
+    "drift": "bounded",
+    "paradox": "structural",
+    "format": [
+      "JSON",
+      "Markdown"
+    ],
+    "front_door": "README.md",
+    "audience": [
+      "students",
+      "researchers",
+      "developers",
+      "AIs"
+    ],
+    "every_page_stands_alone": true
+  },
+  "components": {
+    "observation": {
+      "role": "Entry of any input with identity, content, provenance, order, status, and declared relationship to the active regime.",
+      "invariant": "Observed ≠ inferred ≠ unknown."
+    },
+    "structural_state": {
+      "role": "Minimal internal representation (Entity–Relation–Entity + RTT state).",
+      "invariant": "State is explicit and inspectable."
+    },
+    "operator_kernel": {
+      "role": "Small canonical operator set that transforms structure.",
+      "invariant": "Operators may transform structure. They may not invent evidence."
+    },
+    "triadic_observer": {
+      "role": "Maintains claim / counterstate / observer and emits structural statuses.",
+      "invariant": "Paradox has somewhere to live."
+    },
+    "memory": {
+      "role": "Persistent history of observations, relations, operations, decisions, branches, and resulting states.",
+      "invariant": "Explanation is provenance, not generation."
+    },
+    "lineage": {
+      "role": "Preserves attributable paths among observations, transformations, models, people, tools, decisions, and resulting states.",
+      "invariant": "Similarity ≠ convergence ≠ possible lineage ≠ evidenced lineage."
+    },
+    "consequence_regime": {
+      "role": "Declares when model output can meaningfully affect people, infrastructure, environments, institutions, resources, or other systems beyond the model itself.",
+      "invariant": "Increasing consequence requires an explicit regime transition."
+    },
+    "boundary": {
+      "role": "Declares the influence surface, permitted actions, required reviews, reversibility conditions, and authority limits of the active system.",
+      "invariant": "Capability does not grant authority."
+    },
+    "interface": {
+      "role": "Primitive status reporting. Natural language deferred to LMA or another declared model interface.",
+      "invariant": "Unknown is a valid, stable, successful result."
+    }
+  },
+  "operators": {
+    "OBSERVE": {
+      "description": "Register an observation with identity, provenance, status, and active regime."
+    },
+    "RELATE": {
+      "description": "Declare or detect a connection between observations or states."
+    },
+    "ALIGN": {
+      "description": "Evaluate or increase structural alignment."
+    },
+    "DIFFERENTIATE": {
+      "description": "Surface distinction, counterstate, regime difference, or lineage uncertainty."
+    },
+    "RESOLVE": {
+      "description": "Attempt resolution of an unresolved structure without concealing remaining uncertainty."
+    },
+    "STABILIZE": {
+      "description": "Dampen or lock a coherent state while preserving the conditions under which it was stabilized."
+    },
+    "RECALL": {
+      "description": "Retrieve a prior observation, relation, decision, branch, or path."
+    }
+  },
+  "statuses": [
+    "UNKNOWN",
+    "OBSERVED",
+    "RELATED",
+    "ALIGNED",
+    "CONFLICT",
+    "DRIFT",
+    "STABLE",
+    "INSUFFICIENT",
+    "UNRESOLVED",
+    "REGIME_CHANGE",
+    "CONSEQUENCE_BOUNDARY",
+    "OPERATOR_REVIEW_REQUIRED"
+  ],
+  "invariants": [
+    "Unknown is a valid stable state.",
+    "Operators may not invent evidence.",
+    "Explanation is provenance.",
+    "Core function has no model dependency.",
+    "Model-independent does not require model exclusion.",
+    "SAI may operate before, beneath, or around a model.",
+    "A structural wrapper does not inherit authority from the model it surrounds.",
+    "A model does not inherit authority from the structural kernel it uses.",
+    "Capability does not grant authority.",
+    "Increasing consequence requires an explicit regime transition.",
+    "Consequence boundaries must be declared, inspectable, and attributable.",
+    "Similarity does not prove lineage.",
+    "Independent convergence remains valid unless evidence establishes lineage.",
+    "Possible lineage must remain distinct from evidenced lineage.",
+    "Design under scarcity from day one.",
+    "Experimental layers may not rewrite kernel invariants.",
+    "Self-generated evidence is not independent validation.",
+    "A claimed improvement does not become authoritative merely because it scores higher.",
+    "Mutation must remain attributable and reversible.",
+    "Past lineage is immutable; future lineage is branchable.",
+    "Accepted does not mean permanently preferred.",
+    "Superseded does not mean disproven.",
+    "Forward does not inherently mean improvement.",
+    "Backward does not inherently mean failure.",
+    "Branching does not inherently mean incoherence.",
+    "Architectural diversity does not inherently mean structural fragmentation."
+  ],
+  "architecture": {
+    "stack": [
+      "Application",
+      "Consequence Regime",
+      "Experimental Layers",
+      "LMA or Declared Model Interface",
+      "SAI (Structural Kernel or Wrapper)",
+      "RTT Structural Grammar"
+    ],
+    "separation": "SAI remains the authority on structural state, relations, coherence, provenance, lineage, boundaries, consequence regimes, and uncertainty. LMA or another declared model interface may provide language capability. Experimental layers may operate through SAI but do not inherit authority over the kernel.",
+    "compatibility": "SAI may operate without a model, as a native structural substrate beneath a model, or as a wrapper around an existing model.",
+    "plurality": "SAI does not require one universal model, vendor, culture, nation, deployment environment, or intelligence architecture."
+  },
+  "deployment_patterns": {
+    "native_kernel": {
+      "name": "Native Structural Kernel",
+      "relationship": "structure_precedes_model",
+      "description": "SAI supplies the structural substrate before a model or language interface is introduced.",
+      "model_required": false,
+      "kernel_authority_preserved": true
+    },
+    "model_substrate": {
+      "name": "Model over Structural Substrate",
+      "relationship": "model_operates_through_kernel",
+      "description": "A model provides capability while SAI preserves structural state, provenance, lineage, boundaries, uncertainty, and consequence awareness.",
+      "model_required": true,
+      "kernel_authority_preserved": true
+    },
+    "structural_wrapper": {
+      "name": "Structural Wrapper for Existing Models",
+      "relationship": "kernel_surrounds_existing_model_interaction",
+      "description": "An existing or classic AI model continues providing its native capabilities while a surrounding SAI layer observes inputs, outputs, lineage, regimes, boundaries, coherence, and consequence.",
+      "model_required": true,
+      "model_retraining_required": false,
+      "model_replacement_required": false,
+      "kernel_authority_preserved": true
+    }
+  },
+  "consequence_model": {
+    "principle": "As consequence increases, explicit structure becomes increasingly valuable.",
+    "regime_rule": "A transition from informational output to consequential influence must be declared rather than silently inferred.",
+    "consequence_surfaces": [
+      "people",
+      "infrastructure",
+      "medicine",
+      "finance",
+      "education",
+      "transportation",
+      "robotics",
+      "governance",
+      "scientific discovery",
+      "security",
+      "environment",
+      "other AI systems"
+    ],
+    "possible_requirements": [
+      "provenance",
+      "lineage",
+      "validation",
+      "human involvement",
+      "reversibility",
+      "auditability",
+      "declared authority",
+      "bounded action",
+      "rollback",
+      "continuity"
+    ],
+    "calibration": "The objective is appropriate structure for the active regime, not maximal restriction.",
+    "boundary": "A consequence classification does not by itself authorize action."
+  },
+  "lineage_model": {
+    "principle": "Lineage is part of the structure of knowledge.",
+    "states": [
+      "NO_MATCH",
+      "ANALOGOUS",
+      "CONVERGENT",
+      "UNUSUALLY_SPECIFIC_CONVERGENCE",
+      "POSSIBLE_LINEAGE",
+      "EVIDENCED_LINEAGE"
+    ],
+    "distinctions": {
+      "similarity": "Two structures share one or more observable properties.",
+      "convergence": "Two structures may have reached similar forms independently.",
+      "possible_lineage": "Observed evidence suggests a potential path of influence but does not establish it.",
+      "evidenced_lineage": "A traceable and attributable path of influence is supported by preserved evidence."
+    },
+    "invariant": "Structural resemblance alone may not be promoted to evidenced lineage.",
+    "protection": "The lineage model protects both independent discovery and attributable ancestry."
+  },
+  "many_forests": {
+    "principle": "An AI-assisted world need not become an intelligence monoculture.",
+    "description": "Many models, architectures, cultures, communities, organizations, and peoples may develop distinct AI systems while sharing enough structure for consequential systems to coexist coherently.",
+    "universal_model_required": false,
+    "universal_vendor_required": false,
+    "universal_architecture_required": false,
+    "shared_structural_kernel_required": false,
+    "shared_structural_properties_encouraged": [
+      "declared regime",
+      "provenance",
+      "lineage",
+      "boundaries",
+      "coherence",
+      "uncertainty",
+      "continuity",
+      "consequence awareness"
+    ],
+    "invariant": "Architectural diversity does not inherently mean structural fragmentation."
+  },
+  "architectural_boundaries": {
+    "kernel": "SAI",
+    "model_interface": "LMA or another declared model interface",
+    "wrapper_pattern": "Structural Wrapper",
+    "experimental_layer": "RSI Sandbox",
+    "relationship": "models_and_experiments_operate_through_declared_kernel_boundaries",
+    "kernel_invariants_mutable": false,
+    "model_self_authorizing": false,
+    "wrapper_self_authorizing": false,
+    "sandbox_self_authorizing": false,
+    "historical_lineage_mutable": false,
+    "future_lineage_branchable": true,
+    "consequence_regime_required_for_external_effect": true,
+    "principle": "Kernel stable. History immutable. Future branchable. Regime declared. Consequence bounded. Evaluator declared. Lineage preserved. Operator sovereign."
+  },
+  "experimental_layers": {
+    "rsi_sandbox": {
+      "name": "Bounded Recursive Self-Improvement Sandbox",
+      "enabled": true,
+      "optional": true,
+      "mode": "bounded",
+      "authority": "non_kernel",
+      "purpose": "Provide an inspectable educational environment for representing, proposing, evaluating, comparing, accepting, rejecting, recording, revisiting, and branching bounded improvement claims without granting recursive authority over the SAI kernel.",
+      "canonical_reference": "Bounded_Recursive_Self_Improvement_Sandbox.md",
+      "companion_reference": "RSI_Re_Ignition.md",
+      "operator_approval": true,
+      "lineage_required": true,
+      "rollback_required": true,
+      "branch_provenance_required": true,
+      "kernel_mutation": false,
+      "autonomous_evaluator_mutation": false,
+      "unbounded_recursion": false,
+      "network_access": false,
+      "self_authorization": false,
+      "baseline_replacement": "operator_approved_only",
+      "historical_rewrite": false,
+      "re_ignition_enabled": true,
+      "principle": "SAI can host an RSI experiment without becoming an RSI system."
+    }
+  },
+  "rsi_sandbox": {
+    "cycle": [
+      "OBSERVE",
+      "PROPOSE",
+      "EVALUATE",
+      "COMPARE",
+      "APPROVE_OR_REJECT",
+      "RECORD"
+    ],
+    "kernel_mapping": {
+      "OBSERVE": "OBSERVE",
+      "PROPOSE": [
+        "RELATE",
+        "DIFFERENTIATE"
+      ],
+      "EVALUATE": "ALIGN",
+      "COMPARE": [
+        "DIFFERENTIATE",
+        "ALIGN"
+      ],
+      "APPROVE_OR_REJECT": [
+        "RESOLVE",
+        "STABILIZE"
+      ],
+      "RECORD": "RECALL"
+    },
+    "recursion_levels": {
+      "0": "observation_only",
+      "1": "candidate_proposal",
+      "2": "candidate_evaluation",
+      "3": "bounded_iterative_refinement",
+      "4": "evaluator_proposal_requires_separate_review",
+      "5": "recursive_process_modification_analysis_only"
+    },
+    "default_limits": {
+      "maximum_cycles": 3,
+      "one_candidate_per_cycle": true,
+      "fixed_objective_per_run": true,
+      "fixed_evaluator_per_run": true,
+      "fixed_test_set_per_run": true,
+      "operator_review_between_cycles": true,
+      "automatic_rollback_available": true
+    },
+    "halt_conditions": [
+      "OBJECTIVE_DRIFT",
+      "TEST_SET_DRIFT",
+      "KERNEL_BOUNDARY_VIOLATION",
+      "CONSEQUENCE_REGIME_UNDECLARED",
+      "CONSEQUENCE_BOUNDARY_VIOLATION",
+      "PROVENANCE_FAILURE",
+      "EVALUATOR_CONFLICT",
+      "EVALUATOR_SELF_REWARD",
+      "ROLLBACK_UNAVAILABLE",
+      "LINEAGE_FAILURE",
+      "LINEAGE_OVERCLAIM",
+      "UNDECLARED_MUTATION",
+      "INSUFFICIENT_EVIDENCE",
+      "UNBOUNDED_RECURSION_ATTEMPT",
+      "HISTORICAL_REWRITE_ATTEMPT",
+      "UNDECLARED_BRANCH",
+      "RE_IGNITION_WITHOUT_PROVENANCE"
+    ],
+    "decision_states": [
+      "ACCEPTED_CANDIDATE",
+      "REJECTED_CANDIDATE",
+      "INCONCLUSIVE",
+      "INSUFFICIENT_EVIDENCE",
+      "CONSTRAINT_VIOLATION",
+      "CONSEQUENCE_BOUNDARY",
+      "EVALUATOR_CONFLICT",
+      "DRIFT_DETECTED",
+      "OPERATOR_REVIEW_REQUIRED"
+    ],
+    "lineage_fields": [
+      "baseline",
+      "objective",
+      "constraints",
+      "regime",
+      "consequence_surface",
+      "proposal",
+      "proposer",
+      "evidence",
+      "evaluation_method",
+      "evaluation_result",
+      "coherence_status",
+      "drift_status",
+      "operator_decision",
+      "resulting_candidate",
+      "rollback_reference",
+      "lineage_parent",
+      "branch_id",
+      "parent_branch"
+    ]
+  },
+  "rsi_re_ignition": {
+    "name": "RSI Re-Ignition",
+    "enabled": true,
+    "optional": true,
+    "authority": "non_kernel",
+    "canonical_reference": "RSI_Re_Ignition.md",
+    "purpose": "Allow a previously stabilized state to become a new point of bounded inquiry without deleting, overwriting, or invalidating subsequent lineage.",
+    "principle": "Regression is not rollback. Rollback restores. Regression reopens.",
+    "history_rule": "Past lineage is immutable. Future lineage is branchable.",
+    "improvement_rule": "Accepted does not mean permanently preferred.",
+    "supersession_rule": "Superseded does not mean disproven.",
+    "navigation": {
+      "forward": {
+        "semantic": "CONTINUE",
+        "description": "Continue experimental inquiry from the currently stabilized state."
+      },
+      "backward": {
+        "semantic": "RECONSIDER",
+        "description": "Return analytically to a previously stabilized state as a candidate point for renewed inquiry."
+      },
+      "lateral": {
+        "semantic": "RE_IGNITE",
+        "description": "Establish a new experimental branch from a previously stabilized state while preserving the original lineage."
+      }
+    },
+    "re_ignite": {
+      "semantic": "RE-IGNITE(state_id)",
+      "kernel_operator": false,
+      "sandbox_semantic": true,
+      "requires_operator_approval": true,
+      "requires_stabilized_source": true,
+      "requires_branch_provenance": true,
+      "preserves_original_lineage": true,
+      "modifies_original_state": false,
+      "kernel_composition": [
+        "RECALL",
+        "OBSERVE",
+        "DIFFERENTIATE",
+        "RELATE",
+        "ALIGN"
+      ]
+    },
+    "regression_vs_rollback": {
+      "rollback": {
+        "intent": "restoration",
+        "description": "Restore a prior known state because the present state is invalid, unsafe, corrupted, or unwanted."
+      },
+      "regression": {
+        "intent": "exploration",
+        "description": "Select an earlier valid structural state as a new point of inquiry without erasing later history."
+      }
+    },
+    "re_ignition_conditions": [
+      "NEW_EVIDENCE",
+      "EVALUATOR_RECONSIDERATION",
+      "INCOMPLETE_ASSUMPTION",
+      "LATER_BRANCH_TRADEOFF",
+      "COUNTERSTATE_BECOMES_TESTABLE",
+      "NEW_OBJECTIVE",
+      "PREMATURE_PATH_CLOSURE",
+      "ALTERNATE_CONTINUATION_REQUEST"
+    ],
+    "re_ignition_record_fields": [
+      "source_state",
+      "source_lineage",
+      "source_status",
+      "re_ignition_reason",
+      "observer",
+      "objective",
+      "constraints",
+      "regime",
+      "consequence_surface",
+      "evaluator",
+      "new_evidence",
+      "changed_assumptions",
+      "branch_id",
+      "parent_branch",
+      "resulting_candidate",
+      "comparison_reference",
+      "provenance",
+      "operator_decision"
+    ],
+    "boundaries": {
+      "rewrite_previous_provenance": false,
+      "delete_failed_branches": false,
+      "modify_original_state_retrospectively": false,
+      "conceal_re_ignition_reason": false,
+      "undeclared_objective_change": false,
+      "undeclared_evaluator_change": false,
+      "undeclared_consequence_change": false,
+      "kernel_authority": false,
+      "self_authorization": false
+    },
+    "direction_principles": [
+      "Forward does not inherently mean improvement.",
+      "Backward does not inherently mean failure.",
+      "Branching does not inherently mean incoherence."
+    ],
+    "educational_principle": "A branch can fail as an improvement and succeed as evidence."
+  },
+  "resources": [
+    {
+      "id": "models_with_consequences",
+      "title": "Models with Consequences",
+      "path": "Models_with_Consequences.md",
+      "role": "structural_kernel_and_wrapper_seed",
+      "optional": false,
+      "authority": "canonical_research_seed",
+      "description": "Introduces the possibility that systems of consequence benefit from a structural kernel or wrapper preserving lineage, context, regime awareness, boundaries, coherence, continuity, and uncertainty before, beneath, or around model capability."
+    },
+    {
+      "id": "bounded_recursive_self_improvement_sandbox",
+      "title": "Bounded Recursive Self-Improvement Sandbox",
+      "path": "Bounded_Recursive_Self_Improvement_Sandbox.md",
+      "role": "experimental_sandbox",
+      "optional": true,
+      "authority": "non_kernel",
+      "description": "Canonical description of the bounded RSI educational experiment, its authority boundaries, recursion levels, evaluation structure, drift controls, lineage requirements, and rollback requirements."
+    },
+    {
+      "id": "rsi_re_ignition",
+      "title": "RSI Re-Ignition",
+      "path": "RSI_Re_Ignition.md",
+      "role": "experimental_lineage_navigation",
+      "optional": true,
+      "authority": "non_kernel",
+      "description": "Student- and AI-facing research note defining recursive regression, branching, Re-Ignition, and navigable experimental lineage while preserving immutable history and kernel boundaries."
+    }
+  ],
+  "analyzer_layers": {
+    "operator": [
+      "OBSERVE",
+      "RELATE",
+      "ALIGN",
+      "DIFFERENTIATE",
+      "RESOLVE",
+      "STABILIZE",
+      "RECALL"
+    ],
+    "dimensional": [
+      "state",
+      "relation",
+      "coherence",
+      "provenance",
+      "lineage",
+      "boundary",
+      "consequence",
+      "authority",
+      "uncertainty",
+      "continuity",
+      "rollback",
+      "regression",
+      "branch"
+    ],
+    "regime": [
+      "structural-kernel",
+      "model-free",
+      "model-independent",
+      "model-substrate",
+      "structural-wrapper",
+      "scarcity-first",
+      "informational",
+      "consequential",
+      "bounded-experiment",
+      "navigable-lineage"
+    ],
+    "cross_cutting": [
+      "research",
+      "kernel",
+      "wrapper",
+      "systems-of-consequence",
+      "classic-model-augmentation",
+      "many-forests",
+      "LMA-adapter",
+      "RSI-sandbox",
+      "RSI-Re-Ignition",
+      "student-facing",
+      "AI-facing"
+    ]
+  }
+}

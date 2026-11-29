@@ -1,0 +1,194 @@
+{
+  "id": "resonance_asceticism",
+  "title": "Resonance Asceticism",
+  "subtitle": "Selective Attenuation as a Resonance-Time Trajectory",
+  "type": "RTT case study",
+  "status": "exploratory",
+  "purpose": "Investigate whether deliberate, bounded, and reversible modulation of excitation can reveal temporal structure in system behavior that may remain obscured under continuous excitation or static before-and-after observation.",
+  "central_proposition": "The trajectory, rather than the isolated state, is the primary phenomenon under investigation.",
+  "scope_note": "Resonance Asceticism treats ascetic constraint as selective attenuation rather than deprivation as an end in itself. The framework examines emergence, persistence, decay, recurrence, adaptation, stabilization, restoration, and drift across Resonance-Time. RTT-derived notation and case-study operators remain conceptual unless independently operationalized and empirically validated.",
+  "core_cycle": [
+    "observe",
+    "discriminate",
+    "attenuate",
+    "clarify",
+    "correct",
+    "reassess",
+    "restore"
+  ],
+  "core_model": {
+    "state": "X(t) = {S(t), N(t), R(t)}",
+    "excitation": "e(t)",
+    "attenuation": "lambda(t)",
+    "attenuated_excitation": "e'(t) = [1 - lambda(t)]e(t)",
+    "substrate": "Sigma(t)",
+    "resonant_time_triad": "T_R = (f_R, tau_R, Q_R)"
+  },
+  "principles": {
+    "not_every_excitation_deserves_equal_bandwidth": "Availability of an excitation does not establish that it should receive continued attention or amplification.",
+    "constraint_is_instrumental": "Constraint is an observational and regulatory instrument rather than an intrinsic objective.",
+    "minimum_effective_constraint": "Apply the least attenuation necessary to restore discrimination or expose the temporal behavior under investigation.",
+    "subtraction_can_reveal_structure": "Reducing continuous excitation may expose emergence, persistence, decay, recurrence, adaptation, or other temporal relationships that were previously obscured.",
+    "substrate_must_be_preserved": "An intervention that degrades the system required for observation and coherent participation is not treated as successful merely because excitation decreases.",
+    "felt_coherence_is_not_verified_coherence": "Subjective clarity remains open to contradiction, external evidence, corrective exposure, and reassessment.",
+    "trajectory_precedes_snapshot": "Static measurements are treated as temporal slices through a larger trajectory rather than complete descriptions of system behavior.",
+    "constraint_must_remain_revisable": "Attenuation should remain reversible and subject to reassessment so that a useful operator does not silently become an identity boundary or dogma."
+  },
+  "trajectory": {
+    "phases": [
+      "baseline",
+      "attenuation",
+      "adaptation",
+      "restoration"
+    ],
+    "primary_object": "Ordered time-dependent system trajectory rather than isolated pre-intervention and post-intervention states.",
+    "state_series": "X(t0) -> X(t1) -> ... -> X(tn)",
+    "trajectory_properties": [
+      "emergence",
+      "persistence",
+      "decay",
+      "recurrence",
+      "adaptation",
+      "stabilization",
+      "restoration",
+      "reversibility",
+      "drift"
+    ],
+    "central_question": "What temporal structure becomes observable when continuous excitation is deliberately and reversibly modulated?"
+  },
+  "variables": {
+    "excitation": {
+      "symbol": "e(t)",
+      "role": "exposure variable"
+    },
+    "attenuation": {
+      "symbol": "lambda(t)",
+      "role": "independent or intervention variable"
+    },
+    "silence": {
+      "symbol": "S(t)",
+      "role": "conceptual or latent state"
+    },
+    "noise": {
+      "symbol": "N(t)",
+      "role": "repeated interference outcome"
+    },
+    "resonance": {
+      "symbol": "R(t)",
+      "role": "repeated goal-congruent or coherence outcome"
+    },
+    "substrate_integrity": {
+      "symbol": "Sigma(t)",
+      "role": "boundary and safety variable"
+    },
+    "resonant_frequency": {
+      "symbol": "f_R",
+      "role": "trajectory parameter"
+    },
+    "resonant_persistence": {
+      "symbol": "tau_R",
+      "role": "trajectory parameter"
+    },
+    "resonance_quality": {
+      "symbol": "Q_R",
+      "role": "trajectory or coherence parameter"
+    }
+  },
+  "hypotheses": [
+    "selective_attenuation",
+    "resonance_to_noise_discrimination",
+    "minimum_effective_constraint",
+    "substrate_preservation",
+    "reversibility",
+    "temporal_emergence",
+    "persistence_and_decay",
+    "recurrence",
+    "adaptation",
+    "sampling_resolution",
+    "corrective_exposure",
+    "constraint_drift"
+  ],
+  "measurement_view": {
+    "principle": "Collect the trajectory; derive the snapshots.",
+    "raw_observation": "O_i = {t_i, e_i, lambda_i, N_i, R_i, Sigma_i, C_E_i}",
+    "measurement_layers": [
+      "raw observation",
+      "operational measure",
+      "trajectory variable",
+      "RTT interpretation"
+    ],
+    "sampling_rule": "Sampling frequency should be selected according to the shortest temporal phenomenon the study intends to resolve.",
+    "interpretive_boundary": "Operational definition enables measurement but does not by itself establish reliability, construct validity, empirical validation, or generalizability."
+  },
+  "threshold_governance": {
+    "decision_states": [
+      "pass",
+      "indeterminate_or_review",
+      "fail"
+    ],
+    "acceptance_states": [
+      "accepted_for_declared_use",
+      "conditionally_accepted",
+      "provisionally_accepted",
+      "indeterminate",
+      "not_accepted",
+      "retired"
+    ],
+    "evidence_strength": [
+      "E0_unsubstantiated",
+      "E1_exploratory",
+      "E2_provisional",
+      "E3_supported",
+      "E4_strong",
+      "E5_established_for_declared_use"
+    ],
+    "principle": "Evidence provenance, evidence strength, threshold result, and acceptance status are recorded independently."
+  },
+  "boundary_conditions": {
+    "physical_claim": "The case study does not require Silence, Noise, Resonance, substrate integrity, or Resonance-Time trajectory variables to be treated as established physical quantities.",
+    "empirical_claim": "RTT-derived constructs and Resonance Asceticism operators require explicit operationalization and validation before quantitative empirical interpretation.",
+    "asceticism_claim": "Ascetic constraint is treated here as a structural and observational mechanism of selective attenuation rather than as an assertion that deprivation is inherently beneficial.",
+    "observer_claim": "The observer remains part of the observed system; apparent coherence must therefore remain open to corrective evidence.",
+    "evidence_rule": "External scholarship may support conceptual context, measurement selection, or empirical comparison without thereby validating RTT or Resonance Asceticism."
+  },
+  "illustrative_application": {
+    "name": "Notification-Mediated Attentional Interruption",
+    "domain": "human / technological / attentional",
+    "excitation": "recurring smartphone notifications",
+    "attenuation": "selective reduction of predefined notification categories",
+    "observation": "Repeated measurement across baseline, attenuation, adaptation, and restoration phases.",
+    "trajectory_question": "How do interference, goal-congruent performance, persistence, adaptation, and restoration change through time when notification coupling is deliberately modulated?",
+    "boundary_note": "The example illustrates an empirical domain for testing selective attenuation. It does not establish that notifications are inherently harmful or that notification research validates RTT."
+  },
+  "source_files": [
+    "Asceticism/README.md",
+    "Asceticism/index.md",
+    "Asceticism/case_study.md",
+    "Asceticism/hypotheses.md",
+    "Asceticism/lineage.md",
+    "Asceticism/protocol.md",
+    "Asceticism/references.md",
+    "Asceticism/trajectory.md",
+    "Asceticism/variables_measures.md",
+    "Asceticism/ra_capture.md"
+  ],
+  "lineage": {
+    "capture_source": "Asceticism/ra_capture.md",
+    "formal_case_study": "Asceticism/case_study.md",
+    "hypotheses": "Asceticism/hypotheses.md",
+    "trajectory_model": "Asceticism/trajectory.md",
+    "measurement_model": "Asceticism/variables_measures.md",
+    "research_protocol": "Asceticism/protocol.md",
+    "lineage_record": "Asceticism/lineage.md",
+    "scholarly_references": "Asceticism/references.md"
+  },
+  "closing_principles": [
+    "Not every excitation deserves equal bandwidth.",
+    "Use the least constraint necessary to restore discrimination.",
+    "Severity is not evidence of coherence.",
+    "Felt coherence is not verified coherence.",
+    "Collect the trajectory; derive the snapshots.",
+    "The measurements are temporal slices; the trajectory connecting them is the phenomenon under investigation."
+  ],
+  "closing_statement": "Resonance Asceticism is not primarily the study of reduced excitation. It is the deliberate modulation of excitation and coupling in order to observe how resonance emerges, persists, decays, recurs, adapts, and reorganizes through time."
+}

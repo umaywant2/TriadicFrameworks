@@ -1,0 +1,80 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.triadicframeworks.org/api/quad",
+      "service-desc": [
+        {
+          "href": "https://www.triadicframeworks.org/openapi/quad.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.triadicframeworks.org/quad-engine",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.triadicframeworks.org/api/quad/health",
+          "type": "application/json"
+        }
+      ]
+    },
+{
+  "anchor": "/api/mcp",
+  "rel": [
+    {
+      "href": "/openapi/mcp.json",
+      "rel": "service-desc"
+    },
+    {
+      "href": "/MCP",
+      "rel": "service-doc"
+    },
+    {
+      "href": "/.well-known/agent-skills/mcp/SKILL.md",
+      "rel": "agent-skills"
+    }
+  ]
+},
+{
+  "anchor": "/api/tft3pack",
+  "rel": [
+    {
+      "href": "/openapi/tft3pack.json",
+      "rel": "service-desc"
+    },
+    {
+      "href": "/TFT_3Pack_v1.3",
+      "rel": "service-doc"
+    },
+    {
+      "href": "/.well-known/agent-skills/tft3pack/SKILL.md",
+      "rel": "agent-skills"
+    }
+  ]
+},
+    {
+      "anchor": "https://www.triadicframeworks.org/api/modules",
+      "service-desc": [
+        {
+          "href": "https://www.triadicframeworks.org/openapi/modules.json",
+          "type": "application/vnd.oai.openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.triadicframeworks.org/modules",
+          "type": "text/html"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.triadicframeworks.org/api/modules/health",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
