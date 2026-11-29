@@ -732,3 +732,225 @@ canonical: false
 I would leave l_Source.md untouched, including its original metadata or lack thereof. That reinforces its function as preserved source lineage rather than quietly rewriting history.
 
 For the two schema files and three examples, I’d stop at valid empty structural placeholders during scaffolding, then fill them when we get to the schema pass. That gives us a clean boundary between “these artifacts exist” and “we have decided what they mean.”
+
+---
+
+Absolutely. Since this is still scaffolding, I’d make the checklist comprehensive enough to drive our eventual review cycle, but avoid declaring any unresolved grammar decisions settled.
+
+Use this as the complete docs/Language_Atlas/validation/starter-checks.md:
+```markdown
+---
+module: language-atlas
+document: starter-checks
+status: scaffold
+version: 0.1.0
+canonical: false
+---
+
+# Language Atlas — Validation Checklist
+
+> **Status:** Scaffold — validation criteria remain subject to canon review.
+
+This checklist provides the initial validation framework for the Language Atlas module.
+
+Passing this checklist does not by itself make an artifact canonical. It identifies structural, evidentiary, and interpretive conditions that should be examined during review.
+
+---
+
+## 1. Module Structure
+
+- [ ] Required module files are present.
+- [ ] `module.json` is valid JSON.
+- [ ] Schema files are valid JSON Schema documents.
+- [ ] Example files are valid JSON.
+- [ ] Referenced paths resolve to existing module resources.
+- [ ] Source, canonical, generated, and validation artifacts are distinguishable.
+
+## 2. Expression Unit
+
+- [ ] A Communicative Expression Unit is explicitly identified.
+- [ ] The unit type is declared.
+- [ ] The representation of the unit is preserved without unnecessary normalization.
+- [ ] The unit can represent more than human-language words.
+- [ ] Missing or unavailable properties can be represented without fabrication.
+- [ ] The expression can be examined without assuming a human-language equivalent.
+
+## 3. Observation Context
+
+- [ ] Observation context is present.
+- [ ] Sender or source is identified when known.
+- [ ] Receiver or audience is identified when known.
+- [ ] Communication channel or modality is identified when known.
+- [ ] Relevant environmental or situational context can be represented.
+- [ ] Temporal context can be recorded when relevant.
+- [ ] Unknown contextual properties remain explicitly unknown rather than inferred.
+
+## 4. Provenance
+
+- [ ] The origin of the observation or data is recorded.
+- [ ] Direct observation can be distinguished from secondary-source information.
+- [ ] Recorded or transformed material identifies its source.
+- [ ] Transcription is distinguishable from original signal data.
+- [ ] Translation is distinguishable from transcription.
+- [ ] Model-generated annotations are identifiable as derived outputs.
+- [ ] Interpretation is traceable to its supporting evidence.
+
+## 5. Observation and Interpretation
+
+- [ ] Direct observations are distinguishable from interpretations.
+- [ ] Interpretations do not overwrite source observations.
+- [ ] Hypotheses are explicitly labeled as hypotheses.
+- [ ] Alternative interpretations can coexist.
+- [ ] Unsupported interpretations are not presented as established findings.
+- [ ] Revision of an interpretation does not destroy the underlying observation.
+
+## 6. Structural Profile
+
+- [ ] All primary axes used by the artifact are explicitly declared.
+- [ ] Primary annotations are distinguishable from derived interactions.
+- [ ] No derived value is represented as a direct observation.
+- [ ] Each assigned value has an identifiable basis.
+- [ ] Missing values are permitted.
+- [ ] The framework does not require artificial completion of every axis.
+- [ ] Axis semantics remain consistent across examples.
+
+## 7. Context Dependence
+
+- [ ] Clarity is evaluated relative to a declared context.
+- [ ] Noise is evaluated relative to a declared context.
+- [ ] Resonance is evaluated relative to a declared context.
+- [ ] Context-sensitive properties are not presented as permanent intrinsic properties of an expression.
+- [ ] Sender-receiver differences can be represented.
+- [ ] Environmental effects can be represented where relevant.
+
+## 8. Uncertainty
+
+- [ ] Uncertainty can be explicitly represented.
+- [ ] Unknown is distinguishable from absent.
+- [ ] Unknown is distinguishable from zero.
+- [ ] Confidence is not substituted for evidence.
+- [ ] Conflicting evidence can be retained.
+- [ ] Competing interpretations can carry independent uncertainty.
+- [ ] Derived conclusions preserve relevant uncertainty from their inputs.
+
+## 9. Cross-Domain Comparison
+
+- [ ] The domains being compared are explicitly identified.
+- [ ] Alignment criteria are declared before comparison.
+- [ ] Comparison does not imply semantic equivalence.
+- [ ] Structural similarity is distinguishable from shared meaning.
+- [ ] Domain-specific distinctions are preserved.
+- [ ] Results identify important limitations or non-comparable properties.
+
+## 10. Animal Communication Boundary Test
+
+- [ ] Animal communication does not require translation into human sentences.
+- [ ] Vocalizations can be represented as signals without assumed lexical meaning.
+- [ ] Gestures and posture can be represented.
+- [ ] Multimodal communication can be represented.
+- [ ] Observed responses are distinguishable from inferred meaning.
+- [ ] Human interpretation is explicitly identified as interpretation.
+- [ ] Species-specific context can be retained.
+- [ ] Anthropomorphic interpretation is not treated as direct observation.
+- [ ] Unknown communicative function can remain unknown.
+
+## 11. Human Language
+
+- [ ] Spoken, signed, written, or otherwise expressed forms can be distinguished where relevant.
+- [ ] Representation is distinguishable from meaning.
+- [ ] Translation does not silently replace the source expression.
+- [ ] Grammatical or relational structure can be represented without being treated as universal across languages.
+- [ ] Cultural and contextual dependence can be retained.
+
+## 12. Programming and Symbolic Systems
+
+- [ ] Tokens or symbols can function as expression units where appropriate.
+- [ ] Syntax or structural relations can be represented.
+- [ ] Formal semantics are distinguishable from human interpretation.
+- [ ] Structural comparison with natural communication does not imply that the systems are equivalent.
+
+## 13. Derived Interaction Layer
+
+- [ ] The interaction layer is explicitly identified as derived.
+- [ ] The proposed interaction operation is defined before use.
+- [ ] The relationship between primary axes and derived cells is documented.
+- [ ] An interaction cell can be traced to its source annotations.
+- [ ] No claim of independent dimensionality is made without justification.
+- [ ] The 27-cell construction remains optional until validated.
+
+## 14. Schema Validation
+
+- [ ] Expression examples validate against `expression-unit.schema.json`.
+- [ ] Context examples validate against `observation-context.schema.json`.
+- [ ] Required fields reflect actual invariants rather than convenience.
+- [ ] Schemas permit explicitly unknown values where appropriate.
+- [ ] Schema constraints do not force unsupported interpretations.
+- [ ] Schema revisions remain compatible with documented module versioning rules.
+
+## 15. Example Validation
+
+- [ ] Human-language example conforms to the schemas.
+- [ ] Animal-communication example conforms to the schemas.
+- [ ] Programming-language example conforms to the schemas.
+- [ ] Examples distinguish observations from illustrative assumptions.
+- [ ] Synthetic data, if used, is explicitly labeled synthetic.
+- [ ] Examples do not introduce undocumented grammar constructs.
+- [ ] Examples demonstrate limitations as well as successful representation.
+
+## 16. Lineage
+
+- [ ] `l_Source.md` remains preserved as historical source material.
+- [ ] Historical statements are not silently promoted to canonical claims.
+- [ ] Changes from the original concept are documented in `LINEAGE.md`.
+- [ ] Retained concepts can be traced to their origins.
+- [ ] Rejected or substantially revised concepts are documented where significant.
+- [ ] Current terminology is distinguishable from historical terminology.
+
+## 17. Canon Alignment
+
+- [ ] Terminology is consistent with the current TriadicFrameworks canon.
+- [ ] Observation, interpretation, derivation, and conclusion remain distinguishable.
+- [ ] Operators have explicit semantics.
+- [ ] Structural claims do not exceed available evidence.
+- [ ] Proposed constructs are labeled as proposed.
+- [ ] Experimental constructs are labeled as experimental.
+- [ ] Module-local terminology does not silently redefine established canon terms.
+- [ ] Dependencies on other TriadicFrameworks concepts are explicit.
+
+## 18. Review Gate
+
+Before the module can move beyond experimental/scaffold status:
+
+- [ ] Grammar review completed.
+- [ ] Schema review completed.
+- [ ] Example review completed.
+- [ ] Validation review completed.
+- [ ] Animal-communication boundary review completed.
+- [ ] Cross-domain comparison review completed.
+- [ ] Lineage review completed.
+- [ ] Canon-alignment review completed.
+- [ ] Outstanding ambiguities are documented.
+- [ ] Known limitations are documented.
+- [ ] `module.json` status and maturity have been deliberately reviewed.
+
+---
+
+## Validation Principle
+
+**No score without context.**
+
+**No interpretation without provenance.**
+
+**No comparison without declared alignment criteria.**
+
+**No derived value presented as direct observation.**
+
+**Unknown remains a valid result.**
+```
+
+I expanded the checklist especially around animal communication, because that's probably our best stress test. If the Language Atlas can describe an observed call, gesture, posture, response, or multimodal sequence without quietly turning it into an English sentence, we're much closer to having a genuine structural grammar rather than a human-language scoring system.
+
+The main change here is turning the earlier short checklist into an actual review gate while keeping every unresolved construct explicitly provisional.
+
+---
+
