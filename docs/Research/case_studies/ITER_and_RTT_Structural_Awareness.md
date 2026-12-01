@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="Research_case_studies_ITER_and_RTT_Structural_Awareness_" src="https://github.com/user-attachments/assets/0f1979a9-03ca-428f-9f14-1e355abf0eef" />
 
-- [`ITER_and_RTT_Structural_Awareness.json`](ITER_and_RTT_Structural_Awareness.) — Agentic module schema role assignments
+- [`ITER_and_RTT_Structural_Awareness.json`](ITER_and_RTT_Structural_Awareness.json) — Agentic module schema role assignments
 
 # ITER and RTT Structural Awareness
 
