@@ -13,7 +13,6 @@ _Inventory refresh: **2026-11-29** · **~400+** public URLs_
 ## 🔟 Ten‑in‑1 Theory Menu
 
 - [ /Ten‑in‑1 Theory Menu/ ](https://www.triadicframeworks.org/theories/)
-- [ /theories/theories_ ](https://www.triadicframeworks.org/theories/theories_)
 
 ### 🧠 Foundational Theory Modules
 
