@@ -1,1 +1,136 @@
-
+{
+  "id": "rtt",
+  "name": "Resonance-Time Theory",
+  "acronym": "RTT",
+  "module": "frameworks/RTT",
+  "type": "theory",
+  "status": "introductory",
+  "description": "A TriadicFrameworks theory for investigating relationships, resonance, and change through time.",
+  "purpose": "Provide the minimum structure required to understand RTT, begin investigating resonance-time relationships, and continue into the canonical RTT material.",
+  "scope": {
+    "level": "basic",
+    "includes": [
+      "relationships through time",
+      "candidate resonance",
+      "persistence and change",
+      "drift and breakdown",
+      "triadic structures",
+      "Nawderian theorem lineage",
+      "testing and revision",
+      "provenance"
+    ],
+    "excludes": [
+      "complete RTT canon",
+      "exact Nawderian theorem definitions",
+      "complete mathematical formalism",
+      "domain-specific validation",
+      "FFT meta-framework formalism"
+    ]
+  },
+  "core": {
+    "focus": "relationships through time",
+    "workflow": [
+      "Observe",
+      "Structure",
+      "Track",
+      "Relate",
+      "Compare",
+      "Test",
+      "Revise"
+    ],
+    "principle": "A recurring or coherent relationship through time may be investigated as a candidate resonance, but the interpretation must be tested."
+  },
+  "lineage": {
+    "project": "TriadicFrameworks",
+    "position": "theory layer",
+    "builds_from": [
+      "TriadicFrameworks Technology",
+      "triadic structural reasoning",
+      "Nawderian theorems"
+    ],
+    "progression": [
+      "TFT",
+      "RTT",
+      "FFT"
+    ],
+    "conceptual_progression": [
+      "Structure",
+      "Structure-through-time",
+      "Frameworks-about-frameworks"
+    ]
+  },
+  "relationships": {
+    "TFT": {
+      "name": "TriadicFrameworks Technology",
+      "relationship": "originating structural framework in the TriadicFrameworks lineage"
+    },
+    "FFT": {
+      "name": "Framework Field Theory",
+      "relationship": "meta-framework that examines frameworks and their relationships"
+    },
+    "5Guides": {
+      "relationship": "provides a complementary discipline for RTT investigation",
+      "guides": [
+        "Awareness",
+        "Alignment",
+        "Coherence",
+        "Clarity",
+        "Continuity"
+      ]
+    }
+  },
+  "validation": {
+    "distinction": [
+      "Observation",
+      "Structure",
+      "RTT Interpretation",
+      "Evidence",
+      "Validation"
+    ],
+    "rules": [
+      "Resonance is investigated rather than assumed.",
+      "Observation and RTT interpretation remain distinct.",
+      "Correlation or repetition alone does not establish resonance.",
+      "Alternative explanations remain visible.",
+      "RTT interpretations require appropriate evidence and validation."
+    ]
+  },
+  "theorems": {
+    "family": "Nawderian theorems",
+    "role": "Part of the formal or semi-formal development lineage of RTT.",
+    "authority": "canonical RTT source",
+    "guidance": [
+      "Preserve canonical theorem statements.",
+      "Preserve theorem assumptions.",
+      "Distinguish a theorem from its application.",
+      "Validate applications independently."
+    ]
+  },
+  "files": {
+    "readme": "README.md",
+    "guide": "GUIDE.md",
+    "module": "rtt_module.json"
+  },
+  "sources": [
+    {
+      "name": "Resonance-Time Theory",
+      "url": "https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory",
+      "role": "canonical or frozen RTT source"
+    },
+    {
+      "name": "5Guides",
+      "url": "https://www.triadicframeworks.org/5Guides/",
+      "role": "framework discipline and learning guidance"
+    }
+  ],
+  "provenance": {
+    "guidance": [
+      "Preserve canonical RTT sources.",
+      "Distinguish canonical statements from later interpretation.",
+      "Identify new propositions as new propositions.",
+      "Do not project later RTT terminology backward into earlier TFT material without identifying the interpretation as retrospective.",
+      "Keep evidence distinct from theoretical interpretation."
+    ]
+  },
+  "entry_point": "GUIDE.md"
+}
