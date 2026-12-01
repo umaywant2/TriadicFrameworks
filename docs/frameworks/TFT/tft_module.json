@@ -1,1 +1,110 @@
-
+{
+  "id": "tft",
+  "name": "TriadicFrameworks Technology",
+  "acronym": "TFT",
+  "module": "frameworks/TFT",
+  "type": "framework",
+  "status": "introductory",
+  "description": "The originating structural framework of TriadicFrameworks, providing a basic triadic method for examining components, relationships, missing perspectives, and alternative structures.",
+  "purpose": "Provide the minimum structure required to understand TFT, begin using its investigative method, and locate its historical source material.",
+  "scope": {
+    "level": "basic",
+    "includes": [
+      "triadic structure",
+      "components and relationships",
+      "triangulation",
+      "structural comparison",
+      "testing and revision",
+      "provenance"
+    ],
+    "excludes": [
+      "complete historical TFT archive",
+      "RTT theory",
+      "FFT meta-framework formalism",
+      "domain-specific validation"
+    ]
+  },
+  "core": {
+    "pattern": "A <-> B <-> C",
+    "workflow": [
+      "Observe",
+      "Identify",
+      "Triangulate",
+      "Relate",
+      "Test",
+      "Revise"
+    ],
+    "principle": "The triad is a structural lens for investigation, not proof that a proposed structure is correct."
+  },
+  "lineage": {
+    "project": "TriadicFrameworks",
+    "position": "originating framework",
+    "historical_context": "Pre-RTT",
+    "progression": [
+      "TFT",
+      "RTT",
+      "FFT"
+    ],
+    "conceptual_progression": [
+      "Structure",
+      "Structure-through-time",
+      "Frameworks-about-frameworks"
+    ]
+  },
+  "relationships": {
+    "RTT": {
+      "name": "Resonance-Time Theory",
+      "relationship": "later theory developed within the TriadicFrameworks lineage"
+    },
+    "FFT": {
+      "name": "Framework Field Theory",
+      "relationship": "meta-framework that examines frameworks and their relationships"
+    },
+    "5Guides": {
+      "relationship": "provides a complementary discipline for framework use",
+      "guides": [
+        "Awareness",
+        "Alignment",
+        "Coherence",
+        "Clarity",
+        "Continuity"
+      ]
+    }
+  },
+  "validation": {
+    "distinction": [
+      "Observation",
+      "Proposed Structure",
+      "Interpretation",
+      "Evidence",
+      "Validation"
+    ],
+    "rule": "TFT may organize an investigation but does not replace evidence or domain-appropriate validation."
+  },
+  "files": {
+    "readme": "README.md",
+    "guide": "GUIDE.md",
+    "module": "tft_module.json"
+  },
+  "sources": [
+    {
+      "name": "Pre-RTT Papers",
+      "url": "https://www.triadicframeworks.org/papers/#TRIADIC_FRAMEWORK_FOR_EVERYTHING",
+      "role": "historical TFT source"
+    },
+    {
+      "name": "5Guides",
+      "url": "https://www.triadicframeworks.org/5Guides/",
+      "role": "framework discipline and learning guidance"
+    }
+  ],
+  "provenance": {
+    "guidance": [
+      "Preserve original sources.",
+      "Distinguish historical language from later terminology.",
+      "Identify later interpretations as later interpretations.",
+      "Do not silently rewrite early TFT material using later frameworks."
+    ]
+  },
+  "entry_point": "GUIDE.md"
+}
