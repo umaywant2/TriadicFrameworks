@@ -1,0 +1,1720 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Canon/Articaf/Anthropics_Four_Lattice_Cryptography_Papers.md">
+  <title>Provenance Map: Anthropic’s Four Lattice-Cryptography Papers</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Canon/Articaf/Anthropics_Four_Lattice_Cryptography_Papers.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Canon/Articaf/Anthropics_Four_Lattice_Cryptography_Papers.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="provenance-map-anthropics-four-lattice-cryptography-papers">Provenance Map: Anthropic’s Four Lattice-Cryptography Papers</h1>
+<p><strong>Status:</strong> Initial provenance reconstruction<br>
+<strong>Lens:</strong> RTT Regime Awareness<br>
+<strong>Session:</strong> <code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code><br>
+<strong>Scope:</strong> Research origin, paper relationships, formal-verification lineage, interpretive boundaries, and unresolved provenance questions</p>
+<hr>
+<h2 id="read-this-first">Read This First</h2>
+<p>This document maps the provenance and dependencies of four lattice-cryptography papers released by Anthropic. It separates what is <strong>declared</strong>, what is visible in the <strong>published artifacts</strong>, what is <strong>formally checked</strong>, and what is added later as <strong>interpretation</strong>.</p>
+<p>The central finding is not that lattice cryptography is “broken.” Paper 1 changes the known asymptotic picture for some structured lattice problems under specific quantum and parameter regimes. Papers 2–4 develop or strengthen relationships among other lattice problems and cryptographic foundations. These results can coexist because they concern different structures, assumptions, parameters, and computational regimes.</p>
+<p>Formal verification strengthens confidence that the encoded proofs establish the encoded statements. It does <strong>not</strong>, by itself, establish that the formal statements perfectly match the printed papers, that the algorithms are practical attacks on deployed systems, or that the complete discovery history is known.</p>
+<p>The provenance rule used throughout this map is simple:</p>
+<p><strong>Shared structure is not direct dependency. Direct dependency is not historical derivation. Formal proof is not practical cryptanalysis. Interpretation is not evidence.</strong></p>
+<p>RTT is therefore kept downstream. It is used here to ask <strong>what changed, under which regime, and with what evidence</strong>. It is not used as evidence for the mathematical claims in the four papers.</p>
+<hr>
+<h2 id="1-provenance-boundary">1. Provenance Boundary</h2>
+<p>This map distinguishes five evidence classes:</p>
+<ol>
+<li>
+<p><strong>Declared provenance</strong><br>
+   Information explicitly stated by Anthropic or encoded in the released repository.</p>
+</li>
+<li>
+<p><strong>Artifact provenance</strong><br>
+   Relationships established by repository structure, file identity, commit state, theorem indexing, and formalization layout.</p>
+</li>
+<li>
+<p><strong>Mathematical dependency provenance</strong><br>
+   Relationships among the problems, reductions, algorithms, and cryptographic constructions described by the four papers.</p>
+</li>
+<li>
+<p><strong>Review provenance</strong><br>
+   Claims made by external reviewers, cryptographers, reporting organizations, or later analysis.</p>
+</li>
+<li>
+<p><strong>Interpretive provenance</strong><br>
+   RTT, Regime Awareness, structural-resilience, or ransomware-related interpretations applied after publication.</p>
+</li>
+</ol>
+<p>Interpretive provenance must not be presented as evidence that the mathematical results are correct.</p>
+<hr>
+<h2 id="2-root-lineage">2. Root Lineage</h2>
+<h3 id="declared-discovery-lineage">Declared discovery lineage</h3>
+<pre><code class="language-text">Internal research Claude model
+        |
+        | discovered mathematical results
+        v
+Four lattice-cryptography papers
+</code></pre>
+<h3 id="declared-formalization-lineage">Declared formalization lineage</h3>
+<pre><code class="language-text">Printed mathematical papers
+        |
+        | translated into formal statements and proofs
+        v
+AI-written Lean 4 formalization
+        |
+        +--&gt; PaperDefs
+        +--&gt; PaperDetails
+        +--&gt; CryptoDefs
+        +--&gt; ConsistencyDefs
+        +--&gt; Challenge
+        +--&gt; Solution
+        +--&gt; proof/QLStatement
+        +--&gt; proof/QL
+</code></pre>
+<h3 id="validation-lineage">Validation lineage</h3>
+<pre><code class="language-text">Lean source
+   |
+   +--&gt; lake build
+   |
+   +--&gt; Comparator
+   |       |
+   |       +--&gt; compares Challenge and Solution
+   |
+   +--&gt; Lean kernel
+   |
+   +--&gt; independent nanoda kernel
+</code></pre>
+<h3 id="residual-trust-boundary">Residual trust boundary</h3>
+<p>Machine checking establishes that formal proofs satisfy their formal statements under the declared definitions, axioms, and checking environment.</p>
+<p>It does not independently establish that:</p>
+<ul>
+<li>the formal statements perfectly reproduce the printed papers;</li>
+<li>the definitions model the intended cryptographic objects without distortion;</li>
+<li>every cited or substituted subroutine preserves the intended claim;</li>
+<li>the asymptotic results determine security at deployed parameter sizes;</li>
+<li>the research model originated every conceptual component without prior-source influence;</li>
+<li>external reviewers have reproduced the entire result independently.</li>
+</ul>
+<hr>
+<h2 id="3-paper-level-provenance">3. Paper-Level Provenance</h2>
+<h2 id="paper-1">Paper 1</h2>
+<p><strong>Title:</strong> <em>Galactic quasi-polynomial quantum algorithms for integral and module lattices</em></p>
+<p><strong>Primary role:</strong> Algorithmic result affecting the theoretical understanding of structured lattices.</p>
+<p><strong>Artifact path:</strong></p>
+<pre><code class="language-text">papers/01-quasi-polynomial-quantum-algorithms.pdf
+        |
+        +--&gt; PaperDefs/P01.lean
+        +--&gt; PaperDefs/P01/
+        +--&gt; PaperDetails/P01/
+        +--&gt; proof/QLStatement/P01/
+        +--&gt; proof/QL/P01/
+</code></pre>
+<p><strong>Declared formal coverage:</strong></p>
+<ul>
+<li>81 main statements</li>
+<li>104 further statements</li>
+</ul>
+<p><strong>Structural subject lineage:</strong></p>
+<pre><code class="language-text">Integral lattices
+        |
+        +--&gt; dual-lattice Gaussian sampling
+        +--&gt; lattice decomposition and decoding
+        |
+Power-of-two cyclotomic structure
+        |
+        +--&gt; module lattices
+                |
+                +--&gt; approximate SVP
+                +--&gt; approximate SIVP
+                +--&gt; approximate CVP
+                +--&gt; Module-LWE
+                +--&gt; Module-SIS
+                +--&gt; selected NTRU relationships
+</code></pre>
+<p><strong>Cryptographic relationship:</strong></p>
+<pre><code class="language-text">Structured module-lattice assumptions
+        |
+        +--&gt; ML-KEM relevance
+        +--&gt; ML-DSA relevance
+</code></pre>
+<p>This relationship is theoretical and parameter-bounded. It is not a demonstrated practical break of either standardized system.</p>
+<p><strong>Formalization departures and boundaries:</strong></p>
+<ul>
+<li>Running time is expressed in steps of the repository’s quantum-word-RAM model.</li>
+<li>Some printed bit-operation or gate bounds are translated into machine-step bounds.</li>
+<li>Simplified cases use explicit success probabilities.</li>
+<li>Some thresholds left implicit in the paper become explicit in Lean.</li>
+<li>Advice-string conditions are stated for every admissible advice string.</li>
+<li>Certain cited tasks use project-supplied subroutines.</li>
+<li>Open-question material is not fully formalized.</li>
+</ul>
+<p><strong>Provenance classification:</strong><br>
+Declared + artifact-backed + formally represented.</p>
+<p><strong>RTT interpretation:</strong><br>
+Paper 1 is the principal regime-transition artifact. It changes the known asymptotic relationship between structured lattice dimension, rank, quantum computation, and expected hardness.</p>
+<p><strong>RTT boundary:</strong><br>
+The paper does not establish a present transition from “secure” to “broken.” It establishes a changed theoretical relationship under a declared asymptotic quantum regime.</p>
+<hr>
+<h2 id="paper-2">Paper 2</h2>
+<p><strong>Title:</strong> <em>Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP</em></p>
+<p><strong>Primary role:</strong> Reduction lineage connecting geometric search problems to lattice assumptions used in cryptography.</p>
+<p><strong>Artifact path:</strong></p>
+<pre><code class="language-text">papers/02-search-svp-to-sis-and-lwe.pdf
+        |
+        +--&gt; PaperDefs/P02.lean
+        +--&gt; PaperDetails/P02/
+        +--&gt; proof/QLStatement/P02/
+        +--&gt; proof/QL/P02/
+</code></pre>
+<p><strong>Declared formal coverage:</strong></p>
+<ul>
+<li>24 main statements</li>
+<li>35 further statements</li>
+</ul>
+<p><strong>Mathematical dependency lineage:</strong></p>
+<pre><code class="language-text">Approximate search SVP
+        |
+        +-- classical reductions --&gt; SIS
+        |
+        +-- classical reductions --&gt; SIVP
+        |
+        +-- quantum reductions ----&gt; LWE
+        |
+        +-- quantum reductions ----&gt; GapSVP
+</code></pre>
+<p><strong>Structural contribution:</strong></p>
+<p>Paper 2 does not primarily introduce another direct attack on deployed structured-lattice standards. It strengthens or extends relationships among foundational lattice problems under specified parameters and computational regimes.</p>
+<p><strong>Formalization departures and boundaries:</strong></p>
+<ul>
+<li>A stated equivalence is represented as two directional results.</li>
+<li>Some suitable parameters are asserted to exist rather than supplied canonically.</li>
+<li>Quantum algorithms can be represented as classical programs that generate or invoke quantum circuits.</li>
+<li>Detailed machine-level forms are separated from higher-level statements.</li>
+</ul>
+<p><strong>Provenance classification:</strong><br>
+Declared + artifact-backed + reduction lineage.</p>
+<p><strong>RTT interpretation:</strong><br>
+Paper 2 maps how a change in solvability propagates across related problems. It is therefore a relationship-provenance paper rather than simply a new object-provenance paper.</p>
+<p><strong>RTT boundary:</strong><br>
+A reduction transfers conditional hardness or solvability relationships. It does not automatically transfer practical exploitability.</p>
+<hr>
+<h2 id="paper-3">Paper 3</h2>
+<p><strong>Title:</strong> <em>A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates</em></p>
+<p><strong>Primary role:</strong> Bidirectional relationship analysis between distinguishing behavior, dual-lattice structure, LWE, and SIVP.</p>
+<p><strong>Artifact path:</strong></p>
+<pre><code class="language-text">papers/03-converse-of-the-dual-attack.pdf
+        |
+        +--&gt; PaperDefs/P03.lean
+        +--&gt; PaperDetails/P03/
+        +--&gt; proof/QLStatement/P03/
+        +--&gt; proof/QL/P03/
+</code></pre>
+<p><strong>Declared formal coverage:</strong></p>
+<ul>
+<li>19 main statements</li>
+<li>35 further statements</li>
+</ul>
+<p><strong>Mathematical dependency lineage:</strong></p>
+<pre><code class="language-text">LWE distinguishing capability
+        |
+        +--&gt; converse of dual attack
+        |        |
+        |        +--&gt; recovery of short dual-lattice structure
+        |
+        +--&gt; small-noise regime
+                 |
+                 +--&gt; quantum relationship with SIVP
+</code></pre>
+<p><strong>Structural contribution:</strong></p>
+<p>Paper 3 investigates whether an observable distinguishing capability implies recoverable geometric structure. It also establishes a quantum equivalence between selected forms of SIVP and LWE in a bounded noise regime.</p>
+<p><strong>Formalization departures and boundaries:</strong></p>
+<ul>
+<li>Some machine-time results contain additional polylogarithmic factors.</li>
+<li>Some coherent calls are counted through a second program that writes circuits.</li>
+<li>Certain circuit-level solvers are represented as programs.</li>
+<li>Some reductions are explicitly deterministic in the formal version.</li>
+<li>Detailed machine forms are separated from the primary theorem statements.</li>
+</ul>
+<p><strong>Provenance classification:</strong><br>
+Declared + artifact-backed + converse-reduction lineage.</p>
+<p><strong>RTT interpretation:</strong><br>
+Paper 3 is the strongest bidirectional-awareness artifact in the set:</p>
+<pre><code class="language-text">observed distinguishing behavior
+        &lt;-&gt;
+recoverable geometric structure
+</code></pre>
+<p>It makes visible when an apparently one-way attack relation can be structurally reversed under declared conditions.</p>
+<p><strong>RTT boundary:</strong><br>
+The equivalence is regime-specific. It must not be generalized beyond the stated noise rates, computational model, approximation factors, or oracle conditions.</p>
+<hr>
+<h2 id="paper-4">Paper 4</h2>
+<p><strong>Title:</strong> <em>Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus</em></p>
+<p><strong>Primary role:</strong> Classical reduction lineage from a worst-case lattice problem to decision LWE and public-key encryption.</p>
+<p><strong>Artifact path:</strong></p>
+<pre><code class="language-text">papers/04-pke-from-gapsvp-classical.pdf
+        |
+        +--&gt; PaperDefs/P04.lean
+        +--&gt; PaperDetails/P04/
+        +--&gt; proof/QLStatement/P04/
+        +--&gt; proof/QL/P04/
+</code></pre>
+<p><strong>Declared formal coverage:</strong></p>
+<ul>
+<li>8 main statements</li>
+<li>16 further statements</li>
+</ul>
+<p><strong>Mathematical dependency lineage:</strong></p>
+<pre><code class="language-text">GapSVP
+        |
+        | classical adaptive reduction
+        v
+Decision LWE
+        |
+        | construction and security relationship
+        v
+Public-key encryption
+</code></pre>
+<p><strong>Structural contribution:</strong></p>
+<p>Paper 4 strengthens the lineage between a worst-case geometric lattice problem and a public-key encryption construction through decision LWE under a specified dimension and modulus regime.</p>
+<p><strong>Formalization departures and boundaries:</strong></p>
+<ul>
+<li>Soft-asymptotic expressions are replaced by explicit factors.</li>
+<li>The printed time expression is represented through an explicit power involving <code>n</code> and <code>log n</code>.</li>
+<li>The program receives certain derived values as declared inputs.</li>
+<li>One remark remains conditional on Bost’s open question.</li>
+<li>One heuristic remark is not formalized.</li>
+</ul>
+<p><strong>Provenance classification:</strong><br>
+Declared + artifact-backed + construction lineage.</p>
+<p><strong>RTT interpretation:</strong><br>
+Paper 4 is the clearest continuity paper in the set:</p>
+<pre><code class="language-text">worst-case lattice relation
+        -&gt;
+average-case decision relation
+        -&gt;
+cryptographic construction
+</code></pre>
+<p>Its importance lies in preserving a traceable derivation path from an assumed hard problem to a concrete cryptographic function.</p>
+<p><strong>RTT boundary:</strong><br>
+A reduction-based security argument is conditional. It does not prove that the underlying problem is hard, nor that every implementation of the resulting construction is secure.</p>
+<hr>
+<h2 id="4-cross-paper-dependency-map">4. Cross-Paper Dependency Map</h2>
+<pre><code class="language-text">                              FOUR-PAPER SET
+                                    |
+              +---------------------+---------------------+
+              |                                           |
+       STRUCTURED LATTICES                         UNSTRUCTURED LATTICES
+              |                                           |
+              v                                           v
+          Paper 1                                  Papers 2, 3, and 4
+              |                                           |
+      New asymptotic quantum                      New or strengthened
+      algorithmic relationships                   reduction relationships
+              |                                           |
+              v                                           v
+  Long-term confidence reduced                    Confidence increased
+  in one structured regime                        in selected unstructured
+                                                  foundations
+</code></pre>
+<p>More detailed lineage:</p>
+<pre><code class="language-text">Paper 1
+  structured integral/module lattices
+        |
+        +--&gt; quantum algorithms
+        +--&gt; Module-LWE / Module-SIS implications
+        +--&gt; theoretical relevance to ML-KEM and ML-DSA
+        |
+        v
+  identifies a changed asymptotic attack regime
+
+Paper 2
+  approximate search SVP
+        |
+        +--&gt; SIS / SIVP
+        +--&gt; quantum LWE / GapSVP reductions
+        |
+        v
+  broadens hardness-transfer relationships
+
+Paper 3
+  LWE distinguishing
+        |
+        +--&gt; converse dual attack
+        +--&gt; quantum SIVP/LWE equivalence
+        |
+        v
+  strengthens bidirectional structural relationships
+
+Paper 4
+  GapSVP
+        |
+        +--&gt; decision LWE
+        +--&gt; public-key encryption
+        |
+        v
+  strengthens construction-level derivation
+</code></pre>
+<hr>
+<h2 id="5-shared-formal-provenance-spine">5. Shared Formal-Provenance Spine</h2>
+<p>All four papers inherit a common formal substrate:</p>
+<pre><code class="language-text">CryptoDefs
+   |
+   +--&gt; programs
+   +--&gt; circuits
+   +--&gt; quantum word RAM
+   +--&gt; resource accounting
+   +--&gt; running-time semantics
+   |
+ConsistencyDefs
+   |
+   +--&gt; Turing-machine relationships
+   +--&gt; circuit relationships
+   +--&gt; complexity-class consistency
+   |
+PaperDefs
+   |
+   +--&gt; main theorem statements
+   |
+PaperDetails
+   |
+   +--&gt; intermediate results
+   +--&gt; detailed forms
+   +--&gt; remarks and variants
+   |
+Challenge
+   |
+   +--&gt; target statements with proof placeholders
+   |
+Solution
+   |
+   +--&gt; imports proofs without adding new claims
+   |
+proof/QLStatement
+   |
+   +--&gt; explicit program statements
+   |
+proof/QL
+   |
+   +--&gt; cited results
+   +--&gt; algorithms
+   +--&gt; lattice mathematics
+   +--&gt; paper-specific proofs
+</code></pre>
+<p>Formal verification chain:</p>
+<pre><code class="language-text">Printed theorem
+      |
+      | human/AI interpretation
+      v
+Formal proposition
+      |
+      | Lean proof construction
+      v
+Kernel-checked proof
+      |
+      | Comparator correspondence check
+      v
+Challenge/Solution agreement
+</code></pre>
+<p>The highest-risk provenance transition is:</p>
+<pre><code class="language-text">Printed theorem
+      -&gt;
+Formal proposition
+</code></pre>
+<p>The kernels can validate the formal proposition and its proof. They cannot independently determine whether the proposition is the correct mathematical translation of the printed theorem.</p>
+<hr>
+<h2 id="6-source-and-citation-lineage">6. Source and Citation Lineage</h2>
+<p>The papers cite prior mathematical work and use earlier results as subroutines or proof components.</p>
+<p>The repository states that cited results used by the main proofs are also formalized with proofs, but the provenance map must still distinguish:</p>
+<pre><code class="language-text">Earlier published theorem
+        |
+        +--&gt; cited in printed paper
+        |
+        +--&gt; restated in formal environment
+        |
+        +--&gt; proved or reconstructed in repository
+        |
+        +--&gt; consumed by paper-specific proof
+</code></pre>
+<p>Where the printed paper cites a task without supplying an algorithm, the formal project may substitute a project-authored method.</p>
+<p>That substitution should be recorded as:</p>
+<pre><code class="language-text">Printed dependency
+        |
+        +--&gt; cited capability
+                 |
+                 +--&gt; no complete printed algorithm
+                          |
+                          +--&gt; repository-supplied implementation
+</code></pre>
+<p>This is not necessarily a defect, but it is a distinct provenance branch and should remain visible.</p>
+<hr>
+<h2 id="7-authorship-and-agency-map">7. Authorship and Agency Map</h2>
+<h3 id="explicitly-declared">Explicitly declared</h3>
+<ul>
+<li>An internal research Claude model discovered the results.</li>
+<li>AI models wrote the formalization.</li>
+<li>Anthropic published the research artifact.</li>
+<li>The repository does not identify the internal model by a public model name.</li>
+<li>The artifact is described as unmaintained and not accepting contributions.</li>
+</ul>
+<h3 id="not-yet-established-by-the-repository-alone">Not yet established by the repository alone</h3>
+<ul>
+<li>The exact prompts, system instructions, tools, or scaffolding used during discovery.</li>
+<li>Which model produced which theorem, section, proof, or revision.</li>
+<li>Whether different models were used for discovery, drafting, formalization, criticism, and repair.</li>
+<li>The extent of human mathematical intervention.</li>
+<li>The complete sequence of failed conjectures or discarded drafts.</li>
+<li>The exact provenance of every idea adapted from the literature.</li>
+<li>Whether the model had retrieval access to unpublished or nonpublic material.</li>
+<li>How novelty was checked before publication.</li>
+<li>Whether every cited source influenced the model directly or was attached later during paper preparation.</li>
+</ul>
+<h3 id="recommended-provenance-labels">Recommended provenance labels</h3>
+<pre><code class="language-text">[D] Declared by repository or publisher
+[A] Artifact-observable
+[F] Formally checked
+[E] Externally reviewed
+[I] Interpretive
+[U] Unresolved
+</code></pre>
+<p>Example:</p>
+<pre><code class="language-text">[D] Internal research Claude model discovered the results.
+[D] AI models wrote the Lean formalization.
+[A] Four PDFs and associated Lean artifacts exist in the repository.
+[F] Formal proofs replay under the declared checking environment.
+[U] Exact model-to-theorem contribution history is not public.
+[I] RTT characterizes Paper 1 as a regime-boundary result.
+</code></pre>
+<hr>
+<h2 id="8-rtt-regime-awareness-overlay">8. RTT Regime-Awareness Overlay</h2>
+<h3 id="before">Before</h3>
+<pre><code class="language-text">Declared regime:
+Structured module lattices provide efficient post-quantum constructions.
+
+Observed relationship:
+Increasing lattice parameters is expected to preserve or increase hardness.
+
+Coherence:
+Declared within known classical and quantum attack models.
+</code></pre>
+<h3 id="transition">Transition</h3>
+<pre><code class="language-text">New artifact:
+Quasi-polynomial quantum algorithms for selected integral and
+module-lattice problems under specified asymptotic conditions.
+
+Changed relationship:
+Some structured-lattice hardness grows differently than previously
+represented when degree grows under fixed-rank conditions.
+</code></pre>
+<h3 id="after">After</h3>
+<pre><code class="language-text">Practical deployed regime:
+No demonstrated break of current ML-KEM or ML-DSA parameters.
+
+Asymptotic research regime:
+A previously assumed relationship has changed.
+
+Unstructured-lattice regime:
+Companion reductions strengthen selected hardness relationships.
+
+Provenance regime:
+AI-generated discovery and AI-written formalization require a richer
+lineage record than conventional author-paper citation alone.
+</code></pre>
+<h3 id="structural-paradox">Structural paradox</h3>
+<pre><code class="language-text">Paper 1 lowers confidence in one structured-lattice regime.
+Papers 2–4 raise confidence in selected unstructured-lattice regimes.
+</code></pre>
+<p>This is not a contradiction.</p>
+<p>The four papers inspect different structures, assumptions, parameter regimes, and reduction relationships. The apparent paradox disappears when those regimes remain declared.</p>
+<hr>
+<h2 id="9-connection-to-the-ransomware-regime-awareness-study">9. Connection to the Ransomware Regime-Awareness Study</h2>
+<p>The ransomware capture predates this map as an interpretive and exploratory lineage source within TriadicFrameworks.</p>
+<p>Its relevant path is:</p>
+<pre><code class="language-text">Ransomware recovery question
+        |
+        +--&gt; hybrid encryption regime analysis
+        |
+        +--&gt; AES versus RSA role separation
+        |
+        +--&gt; classical versus quantum regime distinction
+        |
+        +--&gt; ML-KEM / ML-DSA / SLH-DSA / HQC mapping
+        |
+        +--&gt; parameter diversity versus assumption diversity
+        |
+        +--&gt; crypto-agility and hybridization
+        |
+        v
+Anthropic four-paper provenance review
+</code></pre>
+<p>This establishes an intellectual continuity in the TriadicFrameworks analysis, but not a causal relationship with Anthropic’s research.</p>
+<p>Valid claim:</p>
+<blockquote>
+<p>The earlier TriadicFrameworks study developed a regime-aware vocabulary that can now be applied to the four papers.</p>
+</blockquote>
+<p>Invalid without further evidence:</p>
+<blockquote>
+<p>The four papers derived from, copied, validated, or were influenced by TriadicFrameworks or RTT.</p>
+</blockquote>
+<hr>
+<h2 id="10-provenance-gaps-requiring-further-inspection">10. Provenance Gaps Requiring Further Inspection</h2>
+<h3 id="high-priority">High priority</h3>
+<ol>
+<li>Extract the bibliography from each PDF.</li>
+<li>Build a citation graph linking every cited work to the theorem or section that uses it.</li>
+<li>Compare the printed statements with their corresponding <code>PaperDefs</code> declarations.</li>
+<li>Trace each main theorem to its supporting <code>PaperDetails</code> and <code>proof/QL</code> files.</li>
+<li>Record every repository-supplied substitute for a cited but unspecified algorithm.</li>
+<li>Identify theorem dependencies shared across two or more papers.</li>
+<li>Record the repository commit and blob identity for every artifact.</li>
+<li>Separate proof verification from statement-faithfulness review.</li>
+</ol>
+<h3 id="medium-priority">Medium priority</h3>
+<ol>
+<li>Separate AI discovery, AI drafting, AI formalization, human review, and external review.</li>
+<li>Record which claims have been independently reproduced.</li>
+<li>Track corrections, pull requests, amended statements, and changed bounds.</li>
+<li>Preserve negative results and failed extension attempts where available.</li>
+<li>Compare the release claims with NIST, CIRG, and independent cryptographers.</li>
+</ol>
+<h3 id="unresolved-authorship-questions">Unresolved authorship questions</h3>
+<ol>
+<li>What constituted “discovered by” the internal Claude model?</li>
+<li>Was the model given the target open problems directly?</li>
+<li>Which prior papers, notes, or theorem databases were in context?</li>
+<li>Which model generated the initial conjectures?</li>
+<li>Which model or person selected the final four-paper organization?</li>
+<li>Who verified novelty before release?</li>
+<li>Who decided which departures from the printed papers were acceptable?</li>
+<li>Are complete prompt and revision traces preserved internally?</li>
+</ol>
+<hr>
+<h2 id="11-compact-provenance-graph">11. Compact Provenance Graph</h2>
+<pre><code class="language-text">Prior lattice literature
+        |
+        +----------------------------------------------+
+        |                                              |
+        v                                              v
+Published theorems and open questions          Cryptographic standards
+        |                                      ML-KEM / ML-DSA context
+        |                                              |
+        +--------------------+-------------------------+
+                             |
+                             v
+              Internal research Claude model
+                             |
+                   mathematical discovery
+                             |
+         +-------------------+-------------------+
+         |                   |                   |
+         v                   v                   v
+      Paper 1             Paper 2             Paper 3
+         |                   |                   |
+         +-------------------+-------------------+
+                             |
+                             v
+                          Paper 4
+                             |
+                             v
+                  AI-written Lean formalization
+                             |
+         +-------------------+-------------------+
+         |                   |                   |
+     PaperDefs          PaperDetails        proof/QL
+         |                   |                   |
+         +-------------------+-------------------+
+                             |
+                             v
+                    Comparator + kernels
+                             |
+                             v
+                  Public research artifact
+                             |
+            +----------------+----------------+
+            |                                 |
+            v                                 v
+   External mathematical review        Public interpretation
+            |                                 |
+            v                                 v
+ Reproduction / criticism / repair     RTT regime-awareness map
+</code></pre>
+<hr>
+<h2 id="12-provenance-judgment">12. Provenance Judgment</h2>
+<h3 id="strongly-supported">Strongly supported</h3>
+<ul>
+<li>Four distinct papers exist in the released repository.</li>
+<li>The repository connects each paper to designated Lean definitions and proof structures.</li>
+<li>The project declares AI involvement in both discovery and formalization.</li>
+<li>The formal environment provides an inspectable verification pathway.</li>
+<li>The repository explicitly documents differences between printed and formal statements.</li>
+<li>The results are presented as asymptotic rather than practical attacks on deployed ML-KEM or ML-DSA parameters.</li>
+</ul>
+<h3 id="supported-with-qualification">Supported with qualification</h3>
+<ul>
+<li>Machine checking provides strong evidence that the formal proofs establish the formal propositions.</li>
+<li>The four papers form a coherent research family around structured and unstructured lattice relationships.</li>
+<li>Paper 1 and Papers 2–4 have different security implications and should not be collapsed into a single “lattice cryptography broken” claim.</li>
+</ul>
+<h3 id="not-established">Not established</h3>
+<ul>
+<li>Complete idea-level lineage.</li>
+<li>Exact model contribution per result.</li>
+<li>Full prompt and revision provenance.</li>
+<li>Independent reproduction of every theorem.</li>
+<li>Perfect correspondence between printed text and formal statements.</li>
+<li>Any causal relationship between the Anthropic papers and RTT or TriadicFrameworks.</li>
+<li>A practical break of current ransomware encryption, ML-KEM, ML-DSA, RSA, or AES.</li>
+</ul>
+<hr>
+<h2 id="13-final-regime-aware-statement">13. Final Regime-Aware Statement</h2>
+<p>The provenance of the four papers is best represented as a layered chain rather than a single authorship claim:</p>
+<pre><code class="language-text">prior literature
+    → machine-assisted mathematical discovery
+    → four printed papers
+    → AI-produced formal statements and proofs
+    → kernel and comparator checking
+    → external review
+    → public interpretation
+</code></pre>
+<p>Each transition changes what has been established.</p>
+<p>Discovery is not publication.<br>
+Publication is not formalization.<br>
+Formalization is not semantic fidelity.<br>
+Proof checking is not practical cryptanalysis.<br>
+External review is not permanent consensus.<br>
+RTT interpretation is not cryptographic evidence.</p>
+<p>The coherent provenance record preserves every layer without collapsing one into another.</p>
+<hr>
+<h1 id="dependency-matrix-four-lattice-cryptography-papers">Dependency Matrix: Four Lattice-Cryptography Papers</h1>
+<p><strong>Purpose:</strong> Map mathematical, reduction, formal-artifact, provenance, and cross-paper dependencies across the four Anthropic lattice-cryptography papers.</p>
+<p><strong>Matrix direction:</strong> Each row <strong>depends on, reuses, or structurally overlaps with</strong> the column.</p>
+<hr>
+<h2 id="1-legend">1. Legend</h2>
+<ul>
+<li><strong>D</strong> = Direct dependency explicitly documented</li>
+<li><strong>S</strong> = Shared mathematical substrate</li>
+<li><strong>R</strong> = Related result or reusable reduction interface</li>
+<li><strong>C</strong> = Cryptographic consequence connection</li>
+<li><strong>I</strong> = Interpretive relationship only</li>
+<li><strong>U</strong> = Unresolved provenance relationship</li>
+<li><strong>—</strong> = No direct dependency established</li>
+</ul>
+<hr>
+<h2 id="2-cross-paper-dependency-matrix">2. Cross-Paper Dependency Matrix</h2>
+<table>
+<thead>
+<tr>
+<th>From ↓ / To →</th>
+<th style="text-align: right;">Paper 1</th>
+<th style="text-align: right;">Paper 2</th>
+<th style="text-align: right;">Paper 3</th>
+<th style="text-align: right;">Paper 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Paper 1</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">S</td>
+<td style="text-align: right;">S</td>
+<td style="text-align: right;">S</td>
+</tr>
+<tr>
+<td><strong>Paper 2</strong></td>
+<td style="text-align: right;">R</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">S</td>
+<td style="text-align: right;">R</td>
+</tr>
+<tr>
+<td><strong>Paper 3</strong></td>
+<td style="text-align: right;">S</td>
+<td style="text-align: right;"><strong>D</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">R</td>
+</tr>
+<tr>
+<td><strong>Paper 4</strong></td>
+<td style="text-align: right;">S</td>
+<td style="text-align: right;">R</td>
+<td style="text-align: right;">R</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="primary-finding">Primary finding</h3>
+<p>The strongest explicitly identified paper-to-paper dependency is:</p>
+<p><strong>Paper 3 → Paper 2</strong></p>
+<p>Paper 3 states that results from its Sections 1–4 are quoted from Paper 2.</p>
+<p>The remaining connections should be treated primarily as mathematical, reduction, cryptographic, or infrastructural relationships rather than demonstrated proof-import dependencies.</p>
+<hr>
+<h1 id="3-expanded-dependency-matrix">3. Expanded Dependency Matrix</h1>
+<table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Primary inputs</th>
+<th>Structural mediator</th>
+<th>Depends on solver/oracle for</th>
+<th>Produces or establishes</th>
+<th>Downstream consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P1: Galactic quantum algorithms</strong></td>
+<td>Integral lattices; module lattices; dual-lattice samples; cyclotomic module structure</td>
+<td>Canonical filtration; dual Gaussian samples; short-vector and decomposition certificates</td>
+<td>Sampling capabilities in classical formulations; quantum sampling implementation</td>
+<td>Quasi-polynomial algorithms for lattice decomposition, decoding, Gaussian sampling, approximate SVP/SIVP/CVP, Module-LWE and Module-SIS variants</td>
+<td>Changes the theoretical attack regime for selected structured lattice families</td>
+</tr>
+<tr>
+<td><strong>P2: Search-SVP reductions</strong></td>
+<td>Worst-case lattice bases; approximation parameters; success advantage</td>
+<td>Minima filtration; smoothing filtration; independent short-vector families</td>
+<td>SIS, SIVP, Hermite-SVP, LWE, or GapSVP depending on theorem</td>
+<td>Reductions from SVP/SIVP/SMP/SAP/CVP to average-case or decision problems</td>
+<td>Supplies a general filtration-recovery interface and results subsequently used by Paper 3</td>
+</tr>
+<tr>
+<td><strong>P3: Converse dual attack</strong></td>
+<td>Gaussian-noise distinguisher; LWE solver or distinguisher; short dual vectors; SIVP solver</td>
+<td>Fourier structure; short dual witness; critical rank; root-Hermite relationships</td>
+<td>Gaussian distinguisher, LWE circuit, SIVP solver, or SVP solver depending on result</td>
+<td>Distinguisher-to-dual-vector recovery; SIVP-to-LWE and LWE-to-SIVP relationships; encryption-security consequences</td>
+<td>Converts observable distinguishing behavior into geometric witnesses and establishes parameter-bounded LWE/SIVP relationships</td>
+</tr>
+<tr>
+<td><strong>P4: PKE from GapSVP</strong></td>
+<td>Lattice basis; GapSVP instance; decision-LWE test; encryption adversary</td>
+<td>Classical adaptive reduction; determinant and smoothing relationships</td>
+<td>Decision-LWE distinguisher or public-key encryption adversary</td>
+<td>GapSVP-to-decision-LWE reduction and public-key encryption security consequence</td>
+<td>Constructs a classical derivation path from worst-case lattice hardness through decision LWE to public-key encryption</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="4-mathematical-object-dependency-matrix">4. Mathematical Object Dependency Matrix</h1>
+<table>
+<thead>
+<tr>
+<th>Object or capability</th>
+<th style="text-align: center;">P1</th>
+<th style="text-align: center;">P2</th>
+<th style="text-align: center;">P3</th>
+<th style="text-align: center;">P4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integral lattices</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+</tr>
+<tr>
+<td>Module lattices</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>Dual lattice</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">◐</td>
+</tr>
+<tr>
+<td>Discrete Gaussian sampling</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">◐</td>
+</tr>
+<tr>
+<td>Minima filtration</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>Smoothing filtration / parameter</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;">●</td>
+</tr>
+<tr>
+<td>Short dual vectors</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>SVP</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">◐</td>
+</tr>
+<tr>
+<td>SIVP</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>CVP</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>SIS</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>Module-SIS</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>LWE</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;"><strong>●</strong></td>
+</tr>
+<tr>
+<td>Module-LWE</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>GapSVP</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+</tr>
+<tr>
+<td>Public-key encryption</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+</tr>
+<tr>
+<td>Quantum computation</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>●</strong></td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td>Classical adaptive reduction</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;">◐</td>
+<td style="text-align: center;"><strong>●</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="key">Key</h3>
+<ul>
+<li><strong>●</strong> = Central</li>
+<li>● = Substantial</li>
+<li>◐ = Supporting or indirect</li>
+<li>— = Not a material focus</li>
+</ul>
+<hr>
+<h1 id="5-directional-reduction-matrix">5. Directional Reduction Matrix</h1>
+<p>Read each entry as:</p>
+<blockquote>
+<p><strong>The row problem is reduced to or solved using the column capability.</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Target ↓ / Available capability →</th>
+<th style="text-align: center;">SIS</th>
+<th style="text-align: center;">SIVP</th>
+<th style="text-align: center;">LWE</th>
+<th style="text-align: center;">GapSVP</th>
+<th style="text-align: center;">Short dual vector</th>
+<th style="text-align: center;">Noise distinguisher</th>
+<th style="text-align: center;">Decision-LWE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Search-SVP</strong></td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P2 quantum</td>
+<td style="text-align: center;">P2 quantum</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3 indirectly</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td><strong>SIVP</strong></td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P3 quantum</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3 through recovered structure</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td><strong>CVP</strong></td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P3 consequence</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3 consequence</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td><strong>Minima filtration</strong></td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">P2/P3</td>
+<td style="text-align: center;">P2</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td><strong>Short dual vector</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3 specialization</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Identity</td>
+<td style="text-align: center;">P3 quantum</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td><strong>LWE secret recovery</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3</td>
+<td style="text-align: center;">Identity</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Dual-attack route</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+</tr>
+<tr>
+<td><strong>GapSVP decision</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Identity</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P4 classical adaptive</td>
+</tr>
+<tr>
+<td><strong>Public-key security reduction</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P3/P4</td>
+<td style="text-align: center;">P4 foundation</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">P4</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="6-formal-artifact-dependency-matrix">6. Formal-Artifact Dependency Matrix</h1>
+<table>
+<thead>
+<tr>
+<th>Artifact layer</th>
+<th style="text-align: center;">P1</th>
+<th style="text-align: center;">P2</th>
+<th style="text-align: center;">P3</th>
+<th style="text-align: center;">P4</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CryptoDefs</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Shared programs, circuits, machine model, cryptographic definitions</td>
+</tr>
+<tr>
+<td><code>ConsistencyDefs</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Connections among machine, circuit, and complexity definitions</td>
+</tr>
+<tr>
+<td><code>PaperDefs.Common</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Common lattice, program, circuit, and encoding notions</td>
+</tr>
+<tr>
+<td><code>PaperDefs/P01</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td>Main and further statements for Paper 1</td>
+</tr>
+<tr>
+<td><code>PaperDefs/P02</code></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;"><strong>D</strong></td>
+<td style="text-align: center;">—</td>
+<td>Paper 2 definitions; selected results are reused by Paper 3</td>
+</tr>
+<tr>
+<td><code>PaperDefs/P03</code></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">—</td>
+<td>Paper 3 statements</td>
+</tr>
+<tr>
+<td><code>PaperDefs/P04</code></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">●</td>
+<td>Paper 4 statements</td>
+</tr>
+<tr>
+<td><code>PaperDetails</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Intermediate theorems, detailed forms, remarks</td>
+</tr>
+<tr>
+<td><code>proof/QLStatement</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Statements concerning explicit programs</td>
+</tr>
+<tr>
+<td><code>proof/QL</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Mathematical and algorithmic proofs</td>
+</tr>
+<tr>
+<td><code>Challenge</code> / <code>Solution</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Separation of target statements from supplied proofs</td>
+</tr>
+<tr>
+<td>Comparator</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Correspondence checking between challenge and solution statements</td>
+</tr>
+<tr>
+<td><code>lake build</code></td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td style="text-align: center;">●</td>
+<td>Formal proof compilation</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="7-provenance-dependency-matrix">7. Provenance Dependency Matrix</h1>
+<table>
+<thead>
+<tr>
+<th>Provenance layer</th>
+<th style="text-align: center;">P1</th>
+<th style="text-align: center;">P2</th>
+<th style="text-align: center;">P3</th>
+<th style="text-align: center;">P4</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internal research Claude discovery</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">D</td>
+<td>Publisher-declared</td>
+</tr>
+<tr>
+<td>Printed PDF</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">A</td>
+<td>Artifact-observable</td>
+</tr>
+<tr>
+<td>AI-written formalization</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">D</td>
+<td>Publisher-declared</td>
+</tr>
+<tr>
+<td>Formal theorem statement</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td>Machine-inspectable</td>
+</tr>
+<tr>
+<td>Formal proof</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">F</td>
+<td>Kernel-checkable</td>
+</tr>
+<tr>
+<td>Printed-to-formal semantic fidelity</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td>Requires expert comparison</td>
+</tr>
+<tr>
+<td>Complete prompt and derivation history</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td>Not publicly established</td>
+</tr>
+<tr>
+<td>Independent reproduction</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td style="text-align: center;">U</td>
+<td>Must be tracked separately</td>
+</tr>
+<tr>
+<td>RTT interpretation</td>
+<td style="text-align: center;">I</td>
+<td style="text-align: center;">I</td>
+<td style="text-align: center;">I</td>
+<td style="text-align: center;">I</td>
+<td>Downstream analytical layer</td>
+</tr>
+</tbody>
+</table>
+<h3 id="provenance-key">Provenance Key</h3>
+<ul>
+<li><strong>D</strong> = Declared by repository/publisher</li>
+<li><strong>A</strong> = Artifact-observable</li>
+<li><strong>F</strong> = Formally checkable</li>
+<li><strong>U</strong> = Unresolved</li>
+<li><strong>I</strong> = Interpretive</li>
+</ul>
+<hr>
+<h1 id="8-cross-paper-relationship-matrix">8. Cross-Paper Relationship Matrix</h1>
+<table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Strength</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P1 ↔ P2</strong></td>
+<td>Structural overlap</td>
+<td>Both use filtration-like representations and connect short-vector structure to multiple lattice problems; direct proof dependency should not be assumed</td>
+</tr>
+<tr>
+<td><strong>P2 → P3</strong></td>
+<td><strong>Direct</strong></td>
+<td>Paper 3 explicitly identifies results taken from Paper 2</td>
+</tr>
+<tr>
+<td><strong>P2 ↔ P4</strong></td>
+<td>Reduction overlap</td>
+<td>Both relate GapSVP and LWE through different targets, parameters, directions, and computational regimes</td>
+</tr>
+<tr>
+<td><strong>P3 ↔ P4</strong></td>
+<td>Cryptographic overlap</td>
+<td>Both connect LWE with cryptographic security foundations; P3 emphasizes quantum/converse relationships while P4 develops a classical adaptive reduction</td>
+</tr>
+<tr>
+<td><strong>P1 ↔ P3</strong></td>
+<td>Geometric overlap</td>
+<td>Both recover useful lattice structure from computational capabilities, using different mechanisms</td>
+</tr>
+<tr>
+<td><strong>P1 ↔ P4</strong></td>
+<td>Regime complement</td>
+<td>P1 examines improved algorithms against structured lattices while P4 strengthens a worst-case security foundation for LWE-based encryption</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="9-dependency-topology">9. Dependency Topology</h1>
+<p>The papers should <strong>not</strong> be modeled as a simple linear sequence:</p>
+<p><code>P1 → P2 → P3 → P4</code></p>
+<p>A more accurate representation is:</p>
+<pre><code>                     Shared mathematical
+                     and formal substrate
+                             |
+         +-------------------+-------------------+
+         |                   |                   |
+         v                   v                   v
+  P1: Algorithms      P2: Reductions      P4: Foundation
+                             |
+                             | direct reuse
+                             v
+                  P3: Converse / Equivalence
+</code></pre>
+<p>This distinction is important for provenance.</p>
+<p>The common substrate establishes <strong>family resemblance</strong>.</p>
+<p>It does not establish <strong>derivation</strong>.</p>
+<hr>
+<h1 id="10-structural-layers">10. Structural Layers</h1>
+<p>The dependency graph can be separated into five layers.</p>
+<h2 id="layer-a-mathematical-substrate">Layer A: Mathematical substrate</h2>
+<p>Shared objects include:</p>
+<ul>
+<li>lattices;</li>
+<li>dual lattices;</li>
+<li>Gaussian distributions;</li>
+<li>short-vector problems;</li>
+<li>smoothing parameters;</li>
+<li>LWE-family problems;</li>
+<li>computational reductions.</li>
+</ul>
+<p>These establish mathematical continuity across the collection.</p>
+<hr>
+<h2 id="layer-b-structural-representations">Layer B: Structural representations</h2>
+<p>The papers introduce or exploit representations such as:</p>
+<ul>
+<li>canonical filtration;</li>
+<li>minima filtration;</li>
+<li>smoothing filtration;</li>
+<li>short dual witnesses;</li>
+<li>independent short-vector families;</li>
+<li>distinguishing advantage.</li>
+</ul>
+<p>These act as intermediate structures between computational capability and final theorem.</p>
+<p>Conceptually:</p>
+<p><code>capability → structural representation → consequence</code></p>
+<p>This is one of the strongest recurring patterns across the four-paper set.</p>
+<hr>
+<h2 id="layer-c-computational-regimes">Layer C: Computational regimes</h2>
+<p>The papers operate under different regimes.</p>
+<h3 id="paper-1_1">Paper 1</h3>
+<p>Primarily quantum.</p>
+<h3 id="paper-2_1">Paper 2</h3>
+<p>Classical and quantum reductions depending on theorem.</p>
+<h3 id="paper-3_1">Paper 3</h3>
+<p>Strongly quantum in its converse and equivalence results.</p>
+<h3 id="paper-4_1">Paper 4</h3>
+<p>Classical adaptive reduction.</p>
+<p>Therefore:</p>
+<p><code>shared mathematical object ≠ shared computational regime</code></p>
+<p>Any dependency map that removes the computational regime risks producing false equivalences.</p>
+<hr>
+<h2 id="layer-d-cryptographic-consequences">Layer D: Cryptographic consequences</h2>
+<p>The cryptographic paths differ substantially.</p>
+<h3 id="paper-1_2">Paper 1</h3>
+<p><code>structured lattices → improved asymptotic algorithms</code></p>
+<h3 id="paper-2_2">Paper 2</h3>
+<p><code>worst-case geometry → average-case / decision relationships</code></p>
+<h3 id="paper-3_2">Paper 3</h3>
+<p><code>distinguishing capability → geometric witness → hardness relationship</code></p>
+<h3 id="paper-4_2">Paper 4</h3>
+<p><code>worst-case GapSVP → decision-LWE → public-key encryption</code></p>
+<p>These represent different forms of dependency:</p>
+<ul>
+<li>attack dependency;</li>
+<li>reduction dependency;</li>
+<li>equivalence dependency;</li>
+<li>construction dependency.</li>
+</ul>
+<p>They should not be collapsed into a generic category called "security impact."</p>
+<hr>
+<h1 id="11-regime-aware-dependency-matrix">11. Regime-Aware Dependency Matrix</h1>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>P1</th>
+<th>P2</th>
+<th>P3</th>
+<th>P4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Structured lattice emphasis</td>
+<td>High</td>
+<td>Medium/Low</td>
+<td>Low/Medium</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Worst-case geometry</td>
+<td>Medium</td>
+<td>High</td>
+<td>High</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Average-case cryptographic relationship</td>
+<td>High</td>
+<td>High</td>
+<td>High</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Quantum dependence</td>
+<td>High</td>
+<td>Conditional</td>
+<td>High</td>
+<td>None for primary reduction</td>
+</tr>
+<tr>
+<td>Classical reduction</td>
+<td>Supporting</td>
+<td>Yes</td>
+<td>Supporting</td>
+<td>Central</td>
+</tr>
+<tr>
+<td>Filtration/recovered structure</td>
+<td>Central</td>
+<td>Central</td>
+<td>Significant</td>
+<td>Limited</td>
+</tr>
+<tr>
+<td>Attack interpretation</td>
+<td>Significant but bounded</td>
+<td>Low</td>
+<td>Medium</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Security-foundation interpretation</td>
+<td>Secondary</td>
+<td>High</td>
+<td>High</td>
+<td>Central</td>
+</tr>
+<tr>
+<td>Practical deployed break established</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="12-provenance-flow">12. Provenance Flow</h1>
+<p>A high-level provenance path is:</p>
+<p>Prior lattice literature
+        |
+        v
+Mathematical definitions and known reductions
+        |
+        v
+Internal AI-assisted discovery
+        |
+        +----------------+----------------+----------------+
+        |                |                |                |
+        v                v                v                v
+       P1               P2               P3               P4
+        |                |                |                |
+        +----------------+----------------+----------------+
+                         |
+                         v
+                 Formal statements
+                         |
+                         v
+                    Lean proofs
+                         |
+                         v
+              Kernel / comparator checks
+                         |
+                         v
+               Published artifacts
+                         |
+                         v
+             Independent evaluation
+                         |
+                         v
+              RTT interpretation</p>
+<hr>
+<h1 id="13-evidence-boundary">13. Evidence Boundary</h1>
+<p>The matrix deliberately separates four claims:</p>
+<h3 id="1-mathematical-relationship">1. Mathematical relationship</h3>
+<p>Two papers discuss the same or related mathematical objects.</p>
+<p>This may establish <strong>structural overlap</strong>.</p>
+<h3 id="2-formal-dependency">2. Formal dependency</h3>
+<p>One paper's formal artifact imports or explicitly quotes another result.</p>
+<p>This can establish <strong>direct dependency</strong>.</p>
+<h3 id="3-historical-derivation">3. Historical derivation</h3>
+<p>One result caused or enabled discovery of another result.</p>
+<p>This requires historical or discovery-provenance evidence.</p>
+<h3 id="4-interpretive-relationship">4. Interpretive relationship</h3>
+<p>RTT or another framework identifies a common regime pattern.</p>
+<p>This establishes an <strong>analytical relationship</strong>, not mathematical or historical derivation.</p>
+<p>These should remain separate.</p>
+<hr>
+<h1 id="14-key-dependency-findings">14. Key Dependency Findings</h1>
+<h2 id="finding-1-paper-3-has-the-clearest-direct-relationship-to-paper-2">Finding 1: Paper 3 has the clearest direct relationship to Paper 2</h2>
+<p>The P2 → P3 relationship is stronger than the other cross-paper relationships because Paper 3 explicitly reuses results identified with Paper 2.</p>
+<hr>
+<h2 id="finding-2-filtration-is-a-recurring-structural-mediator">Finding 2: Filtration is a recurring structural mediator</h2>
+<p>Across Papers 1 and 2 especially, and extending conceptually into Paper 3, a recurring method is:</p>
+<p><code>computational capability → recover structural hierarchy → solve multiple lattice problems</code></p>
+<p>This is more informative than treating each final theorem independently.</p>
+<hr>
+<h2 id="finding-3-p1-and-p4-occupy-different-cryptographic-directions">Finding 3: P1 and P4 occupy different cryptographic directions</h2>
+<p>Paper 1 primarily examines what becomes more computationally accessible in a structured-lattice regime.</p>
+<p>Paper 4 primarily examines how a worst-case hardness assumption can support a public-key construction.</p>
+<p>Therefore:</p>
+<p><code>improved attack theory ≠ weakened foundation everywhere</code></p>
+<p>The two results can coexist without contradiction.</p>
+<hr>
+<h2 id="finding-4-computational-regime-is-part-of-the-dependency">Finding 4: Computational regime is part of the dependency</h2>
+<p>Quantum and classical relationships must remain distinct.</p>
+<p>Removing that attribute can make a conditional reduction appear universal.</p>
+<p>For provenance purposes, computational regime should therefore be stored as part of every dependency edge.</p>
+<hr>
+<h2 id="finding-5-formal-dependency-is-stronger-than-thematic-similarity">Finding 5: Formal dependency is stronger than thematic similarity</h2>
+<p>A useful provenance hierarchy is:</p>
+<p><code>thematic overlap &lt; shared mathematical substrate &lt; explicit reduction &lt; formal import/reuse</code></p>
+<p>This prevents a citation graph from accidentally becoming a causal graph.</p>
+<hr>
+<h1 id="15-recommended-dependency-edge-schema">15. Recommended Dependency Edge Schema</h1>
+<p>Each relationship in a machine-readable provenance graph should preserve at least:</p>
+<ul>
+<li><strong>source</strong></li>
+<li><strong>target</strong></li>
+<li><strong>dependency_type</strong></li>
+<li><strong>mathematical_object</strong></li>
+<li><strong>computational_regime</strong></li>
+<li><strong>parameter_regime</strong></li>
+<li><strong>direction</strong></li>
+<li><strong>evidence_type</strong></li>
+<li><strong>formal_reference</strong></li>
+<li><strong>source_reference</strong></li>
+<li><strong>confidence</strong></li>
+<li><strong>interpretive_layer</strong></li>
+</ul>
+<p>Example conceptual record:</p>
+<p><code>P3 → P2</code></p>
+<p>with:</p>
+<p><code>dependency_type = direct_result_reuse</code></p>
+<p>rather than merely:</p>
+<p><code>P3 related-to P2</code></p>
+<p>That distinction makes the graph useful for provenance reconstruction rather than simple topic clustering.</p>
+<hr>
+<h1 id="16-rtt-dependency-interpretation">16. RTT Dependency Interpretation</h1>
+<p>Under the declared session frame:</p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<p>the four-paper system can be represented as:</p>
+<pre><code>      STRUCTURED REGIME
+             |
+             v
+            P1
+             |
+    changed algorithmic
+        relationship
+             |
+             v
+   REGIME BOUNDARY SIGNAL
+             |
+             |
+ +-----------+-----------+
+ |                       |
+ v                       v
+P2                      P4
+</code></pre>
+<p>reduction map          foundation map
+     |
+     v
+    P3
+converse /
+equivalence map</p>
+<p>The structural paradox is:</p>
+<ul>
+<li>Paper 1 can lower confidence in selected structured-lattice asymptotics;</li>
+<li>Papers 2–4 can strengthen relationships supporting other lattice hardness foundations.</li>
+</ul>
+<p>This is coherent when the parameter, structure, computational, and reduction regimes remain explicit.</p>
+<p>The paradox appears primarily when those boundaries are erased.</p>
+<hr>
+<h1 id="17-matrix-judgment">17. Matrix Judgment</h1>
+<p>The four papers form a <strong>dependency network</strong>, not a four-step chain.</p>
+<p>The strongest currently identified direct cross-paper dependency is:</p>
+<p><code>P2 → P3</code></p>
+<p>The broader collection is unified by:</p>
+<ul>
+<li>lattice geometry;</li>
+<li>short-vector structure;</li>
+<li>Gaussian behavior;</li>
+<li>filtration;</li>
+<li>LWE-family relationships;</li>
+<li>worst-case/average-case reductions;</li>
+<li>shared formal infrastructure.</li>
+</ul>
+<p>The most important provenance distinction is:</p>
+<p><strong>Shared structure is not evidence of direct derivation.</strong></p>
+<p>A defensible dependency graph should therefore distinguish:</p>
+<p><code>shared substrate</code>
+        from
+<code>mathematical reduction</code>
+        from
+<code>formal dependency</code>
+        from
+<code>historical derivation</code>
+        from
+<code>RTT interpretation</code></p>
+<p>That separation keeps the dependency model inspectable, preserves uncertainty, and prevents structural similarity from drifting into unsupported claims of lineage.</p>
+<hr>
+<p><img width="1579" height="2268" alt="image" src="https://github.com/user-attachments/assets/b02036ae-1059-47a4-9706-e2eea112f47a" /></p>
+  </main>
+</body>
+</html>
