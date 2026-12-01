@@ -1,5 +1,7 @@
 <img width="1024" height="682" alt="Research_case_studies_Structural_Awareness_Legacy_Observer_" src="https://github.com/user-attachments/assets/4eea3f41-c768-4156-bbb9-91d073b5ebb0" />
 
+- [`Structural_Awareness_Legacy_Observer.json`](Structural_Awareness_Legacy_Observer.json) — Agentic module schema role assignments
+
 # Structural Awareness Legacy Observer
 
 **Status:** Structured Research Study  
