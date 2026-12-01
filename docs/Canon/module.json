@@ -1,42 +1,89 @@
 {
+  "schema_version": "2.0",
   "module": {
+    "id": "canon",
     "name": "Canon",
     "category": "Root",
-    "summary": "The coherence‑locked, RTT‑Inside backbone of TriadicFrameworks containing foundational equations, operators, structural grammars, and the full module registry.",
-    "purpose": "Provide the authoritative, stable foundation for all TriadicFrameworks modules and ensure cross‑domain coherence.",
-    "version": "1.0",
-    "status": "canonical"
+    "summary": "The coherence-locked, RTT-Inside root of TriadicFrameworks, containing foundational equations, universal operators, structural-awareness methods, dimensional mappings, validation records, applied studies, and machine-readable module lineage.",
+    "purpose": "Provide the authoritative structural foundation for TriadicFrameworks while keeping canonical claims, experimental material, interpretive work, and derived applications distinguishable.",
+    "version": "2.0",
+    "status": "canonical",
+    "maturity": "active-root",
+    "language": "en-US"
   },
-
   "identity": {
-    "canonical_url": "https://www.triadicframeworks.org/docs/Canon/",
-    "citation_author": "Nawder Loswin",
-    "citation_publication_date": "2026",
-    "license": "Open educational use permitted"
+    "canonical_url": "https://www.triadicframeworks.org/Canon/",
+    "repository": "https://github.com/umaywant2/TriadicFrameworks",
+    "repository_path": "/docs/Canon/",
+    "entrypoints": {
+      "html": "/docs/Canon/index.html",
+      "markdown": "/docs/Canon/index.md",
+      "readme": "/docs/Canon/README.md",
+      "metadata": "/docs/Canon/module.json"
+    },
+    "citation": {
+      "author": "Nawder Loswin",
+      "publication_year": "2026",
+      "title": "TriadicFrameworks Canon",
+      "license": "Open educational use permitted"
+    }
   },
-
   "session_context": {
     "canon": 1,
+    "rtt_inside": true,
     "coherence": "locked",
     "drift": "bounded",
     "layer": "root",
-    "description": "Canonical root layer with coherence‑locked RTT‑Inside navigation and bounded drift."
+    "paradox": "structural",
+    "description": "Canonical root layer for regime-aware, operator-driven, provenance-preserving structural reasoning."
   },
-
+  "boundaries": {
+    "canonical_claims_require_provenance": true,
+    "interpretation_is_not_validation": true,
+    "structural_similarity_is_not_derivation": true,
+    "formalization_is_not_empirical_confirmation": true,
+    "experimental_content_must_remain_labeled": true,
+    "minimum_claim_principle": true
+  },
   "ai": {
     "module": "Canon",
-    "version": "1.0",
-    "purpose": "Serve as the authoritative RTT‑Inside foundation for all modules, operators, and structural grammars.",
+    "version": "2.0",
+    "purpose": "Orient AI systems to the canonical TriadicFrameworks substrate, its operators, evidence boundaries, regimes, provenance rules, and extension paths.",
+    "reading_order": [
+      "/docs/Canon/README.md",
+      "/docs/Canon/index.md",
+      "/docs/Canon/RTT_Equation_Index.md",
+      "/docs/Canon/The_Resonance_Time_Toolbox.md",
+      "/docs/Canon/Resonance_Structural_Awareness.md",
+      "/docs/Canon/Assumptions_and_Operating_Regimes_Alignment.md"
+    ],
+    "interpretive_rules": [
+      "Preserve declared operating regimes.",
+      "Keep observations, derived values, proxies, interpretations, and unknowns distinct.",
+      "Do not promote structural alignment into empirical validation.",
+      "Do not infer provenance, identity, causation, or intent without supporting evidence.",
+      "Retain null results, alternative explanations, and bounded claims.",
+      "Prefer the smallest claim supported by the available evidence."
+    ],
     "keywords": [
       "canon",
-      "triadic frameworks",
+      "TriadicFrameworks",
       "RTT-Inside",
+      "Resonance-Time Theory",
+      "structural awareness",
+      "regime awareness",
       "structural grammar",
+      "universal operators",
       "triadic operators",
+      "coherence",
+      "drift",
+      "lineage",
+      "boundedness",
       "module registry",
-      "coherence-locked"
+      "provenance"
     ],
     "audience": [
+      "students",
       "developers",
       "researchers",
       "educators",
@@ -50,25 +97,62 @@
     },
     "license": "Open educational use permitted"
   },
-
   "structure": {
     "roles": [
+      "root",
       "index",
       "registry",
       "reference",
       "operator",
       "equation",
-      "grammar"
+      "grammar",
+      "validation",
+      "history",
+      "application",
+      "teaching",
+      "machine-context"
     ],
     "analyzer_layers": [
+      "assumption",
       "operator",
       "dimensional",
       "regime",
+      "transition",
+      "lineage",
+      "envelope",
       "drift",
-      "coherence"
-    ]
+      "coherence",
+      "validation"
+    ],
+    "primary_chains": {
+      "structural_reasoning": [
+        "assumption",
+        "regime",
+        "relation",
+        "transition",
+        "observation",
+        "evidence",
+        "interpretation",
+        "boundary"
+      ],
+      "canonical_extension": [
+        "root",
+        "operator",
+        "module",
+        "application",
+        "validation",
+        "lineage"
+      ],
+      "ai_alignment": [
+        "awareness",
+        "declared context",
+        "bounded inference",
+        "coherence check",
+        "drift check",
+        "minimum claim"
+      ]
+    }
   },
-
   "content": {
     "includes_equations": true,
     "foundational_equations": [
@@ -83,7 +167,215 @@
       "S-N-R",
       "S-E-R"
     ],
+    "universal_operator_series": {
+      "declared_count": 7,
+      "present_documents": [
+        "/docs/Canon/Universal_Operator_1_The_Relation_Operator_R‑Op.md",
+        "/docs/Canon/Universal_Operator_3_Rhythm_Op.md",
+        "/docs/Canon/Universal_Operator_4_Transition_Op.md",
+        "/docs/Canon/Universal_Operator_5_Lineage_Op.md",
+        "/docs/Canon/Universal_Operator_6_Envelope_Op.md",
+        "/docs/Canon/Universal_Operator_7_Coherence_Op.md"
+      ],
+      "inventory_note": "The current folder listing does not expose a root-level Universal Operator 2 document; absence from this inventory must not be interpreted as absence from the wider framework."
+    },
     "registry": "DOC_MAP",
-    "notes": "The Canon module.json anchors the entire TriadicFrameworks architecture and defines the coherence-locked RTT substrate."
+    "notes": "The Canon module anchors the TriadicFrameworks architecture while preserving distinctions among canonical substrate, experimental work, historical records, applications, and interpretive extensions."
+  },
+  "document_groups": {
+    "foundations_and_equations": [
+      "/docs/Canon/RTT_Equation_Index.md",
+      "/docs/Canon/The_Resonance_Time_Toolbox.md",
+      "/docs/Canon/Canonical_RTT_Chart_Operators_Across_the_3D_9D_Rung.md",
+      "/docs/Canon/RTT_Chart_Operators_Across_the_3D_9D_Rung.md",
+      "/docs/Canon/How_the_Seven_Operators_Animate_the_3D_9D_Dimensional_Echoes.md",
+      "/docs/Canon/Causality_in_Triadic_Time-Light_Cones_and_Resonance_Echoes.md",
+      "/docs/Canon/Fine‑Tuned_Initial_Conditions_Low‑Entropy_Big_Bang.md",
+      "/docs/Canon/Dual_Law_of_Resonance_Law_of_Silence.md"
+    ],
+    "structural_awareness_and_regimes": [
+      "/docs/Canon/Resonance_Structural_Awareness.md",
+      "/docs/Canon/Assumptions_and_Operating_Regimes_Alignment.md",
+      "/docs/Canon/Ambient_Legitimacy.md",
+      "/docs/Canon/Arrival_Operator.md",
+      "/docs/Canon/Continuity_Kernel_v2.0.md",
+      "/docs/Canon/Cross_Goal_Operator_Lattice.md",
+      "/docs/Canon/Single_Record_vs_Tree_of_Records.md",
+      "/docs/Canon/Clarity_Canon_Lens_Effect.md",
+      "/docs/Canon/4th_Era.md"
+    ],
+    "ai_drift_and_coherence": [
+      "/docs/Canon/Calibrating_AI_Drift_via_Declared_Operating_Regimes.md",
+      "/docs/Canon/We_know_how_to_calibrate_AI_drift.md",
+      "/docs/Canon/The_Triadic_Coherence_Engine.md",
+      "/docs/Canon/Validation_Testing_Clever_Lever.md"
+    ],
+    "operator_tuning": [
+      "/docs/Canon/Tuning_Boundry_Op_Through_The_Three_Challengers.md",
+      "/docs/Canon/Tuning_Coherence_Op_Through_The_Three_Challengers.md",
+      "/docs/Canon/Tuning_Envelope_Op_Through_The_Three_Challengers.md",
+      "/docs/Canon/Tuning_Lineage_Op_Through_The_Three_Challengers.md"
+    ],
+    "dns_structural_experiments": [
+      "/docs/Canon/Structural_Awareness_using_DNS_Concept.md",
+      "/docs/Canon/DNS_TXT_test.md",
+      "/docs/Canon/More_DNS_testing_findings.md"
+    ]
+  },
+  "collections": [
+    {
+      "id": "applied",
+      "path": "/docs/Canon/Applied/",
+      "role": "Domain applications and worked editions",
+      "examples": [
+        "/docs/Canon/Applied/Finance/Full_multi_chapter_Finance_Edition_with_RTT_Inside.md",
+        "/docs/Canon/Applied/social/Coherence_for_the_Game.md"
+      ]
+    },
+    {
+      "id": "articaf",
+      "path": "/docs/Canon/Articaf/",
+      "role": "Article-case artifacts, reviews, public analyses, and bounded interpretive records",
+      "examples": [
+        "/docs/Canon/Articaf/Anthropics_Four_Lattice_Cryptography_Papers.md",
+        "/docs/Canon/Articaf/Curve_Ball_for_Grok_and_its_a_hard_hit_into_Center_Field.md",
+        "/docs/Canon/Articaf/Good_News_Everyone.md",
+        "/docs/Canon/Articaf/The_Quiet_Canon_and_the_Loud_Claim.md"
+      ]
+    },
+    {
+      "id": "computational",
+      "path": "/docs/Canon/Computational/",
+      "role": "Executable and computational artifacts",
+      "examples": [
+        "/docs/Canon/Computational/ramanujanEmitter.py"
+      ]
+    },
+    {
+      "id": "dimensional_math_substrate",
+      "path": "/docs/Canon/Dimensional_Math_Substrate/",
+      "role": "Dimensional-math substrate records",
+      "examples": [
+        "/docs/Canon/Dimensional_Math_Substrate/DMS_the_big_breakthrough.md"
+      ]
+    },
+    {
+      "id": "history",
+      "path": "/docs/Canon/History/",
+      "role": "Lineage, validation history, AI studies, and substrate assays",
+      "examples": [
+        "/docs/Canon/History/0_RTT_to_RSM_checks.md",
+        "/docs/Canon/History/AI_agent_showdown_with_Regime_Awareness.md",
+        "/docs/Canon/History/AI_Training_Findings.md",
+        "/docs/Canon/History/a_hardcoded_structural_sandbox.md",
+        "/docs/Canon/History/Copilot_review_draft1.md",
+        "/docs/Canon/History/RTT_Substrate_Assay.md"
+      ]
+    },
+    {
+      "id": "mythmatical",
+      "path": "/docs/Canon/Mythmatical/",
+      "role": "Symbolic, narrative, archetypal, and stewardship-oriented extensions",
+      "submodules": [
+        "/docs/Canon/Mythmatical/Architects/",
+        "/docs/Canon/Mythmatical/FFF_Emitters/",
+        "/docs/Canon/Mythmatical/Nawderian_Suite/"
+      ],
+      "boundary": "Mythmatical content is a labeled symbolic layer and must not be silently promoted into empirical scientific evidence."
+    },
+    {
+      "id": "paradoxes",
+      "path": "/docs/Canon/Paradoxes/",
+      "role": "Declared paradox records and structural tensions",
+      "examples": [
+        "/docs/Canon/Paradoxes/New_Paradoxes.md"
+      ]
+    },
+    {
+      "id": "rtt_inside",
+      "path": "/docs/Canon/RTT-Inside/",
+      "role": "RTT-Inside foundations, comparisons, engineering, measurement, assembly, and observer hierarchy material",
+      "subcollections": [
+        "Assembly",
+        "Comparisons",
+        "Engineering",
+        "Foundations",
+        "Measurement"
+      ],
+      "machine_readable_examples": [
+        "/docs/Canon/RTT-Inside/Foundations/RTT_Information_Primer.json"
+      ]
+    },
+    {
+      "id": "science",
+      "path": "/docs/Canon/Science/",
+      "role": "Scientific questions and bounded scientific exploration",
+      "examples": [
+        "/docs/Canon/Science/Big_Questions.md"
+      ]
+    },
+    {
+      "id": "x_articles",
+      "path": "/docs/Canon/X_Articles/",
+      "role": "Archived public-facing PDF articles and awareness reports",
+      "content_type": "PDF",
+      "inventory_policy": "Discover from the repository directory rather than duplicating the full PDF list in this module file."
+    }
+  ],
+  "nested_modules": [
+    {
+      "path": "/docs/Canon/Mythmatical/Architects/module.json",
+      "relationship": "child"
+    },
+    {
+      "path": "/docs/Canon/Mythmatical/FFF_Emitters/module.json",
+      "relationship": "child"
+    },
+    {
+      "path": "/docs/Canon/Mythmatical/Nawderian_Suite/module.json",
+      "relationship": "child"
+    }
+  ],
+  "validation": {
+    "required_checks": [
+      "valid JSON syntax",
+      "canonical URL resolution",
+      "entrypoint presence",
+      "listed-path existence",
+      "nested-module discoverability",
+      "evidence-boundary preservation",
+      "version consistency between module and AI metadata"
+    ],
+    "drift_checks": [
+      "new root documents absent from document_groups",
+      "removed or renamed paths still listed",
+      "canonical claims added without provenance",
+      "experimental or symbolic material promoted without labels",
+      "module.version differs from ai.version"
+    ],
+    "inventory_policy": "The repository is the source of truth. This file provides curated structural navigation rather than a guaranteed exhaustive file manifest."
+  },
+  "extension_policy": {
+    "allowed": [
+      "instantiation",
+      "validation",
+      "bounded extension",
+      "new applied studies",
+      "new machine-readable companions",
+      "new lineage records"
+    ],
+    "requires_review": [
+      "changes to foundational equations",
+      "changes to universal operator meanings",
+      "changes to evidence or claim boundaries",
+      "changes to canonical session context",
+      "promotion of exploratory material to canonical status"
+    ],
+    "prohibited": [
+      "silent redefinition",
+      "unlabeled evidence promotion",
+      "removal of provenance to simplify a claim",
+      "post-hoc rewriting presented as preregistered prediction"
+    ]
   }
 }
