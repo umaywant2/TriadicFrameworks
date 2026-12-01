@@ -314,6 +314,45 @@ It does not establish that bicycle balance is an RTT phenomenon.
 
 That would require an actual claim, measurements, and appropriate validation.
 
+## Practical RTT Example: A Swing
+
+Consider a playground swing.
+
+Start with a simple relationship:
+
+**Swing ↔ Push**
+
+Now introduce time:
+
+**When does the push occur relative to the swing's motion?**
+
+A useful teaching triad becomes:
+
+**Swing ↔ Push ↔ Timing**
+
+Observe several cycles and change when the push occurs.
+
+Ask:
+
+- Does the relationship produce a repeatable effect?
+- What changes when the timing changes?
+- Does the pattern persist or break down?
+- Could another explanation account for the observation?
+
+Only then propose an RTT interpretation:
+
+> **A recurring relationship through time may represent a candidate resonance.**
+
+Keep the observation and interpretation separate:
+
+**Observation:** The effect of a push changes with its timing relative to the swing's motion.
+
+**RTT interpretation:** The recurring relationship among swing, push, and timing can be investigated as a candidate resonance.
+
+The established physics of the swing remains unchanged. RTT provides a structural lens for investigating the relationship through time.
+
+**Observe → Track → Relate → Test → Revise**
+
 ---
 
 ## 9. Triads in RTT
