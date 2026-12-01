@@ -7,22 +7,6 @@
 
 ---
 
-## Read This First
-
-This document maps the provenance and dependencies of four lattice-cryptography papers released by Anthropic. It separates what is **declared**, what is visible in the **published artifacts**, what is **formally checked**, and what is added later as **interpretation**.
-
-The central finding is not that lattice cryptography is “broken.” Paper 1 changes the known asymptotic picture for some structured lattice problems under specific quantum and parameter regimes. Papers 2–4 develop or strengthen relationships among other lattice problems and cryptographic foundations. These results can coexist because they concern different structures, assumptions, parameters, and computational regimes.
-
-Formal verification strengthens confidence that the encoded proofs establish the encoded statements. It does **not**, by itself, establish that the formal statements perfectly match the printed papers, that the algorithms are practical attacks on deployed systems, or that the complete discovery history is known.
-
-The provenance rule used throughout this map is simple:
-
-**Shared structure is not direct dependency. Direct dependency is not historical derivation. Formal proof is not practical cryptanalysis. Interpretation is not evidence.**
-
-RTT is therefore kept downstream. It is used here to ask **what changed, under which regime, and with what evidence**. It is not used as evidence for the mathematical claims in the four papers.
-
----
-
 ## 1. Provenance Boundary
 
 This map distinguishes five evidence classes:
