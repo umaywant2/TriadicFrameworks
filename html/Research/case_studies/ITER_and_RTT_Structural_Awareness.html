@@ -1,0 +1,1447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Research/case_studies/ITER_and_RTT_Structural_Awareness.md">
+  <title>ITER and RTT Structural Awareness</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Research/case_studies/ITER_and_RTT_Structural_Awareness.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Research/case_studies/ITER_and_RTT_Structural_Awareness.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<p><img width="1024" height="682" alt="Research_case_studies_ITER_and_RTT_Structural_Awareness_" src="https://github.com/user-attachments/assets/0f1979a9-03ca-428f-9f14-1e355abf0eef" /></p>
+<ul>
+<li><a href="ITER_and_RTT_Structural_Awareness.json"><code>ITER_and_RTT_Structural_Awareness.json</code></a> — Agentic module schema role assignments</li>
+</ul>
+<h1 id="iter-and-rtt-structural-awareness">ITER and RTT Structural Awareness</h1>
+<p><strong>Status:</strong> Structured Research Study<br>
+<strong>Domain:</strong> Fusion Engineering · Structural Mechanics · Superconducting Magnets · Regime Awareness<br>
+<strong>Framework:</strong> TriadicFrameworks / Resonance-Time Theory (RTT)<br>
+<strong>Study Type:</strong> Structural mapping, model-comparison, and prospective hypothesis protocol<br>
+<strong>Source lineage:</strong> Curated from <code>ITER_capture.md</code></p>
+<hr>
+<h1 id="read-this-first">Read This First</h1>
+<p>This study examines an ITER superconducting toroidal-field coil test through two deliberately separate layers:</p>
+<ol>
+<li><strong>established engineering</strong>, which remains the primary explanation of the physical system; and</li>
+<li><strong>RTT structural awareness</strong>, used as an analytical framework for organizing regimes, forcing, response, residuals, coherence, drift, and boundedness.</li>
+</ol>
+<p>The central observation is structurally interesting because it has a clear experimental sequence:</p>
+<p><strong>prediction → controlled excitation → physical response → measurement → model comparison</strong></p>
+<p>That structure is compatible with RTT-style analysis, but compatibility is not validation.</p>
+<p>The study therefore uses a strict boundary:</p>
+<blockquote>
+<p><strong>RTT interpretation ≠ RTT validation.</strong></p>
+</blockquote>
+<p>A measured response that agrees with an engineering model supports the engineering model within the tested conditions. It does not independently establish RTT.</p>
+<p>To claim an independent RTT contribution, this study would require a preregistered, discriminating result that differs measurably from a declared conventional comparator and survives evaluation against held-out data.</p>
+<p>The current study status is therefore:</p>
+<p><strong>L2 — Structurally Aligned</strong></p>
+<p>with parts of:</p>
+<p><strong>L3 — Quantitatively Operationalized</strong></p>
+<p>defined as proposed methods rather than completed measurements.</p>
+<hr>
+<h1 id="1-abstract">1. Abstract</h1>
+<p>This study develops a disciplined structural-awareness analysis of an ITER toroidal-field coil test using Resonance-Time Theory as an analytical overlay.</p>
+<p>The engineering system is treated first through established electromagnetism, superconductivity, cryogenic engineering, materials science, structural mechanics, instrumentation, and model-based validation. RTT does not replace those disciplines.</p>
+<p>The study asks whether the same experiment can also be represented as a bounded, regime-dependent system in which controlled forcing produces measurable responses that can be compared with conventional predictions.</p>
+<p>The analysis introduces explicit mappings for substrate state, forcing, electromagnetic loading, observation, model prediction, residual, coherence, drift, boundedness, regime transitions, and possible resonance-related quantities.</p>
+<p>Each quantity is assigned an evidence state so that controlled, measured, derived, proxy, and unavailable quantities remain distinguishable.</p>
+<p>The study then defines a formal claim ladder, case-study axioms, testable hypotheses, negative controls, and a preregistration protocol.</p>
+<p>Its strongest scientific question is not whether ITER “proves RTT.”</p>
+<p>It is:</p>
+<blockquote>
+<p><strong>Can a preregistered RTT-derived method identify or predict a measurable feature of an unseen coil-test trajectory more accurately, earlier, or more generally than a declared conventional comparator?</strong></p>
+</blockquote>
+<p>Until such a test is performed, RTT remains an interpretive and hypothesis-generating layer.</p>
+<hr>
+<h1 id="2-research-boundary">2. Research Boundary</h1>
+<p>The study does not propose that RTT replaces:</p>
+<ul>
+<li>electromagnetism;</li>
+<li>superconductivity;</li>
+<li>cryogenic engineering;</li>
+<li>thermodynamics;</li>
+<li>structural mechanics;</li>
+<li>materials science;</li>
+<li>instrumentation;</li>
+<li>control theory;</li>
+<li>finite-element analysis;</li>
+<li>coupled multiphysics modeling.</li>
+</ul>
+<p>Those remain the principal scientific and engineering frameworks.</p>
+<p>RTT is permitted only as an additional analytical mapping.</p>
+<p>The study therefore prohibits the following implications:</p>
+<p>[
+\text{model agreement}
+\not\Rightarrow
+\text{RTT validation}
+]</p>
+<p>[
+\text{structural similarity}
+\not\Rightarrow
+\text{shared mechanism}
+]</p>
+<p>[
+\text{high current}
+\not\Rightarrow
+\text{resonance}
+]</p>
+<p>[
+\text{superconductivity}
+\not\Rightarrow
+\text{RTT coherence}
+]</p>
+<p>[
+\text{bounded operation}
+\not\Rightarrow
+\text{novel RTT prediction}
+]</p>
+<hr>
+<h1 id="3-research-questions">3. Research Questions</h1>
+<h2 id="rq1-structural-representation">RQ1 — Structural representation</h2>
+<p>Can the coil test be represented consistently as:</p>
+<p>[
+\text{regime}
+\rightarrow
+\text{forcing}
+\rightarrow
+\text{response}
+\rightarrow
+\text{measurement}
+\rightarrow
+\text{model comparison}
+]</p>
+<p>without introducing unsupported RTT-specific physics?</p>
+<hr>
+<h2 id="rq2-operational-mapping">RQ2 — Operational mapping</h2>
+<p>Can every quantitative RTT variable used in the study be mapped to:</p>
+<ul>
+<li>a controlled quantity;</li>
+<li>a measured quantity;</li>
+<li>a derived engineering quantity; or</li>
+<li>an explicitly declared proxy?</li>
+</ul>
+<hr>
+<h2 id="rq3-regime-structure">RQ3 — Regime structure</h2>
+<p>Do cooldown, superconducting operation, current ramp, hold, discharge, recovery, and fault conditions exhibit meaningfully different response relationships?</p>
+<hr>
+<h2 id="rq4-model-observation-coherence">RQ4 — Model-observation coherence</h2>
+<p>Can agreement between measured and modeled response be represented as an uncertainty-aware residual without hiding the underlying engineering quantities?</p>
+<hr>
+<h2 id="rq5-drift">RQ5 — Drift</h2>
+<p>Does the model-observation residual develop sustained change within nominally stable operating regimes?</p>
+<hr>
+<h2 id="rq6-boundedness">RQ6 — Boundedness</h2>
+<p>Does the measured state remain inside declared engineering limits during the selected test interval?</p>
+<hr>
+<h2 id="rq7-analytical-utility">RQ7 — Analytical utility</h2>
+<p>Can RTT-derived organization improve:</p>
+<ul>
+<li>regime detection;</li>
+<li>anomaly detection;</li>
+<li>cross-ramp prediction; or</li>
+<li>cross-coil generalization</li>
+</ul>
+<p>relative to a declared conventional baseline?</p>
+<hr>
+<h2 id="rq8-independent-discrimination">RQ8 — Independent discrimination</h2>
+<p>Can an RTT-derived prediction be fixed before evaluation and produce a measurable result different from the conventional engineering prediction?</p>
+<hr>
+<h1 id="4-before-after-rtt-awareness-check">4. Before / After RTT Awareness Check</h1>
+<h2 id="before">Before</h2>
+<p>The engineering system contains:</p>
+<ul>
+<li>a superconducting coil;</li>
+<li>controlled electrical excitation;</li>
+<li>cryogenic conditions;</li>
+<li>electromagnetic loading;</li>
+<li>structural response;</li>
+<li>instrumentation;</li>
+<li>model prediction;</li>
+<li>observed deformation;</li>
+<li>comparison against prediction.</li>
+</ul>
+<p>This sequence is already explicable through conventional engineering.</p>
+<p>Therefore:</p>
+<p><strong>RTT relevance:</strong> possible structural analogy<br>
+<strong>RTT explanatory status:</strong> undeclared<br>
+<strong>Unique RTT prediction:</strong> none established</p>
+<hr>
+<h2 id="after-structural-mapping">After structural mapping</h2>
+<p>The same sequence may be represented as:</p>
+<p>[
+\text{regime establishment}
+\rightarrow
+\text{controlled forcing}
+\rightarrow
+\text{substrate response}
+\rightarrow
+\text{observation}
+\leftrightarrow
+\text{prediction}
+\rightarrow
+\text{residual}
+]</p>
+<p>followed by optional analysis of:</p>
+<p>[
+{
+\text{coherence},
+\text{drift},
+\text{boundedness},
+\text{regime}
+}
+]</p>
+<p>This is an analytical reorganization.</p>
+<p>It is not yet a new physical law.</p>
+<h3 id="alignment-result">Alignment result</h3>
+<p><strong>coherence = maintained</strong></p>
+<p><strong>drift = bounded as analytical posture</strong></p>
+<p><strong>paradox = structural</strong></p>
+<p><strong>resonance = undeclared</strong></p>
+<p><strong>RTT = analytical/test framework, not asserted mechanism</strong></p>
+<hr>
+<h1 id="5-engineering-system">5. Engineering System</h1>
+<p>Let the analyzed physical system be:</p>
+<p>[
+\mathcal{S}_{ITER}
+=
+{
+\text{coil},
+\text{case},
+\text{supports},
+\text{joints},
+\text{feeders},
+\text{cryogenics},
+\text{vacuum},
+\text{power},
+\text{instrumentation},
+\text{control}
+}
+]</p>
+<p>The exact boundary must be declared for each quantitative test.</p>
+<p>The system boundary matters because the coil alone does not determine every observed response.</p>
+<p>Support structure, interfaces, material properties, cryogenic state, electrical connections, instrumentation, and boundary conditions can all affect the comparison between prediction and observation.</p>
+<hr>
+<h1 id="6-evidence-classes">6. Evidence Classes</h1>
+<p>Every variable used in the study receives an evidence classification.</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Controlled</strong></td>
+<td>Intentionally imposed or maintained</td>
+</tr>
+<tr>
+<td><strong>Measured</strong></td>
+<td>Directly obtained through instrumentation</td>
+</tr>
+<tr>
+<td><strong>Derived</strong></td>
+<td>Calculated from measurements using a declared model</td>
+</tr>
+<tr>
+<td><strong>Proxy</strong></td>
+<td>RTT-oriented quantity tied to engineering measurements or models</td>
+</tr>
+<tr>
+<td><strong>Unknown</strong></td>
+<td>Required information not available for the analysis</td>
+</tr>
+</tbody>
+</table>
+<p>A change of notation does not change evidence class.</p>
+<p>Therefore:</p>
+<p>[
+\text{Proxy}
+\xrightarrow{\text{rename}}
+\text{Proxy}
+]</p>
+<p>not:</p>
+<p>[
+\text{Proxy}
+\xrightarrow{\text{rename}}
+\text{Measured}
+]</p>
+<hr>
+<h1 id="7-engineering-state">7. Engineering State</h1>
+<p>Define:</p>
+<p>[
+\mathbf{x}_{ITER}(t)
+=
+[
+I(t),
+T(t),
+V_e(t),
+R_j(t),
+\mathbf{B}(t),
+\mathbf{u}(t),
+\boldsymbol{\varepsilon}(t),
+\boldsymbol{\sigma}(t)
+]
+]</p>
+<p>where:</p>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(I(t))</td>
+<td>Coil current</td>
+</tr>
+<tr>
+<td>(T(t))</td>
+<td>Thermal state</td>
+</tr>
+<tr>
+<td>(V_e(t))</td>
+<td>Electrical voltage</td>
+</tr>
+<tr>
+<td>(R_j(t))</td>
+<td>Joint resistance</td>
+</tr>
+<tr>
+<td>(\mathbf{B}(t))</td>
+<td>Magnetic state</td>
+</tr>
+<tr>
+<td>(\mathbf{u}(t))</td>
+<td>Structural displacement</td>
+</tr>
+<tr>
+<td>(\boldsymbol{\varepsilon}(t))</td>
+<td>Strain</td>
+</tr>
+<tr>
+<td>(\boldsymbol{\sigma}(t))</td>
+<td>Stress</td>
+</tr>
+</tbody>
+</table>
+<p>Not every variable must be directly measured.</p>
+<p>Some may be model-derived.</p>
+<p>That distinction must remain visible throughout the analysis.</p>
+<hr>
+<h1 id="8-forcing">8. Forcing</h1>
+<p>Define a forcing vector:</p>
+<p>[
+\mathbf{q}(t)
+=
+[
+I_{\mathrm{cmd}}(t),
+\dot{I}<em _mathrm_cryo>{\mathrm{cmd}}(t),
+q</em>(t),
+p_{\mathrm{env}}(t),
+\mathbf{b}(t)
+]
+]}</p>
+<p>representing controlled electrical, thermal/environmental, and structural boundary conditions.</p>
+<p>The current is an important forcing variable, but the study does not treat it as the only input governing the response.</p>
+<hr>
+<h1 id="9-engineering-coupling">9. Engineering Coupling</h1>
+<p>A simplified engineering pathway is:</p>
+<p>[
+I
+\rightarrow
+\mathbf{B}
+\rightarrow
+\mathbf{L}_{EM}
+\rightarrow
+\mathbf{u}
+]</p>
+<p>or more explicitly:</p>
+<p>[
+I
+\xrightarrow{\mathcal{K}<em B_rightarrow L>{I\rightarrow B}}
+\mathbf{B}
+\xrightarrow{\mathcal{K}</em>
+\mathbf{L}}<em L_rightarrow u>{EM}
+\xrightarrow{\mathcal{K}</em>
+\mathbf{u}
+]}</p>
+<p>This is an engineering causal chain.</p>
+<p>Using RTT-compatible operator notation does not turn it into an RTT-specific physical law.</p>
+<hr>
+<h1 id="10-observation-and-prediction">10. Observation and Prediction</h1>
+<p>Let:</p>
+<p>[
+\mathbf{y}(t)
+]</p>
+<p>denote the measured response and:</p>
+<p>[
+\widehat{\mathbf{y}}(t)
+]</p>
+<p>the conventional engineering prediction.</p>
+<p>The observer is explicitly modeled:</p>
+<p>[
+\mathbf{y}(t)
+=
+\mathcal{H}_{\mathcal{O}}
+[\mathbf{x}(t)]
++
+\boldsymbol{\eta}(t)
+]</p>
+<p>where:</p>
+<ul>
+<li>(\mathcal{H}_{\mathcal{O}}) is the observation operator;</li>
+<li>(\boldsymbol{\eta}(t)) represents noise, error, and unresolved effects.</li>
+</ul>
+<p>Therefore:</p>
+<p>[
+\mathbf{y}(t)
+\neq
+\mathbf{x}(t)
+]</p>
+<p>in general.</p>
+<p>What is measured is not automatically the complete physical state.</p>
+<hr>
+<h1 id="11-residual">11. Residual</h1>
+<p>Define:</p>
+<p>[
+\mathbf{e}(t)
+=
+\mathbf{y}(t)
+-
+\widehat{\mathbf{y}}(t)
+]</p>
+<p>For displacement:</p>
+<p>[
+\mathbf{e}<em obs>{u}(t)
+=
+\mathbf{u}</em>(t)
+-
+\mathbf{u}_{pred}(t)
+]</p>
+<p>For strain:</p>
+<p>[
+\mathbf{e}<em obs>{\varepsilon}(t)
+=
+\boldsymbol{\varepsilon}</em>(t)
+-
+\boldsymbol{\varepsilon}_{pred}(t)
+]</p>
+<p>The residual is central because it preserves the difference between observation and prediction.</p>
+<p>An RTT score must never hide that difference.</p>
+<hr>
+<h1 id="12-uncertainty">12. Uncertainty</h1>
+<p>Let:</p>
+<p>[
+\mathbf{\Sigma}_{obs}(t)
+]</p>
+<p>represent observation uncertainty and:</p>
+<p>[
+\mathbf{\Sigma}_{mod}(t)
+]</p>
+<p>model uncertainty.</p>
+<p>Where independence is justified:</p>
+<p>[
+\mathbf{\Sigma}<em obs>{e}(t)
+=
+\mathbf{\Sigma}</em>(t)
++
+\mathbf{\Sigma}_{mod}(t)
+]</p>
+<p>An uncertainty-normalized residual may then be defined as:</p>
+<p>[
+d_M(t)
+=
+\sqrt{
+\mathbf{e}(t)^T
+\mathbf{\Sigma}_{e}(t)^{-1}
+\mathbf{e}(t)
+}
+]</p>
+<p>provided the covariance model is defined and usable.</p>
+<p>Missing uncertainty means:</p>
+<p>[
+\mathsf{Unknown}
+]</p>
+<p>not:</p>
+<p>[
+0
+]</p>
+<hr>
+<h1 id="13-rtt-structural-mapping">13. RTT Structural Mapping</h1>
+<p>The provisional RTT mapping is:</p>
+<p>[
+\boxed{
+\mathbf{q}(t)
+\rightarrow
+\mathbf{x}(t)
+\rightarrow
+\mathbf{y}(t)
+\leftrightarrow
+\widehat{\mathbf{y}}(t)
+\rightarrow
+\mathbf{e}(t)
+\rightarrow
+{
+\mathcal{C}<em adm>{RTT},
+D,
+\Omega</em>,
+\rho
+}
+}
+]</p>
+<p>In plain language:</p>
+<blockquote>
+<p>Controlled conditions act on the engineering system. The system responds. Instruments observe part of that response. The observations are compared with conventional predictions. The residual and its behavior provide the measurable basis for possible RTT coherence, drift, boundedness, and regime analysis.</p>
+</blockquote>
+<hr>
+<h1 id="14-coherence">14. Coherence</h1>
+<p>Coherence is defined relationally.</p>
+<p>It is not an intrinsic label meaning that a system is simply “coherent.”</p>
+<p>A provisional realization is:</p>
+<p>[
+\mathcal{C}<em _rho_t_>{RTT}(t)
+=
+\exp
+\left[
+-\frac{1}{2}
+\mathbf{e}(t)^T
+\mathbf{W}</em>
+\mathbf{e}(t)
+\right]
+]</p>
+<p>where:</p>
+<p>[
+\mathbf{W}_{\rho}
+\succeq 0
+]</p>
+<p>is a declared normalization and weighting matrix.</p>
+<p>Use of this quantity requires:</p>
+<ol>
+<li>defined engineering variables;</li>
+<li>consistent normalization;</li>
+<li>independently declared weights;</li>
+<li>uncertainty treatment;</li>
+<li>fixed evaluation thresholds.</li>
+</ol>
+<p>This is an RTT analytical proxy.</p>
+<p>It is not an ITER-defined engineering metric.</p>
+<hr>
+<h1 id="15-drift">15. Drift</h1>
+<p>Define residual drift:</p>
+<p>[
+\mathbf{D}_e(t)
+=
+\frac{d\mathbf{e}(t)}{dt}
+]</p>
+<p>A normalized form may be:</p>
+<p>[
+D_n(t)
+=
+\left|
+\frac{d\widetilde{\mathbf{e}}(t)}{dt}
+\right|_W
+]</p>
+<p>Drift does not mean ordinary state change.</p>
+<p>A system responding predictably to a changing current is changing, but not necessarily drifting.</p>
+<p>For this study:</p>
+<blockquote>
+<p><strong>Drift means change in the relationship to the declared reference trajectory or bounded regime.</strong></p>
+</blockquote>
+<hr>
+<h1 id="16-boundedness">16. Boundedness</h1>
+<p>Define a regime-dependent admissible state:</p>
+<p>[
+\Omega_{adm}(\rho)
+=
+{
+\mathbf{x}
+:
+\mathbf{g}_{\rho}(\mathbf{x})
+\leq
+\mathbf{0}
+}
+]</p>
+<p>A system is bounded over the study interval if:</p>
+<p>[
+\mathbf{x}(t)
+\in
+\Omega_{adm}(\rho(t))
+]</p>
+<p>for all relevant (t).</p>
+<p>No reported anomaly is not sufficient to establish boundedness.</p>
+<p>The limits and measurements must be known.</p>
+<hr>
+<h1 id="17-operating-regimes">17. Operating Regimes</h1>
+<p>Candidate regimes include:</p>
+<p>[
+\rho(t)
+\in
+{
+\rho_{\mathrm{ambient}},
+\rho_{\mathrm{cooldown}},
+\rho_{\mathrm{superconducting}},
+\rho_{\mathrm{ramp}},
+\rho_{\mathrm{hold}},
+\rho_{\mathrm{discharge}},
+\rho_{\mathrm{recovery}},
+\rho_{\mathrm{fault}}
+}
+]</p>
+<p>A transition occurs when:</p>
+<p>[
+\rho(t_k^-)
+\neq
+\rho(t_k^+)
+]</p>
+<p>Regime boundaries should come from:</p>
+<ul>
+<li>control states;</li>
+<li>declared thresholds;</li>
+<li>event logs;</li>
+<li>measurable physical conditions.</li>
+</ul>
+<p>They should not be invented retrospectively to make a pattern appear meaningful.</p>
+<hr>
+<h1 id="18-resonance-boundary">18. Resonance Boundary</h1>
+<p>The term <strong>resonance</strong> receives special protection in this study.</p>
+<p>It may not be inferred merely from:</p>
+<ul>
+<li>large current;</li>
+<li>superconductivity;</li>
+<li>magnetic field strength;</li>
+<li>deformation;</li>
+<li>periodicity;</li>
+<li>stability;</li>
+<li>agreement with a model.</li>
+</ul>
+<p>A physical resonance claim requires a suitable dynamic or frequency-domain discriminant.</p>
+<p>An RTT resonance claim likewise requires a declared discriminant capable of separating a proposed resonant relationship from a reasonable non-resonant explanation.</p>
+<p>Until then:</p>
+<p>[
+R
+=
+\mathsf{Undeclared}
+]</p>
+<p>for empirical resonance claims.</p>
+<hr>
+<h1 id="19-formal-axiom-set">19. Formal Axiom Set</h1>
+<p>The case study adopts A0–A23 from the source analysis as methodological constraints.</p>
+<p>They can be grouped into six functional families.</p>
+<h2 id="physical-and-system-boundaries">Physical and system boundaries</h2>
+<ul>
+<li><strong>A0 — Physical Primacy</strong></li>
+<li><strong>A1 — Bounded System Identity</strong></li>
+<li><strong>A5 — Observer Separation</strong></li>
+</ul>
+<h2 id="rtt-representation">RTT representation</h2>
+<ul>
+<li><strong>A2 — Triadic Field Representation</strong></li>
+<li><strong>A3 — Operational Mapping</strong></li>
+<li><strong>A8 — Operator Closure</strong></li>
+<li><strong>A9 — Coupling Requires a Declared Channel</strong></li>
+</ul>
+<h2 id="evidence-discipline">Evidence discipline</h2>
+<ul>
+<li><strong>A4 — Evidence-State Preservation</strong></li>
+<li><strong>A19 — Uncertainty Propagation</strong></li>
+<li><strong>A20 — Dimensional Consistency</strong></li>
+</ul>
+<h2 id="time-and-regime">Time and regime</h2>
+<ul>
+<li><strong>A6 — Temporal Ordering</strong></li>
+<li><strong>A7 — Regime Dependence</strong></li>
+<li><strong>A13 — Drift is Relative Change</strong></li>
+<li><strong>A14 — Boundedness is Constraint Relative</strong></li>
+</ul>
+<h2 id="claim-discipline">Claim discipline</h2>
+<ul>
+<li><strong>A10 — Coherence is Relational</strong></li>
+<li><strong>A11 — Resonance Requires Discrimination</strong></li>
+<li><strong>A12 — Resonant-Time Triad Admissibility</strong></li>
+<li><strong>A15 — Alignment is Not Identity</strong></li>
+<li><strong>A22 — Minimum-Claim Principle</strong></li>
+</ul>
+<h2 id="testing-discipline">Testing discipline</h2>
+<ul>
+<li><strong>A16 — Prediction Precedes Evaluation</strong></li>
+<li><strong>A17 — Independent Discrimination</strong></li>
+<li><strong>A18 — Falsifiability</strong></li>
+<li><strong>A21 — Null Preservation</strong></li>
+<li><strong>A23 — Revision Under Evidence</strong></li>
+</ul>
+<p>The full formal statements remain part of the study lineage and may be retained in an appendix if the complete axiom definitions are needed.</p>
+<hr>
+<h1 id="20-derived-invariants">20. Derived Invariants</h1>
+<p>Five invariants govern every analysis.</p>
+<h2 id="i-provenance">I — Provenance</h2>
+<p>Every quantitative RTT variable must trace to:</p>
+<p>[
+\text{control}
+\lor
+\text{measurement}
+\lor
+\text{derived model quantity}
+\lor
+\text{declared proxy}
+]</p>
+<p>Otherwise:</p>
+<p>[
+z=\mathsf{Unknown}
+]</p>
+<hr>
+<h2 id="ii-no-semantic-promotion">II — No semantic promotion</h2>
+<p>Renaming does not improve evidence status.</p>
+<hr>
+<h2 id="iii-no-post-hoc-prediction">III — No post-hoc prediction</h2>
+<p>If an observation was seen before the hypothesis was constructed, that relationship is interpretation, not prospective prediction.</p>
+<hr>
+<h2 id="iv-residual-visibility">IV — Residual visibility</h2>
+<p>The difference:</p>
+<p>[
+\mathbf{e}
+=
+\mathbf{y}
+-
+\widehat{\mathbf{y}}
+]</p>
+<p>must remain inspectable.</p>
+<hr>
+<h2 id="v-null-retention">V — Null retention</h2>
+<p>Until discriminating evidence exists, conventional explanations remain active.</p>
+<hr>
+<h1 id="21-hypothesis-classes">21. Hypothesis Classes</h1>
+<p>The 18 study hypotheses are separated into four analytical classes plus negative controls.</p>
+<h2 id="class-i-mapping">Class I — Mapping</h2>
+<ul>
+<li><strong>H1 — Operational Mapping Completeness</strong></li>
+<li><strong>H2 — Evidence-Lineage Preservation</strong></li>
+<li><strong>H3 — Observer Sufficiency</strong></li>
+</ul>
+<p>These establish whether quantitative RTT evaluation is legitimate.</p>
+<hr>
+<h2 id="class-ii-structural-response">Class II — Structural response</h2>
+<ul>
+<li><strong>H4 — Regime Segmentation</strong></li>
+<li><strong>H5 — Bounded Response</strong></li>
+<li><strong>H6 — Model-Observation Coherence</strong></li>
+<li><strong>H7 — Residual Drift</strong></li>
+<li><strong>H8 — Recovery</strong></li>
+</ul>
+<p>These test measurable structure in the coil response.</p>
+<hr>
+<h2 id="class-iii-comparative-utility">Class III — Comparative utility</h2>
+<ul>
+<li><strong>H9 — RTT Regime-Detection Advantage</strong></li>
+<li><strong>H10 — RTT Anomaly-Detection Advantage</strong></li>
+<li><strong>H11 — Cross-Ramp Generalization</strong></li>
+<li><strong>H12 — Cross-Coil Generalization</strong></li>
+</ul>
+<p>These ask whether RTT organization adds useful analytical information beyond a declared baseline.</p>
+<hr>
+<h2 id="class-iv-discriminating-rtt-tests">Class IV — Discriminating RTT tests</h2>
+<ul>
+<li><strong>H13 — Residual-Transition Prediction</strong></li>
+<li><strong>H14 — Residual Geometry</strong></li>
+<li><strong>H15 — Resonant-Time Triad</strong></li>
+<li><strong>H16 — Independent RTT Prediction</strong></li>
+</ul>
+<p>These are the strongest hypotheses.</p>
+<p>Only these can provide direct evidence for an independent RTT contribution when tested prospectively.</p>
+<hr>
+<h2 id="negative-controls">Negative controls</h2>
+<ul>
+<li><strong>H17 — No Semantic Resonance</strong></li>
+<li><strong>H18 — No Post-Hoc Predictive Promotion</strong></li>
+</ul>
+<p>These remain active throughout the study.</p>
+<hr>
+<h1 id="22-methods-and-results-table">22. Methods and Results Table</h1>
+<p>No empirical RTT result should be entered until its corresponding data and evaluation requirements have been satisfied.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Question</th>
+<th>Method</th>
+<th>Main Measure</th>
+<th>Current Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>H1</strong></td>
+<td>Are RTT variables operationally mapped?</td>
+<td>Audit every quantitative RTT variable</td>
+<td>Mapping completeness</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H2</strong></td>
+<td>Is evidence lineage preserved?</td>
+<td>Trace inputs through all transformations</td>
+<td>Provenance integrity</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H3</strong></td>
+<td>Can instrumentation test the claim?</td>
+<td>Compare required and available resolution</td>
+<td>Sensitivity, timing, uncertainty</td>
+<td><strong>Data dependent</strong></td>
+</tr>
+<tr>
+<td><strong>H4</strong></td>
+<td>Are operating regimes measurably distinct?</td>
+<td>Compare preregistered response relations by regime</td>
+<td>Regime-specific response</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H5</strong></td>
+<td>Does the system remain bounded?</td>
+<td>Compare measured state with declared limits</td>
+<td>Minimum constraint margin</td>
+<td><strong>Data dependent</strong></td>
+</tr>
+<tr>
+<td><strong>H6</strong></td>
+<td>Does measured response match the engineering model?</td>
+<td>Evaluate uncertainty-aware residual</td>
+<td>(d_M(t)), residual distribution</td>
+<td><strong>Data dependent</strong></td>
+</tr>
+<tr>
+<td><strong>H7</strong></td>
+<td>Does residual drift during hold?</td>
+<td>Measure residual change through time</td>
+<td>(D_n(t))</td>
+<td><strong>Data dependent</strong></td>
+</tr>
+<tr>
+<td><strong>H8</strong></td>
+<td>Does the system recover after discharge?</td>
+<td>Compare recovery trajectory with reference</td>
+<td>Recovery error</td>
+<td><strong>Data dependent</strong></td>
+</tr>
+<tr>
+<td><strong>H9</strong></td>
+<td>Does RTT detect regime changes better?</td>
+<td>Held-out comparison with baseline detector</td>
+<td>Transition error</td>
+<td><strong>Future test</strong></td>
+</tr>
+<tr>
+<td><strong>H10</strong></td>
+<td>Does RTT improve anomaly detection?</td>
+<td>Compare RTT score with residual baseline</td>
+<td>Detection performance</td>
+<td><strong>Future test</strong></td>
+</tr>
+<tr>
+<td><strong>H11</strong></td>
+<td>Does the mapping generalize across ramps?</td>
+<td>Train on one set, test on unseen ramps</td>
+<td>Held-out performance</td>
+<td><strong>Future test</strong></td>
+</tr>
+<tr>
+<td><strong>H12</strong></td>
+<td>Does the mapping generalize across coils?</td>
+<td>Transfer fixed mapping to another coil</td>
+<td>Cross-coil performance</td>
+<td><strong>Future test</strong></td>
+</tr>
+<tr>
+<td><strong>H13</strong></td>
+<td>Can RTT identify a transition earlier?</td>
+<td>Preregister transition rule and test held-out events</td>
+<td>Lead interval</td>
+<td><strong>Future preregistration</strong></td>
+</tr>
+<tr>
+<td><strong>H14</strong></td>
+<td>Does RTT predict residual geometry?</td>
+<td>Compare preregistered geometries on held-out data</td>
+<td>Geometry error</td>
+<td><strong>Exploratory</strong></td>
+</tr>
+<tr>
+<td><strong>H15</strong></td>
+<td>Is a resonant-time triad testable?</td>
+<td>Fit and test (f_R,\tau_R,Q_R) from dynamic data</td>
+<td>Modal prediction</td>
+<td><strong>Not yet testable</strong></td>
+</tr>
+<tr>
+<td><strong>H16</strong></td>
+<td>Does RTT make a better independent prediction?</td>
+<td>Compare frozen RTT and engineering predictions</td>
+<td>Prediction error</td>
+<td><strong>Not yet specified</strong></td>
+</tr>
+<tr>
+<td><strong>H17</strong></td>
+<td>Is resonance terminology controlled?</td>
+<td>Audit every resonance classification</td>
+<td>Independent discriminant present</td>
+<td><strong>Immediately auditable</strong></td>
+</tr>
+<tr>
+<td><strong>H18</strong></td>
+<td>Are predictions genuinely prospective?</td>
+<td>Compare registration and outcome-access records</td>
+<td>Evidential sequence</td>
+<td><strong>Immediately auditable</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="23-result-states">23. Result States</h1>
+<p>Every empirical result receives one of these states:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Proposed</strong></td>
+<td>Hypothesis defined but test eligibility not established</td>
+</tr>
+<tr>
+<td><strong>Eligible</strong></td>
+<td>Required data and comparator exist</td>
+</tr>
+<tr>
+<td><strong>Preregistered</strong></td>
+<td>Prediction and rules frozen before evaluation</td>
+</tr>
+<tr>
+<td><strong>Supported</strong></td>
+<td>Preregistered support criterion satisfied</td>
+</tr>
+<tr>
+<td><strong>Not Supported</strong></td>
+<td>Criterion not satisfied</td>
+</tr>
+<tr>
+<td><strong>Inconclusive</strong></td>
+<td>Evidence could not discriminate</td>
+</tr>
+<tr>
+<td><strong>Replicated</strong></td>
+<td>Supported result repeated independently</td>
+</tr>
+</tbody>
+</table>
+<p>These states are not interchangeable.</p>
+<p>In particular:</p>
+<p>[
+\mathsf{NotSupported}
+\neq
+\mathsf{FrameworkFalsified}
+]</p>
+<p>and:</p>
+<p>[
+\mathsf{Supported}
+\neq
+\mathsf{FrameworkValidated}
+]</p>
+<hr>
+<h1 id="24-minimum-dataset">24. Minimum Dataset</h1>
+<p>A quantitative analysis requires, where applicable:</p>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Required content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Current</td>
+<td>(I(t)), ramps, holds, discharge</td>
+</tr>
+<tr>
+<td>Temperature</td>
+<td>Locations, (T(t)), calibration, uncertainty</td>
+</tr>
+<tr>
+<td>Voltage</td>
+<td>Channels, sampling, (V_e(t))</td>
+</tr>
+<tr>
+<td>Joints</td>
+<td>Resistance measurements and uncertainty</td>
+</tr>
+<tr>
+<td>Structure</td>
+<td>Displacement and strain by time and location</td>
+</tr>
+<tr>
+<td>Predictions</td>
+<td>Predicted displacement, strain, stress</td>
+</tr>
+<tr>
+<td>Geometry</td>
+<td>Sensor and model coordinates</td>
+</tr>
+<tr>
+<td>Boundary conditions</td>
+<td>Supports, restraints, interfaces</td>
+</tr>
+<tr>
+<td>Limits</td>
+<td>Declared tolerances and safety boundaries</td>
+</tr>
+<tr>
+<td>Events</td>
+<td>Regime transitions, alarms, interventions</td>
+</tr>
+<tr>
+<td>Uncertainty</td>
+<td>Sensor, model, alignment, transformation uncertainty</td>
+</tr>
+</tbody>
+</table>
+<p>Without these data, the framework remains a structural template rather than a completed quantitative evaluation.</p>
+<hr>
+<h1 id="25-primary-evaluation-order">25. Primary Evaluation Order</h1>
+<p>The hypotheses should be evaluated in stages.</p>
+<h2 id="stage-1-is-the-mapping-legitimate">Stage 1 — Is the mapping legitimate?</h2>
+<p>[
+H_1
+\rightarrow
+H_2
+\rightarrow
+H_3
+]</p>
+<p>If these fail, quantitative RTT testing stops.</p>
+<hr>
+<h2 id="stage-2-is-measurable-structural-organization-present">Stage 2 — Is measurable structural organization present?</h2>
+<p>[
+H_4
+\rightarrow
+H_5
+\rightarrow
+H_6
+\rightarrow
+H_7
+\rightarrow
+H_8
+]</p>
+<p>These establish structural compatibility.</p>
+<hr>
+<h2 id="stage-3-does-rtt-add-analytical-utility">Stage 3 — Does RTT add analytical utility?</h2>
+<p>[
+H_9
+\rightarrow
+H_{10}
+\rightarrow
+H_{11}
+\rightarrow
+H_{12}
+]</p>
+<hr>
+<h2 id="stage-4-does-rtt-make-a-distinct-prediction">Stage 4 — Does RTT make a distinct prediction?</h2>
+<p>[
+H_{13}
+\rightarrow
+H_{14}
+\rightarrow
+H_{15}
+\rightarrow
+H_{16}
+]</p>
+<hr>
+<h2 id="continuous-controls">Continuous controls</h2>
+<p>[
+H_{17}
+\quad
+H_{18}
+]</p>
+<p>remain active throughout all stages.</p>
+<hr>
+<h1 id="26-formal-claim-ladder">26. Formal Claim Ladder</h1>
+<p>The permitted evidence progression is:</p>
+<p>[
+L_0=\text{Observed}
+]</p>
+<p>[
+L_1=\text{RTT Representable}
+]</p>
+<p>[
+L_2=\text{Structurally Aligned}
+]</p>
+<p>[
+L_3=\text{Quantitatively Operationalized}
+]</p>
+<p>[
+L_4=\text{Discriminating Prediction}
+]</p>
+<p>[
+L_5=\text{Prospectively Supported}
+]</p>
+<p>[
+L_6=\text{Independently Replicated}
+]</p>
+<p>No level automatically implies the next:</p>
+<p>[
+L_n
+\not\Rightarrow
+L_{n+1}
+]</p>
+<h3 id="current-classification">Current classification</h3>
+<p>[
+\boxed{
+L_2
+=
+\text{Structurally Aligned}
+}
+]</p>
+<p>Parts of L3 have been defined methodologically but have not been established empirically from a complete measurement dataset.</p>
+<hr>
+<h1 id="27-decision-boundary">27. Decision Boundary</h1>
+<p>The study recognizes four major outcomes.</p>
+<h2 id="outcome-1-mapping-failure">Outcome 1 — Mapping failure</h2>
+<p>If H1, H2, or H3 fails, quantitative RTT evaluation is not justified.</p>
+<hr>
+<h2 id="outcome-2-structural-compatibility">Outcome 2 — Structural compatibility</h2>
+<p>If the mapping succeeds and measured behavior can be coherently represented, the result may be classified:</p>
+<p>[
+\mathsf{RTT\text{-}StructurallyCompatible}
+]</p>
+<p>This does not establish an independent RTT effect.</p>
+<hr>
+<h2 id="outcome-3-analytical-utility">Outcome 3 — Analytical utility</h2>
+<p>If a comparative test such as H9–H12 is prospectively supported:</p>
+<p>[
+\mathsf{RTT\text{-}AnalyticalUtility}
+]</p>
+<p>may be claimed within the tested scope.</p>
+<hr>
+<h2 id="outcome-4-independent-predictive-support">Outcome 4 — Independent predictive support</h2>
+<p>If a preregistered discriminating test such as H13–H16 succeeds:</p>
+<p>[
+\mathsf{RTT\text{-}ProspectivelySupported}
+]</p>
+<p>may be claimed for that particular hypothesis and test.</p>
+<p>Independent replication would still be required for a stronger claim.</p>
+<hr>
+<h1 id="28-preregistration-rule">28. Preregistration Rule</h1>
+<p>The evidential order is:</p>
+<p>[
+\boxed{
+\text{Axiom}
+\rightarrow
+\text{Hypothesis}
+\rightarrow
+\text{Operationalization}
+\rightarrow
+\text{Prediction}
+\rightarrow
+\text{Freeze}
+\rightarrow
+\text{Observation}
+\rightarrow
+\text{Evaluation}
+\rightarrow
+\text{Conclusion}
+}
+]</p>
+<p>It is explicitly not:</p>
+<p>[
+\boxed{
+\text{Observation}
+\rightarrow
+\text{Pattern}
+\rightarrow
+\text{RTT reinterpretation}
+\rightarrow
+\text{prediction claim}
+}
+]</p>
+<p>An unexpected observation may generate the next hypothesis.</p>
+<p>It may not rewrite the hypothesis that produced it.</p>
+<hr>
+<h1 id="29-preregistration-freeze-record">29. Preregistration Freeze Record</h1>
+<p>Before any prospective RTT evaluation, record:</p>
+<ul>
+<li>Study ID</li>
+<li>Hypothesis ID</li>
+<li>Hypothesis version</li>
+<li>Registration timestamp</li>
+<li>Dataset identifier</li>
+<li>Dataset hash, where available</li>
+<li>Analysis/code version</li>
+<li>Primary endpoint</li>
+<li>RTT prediction</li>
+<li>Conventional prediction</li>
+<li>Discrimination threshold</li>
+<li>Acceptance criterion</li>
+<li>Non-support criterion</li>
+<li>Inconclusive criterion</li>
+<li>Preprocessing rules</li>
+<li>Uncertainty treatment</li>
+<li>Comparator</li>
+<li>Held-out evaluation set</li>
+</ul>
+<h3 id="freeze-declaration">Freeze declaration</h3>
+<blockquote>
+<p>The hypothesis, RTT operators, input variables, preprocessing rules, comparator, prediction, uncertainty treatment, evaluation metric, and decision thresholds are frozen before evaluation of the designated held-out outcome.</p>
+<p>Any subsequent modification will be recorded as a deviation and will not be represented as part of the original prospective test.</p>
+</blockquote>
+<hr>
+<h1 id="30-negative-controls">30. Negative Controls</h1>
+<h2 id="semantic-resonance-control">Semantic resonance control</h2>
+<p>Do not classify a result as resonance solely because it shows:</p>
+<ul>
+<li>large current;</li>
+<li>strong magnetic field;</li>
+<li>superconductivity;</li>
+<li>periodic behavior;</li>
+<li>stability;</li>
+<li>model agreement.</li>
+</ul>
+<p>A resonance claim requires an independent discriminant.</p>
+<hr>
+<h2 id="post-hoc-prediction-control">Post-hoc prediction control</h2>
+<p>Any relationship constructed after seeing the evaluation outcome is:</p>
+<p>[
+\mathsf{Exploratory}
+]</p>
+<p>or:</p>
+<p>[
+\mathsf{PostHoc}
+]</p>
+<p>not:</p>
+<p>[
+\mathsf{ProspectivePrediction}
+]</p>
+<hr>
+<h1 id="31-falsification">31. Falsification</h1>
+<p>A useful RTT hypothesis must be able to fail.</p>
+<p>For hypothesis (H), there must exist some admissible observation:</p>
+<p>[
+y_f
+]</p>
+<p>such that:</p>
+<p>[
+y_f
+\Rightarrow
+\neg H
+]</p>
+<p>or materially weakens (H) under the declared rule.</p>
+<p>If every possible outcome is reinterpreted as RTT-compatible, the hypothesis has no discriminating empirical content.</p>
+<p>No definition of coherence, resonance, drift, alignment, or regime may be revised after the outcome solely to preserve a preferred result.</p>
+<hr>
+<h1 id="32-permitted-claims">32. Permitted Claims</h1>
+<h2 id="if-structurally-compatible">If structurally compatible</h2>
+<blockquote>
+<p>The ITER test can be represented consistently through the declared RTT structural mapping.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>ITER validates RTT.</p>
+</blockquote>
+<hr>
+<h2 id="if-a-comparative-test-succeeds">If a comparative test succeeds</h2>
+<blockquote>
+<p>The preregistered RTT method provided analytical utility relative to the specified comparator under the tested conditions.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>RTT replaces the engineering model.</p>
+</blockquote>
+<hr>
+<h2 id="if-a-discriminating-test-succeeds">If a discriminating test succeeds</h2>
+<blockquote>
+<p>The preregistered RTT hypothesis was prospectively supported for the specified system, variables, regime, and evaluation rule.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>RTT is generally validated.</p>
+</blockquote>
+<hr>
+<h2 id="if-a-test-is-not-supported">If a test is not supported</h2>
+<blockquote>
+<p>The preregistered RTT hypothesis was not supported under the specified conditions.</p>
+</blockquote>
+<p>This is a valid scientific result.</p>
+<hr>
+<h2 id="if-evidence-is-insufficient">If evidence is insufficient</h2>
+<blockquote>
+<p>The available data could not discriminate the RTT hypothesis from the comparator.</p>
+</blockquote>
+<p>This is <strong>inconclusive</strong>, not support and not falsification.</p>
+<hr>
+<h1 id="33-limitations">33. Limitations</h1>
+<p>The present study has important limitations.</p>
+<ol>
+<li>Publicly described engineering results do not provide every time series required for quantitative RTT evaluation.</li>
+<li>The detailed observation and uncertainty models required for several hypotheses remain data dependent.</li>
+<li>Proposed RTT coherence and drift functions are analytical constructions unless independently validated.</li>
+<li>Structural correspondence between engineering relationships and RTT terminology does not establish a common physical mechanism.</li>
+<li>The resonant-time triad cannot be evaluated without suitable dynamic or modal data.</li>
+<li>Comparative RTT tests require declared baseline methods.</li>
+<li>Prospective support requires held-out data not used to construct the tested relationship.</li>
+<li>General claims require independent replication.</li>
+</ol>
+<hr>
+<h1 id="34-current-study-judgment">34. Current Study Judgment</h1>
+<p>The strongest defensible conclusion at this stage is:</p>
+<p>[
+\boxed{
+\text{The ITER coil case supports construction of testable RTT hypotheses.}
+}
+]</p>
+<p>The current material does <strong>not</strong> establish:</p>
+<p>[
+\boxed{
+\text{a measured RTT resonance}
+}
+]</p>
+<p>and does not establish:</p>
+<p>[
+\boxed{
+\text{an independently supported RTT prediction}
+}
+]</p>
+<p>The scientific opportunity lies precisely in that gap.</p>
+<p>The engineering case provides a well-structured environment containing:</p>
+<p>[
+\text{forcing}
+\rightarrow
+\text{response}
+\rightarrow
+\text{measurement}
+\rightarrow
+\text{prediction comparison}
+]</p>
+<p>RTT can organize that structure.</p>
+<p>The next scientific step is to determine whether it can do more than organize it.</p>
+<hr>
+<h1 id="35-final-structural-awareness-statement">35. Final Structural Awareness Statement</h1>
+<p>The study therefore preserves the following order:</p>
+<p>[
+\boxed{
+\text{Engineering Ground Truth}
+\rightarrow
+\text{Structural Mapping}
+\rightarrow
+\text{Operational Definition}
+\rightarrow
+\text{Testable Hypothesis}
+\rightarrow
+\text{Preregistration}
+\rightarrow
+\text{Measurement}
+\rightarrow
+\text{Comparison}
+\rightarrow
+\text{Bounded Claim}
+}
+]</p>
+<p>The governing principle is:</p>
+<blockquote>
+<p><strong>Resemblance is not evidence.<br>
+Mapping is not prediction.<br>
+Prediction is not support.<br>
+Support is not replication.<br>
+Interpretation is not validation.</strong></p>
+</blockquote>
+<p>The purpose of structural awareness is not to make RTT difficult to support.</p>
+<p>It is to make any eventual support meaningful.</p>
+  </main>
+</body>
+</html>

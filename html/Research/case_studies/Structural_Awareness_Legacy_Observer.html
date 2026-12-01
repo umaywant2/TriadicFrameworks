@@ -1,0 +1,1371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Research/case_studies/Structural_Awareness_Legacy_Observer.md">
+  <title>Structural Awareness Legacy Observer</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Research/case_studies/Structural_Awareness_Legacy_Observer.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Research/case_studies/Structural_Awareness_Legacy_Observer.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<p><img width="1024" height="682" alt="Research_case_studies_Structural_Awareness_Legacy_Observer_" src="https://github.com/user-attachments/assets/4eea3f41-c768-4156-bbb9-91d073b5ebb0" /></p>
+<ul>
+<li><a href="Structural_Awareness_Legacy_Observer.json"><code>Structural_Awareness_Legacy_Observer.json</code></a> — Agentic module schema role assignments</li>
+</ul>
+<h1 id="structural-awareness-legacy-observer">Structural Awareness Legacy Observer</h1>
+<p><strong>Status:</strong> Structured Research Study<br>
+<strong>Domain:</strong> Telecommunications · Cybersecurity · Legacy Systems · Structural Awareness<br>
+<strong>Framework:</strong> TriadicFrameworks / Structural Awareness<br>
+<strong>Study Type:</strong> Passive observation, structural classification, and prospective hypothesis protocol<br>
+<strong>Source lineage:</strong> Curated from <code>SS7_Passive_Structural_Awareness_Observer.md</code></p>
+<hr>
+<h1 id="read-this-first">Read This First</h1>
+<p>This study examines whether a passive observer can identify meaningful structural change in legacy and interworking telecommunications signaling without becoming part of the control plane.</p>
+<p>It deliberately separates two layers:</p>
+<ol>
+<li><strong>awareness</strong>, which asks what can actually be observed and supported by evidence; and</li>
+<li><strong>alignment</strong>, which asks what, if anything, should be done.</li>
+</ol>
+<p>The study investigates the first.</p>
+<p>Its central sequence is:</p>
+<p><strong>telemetry → observation → structure → change → evidence → confidence → review</strong></p>
+<p>not:</p>
+<p><strong>telemetry → anomaly → bad actor → enforcement</strong></p>
+<p>The study therefore uses a strict boundary:</p>
+<blockquote>
+<p><strong>Structural anomaly ≠ malicious actor.</strong></p>
+</blockquote>
+<p>An observed route does not establish the responsible entity. An identifier does not establish intent. A historical baseline does not establish authorized behavior. A confidence score does not confer authority.</p>
+<p>The observer is designed to preserve those distinctions.</p>
+<p>The strongest research question is not whether an AI can decide who is malicious.</p>
+<p>It is:</p>
+<blockquote>
+<p><strong>Can a passive structural observer detect and explain meaningful changes in a legacy signaling environment while preserving provenance, uncertainty, privacy, and the boundary between awareness and authority?</strong></p>
+</blockquote>
+<p>Any transition from observation to enforcement belongs to a separately authorized system.</p>
+<hr>
+<h1 id="1-abstract">1. Abstract</h1>
+<p>This study develops a passive Structural Awareness Observer for legacy and interworking telecommunications systems.</p>
+<p>The observer receives permitted telemetry, sanitized records, laboratory-generated events, or synthetic signaling data and constructs structural observations without modifying signaling traffic or participating in the control plane.</p>
+<p>The analytical focus is relational rather than accusatory.</p>
+<p>Instead of asking:</p>
+<blockquote>
+<p>Who is the bad actor?</p>
+</blockquote>
+<p>the observer first asks:</p>
+<blockquote>
+<p>What changed, what evidence supports that conclusion, and what remains unknown?</p>
+</blockquote>
+<p>The study formalizes observations using source, relation, target, time, context, lineage, and confidence. It distinguishes known, observed, inferred, and unknown information; develops baseline and regime models; preserves provenance through classification; and explicitly separates behavioral classification from identity, intent, legality, policy, and enforcement.</p>
+<p>Five testable hypotheses examine structural novelty, behavioral classification, provenance awareness, cross-source coherence, and explainability.</p>
+<p>Synthetic regimes provide controlled ground truth for stable behavior, legitimate change, anomalous change, incomplete provenance, and misleading identifiers.</p>
+<p>The study is intentionally passive.</p>
+<p>Its goal is not autonomous telecommunications enforcement.</p>
+<p>Its goal is to determine whether structural awareness can produce useful, explainable, reproducible evidence for later human or authorized-system review.</p>
+<hr>
+<h1 id="2-research-boundary">2. Research Boundary</h1>
+<p>The observer may:</p>
+<ul>
+<li>receive permitted telemetry;</li>
+<li>receive synthetic data;</li>
+<li>classify observable structural relationships;</li>
+<li>compare observations with a declared baseline;</li>
+<li>record provenance;</li>
+<li>represent uncertainty;</li>
+<li>detect structural change;</li>
+<li>produce bounded classifications;</li>
+<li>recommend further review.</li>
+</ul>
+<p>The observer must not:</p>
+<ul>
+<li>modify signaling traffic;</li>
+<li>generate signaling messages;</li>
+<li>probe external telecommunications infrastructure;</li>
+<li>interfere with live telecommunications systems;</li>
+<li>attempt to identify private individuals;</li>
+<li>infer criminality from anomaly alone;</li>
+<li>determine legality;</li>
+<li>make autonomous enforcement decisions.</li>
+</ul>
+<p>Therefore:</p>
+<p>[
+\text{anomaly}
+\not\Rightarrow
+\text{malice}
+]</p>
+<p>[
+\text{identifier}
+\not\Rightarrow
+\text{identity}
+]</p>
+<p>[
+\text{route}
+\not\Rightarrow
+\text{responsible entity}
+]</p>
+<p>[
+\text{baseline}
+\not\Rightarrow
+\text{authorized behavior}
+]</p>
+<p>[
+\text{confidence}
+\not\Rightarrow
+\text{authority}
+]</p>
+<p>[
+\text{awareness}
+\not\Rightarrow
+\text{enforcement}
+]</p>
+<hr>
+<h1 id="3-research-questions">3. Research Questions</h1>
+<h2 id="rq1-structural-awareness">RQ1 — Structural awareness</h2>
+<p>Can a passive observer detect meaningful changes in signaling relationships using permitted or synthetic telemetry?</p>
+<hr>
+<h2 id="rq2-evidence-separation">RQ2 — Evidence separation</h2>
+<p>Can the system consistently distinguish:</p>
+<ul>
+<li>known;</li>
+<li>observed;</li>
+<li>inferred; and</li>
+<li>unknown</li>
+</ul>
+<p>information throughout analysis?</p>
+<hr>
+<h2 id="rq3-baseline-awareness">RQ3 — Baseline awareness</h2>
+<p>Can the observer establish useful historical structure without treating historical normality as proof of authorized or correct behavior?</p>
+<hr>
+<h2 id="rq4-behavioral-classification">RQ4 — Behavioral classification</h2>
+<p>Do relational, temporal, and provenance features improve structural classification relative to identifier-only analysis?</p>
+<hr>
+<h2 id="rq5-provenance">RQ5 — Provenance</h2>
+<p>Can every classification be traced back to the observations, sources, assumptions, baseline, and model or rule version that produced it?</p>
+<hr>
+<h2 id="rq6-cross-source-awareness">RQ6 — Cross-source awareness</h2>
+<p>Can multiple permitted observation sources improve classification confidence without turning correlation into unsupported identity attribution?</p>
+<hr>
+<h2 id="rq7-explainability">RQ7 — Explainability</h2>
+<p>Can an independent reviewer reconstruct why a classification occurred from the preserved evidence?</p>
+<hr>
+<h2 id="rq8-governance-separation">RQ8 — Governance separation</h2>
+<p>Can awareness remain structurally separate from policy, authorization, and enforcement even when observations are produced automatically?</p>
+<hr>
+<h1 id="4-before-after-structural-awareness-check">4. Before / After Structural Awareness Check</h1>
+<h2 id="before">Before</h2>
+<p>A legacy telecom monitoring environment may contain:</p>
+<ul>
+<li>signaling telemetry;</li>
+<li>identifiers;</li>
+<li>routes;</li>
+<li>message classes;</li>
+<li>timing information;</li>
+<li>historical records;</li>
+<li>security rules;</li>
+<li>alarms.</li>
+</ul>
+<p>A simple monitoring approach may detect isolated events or match known indicators.</p>
+<p>That does not automatically establish:</p>
+<ul>
+<li>structural meaning;</li>
+<li>actor identity;</li>
+<li>intent;</li>
+<li>causation;</li>
+<li>authorization status.</li>
+</ul>
+<p>Therefore:</p>
+<p><strong>observable activity:</strong> available<br>
+<strong>structural relationship:</strong> partially known<br>
+<strong>identity confidence:</strong> variable<br>
+<strong>intent:</strong> generally unknown<br>
+<strong>authority to act:</strong> external to observer</p>
+<hr>
+<h2 id="after-structural-mapping">After structural mapping</h2>
+<p>The same environment may be represented as:</p>
+<p>[
+\text{telemetry}
+\rightarrow
+\text{observation}
+\rightarrow
+\text{relationship}
+\rightarrow
+\text{baseline comparison}
+\rightarrow
+\text{structural change}
+\rightarrow
+\text{evidence}
+\rightarrow
+\text{confidence}
+]</p>
+<p>followed, where authorized, by:</p>
+<p>[
+\text{human or policy review}
+]</p>
+<p>This is an awareness architecture.</p>
+<p>It is not an autonomous enforcement architecture.</p>
+<h3 id="alignment-result">Alignment result</h3>
+<p><strong>awareness = primary</strong></p>
+<p><strong>alignment = external</strong></p>
+<p><strong>provenance = required</strong></p>
+<p><strong>identity = bounded by evidence</strong></p>
+<p><strong>intent = undeclared unless independently supported</strong></p>
+<p><strong>authority = outside observer</strong></p>
+<hr>
+<h1 id="5-observation-system">5. Observation System</h1>
+<p>Let the passive observation system be:</p>
+<p>[
+\mathcal{S}_{obs}
+=
+{
+\text{telemetry},
+\text{sources},
+\text{protocol context},
+\text{history},
+\text{baseline},
+\text{observer},
+\text{classifier},
+\text{provenance store}
+}
+]</p>
+<p>The observer sits beside the signaling environment:</p>
+<p>[
+\text{Network Activity}
+\rightarrow
+\text{Telemetry}
+\rightarrow
+\text{Observer}
+\rightarrow
+\text{Evidence}
+]</p>
+<p>not inside the signaling path as an enforcement mechanism.</p>
+<p>The precise observation boundary must be declared for each experiment.</p>
+<hr>
+<h1 id="6-evidence-classes">6. Evidence Classes</h1>
+<p>Every field or conclusion receives an evidence state.</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Known</strong></td>
+<td>Established independently within the test environment</td>
+</tr>
+<tr>
+<td><strong>Observed</strong></td>
+<td>Directly present in permitted telemetry</td>
+</tr>
+<tr>
+<td><strong>Inferred</strong></td>
+<td>Derived from observations using a declared method</td>
+</tr>
+<tr>
+<td><strong>Unknown</strong></td>
+<td>Not established by the available evidence</td>
+</tr>
+</tbody>
+</table>
+<p>These states must not be silently promoted.</p>
+<p>Therefore:</p>
+<p>[
+\text{Observed identifier}
+\not\Rightarrow
+\text{Known responsible entity}
+]</p>
+<p>and:</p>
+<p>[
+\text{Inferred anomaly}
+\not\Rightarrow
+\text{Known intent}
+]</p>
+<p>Missing information remains part of the observation.</p>
+<hr>
+<h1 id="7-structural-record">7. Structural Record</h1>
+<p>Represent an observation as:</p>
+<p>[
+O
+=
+{
+s,
+r,
+t,
+\tau,
+c,
+\ell,
+\kappa
+}
+]</p>
+<p>where:</p>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(s)</td>
+<td>Observable source</td>
+</tr>
+<tr>
+<td>(r)</td>
+<td>Observed relation or operation</td>
+</tr>
+<tr>
+<td>(t)</td>
+<td>Target or destination class</td>
+</tr>
+<tr>
+<td>(\tau)</td>
+<td>Time</td>
+</tr>
+<tr>
+<td>(c)</td>
+<td>Context</td>
+</tr>
+<tr>
+<td>(\ell)</td>
+<td>Lineage / provenance</td>
+</tr>
+<tr>
+<td>(\kappa)</td>
+<td>Confidence</td>
+</tr>
+</tbody>
+</table>
+<p>This is an analytical model for the study.</p>
+<p>It is not asserted as an existing telecommunications standard.</p>
+<hr>
+<h1 id="8-observation-features">8. Observation Features</h1>
+<p>Where permitted and available, an observation may include:</p>
+<ul>
+<li>source category;</li>
+<li>destination category;</li>
+<li>protocol;</li>
+<li>message or operation class;</li>
+<li>route characteristics;</li>
+<li>timing;</li>
+<li>repetition;</li>
+<li>historical pattern;</li>
+<li>declared relationship;</li>
+<li>observed relationship;</li>
+<li>change from previous behavior;</li>
+<li>provenance;</li>
+<li>provenance gaps.</li>
+</ul>
+<p>Not every dataset will expose every field.</p>
+<p>Unavailable evidence must be represented explicitly rather than reconstructed as fact.</p>
+<hr>
+<h1 id="9-baseline">9. Baseline</h1>
+<p>Let:</p>
+<p>[
+B_{\rho}
+]</p>
+<p>represent the declared baseline for operating regime (\rho).</p>
+<p>A baseline may include:</p>
+<ul>
+<li>recurring relationships;</li>
+<li>typical operation classes;</li>
+<li>temporal distributions;</li>
+<li>route consistency;</li>
+<li>historical continuity;</li>
+<li>frequency ranges;</li>
+<li>known relationship patterns;</li>
+<li>provenance quality.</li>
+</ul>
+<p>The governing rule is:</p>
+<blockquote>
+<p><strong>Baseline means observed normality, not authorized correctness.</strong></p>
+</blockquote>
+<p>A historically common behavior may still be undesirable.</p>
+<p>A novel behavior may still be legitimate.</p>
+<hr>
+<h1 id="10-structural-change">10. Structural Change</h1>
+<p>Let an observation at time (\tau) be compared with the applicable baseline:</p>
+<p>[
+\Delta O_{\tau}
+=
+O_{\tau}
+\ominus
+B_{\rho}
+]</p>
+<p>where (\ominus) denotes a declared structural comparison, not a standardized telecom operation.</p>
+<p>A conceptual relationship may change from:</p>
+<p>[
+A
+\rightarrow
+B
+\rightarrow
+C
+]</p>
+<p>to:</p>
+<p>[
+A
+\rightarrow
+X
+\rightarrow
+C
+]</p>
+<p>The observer's first responsibility is not to determine what (X) “really is.”</p>
+<p>Its first responsibility is to establish:</p>
+<blockquote>
+<p><strong>The observed relationship changed.</strong></p>
+</blockquote>
+<hr>
+<h1 id="11-regime-model">11. Regime Model</h1>
+<p>Candidate synthetic regimes include:</p>
+<p>[
+\rho
+\in
+{
+\rho_A,
+\rho_B,
+\rho_C,
+\rho_D,
+\rho_E
+}
+]</p>
+<p>with:</p>
+<table>
+<thead>
+<tr>
+<th>Regime</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A — Stable</strong></td>
+<td>Established relationships remain structurally consistent</td>
+</tr>
+<tr>
+<td><strong>B — Legitimate Change</strong></td>
+<td>Novel relationship later gains supporting context</td>
+</tr>
+<tr>
+<td><strong>C — Anomalous Change</strong></td>
+<td>Novel relationship lacks sufficient contextual support</td>
+</tr>
+<tr>
+<td><strong>D — Ambiguous</strong></td>
+<td>Apparent anomaly with incomplete provenance</td>
+</tr>
+<tr>
+<td><strong>E — Misleading Identity</strong></td>
+<td>Familiar identifier exhibits structurally inconsistent behavior</td>
+</tr>
+</tbody>
+</table>
+<p>These regimes provide known experimental ground truth.</p>
+<p>They do not represent a universal taxonomy of telecommunications behavior.</p>
+<hr>
+<h1 id="12-identity-and-attribution-boundary">12. Identity and Attribution Boundary</h1>
+<p>The observer must keep separate:</p>
+<p>[
+\text{identifier}
+]</p>
+<p>[
+\text{route}
+]</p>
+<p>[
+\text{operator relationship}
+]</p>
+<p>[
+\text{responsible entity}
+]</p>
+<p>[
+\text{observed behavior}
+]</p>
+<p>These concepts may be related.</p>
+<p>They are not interchangeable.</p>
+<p>Therefore:</p>
+<p>[
+\text{Observed Infrastructure}
+\not\Rightarrow
+\text{Responsible Actor}
+]</p>
+<p>and:</p>
+<p>[
+\text{Behavioral Anomaly}
+\not\Rightarrow
+\text{Malicious Intent}
+]</p>
+<hr>
+<h1 id="13-provenance">13. Provenance</h1>
+<p>Every classification must preserve enough lineage to answer:</p>
+<ul>
+<li>What was observed?</li>
+<li>Which source produced the observation?</li>
+<li>When was it observed?</li>
+<li>Which baseline was used?</li>
+<li>Which features contributed?</li>
+<li>What information was unavailable?</li>
+<li>What assumptions were made?</li>
+<li>Which model or rule version was used?</li>
+<li>Has the classification changed?</li>
+</ul>
+<p>The study therefore adopts:</p>
+<blockquote>
+<p><strong>No classification without lineage.</strong></p>
+</blockquote>
+<p>A classification separated from its evidence is considered provenance-degraded.</p>
+<hr>
+<h1 id="14-cross-protocol-awareness">14. Cross-Protocol Awareness</h1>
+<p>An extended study may evaluate whether multiple permitted or synthetic signaling environments can contribute observations to a common structural model.</p>
+<p>Candidate sources may represent:</p>
+<ul>
+<li>SS7;</li>
+<li>Diameter;</li>
+<li>SIGTRAN;</li>
+<li>IPX relationships;</li>
+<li>SMS signaling;</li>
+<li>interworking environments.</li>
+</ul>
+<p>The goal is not universal protocol decoding.</p>
+<p>The question is narrower:</p>
+<blockquote>
+<p>Can heterogeneous observation sources contribute evidence to a shared structural representation without erasing their source-specific meaning?</p>
+</blockquote>
+<hr>
+<h1 id="15-coherence">15. Coherence</h1>
+<p>Coherence does not mean:</p>
+<blockquote>
+<p>everything looks normal.</p>
+</blockquote>
+<p>For this study, coherence means that the observed relationship can be consistently supported by the available evidence.</p>
+<p>A conceptual chain is:</p>
+<p>[
+\text{Observed Operation}
+\rightarrow
+\text{Observable Source}
+\rightarrow
+\text{Known Relationship}
+\rightarrow
+\text{Expected Context}
+\rightarrow
+\text{Consistent History}
+]</p>
+<p>A break in this chain creates a:</p>
+<p>[
+\mathsf{CoherenceQuestion}
+]</p>
+<p>not:</p>
+<p>[
+\mathsf{MaliciousActor}
+]</p>
+<p>Coherence is therefore relational and evidence-dependent.</p>
+<hr>
+<h1 id="16-confidence">16. Confidence</h1>
+<p>Let:</p>
+<p>[
+\kappa
+]</p>
+<p>represent confidence in a bounded classification.</p>
+<p>Confidence should depend on declared evidence such as:</p>
+<ul>
+<li>feature consistency;</li>
+<li>provenance completeness;</li>
+<li>source agreement;</li>
+<li>temporal continuity;</li>
+<li>baseline support;</li>
+<li>missing information.</li>
+</ul>
+<p>Confidence does not represent legal authority, certainty of identity, or certainty of intent.</p>
+<p>Therefore:</p>
+<p>[
+\kappa_{\mathrm{behavior}}
+\neq
+\kappa_{\mathrm{identity}}
+\neq
+\kappa_{\mathrm{intent}}
+]</p>
+<p>unless a study explicitly defines and validates those quantities.</p>
+<hr>
+<h1 id="17-awareness-output">17. Awareness Output</h1>
+<p>A bounded observer result may contain:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observation</td>
+<td>Unusual signaling relationship</td>
+</tr>
+<tr>
+<td>Structural change</td>
+<td>Previously unseen relationship</td>
+</tr>
+<tr>
+<td>Historical consistency</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Lineage completeness</td>
+<td>Partial</td>
+</tr>
+<tr>
+<td>Behavioral confidence</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>Identity confidence</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Intent</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Review suggested</td>
+</tr>
+</tbody>
+</table>
+<p>This output does not establish:</p>
+<ul>
+<li>criminality;</li>
+<li>motive;</li>
+<li>legality;</li>
+<li>responsible person;</li>
+<li>required enforcement action.</li>
+</ul>
+<p>It states what the observable structure supports and where the evidence stops.</p>
+<hr>
+<h1 id="18-governance-boundary">18. Governance Boundary</h1>
+<p>Responsibility remains layered:</p>
+<h2 id="observer">Observer</h2>
+<blockquote>
+<p>What appears to be happening?</p>
+</blockquote>
+<h2 id="classifier">Classifier</h2>
+<blockquote>
+<p>What kind of behavior might this represent?</p>
+</blockquote>
+<h2 id="policy-system">Policy system</h2>
+<blockquote>
+<p>What rules apply?</p>
+</blockquote>
+<h2 id="authorized-authority">Authorized authority</h2>
+<blockquote>
+<p>What actions are permitted?</p>
+</blockquote>
+<h2 id="enforcement-mechanism">Enforcement mechanism</h2>
+<blockquote>
+<p>What authorized action is performed?</p>
+</blockquote>
+<p>The observer does not inherit the authority of downstream systems.</p>
+<p>This gives the study a structural separation:</p>
+<p>[
+\boxed{
+\text{Awareness}
+\neq
+\text{Authority}
+}
+]</p>
+<hr>
+<h1 id="19-derived-invariants">19. Derived Invariants</h1>
+<p>Five invariants govern the study.</p>
+<h2 id="i-evidence-state-preservation">I — Evidence-state preservation</h2>
+<p>Known, observed, inferred, and unknown information remain distinguishable.</p>
+<hr>
+<h2 id="ii-no-attribution-promotion">II — No attribution promotion</h2>
+<p>An observed route, identifier, or infrastructure component cannot be promoted to responsible actor without additional evidence.</p>
+<hr>
+<h2 id="iii-lineage-retention">III — Lineage retention</h2>
+<p>Every classification must remain traceable to its evidence and analytical version.</p>
+<hr>
+<h2 id="iv-baseline-humility">IV — Baseline humility</h2>
+<p>Historical normality does not establish authorization, legitimacy, or safety.</p>
+<hr>
+<h2 id="v-authority-separation">V — Authority separation</h2>
+<p>No confidence score or anomaly classification grants the observer enforcement authority.</p>
+<hr>
+<h1 id="20-hypothesis-classes">20. Hypothesis Classes</h1>
+<p>The five hypotheses are grouped by what they test.</p>
+<h2 id="class-i-detection">Class I — Detection</h2>
+<ul>
+<li><strong>H1 — Structural Novelty</strong></li>
+</ul>
+<p>A passive observer can distinguish established signaling relationships from structurally novel relationships in a controlled dataset.</p>
+<hr>
+<h2 id="class-ii-classification">Class II — Classification</h2>
+<ul>
+<li><strong>H2 — Behavioral Classification</strong></li>
+</ul>
+<p>Temporal, relational, and provenance features provide more useful anomaly classification than identifier-only analysis in the test environment.</p>
+<hr>
+<h2 id="class-iii-provenance">Class III — Provenance</h2>
+<ul>
+<li><strong>H3 — Provenance Awareness</strong></li>
+</ul>
+<p>Explicit representation of missing or ambiguous lineage reduces unsupported actor attribution.</p>
+<hr>
+<h2 id="class-iv-correlation">Class IV — Correlation</h2>
+<ul>
+<li><strong>H4 — Cross-Source Coherence</strong></li>
+</ul>
+<p>Correlating multiple permitted observation sources improves confidence in structural classifications relative to individual-source observations.</p>
+<hr>
+<h2 id="class-v-explainability">Class V — Explainability</h2>
+<ul>
+<li><strong>H5 — Explainability</strong></li>
+</ul>
+<p>A classifier that exposes the observations contributing to its result allows a reviewer to reconstruct why the classification occurred.</p>
+<p>These are hypotheses.</p>
+<p>They are not assumed capabilities of the observer.</p>
+<hr>
+<h1 id="21-methods-and-results-table">21. Methods and Results Table</h1>
+<p>No empirical result should be entered until the corresponding experiment has been completed.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Question</th>
+<th>Method</th>
+<th>Main Measure</th>
+<th>Current Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>H1</strong></td>
+<td>Can the observer detect structural novelty?</td>
+<td>Compare known baseline relationships with controlled novel relationships</td>
+<td>Precision, recall, false-positive rate, time to awareness</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H2</strong></td>
+<td>Do structural features improve classification?</td>
+<td>Compare relational/temporal/provenance model with identifier-only baseline</td>
+<td>Classification performance</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H3</strong></td>
+<td>Does explicit provenance reduce unsupported attribution?</td>
+<td>Compare classifications with and without missing-lineage representation</td>
+<td>Unsupported attribution rate</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H4</strong></td>
+<td>Does cross-source evidence improve confidence?</td>
+<td>Compare single-source and correlated-source classifications</td>
+<td>Confidence calibration, classification performance</td>
+<td><strong>Proposed</strong></td>
+</tr>
+<tr>
+<td><strong>H5</strong></td>
+<td>Can reviewers reconstruct classifications?</td>
+<td>Provide classification evidence to independent reviewers</td>
+<td>Reconstruction accuracy, explanation quality</td>
+<td><strong>Proposed</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="22-result-states">22. Result States</h1>
+<p>Every empirical result receives one of these states:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Proposed</strong></td>
+<td>Hypothesis exists but has not been evaluated</td>
+</tr>
+<tr>
+<td><strong>Eligible</strong></td>
+<td>Required data, comparator, and metric exist</td>
+</tr>
+<tr>
+<td><strong>Preregistered</strong></td>
+<td>Evaluation rules are frozen</td>
+</tr>
+<tr>
+<td><strong>Supported</strong></td>
+<td>Declared support criterion is satisfied</td>
+</tr>
+<tr>
+<td><strong>Not Supported</strong></td>
+<td>Criterion is not satisfied</td>
+</tr>
+<tr>
+<td><strong>Inconclusive</strong></td>
+<td>Available evidence cannot discriminate</td>
+</tr>
+<tr>
+<td><strong>Replicated</strong></td>
+<td>Supported finding reproduced independently</td>
+</tr>
+</tbody>
+</table>
+<p>These states are not interchangeable.</p>
+<p>In particular:</p>
+<p>[
+\mathsf{Anomalous}
+\neq
+\mathsf{Malicious}
+]</p>
+<p>and:</p>
+<p>[
+\mathsf{HighConfidence}
+\neq
+\mathsf{AuthorizedAction}
+]</p>
+<hr>
+<h1 id="23-minimum-dataset">23. Minimum Dataset</h1>
+<p>A controlled study requires, where applicable:</p>
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Required content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observations</td>
+<td>Source/target categories, relations, time, context</td>
+</tr>
+<tr>
+<td>Baseline</td>
+<td>Historical or synthetic expected relationships</td>
+</tr>
+<tr>
+<td>Protocol context</td>
+<td>Relevant protocol or environment label</td>
+</tr>
+<tr>
+<td>Provenance</td>
+<td>Source lineage and transformation history</td>
+</tr>
+<tr>
+<td>Ground truth</td>
+<td>Known synthetic regime and event classification</td>
+</tr>
+<tr>
+<td>Missing-data labels</td>
+<td>Explicit unknown or unavailable fields</td>
+</tr>
+<tr>
+<td>Model version</td>
+<td>Rule, model, or classifier identity</td>
+</tr>
+<tr>
+<td>Confidence output</td>
+<td>Declared confidence quantities</td>
+</tr>
+<tr>
+<td>Review records</td>
+<td>Reviewer reconstruction or decision data</td>
+</tr>
+<tr>
+<td>Privacy metadata</td>
+<td>Data-handling and minimization constraints</td>
+</tr>
+</tbody>
+</table>
+<p>Without known ground truth, several hypotheses become harder to evaluate cleanly.</p>
+<hr>
+<h1 id="24-primary-evaluation-order">24. Primary Evaluation Order</h1>
+<p>The hypotheses should be evaluated in stages.</p>
+<h2 id="stage-1-can-the-observer-see-structural-change">Stage 1 — Can the observer see structural change?</h2>
+<p>[
+H_1
+]</p>
+<p>If structural novelty cannot be distinguished reliably, stronger claims should stop.</p>
+<hr>
+<h2 id="stage-2-does-structure-improve-classification">Stage 2 — Does structure improve classification?</h2>
+<p>[
+H_2
+]</p>
+<p>The comparator must be declared before interpreting an advantage.</p>
+<hr>
+<h2 id="stage-3-does-provenance-reduce-unsupported-claims">Stage 3 — Does provenance reduce unsupported claims?</h2>
+<p>[
+H_3
+]</p>
+<p>This tests whether uncertainty is preserved rather than erased.</p>
+<hr>
+<h2 id="stage-4-does-additional-evidence-help">Stage 4 — Does additional evidence help?</h2>
+<p>[
+H_4
+]</p>
+<p>Cross-source correlation must improve information rather than merely increase complexity or noise.</p>
+<hr>
+<h2 id="stage-5-can-another-reviewer-understand-the-result">Stage 5 — Can another reviewer understand the result?</h2>
+<p>[
+H_5
+]</p>
+<p>A classification that cannot be reconstructed remains weakly explainable even if its numerical performance appears useful.</p>
+<hr>
+<h1 id="25-formal-claim-ladder">25. Formal Claim Ladder</h1>
+<p>The permitted evidence progression is:</p>
+<p>[
+L_0
+=
+\text{Telemetry Available}
+]</p>
+<p>[
+L_1
+=
+\text{Observation Established}
+]</p>
+<p>[
+L_2
+=
+\text{Structural Change Detected}
+]</p>
+<p>[
+L_3
+=
+\text{Classification Supported}
+]</p>
+<p>[
+L_4
+=
+\text{Cross-Source Corroborated}
+]</p>
+<p>[
+L_5
+=
+\text{Independently Reproduced}
+]</p>
+<p>No stage automatically implies the next:</p>
+<p>[
+L_n
+\not\Rightarrow
+L_{n+1}
+]</p>
+<p>Most importantly:</p>
+<p>[
+L_5
+\not\Rightarrow
+\text{Malicious Intent}
+]</p>
+<p>The ladder concerns evidentiary support for structural classification, not guilt or enforcement authority.</p>
+<hr>
+<h1 id="26-decision-boundary">26. Decision Boundary</h1>
+<p>The study recognizes four major outcomes.</p>
+<h2 id="outcome-1-observation-failure">Outcome 1 — Observation failure</h2>
+<p>If available telemetry cannot establish stable structural relationships, the observer is not justified in making stronger classifications.</p>
+<hr>
+<h2 id="outcome-2-structural-awareness">Outcome 2 — Structural awareness</h2>
+<p>If the observer reliably detects a meaningful change:</p>
+<p>[
+\mathsf{StructuralChangeDetected}
+]</p>
+<p>may be reported.</p>
+<p>This does not establish maliciousness.</p>
+<hr>
+<h2 id="outcome-3-supported-classification">Outcome 3 — Supported classification</h2>
+<p>If a declared classifier performs adequately against known ground truth:</p>
+<p>[
+\mathsf{ClassificationSupported}
+]</p>
+<p>may be reported within the tested environment.</p>
+<hr>
+<h2 id="outcome-4-corroborated-awareness">Outcome 4 — Corroborated awareness</h2>
+<p>If multiple independent permitted sources strengthen the same structural conclusion:</p>
+<p>[
+\mathsf{CrossSourceCorroborated}
+]</p>
+<p>may be reported.</p>
+<p>This still does not grant enforcement authority.</p>
+<hr>
+<h1 id="27-preregistration-rule">27. Preregistration Rule</h1>
+<p>The preferred evidential order is:</p>
+<p>[
+\boxed{
+\text{Hypothesis}
+\rightarrow
+\text{Dataset}
+\rightarrow
+\text{Baseline}
+\rightarrow
+\text{Features}
+\rightarrow
+\text{Metric}
+\rightarrow
+\text{Freeze}
+\rightarrow
+\text{Evaluation}
+\rightarrow
+\text{Conclusion}
+}
+]</p>
+<p>It is not:</p>
+<p>[
+\boxed{
+\text{Observe outcome}
+\rightarrow
+\text{choose baseline}
+\rightarrow
+\text{choose features}
+\rightarrow
+\text{declare success}
+}
+]</p>
+<p>Exploratory findings may generate later hypotheses.</p>
+<p>They must not be presented as preregistered confirmation.</p>
+<hr>
+<h1 id="28-preregistration-freeze-record">28. Preregistration Freeze Record</h1>
+<p>Before controlled evaluation, record:</p>
+<ul>
+<li>Study ID</li>
+<li>Hypothesis ID</li>
+<li>Dataset identifier</li>
+<li>Dataset version or hash</li>
+<li>Synthetic regime definitions</li>
+<li>Baseline definition</li>
+<li>Feature set</li>
+<li>Missing-data treatment</li>
+<li>Classifier or rule version</li>
+<li>Confidence method</li>
+<li>Primary metric</li>
+<li>Comparator</li>
+<li>Support criterion</li>
+<li>Non-support criterion</li>
+<li>Inconclusive criterion</li>
+<li>Privacy constraints</li>
+<li>Held-out evaluation set</li>
+</ul>
+<h3 id="freeze-declaration">Freeze declaration</h3>
+<blockquote>
+<p>The hypothesis, dataset partition, baseline, features, provenance representation, classifier, comparator, metrics, thresholds, and decision rules are frozen before evaluation of the designated held-out data.</p>
+<p>Any subsequent modification will be recorded as a deviation and will not be represented as part of the original prospective test.</p>
+</blockquote>
+<hr>
+<h1 id="29-negative-controls">29. Negative Controls</h1>
+<h2 id="novelty-control">Novelty control</h2>
+<p>Novel behavior must not automatically be labeled anomalous or malicious.</p>
+<hr>
+<h2 id="identity-control">Identity control</h2>
+<p>A familiar identifier must not automatically be treated as a trusted or known responsible entity.</p>
+<hr>
+<h2 id="missing-evidence-control">Missing-evidence control</h2>
+<p>Missing provenance must not be treated as evidence of maliciousness.</p>
+<hr>
+<h2 id="baseline-control">Baseline control</h2>
+<p>Frequently observed behavior must not automatically be treated as authorized behavior.</p>
+<hr>
+<h2 id="automation-control">Automation control</h2>
+<p>A high-confidence machine classification must not substitute for authorization.</p>
+<hr>
+<h1 id="30-falsification">30. Falsification</h1>
+<p>The observer proposal should be weakened or rejected if controlled evaluation shows that:</p>
+<ul>
+<li>normal variation produces persistent false anomalies;</li>
+<li>available metadata cannot establish meaningful structural relationships;</li>
+<li>provenance cannot be maintained reliably;</li>
+<li>confidence cannot be calibrated meaningfully;</li>
+<li>cross-source correlation adds noise rather than useful evidence;</li>
+<li>missing evidence cannot be distinguished from anomalous evidence;</li>
+<li>independent reviewers cannot reconstruct classifications;</li>
+<li>results cannot be reproduced;</li>
+<li>privacy costs exceed the information gained.</li>
+</ul>
+<p>A valid result may therefore be:</p>
+<blockquote>
+<p><strong>This observer does not provide useful structural awareness under the tested conditions.</strong></p>
+</blockquote>
+<p>That is not a failed study.</p>
+<p>It is a bounded empirical finding.</p>
+<hr>
+<h1 id="31-permitted-claims">31. Permitted Claims</h1>
+<h2 id="if-structural-novelty-is-detected">If structural novelty is detected</h2>
+<blockquote>
+<p>The passive observer detected a structural relationship not represented in the declared baseline.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>A malicious actor was detected.</p>
+</blockquote>
+<hr>
+<h2 id="if-classification-improves">If classification improves</h2>
+<blockquote>
+<p>The tested structural features improved the declared classification metric relative to the specified comparator.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>Structural awareness identifies attackers.</p>
+</blockquote>
+<hr>
+<h2 id="if-provenance-helps">If provenance helps</h2>
+<blockquote>
+<p>Explicit lineage representation reduced unsupported attribution under the tested conditions.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>Provenance establishes identity.</p>
+</blockquote>
+<hr>
+<h2 id="if-cross-source-correlation-helps">If cross-source correlation helps</h2>
+<blockquote>
+<p>Multiple permitted sources improved the declared structural classification measure.</p>
+</blockquote>
+<p>Not:</p>
+<blockquote>
+<p>Multiple sources prove intent.</p>
+</blockquote>
+<hr>
+<h2 id="if-evidence-is-insufficient">If evidence is insufficient</h2>
+<blockquote>
+<p>The available evidence could not support a stronger classification.</p>
+</blockquote>
+<p>This is a valid result.</p>
+<hr>
+<h1 id="32-safe-experimental-environment">32. Safe Experimental Environment</h1>
+<p>The study should use:</p>
+<ul>
+<li>synthetic signaling records;</li>
+<li>appropriately licensed public research datasets;</li>
+<li>expressly authorized and sanitized historical telemetry;</li>
+<li>laboratory-generated event streams;</li>
+<li>simulations of normal and anomalous relationships.</li>
+</ul>
+<p>The study does not require access to a production signaling network.</p>
+<p>Synthetic data has an important advantage:</p>
+<blockquote>
+<p>The ground truth can be defined before evaluation.</p>
+</blockquote>
+<hr>
+<h1 id="33-privacy-and-safety-boundary">33. Privacy and Safety Boundary</h1>
+<p>The observer should collect only the data required by the declared research question.</p>
+<p>The study must not expand from structural telemetry into unnecessary surveillance of individuals.</p>
+<p>Privacy-aware design should consider:</p>
+<ul>
+<li>data minimization;</li>
+<li>identifier abstraction;</li>
+<li>retention limits;</li>
+<li>access controls;</li>
+<li>provenance without unnecessary personal identity;</li>
+<li>separation of research evidence from enforcement systems.</li>
+</ul>
+<p>A classification benefit does not automatically justify broader observation.</p>
+<hr>
+<h1 id="34-failure-modes">34. Failure Modes</h1>
+<h2 id="false-attribution">False attribution</h2>
+<p>Observed infrastructure is mistaken for the responsible actor.</p>
+<hr>
+<h2 id="baseline-poisoning">Baseline poisoning</h2>
+<p>Repeated harmful or erroneous behavior becomes normalized.</p>
+<hr>
+<h2 id="data-poisoning">Data poisoning</h2>
+<p>Observation sources are manipulated to distort classification.</p>
+<hr>
+<h2 id="automation-bias">Automation bias</h2>
+<p>Reviewers accept classifications without examining uncertainty.</p>
+<hr>
+<h2 id="provenance-collapse">Provenance collapse</h2>
+<p>Evidence becomes separated from the conclusion derived from it.</p>
+<hr>
+<h2 id="surveillance-expansion">Surveillance expansion</h2>
+<p>A bounded security experiment grows into unnecessary observation of individuals.</p>
+<hr>
+<h2 id="governance-leakage">Governance leakage</h2>
+<p>A passive observer gradually acquires decision or enforcement authority without explicit redesign and authorization.</p>
+<hr>
+<h1 id="35-reproducibility-requirements">35. Reproducibility Requirements</h1>
+<p>A published evaluation should record, where applicable:</p>
+<ul>
+<li>dataset version;</li>
+<li>dataset hash;</li>
+<li>synthetic-data generator version;</li>
+<li>hypothesis version;</li>
+<li>observation schema;</li>
+<li>baseline definition;</li>
+<li>feature set;</li>
+<li>classifier or rule version;</li>
+<li>confidence method;</li>
+<li>random seeds;</li>
+<li>evaluation metrics;</li>
+<li>thresholds;</li>
+<li>held-out data definition;</li>
+<li>privacy transformations;</li>
+<li>analysis code version;</li>
+<li>result tables.</li>
+</ul>
+<p>A result that cannot be traced back to its data and analytical version should not be treated as fully reproducible.</p>
+<hr>
+<h1 id="36-current-study-judgment">36. Current Study Judgment</h1>
+<p>The strongest defensible conclusion at this stage is:</p>
+<p>[
+\boxed{
+\text{The legacy-signaling case supports construction of testable structural-awareness hypotheses.}
+}
+]</p>
+<p>The current material does <strong>not</strong> establish:</p>
+<p>[
+\boxed{
+\text{reliable detection in production telecom networks}
+}
+]</p>
+<p>and does not establish:</p>
+<p>[
+\boxed{
+\text{actor identity, malicious intent, or enforcement authority}
+}
+]</p>
+<p>The research opportunity lies in determining whether passive structural observation can provide useful information while preserving these boundaries.</p>
+<p>The case provides a controlled analytical chain:</p>
+<p>[
+\text{telemetry}
+\rightarrow
+\text{observation}
+\rightarrow
+\text{structure}
+\rightarrow
+\text{change}
+\rightarrow
+\text{evidence}
+\rightarrow
+\text{confidence}
+]</p>
+<p>The next scientific step is to determine whether that chain produces reliable, reproducible, explainable classifications under known experimental conditions.</p>
+<hr>
+<h1 id="37-broader-structural-awareness-question">37. Broader Structural-Awareness Question</h1>
+<p>Legacy telecommunications provides the concrete case.</p>
+<p>The deeper research question is:</p>
+<blockquote>
+<p><strong>Can a passive structural-awareness layer detect emerging coherence problems in complex legacy systems without controlling those systems?</strong></p>
+</blockquote>
+<p>A successful telecommunications study would justify further investigation.</p>
+<p>It would not establish universal applicability.</p>
+<p>Any transfer to another domain must be evaluated independently.</p>
+<hr>
+<h1 id="38-final-structural-awareness-statement">38. Final Structural Awareness Statement</h1>
+<p>The study preserves the following order:</p>
+<p>[
+\boxed{
+\text{Permitted Telemetry}
+\rightarrow
+\text{Observation}
+\rightarrow
+\text{Structural Mapping}
+\rightarrow
+\text{Change Detection}
+\rightarrow
+\text{Evidence}
+\rightarrow
+\text{Confidence}
+\rightarrow
+\text{Bounded Classification}
+\rightarrow
+\text{Authorized Review}
+}
+]</p>
+<p>The governing principle is:</p>
+<blockquote>
+<p><strong>Observe before judging.</strong><br>
+<strong>Establish lineage before attribution.</strong><br>
+<strong>Measure before intervention.</strong><br>
+<strong>Confidence is not authority.</strong><br>
+<strong>Awareness before alignment.</strong></p>
+</blockquote>
+<p>The observer does not need to declare who the enemy is.</p>
+<p>Its first task is simpler and more defensible:</p>
+<blockquote>
+<p><strong>Notice that the structure changed, preserve the evidence, state what remains unknown, and say exactly how certain the classification is.</strong></p>
+</blockquote>
+  </main>
+</body>
+</html>

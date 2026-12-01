@@ -1,0 +1,213 @@
+{
+  "title": "Structural Awareness Legacy Observer",
+  "artifact_type": "structured_research_study",
+  "status": "Structured Research Study",
+  "domain": ["Telecommunications", "Cybersecurity", "Legacy Systems", "Structural Awareness"],
+  "framework": {"name": "TriadicFrameworks / Structural Awareness", "role": "passive structural observation and bounded classification"},
+  "study_type": "Passive observation, structural classification, and prospective hypothesis protocol",
+  "source_lineage": {
+    "curated_from": "SS7_Passive_Structural_Awareness_Observer.md",
+    "markdown_source": "/docs/Research/case_studies/Structural_Awareness_Legacy_Observer.md",
+    "json_target": "/docs/Research/case_studies/Structural_Awareness_Legacy_Observer.json"
+  },
+  "read_this_first": {
+    "layers": [
+      {"name": "awareness", "question": "What can actually be observed and supported by evidence?", "study_role": "primary"},
+      {"name": "alignment", "question": "What, if anything, should be done?", "study_role": "external"}
+    ],
+    "central_sequence": ["telemetry", "observation", "structure", "change", "evidence", "confidence", "review"],
+    "prohibited_sequence": ["telemetry", "anomaly", "bad actor", "enforcement"],
+    "strict_boundary": "Structural anomaly != malicious actor.",
+    "strongest_research_question": "Can a passive structural observer detect and explain meaningful changes in a legacy signaling environment while preserving provenance, uncertainty, privacy, and the boundary between awareness and authority?",
+    "enforcement_boundary": "Any transition from observation to enforcement belongs to a separately authorized system."
+  },
+  "research_boundary": {
+    "observer_may": ["receive permitted telemetry", "receive synthetic data", "classify observable structural relationships", "compare observations with a declared baseline", "record provenance", "represent uncertainty", "detect structural change", "produce bounded classifications", "recommend further review"],
+    "observer_must_not": ["modify signaling traffic", "generate signaling messages", "probe external telecommunications infrastructure", "interfere with live telecommunications systems", "attempt to identify private individuals", "infer criminality from anomaly alone", "determine legality", "make autonomous enforcement decisions"],
+    "prohibited_implications": [
+      {"from": "anomaly", "not_imply": "malice"}, {"from": "identifier", "not_imply": "identity"}, {"from": "route", "not_imply": "responsible entity"}, {"from": "baseline", "not_imply": "authorized behavior"}, {"from": "confidence", "not_imply": "authority"}, {"from": "awareness", "not_imply": "enforcement"}
+    ]
+  },
+  "research_questions": [
+    {"id": "RQ1", "name": "Structural awareness", "question": "Can a passive observer detect meaningful changes in signaling relationships using permitted or synthetic telemetry?"},
+    {"id": "RQ2", "name": "Evidence separation", "question": "Can the system consistently distinguish known, observed, inferred, and unknown information throughout analysis?"},
+    {"id": "RQ3", "name": "Baseline awareness", "question": "Can the observer establish useful historical structure without treating historical normality as proof of authorized or correct behavior?"},
+    {"id": "RQ4", "name": "Behavioral classification", "question": "Do relational, temporal, and provenance features improve structural classification relative to identifier-only analysis?"},
+    {"id": "RQ5", "name": "Provenance", "question": "Can every classification be traced back to the observations, sources, assumptions, baseline, and model or rule version that produced it?"},
+    {"id": "RQ6", "name": "Cross-source awareness", "question": "Can multiple permitted observation sources improve classification confidence without turning correlation into unsupported identity attribution?"},
+    {"id": "RQ7", "name": "Explainability", "question": "Can an independent reviewer reconstruct why a classification occurred from the preserved evidence?"},
+    {"id": "RQ8", "name": "Governance separation", "question": "Can awareness remain structurally separate from policy, authorization, and enforcement even when observations are produced automatically?"}
+  ],
+  "awareness_check": {
+    "before": {"observable_activity": "available", "structural_relationship": "partially known", "identity_confidence": "variable", "intent": "generally unknown", "authority_to_act": "external to observer"},
+    "after_sequence": ["telemetry", "observation", "relationship", "baseline comparison", "structural change", "evidence", "confidence", "human or policy review"],
+    "alignment_result": {"awareness": "primary", "alignment": "external", "provenance": "required", "identity": "bounded by evidence", "intent": "undeclared unless independently supported", "authority": "outside observer"}
+  },
+  "observation_system": {
+    "symbol": "S_obs",
+    "components": ["telemetry", "sources", "protocol context", "history", "baseline", "observer", "classifier", "provenance store"],
+    "flow": ["Network Activity", "Telemetry", "Observer", "Evidence"],
+    "boundary": "The observer sits beside the signaling environment, not inside the signaling path as an enforcement mechanism."
+  },
+  "evidence_classes": [
+    {"class": "Known", "meaning": "Established independently within the test environment"},
+    {"class": "Observed", "meaning": "Directly present in permitted telemetry"},
+    {"class": "Inferred", "meaning": "Derived from observations using a declared method"},
+    {"class": "Unknown", "meaning": "Not established by the available evidence"}
+  ],
+  "evidence_rules": ["Observed identifier != Known responsible entity", "Inferred anomaly != Known intent", "Missing information remains part of the observation."],
+  "structural_record": {
+    "symbol": "O",
+    "fields": [
+      {"symbol": "s", "meaning": "Observable source"}, {"symbol": "r", "meaning": "Observed relation or operation"}, {"symbol": "t", "meaning": "Target or destination class"}, {"symbol": "tau", "meaning": "Time"}, {"symbol": "c", "meaning": "Context"}, {"symbol": "ell", "meaning": "Lineage / provenance"}, {"symbol": "kappa", "meaning": "Confidence"}
+    ],
+    "boundary": "This is an analytical model for the study, not an asserted telecommunications standard."
+  },
+  "observation_features": ["source category", "destination category", "protocol", "message or operation class", "route characteristics", "timing", "repetition", "historical pattern", "declared relationship", "observed relationship", "change from previous behavior", "provenance", "provenance gaps"],
+  "baseline": {
+    "symbol": "B_rho",
+    "may_include": ["recurring relationships", "typical operation classes", "temporal distributions", "route consistency", "historical continuity", "frequency ranges", "known relationship patterns", "provenance quality"],
+    "governing_rule": "Baseline means observed normality, not authorized correctness.",
+    "boundaries": ["Historically common behavior may still be undesirable.", "Novel behavior may still be legitimate."]
+  },
+  "structural_change": {
+    "expression": "Delta O_tau = O_tau minus_structural B_rho",
+    "example_before": ["A", "B", "C"],
+    "example_after": ["A", "X", "C"],
+    "first_responsibility": "Establish that the observed relationship changed, not determine what X really is."
+  },
+  "regime_model": [
+    {"id": "A", "name": "Stable", "meaning": "Established relationships remain structurally consistent"},
+    {"id": "B", "name": "Legitimate Change", "meaning": "Novel relationship later gains supporting context"},
+    {"id": "C", "name": "Anomalous Change", "meaning": "Novel relationship lacks sufficient contextual support"},
+    {"id": "D", "name": "Ambiguous", "meaning": "Apparent anomaly with incomplete provenance"},
+    {"id": "E", "name": "Misleading Identity", "meaning": "Familiar identifier exhibits structurally inconsistent behavior"}
+  ],
+  "identity_attribution_boundary": {
+    "keep_separate": ["identifier", "route", "operator relationship", "responsible entity", "observed behavior"],
+    "rules": ["Observed Infrastructure != Responsible Actor", "Behavioral Anomaly != Malicious Intent"]
+  },
+  "provenance": {
+    "required_questions": ["What was observed?", "Which source produced the observation?", "When was it observed?", "Which baseline was used?", "Which features contributed?", "What information was unavailable?", "What assumptions were made?", "Which model or rule version was used?", "Has the classification changed?"],
+    "rule": "No classification without lineage.",
+    "degraded_condition": "A classification separated from its evidence is provenance-degraded."
+  },
+  "cross_protocol_awareness": {
+    "candidate_sources": ["SS7", "Diameter", "SIGTRAN", "IPX relationships", "SMS signaling", "interworking environments"],
+    "goal": "Contribute evidence to a shared structural representation without erasing source-specific meaning.",
+    "not_goal": "universal protocol decoding"
+  },
+  "coherence": {
+    "definition": "The observed relationship can be consistently supported by the available evidence.",
+    "conceptual_chain": ["Observed Operation", "Observable Source", "Known Relationship", "Expected Context", "Consistent History"],
+    "break_creates": "CoherenceQuestion",
+    "break_does_not_create": "MaliciousActor",
+    "type": "relational and evidence-dependent"
+  },
+  "confidence": {
+    "symbol": "kappa",
+    "depends_on": ["feature consistency", "provenance completeness", "source agreement", "temporal continuity", "baseline support", "missing information"],
+    "does_not_represent": ["legal authority", "certainty of identity", "certainty of intent"],
+    "separation_rule": "kappa_behavior != kappa_identity != kappa_intent unless explicitly defined and validated"
+  },
+  "awareness_output_example": {"observation": "Unusual signaling relationship", "structural_change": "Previously unseen relationship", "historical_consistency": "Low", "lineage_completeness": "Partial", "behavioral_confidence": "Moderate", "identity_confidence": "Low", "intent": "Unknown", "status": "Review suggested"},
+  "awareness_output_does_not_establish": ["criminality", "motive", "legality", "responsible person", "required enforcement action"],
+  "governance_boundary": [
+    {"layer": "Observer", "question": "What appears to be happening?"}, {"layer": "Classifier", "question": "What kind of behavior might this represent?"}, {"layer": "Policy system", "question": "What rules apply?"}, {"layer": "Authorized authority", "question": "What actions are permitted?"}, {"layer": "Enforcement mechanism", "question": "What authorized action is performed?"}
+  ],
+  "governance_rule": "Awareness != Authority",
+  "derived_invariants": [
+    {"id": "I", "name": "Evidence-state preservation", "rule": "Known, observed, inferred, and unknown information remain distinguishable."},
+    {"id": "II", "name": "No attribution promotion", "rule": "An observed route, identifier, or infrastructure component cannot be promoted to responsible actor without additional evidence."},
+    {"id": "III", "name": "Lineage retention", "rule": "Every classification must remain traceable to its evidence and analytical version."},
+    {"id": "IV", "name": "Baseline humility", "rule": "Historical normality does not establish authorization, legitimacy, or safety."},
+    {"id": "V", "name": "Authority separation", "rule": "No confidence score or anomaly classification grants the observer enforcement authority."}
+  ],
+  "hypothesis_classes": [
+    {"class": "I", "name": "Detection", "hypotheses": ["H1"]}, {"class": "II", "name": "Classification", "hypotheses": ["H2"]}, {"class": "III", "name": "Provenance", "hypotheses": ["H3"]}, {"class": "IV", "name": "Correlation", "hypotheses": ["H4"]}, {"class": "V", "name": "Explainability", "hypotheses": ["H5"]}
+  ],
+  "hypotheses": [
+    {"id": "H1", "name": "Structural Novelty", "statement": "A passive observer can distinguish established signaling relationships from structurally novel relationships in a controlled dataset.", "question": "Can the observer detect structural novelty?", "method": "Compare known baseline relationships with controlled novel relationships", "measure": "Precision, recall, false-positive rate, time to awareness", "current_result": "Proposed"},
+    {"id": "H2", "name": "Behavioral Classification", "statement": "Temporal, relational, and provenance features provide more useful anomaly classification than identifier-only analysis in the test environment.", "question": "Do structural features improve classification?", "method": "Compare relational/temporal/provenance model with identifier-only baseline", "measure": "Classification performance", "current_result": "Proposed"},
+    {"id": "H3", "name": "Provenance Awareness", "statement": "Explicit representation of missing or ambiguous lineage reduces unsupported actor attribution.", "question": "Does explicit provenance reduce unsupported attribution?", "method": "Compare classifications with and without missing-lineage representation", "measure": "Unsupported attribution rate", "current_result": "Proposed"},
+    {"id": "H4", "name": "Cross-Source Coherence", "statement": "Correlating multiple permitted observation sources improves confidence in structural classifications relative to individual-source observations.", "question": "Does cross-source evidence improve confidence?", "method": "Compare single-source and correlated-source classifications", "measure": "Confidence calibration, classification performance", "current_result": "Proposed"},
+    {"id": "H5", "name": "Explainability", "statement": "A classifier that exposes the observations contributing to its result allows a reviewer to reconstruct why the classification occurred.", "question": "Can reviewers reconstruct classifications?", "method": "Provide classification evidence to independent reviewers", "measure": "Reconstruction accuracy, explanation quality", "current_result": "Proposed"}
+  ],
+  "result_states": [
+    {"status": "Proposed", "meaning": "Hypothesis exists but has not been evaluated"}, {"status": "Eligible", "meaning": "Required data, comparator, and metric exist"}, {"status": "Preregistered", "meaning": "Evaluation rules are frozen"}, {"status": "Supported", "meaning": "Declared support criterion is satisfied"}, {"status": "Not Supported", "meaning": "Criterion is not satisfied"}, {"status": "Inconclusive", "meaning": "Available evidence cannot discriminate"}, {"status": "Replicated", "meaning": "Supported finding reproduced independently"}
+  ],
+  "result_state_boundaries": ["Anomalous != Malicious", "HighConfidence != AuthorizedAction"],
+  "minimum_dataset": [
+    {"dataset": "Observations", "required_content": "Source/target categories, relations, time, context"}, {"dataset": "Baseline", "required_content": "Historical or synthetic expected relationships"}, {"dataset": "Protocol context", "required_content": "Relevant protocol or environment label"}, {"dataset": "Provenance", "required_content": "Source lineage and transformation history"}, {"dataset": "Ground truth", "required_content": "Known synthetic regime and event classification"}, {"dataset": "Missing-data labels", "required_content": "Explicit unknown or unavailable fields"}, {"dataset": "Model version", "required_content": "Rule, model, or classifier identity"}, {"dataset": "Confidence output", "required_content": "Declared confidence quantities"}, {"dataset": "Review records", "required_content": "Reviewer reconstruction or decision data"}, {"dataset": "Privacy metadata", "required_content": "Data-handling and minimization constraints"}
+  ],
+  "evaluation_order": [
+    {"stage": 1, "question": "Can the observer see structural change?", "hypotheses": ["H1"], "stop_rule": "If structural novelty cannot be distinguished reliably, stronger claims should stop."},
+    {"stage": 2, "question": "Does structure improve classification?", "hypotheses": ["H2"], "requirement": "Comparator declared before interpreting an advantage."},
+    {"stage": 3, "question": "Does provenance reduce unsupported claims?", "hypotheses": ["H3"]},
+    {"stage": 4, "question": "Does additional evidence help?", "hypotheses": ["H4"], "requirement": "Cross-source correlation must improve information rather than merely increase complexity or noise."},
+    {"stage": 5, "question": "Can another reviewer understand the result?", "hypotheses": ["H5"]}
+  ],
+  "claim_ladder": [
+    {"level": "L0", "label": "Telemetry Available"}, {"level": "L1", "label": "Observation Established"}, {"level": "L2", "label": "Structural Change Detected"}, {"level": "L3", "label": "Classification Supported"}, {"level": "L4", "label": "Cross-Source Corroborated"}, {"level": "L5", "label": "Independently Reproduced"}
+  ],
+  "claim_ladder_rules": ["No stage automatically implies the next.", "L5 does not imply Malicious Intent.", "The ladder concerns evidentiary support for structural classification, not guilt or enforcement authority."],
+  "decision_boundary": [
+    {"outcome": 1, "name": "Observation failure", "condition": "Available telemetry cannot establish stable structural relationships", "result": "Stronger classifications are not justified."},
+    {"outcome": 2, "name": "Structural awareness", "classification": "StructuralChangeDetected", "condition": "Observer reliably detects a meaningful change", "boundary": "Does not establish maliciousness."},
+    {"outcome": 3, "name": "Supported classification", "classification": "ClassificationSupported", "condition": "Declared classifier performs adequately against known ground truth", "boundary": "Limited to the tested environment."},
+    {"outcome": 4, "name": "Corroborated awareness", "classification": "CrossSourceCorroborated", "condition": "Multiple independent permitted sources strengthen the same structural conclusion", "boundary": "Does not grant enforcement authority."}
+  ],
+  "preregistration": {
+    "preferred_order": ["Hypothesis", "Dataset", "Baseline", "Features", "Metric", "Freeze", "Evaluation", "Conclusion"],
+    "prohibited_order": ["Observe outcome", "choose baseline", "choose features", "declare success"],
+    "rule": "Exploratory findings may generate later hypotheses but must not be presented as preregistered confirmation.",
+    "freeze_record_fields": ["Study ID", "Hypothesis ID", "Dataset identifier", "Dataset version or hash", "Synthetic regime definitions", "Baseline definition", "Feature set", "Missing-data treatment", "Classifier or rule version", "Confidence method", "Primary metric", "Comparator", "Support criterion", "Non-support criterion", "Inconclusive criterion", "Privacy constraints", "Held-out evaluation set"],
+    "freeze_declaration": "The hypothesis, dataset partition, baseline, features, provenance representation, classifier, comparator, metrics, thresholds, and decision rules are frozen before evaluation of the designated held-out data. Any subsequent modification will be recorded as a deviation and will not be represented as part of the original prospective test."
+  },
+  "negative_controls": [
+    {"name": "Novelty control", "rule": "Novel behavior must not automatically be labeled anomalous or malicious."}, {"name": "Identity control", "rule": "A familiar identifier must not automatically be treated as a trusted or known responsible entity."}, {"name": "Missing-evidence control", "rule": "Missing provenance must not be treated as evidence of maliciousness."}, {"name": "Baseline control", "rule": "Frequently observed behavior must not automatically be treated as authorized behavior."}, {"name": "Automation control", "rule": "A high-confidence machine classification must not substitute for authorization."}
+  ],
+  "falsification": {
+    "weaken_or_reject_if": ["normal variation produces persistent false anomalies", "available metadata cannot establish meaningful structural relationships", "provenance cannot be maintained reliably", "confidence cannot be calibrated meaningfully", "cross-source correlation adds noise rather than useful evidence", "missing evidence cannot be distinguished from anomalous evidence", "independent reviewers cannot reconstruct classifications", "results cannot be reproduced", "privacy costs exceed the information gained"],
+    "valid_null_result": "This observer does not provide useful structural awareness under the tested conditions.",
+    "interpretation": "A bounded empirical finding, not a failed study."
+  },
+  "permitted_claims": [
+    {"condition": "structural novelty detected", "permitted": "The passive observer detected a structural relationship not represented in the declared baseline.", "not_permitted": "A malicious actor was detected."},
+    {"condition": "classification improves", "permitted": "The tested structural features improved the declared classification metric relative to the specified comparator.", "not_permitted": "Structural awareness identifies attackers."},
+    {"condition": "provenance helps", "permitted": "Explicit lineage representation reduced unsupported attribution under the tested conditions.", "not_permitted": "Provenance establishes identity."},
+    {"condition": "cross-source correlation helps", "permitted": "Multiple permitted sources improved the declared structural classification measure.", "not_permitted": "Multiple sources prove intent."},
+    {"condition": "evidence insufficient", "permitted": "The available evidence could not support a stronger classification.", "interpretation": "Valid result."}
+  ],
+  "safe_experimental_environment": {
+    "allowed_sources": ["synthetic signaling records", "appropriately licensed public research datasets", "expressly authorized and sanitized historical telemetry", "laboratory-generated event streams", "simulations of normal and anomalous relationships"],
+    "production_access_required": false,
+    "synthetic_advantage": "Ground truth can be defined before evaluation."
+  },
+  "privacy_and_safety": {
+    "principle": "Collect only data required by the declared research question.",
+    "must_not_expand_into": "unnecessary surveillance of individuals",
+    "considerations": ["data minimization", "identifier abstraction", "retention limits", "access controls", "provenance without unnecessary personal identity", "separation of research evidence from enforcement systems"],
+    "boundary": "A classification benefit does not automatically justify broader observation."
+  },
+  "failure_modes": [
+    {"name": "False attribution", "meaning": "Observed infrastructure is mistaken for the responsible actor."}, {"name": "Baseline poisoning", "meaning": "Repeated harmful or erroneous behavior becomes normalized."}, {"name": "Data poisoning", "meaning": "Observation sources are manipulated to distort classification."}, {"name": "Automation bias", "meaning": "Reviewers accept classifications without examining uncertainty."}, {"name": "Provenance collapse", "meaning": "Evidence becomes separated from the conclusion derived from it."}, {"name": "Surveillance expansion", "meaning": "A bounded security experiment grows into unnecessary observation of individuals."}, {"name": "Governance leakage", "meaning": "A passive observer gradually acquires decision or enforcement authority without explicit redesign and authorization."}
+  ],
+  "reproducibility_requirements": ["dataset version", "dataset hash", "synthetic-data generator version", "hypothesis version", "observation schema", "baseline definition", "feature set", "classifier or rule version", "confidence method", "random seeds", "evaluation metrics", "thresholds", "held-out data definition", "privacy transformations", "analysis code version", "result tables"],
+  "current_study_judgment": {
+    "strongest_defensible_conclusion": "The legacy-signaling case supports construction of testable structural-awareness hypotheses.",
+    "not_established": ["reliable detection in production telecom networks", "actor identity", "malicious intent", "enforcement authority"],
+    "analytical_chain": ["telemetry", "observation", "structure", "change", "evidence", "confidence"],
+    "next_scientific_step": "Determine whether the chain produces reliable, reproducible, explainable classifications under known experimental conditions."
+  },
+  "broader_question": {
+    "question": "Can a passive structural-awareness layer detect emerging coherence problems in complex legacy systems without controlling those systems?",
+    "boundary": "A successful telecommunications study would justify further investigation but would not establish universal applicability."
+  },
+  "final_structural_awareness": {
+    "order": ["Permitted Telemetry", "Observation", "Structural Mapping", "Change Detection", "Evidence", "Confidence", "Bounded Classification", "Authorized Review"],
+    "governing_principles": ["Observe before judging.", "Establish lineage before attribution.", "Measure before intervention.", "Confidence is not authority.", "Awareness before alignment."],
+    "observer_task": "Notice that the structure changed, preserve the evidence, state what remains unknown, and say exactly how certain the classification is."
+  }
+}
+

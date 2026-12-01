@@ -1,0 +1,1005 @@
+{
+  "title": "ITER and RTT Structural Awareness",
+  "artifact_type": "structured_research_study",
+  "status": "Structured Research Study",
+  "domain": [
+    "Fusion Engineering",
+    "Structural Mechanics",
+    "Superconducting Magnets",
+    "Regime Awareness"
+  ],
+  "framework": {
+    "name": "TriadicFrameworks / Resonance-Time Theory (RTT)",
+    "role": "analytical_and_hypothesis_generating",
+    "boundary": "RTT interpretation != RTT validation"
+  },
+  "study_type": "Structural mapping, model-comparison, and prospective hypothesis protocol",
+  "source_lineage": {
+    "curated_from": "ITER_capture.md",
+    "markdown_source": "/docs/Research/case_studies/ITER_and_RTT_Structural_Awareness.md",
+    "json_target": "/docs/Research/case_studies/ITER_and_RTT_Structural_Awareness.json"
+  },
+  "read_this_first": {
+    "layers": [
+      {
+        "name": "established_engineering",
+        "role": "primary explanation of the physical system"
+      },
+      {
+        "name": "RTT_structural_awareness",
+        "role": "organizes regimes, forcing, response, residuals, coherence, drift, and boundedness"
+      }
+    ],
+    "experimental_sequence": [
+      "prediction",
+      "controlled excitation",
+      "physical response",
+      "measurement",
+      "model comparison"
+    ],
+    "strict_boundary": "RTT interpretation != RTT validation",
+    "independent_contribution_requirement": {
+      "preregistered": true,
+      "discriminating": true,
+      "comparator_required": true,
+      "held_out_evaluation_required": true
+    },
+    "current_status": {
+      "level": "L2",
+      "label": "Structurally Aligned",
+      "next_level": "L3",
+      "next_level_label": "Quantitatively Operationalized",
+      "qualification": "Parts of L3 are defined as proposed methods rather than completed measurements."
+    }
+  },
+  "abstract": {
+    "primary_system": "ITER toroidal-field coil test",
+    "engineering_primacy": [
+      "electromagnetism",
+      "superconductivity",
+      "cryogenic engineering",
+      "materials science",
+      "structural mechanics",
+      "instrumentation",
+      "model-based validation"
+    ],
+    "RTT_role": "analytical overlay",
+    "central_question": "Can a preregistered RTT-derived method identify or predict a measurable feature of an unseen coil-test trajectory more accurately, earlier, or more generally than a declared conventional comparator?",
+    "current_RTT_status": "interpretive_and_hypothesis_generating"
+  },
+  "research_boundary": {
+    "RTT_does_not_replace": [
+      "electromagnetism",
+      "superconductivity",
+      "cryogenic engineering",
+      "thermodynamics",
+      "structural mechanics",
+      "materials science",
+      "instrumentation",
+      "control theory",
+      "finite-element analysis",
+      "coupled multiphysics modeling"
+    ],
+    "RTT_permitted_role": "additional analytical mapping",
+    "prohibited_implications": [
+      {
+        "from": "model agreement",
+        "not_imply": "RTT validation"
+      },
+      {
+        "from": "structural similarity",
+        "not_imply": "shared mechanism"
+      },
+      {
+        "from": "high current",
+        "not_imply": "resonance"
+      },
+      {
+        "from": "superconductivity",
+        "not_imply": "RTT coherence"
+      },
+      {
+        "from": "bounded operation",
+        "not_imply": "novel RTT prediction"
+      }
+    ]
+  },
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "name": "Structural representation",
+      "question": "Can the coil test be represented consistently as regime -> forcing -> response -> measurement -> model comparison without introducing unsupported RTT-specific physics?"
+    },
+    {
+      "id": "RQ2",
+      "name": "Operational mapping",
+      "question": "Can every quantitative RTT variable be mapped to a controlled quantity, measured quantity, derived engineering quantity, or explicitly declared proxy?"
+    },
+    {
+      "id": "RQ3",
+      "name": "Regime structure",
+      "question": "Do cooldown, superconducting operation, current ramp, hold, discharge, recovery, and fault conditions exhibit meaningfully different response relationships?"
+    },
+    {
+      "id": "RQ4",
+      "name": "Model-observation coherence",
+      "question": "Can agreement between measured and modeled response be represented as an uncertainty-aware residual without hiding the underlying engineering quantities?"
+    },
+    {
+      "id": "RQ5",
+      "name": "Drift",
+      "question": "Does the model-observation residual develop sustained change within nominally stable operating regimes?"
+    },
+    {
+      "id": "RQ6",
+      "name": "Boundedness",
+      "question": "Does the measured state remain inside declared engineering limits during the selected test interval?"
+    },
+    {
+      "id": "RQ7",
+      "name": "Analytical utility",
+      "question": "Can RTT-derived organization improve regime detection, anomaly detection, cross-ramp prediction, or cross-coil generalization relative to a declared conventional baseline?"
+    },
+    {
+      "id": "RQ8",
+      "name": "Independent discrimination",
+      "question": "Can an RTT-derived prediction be fixed before evaluation and produce a measurable result different from the conventional engineering prediction?"
+    }
+  ],
+  "awareness_check": {
+    "before": {
+      "system_features": [
+        "superconducting coil",
+        "controlled electrical excitation",
+        "cryogenic conditions",
+        "electromagnetic loading",
+        "structural response",
+        "instrumentation",
+        "model prediction",
+        "observed deformation",
+        "comparison against prediction"
+      ],
+      "RTT_relevance": "possible structural analogy",
+      "RTT_explanatory_status": "undeclared",
+      "unique_RTT_prediction": "none established"
+    },
+    "after": {
+      "sequence": [
+        "regime establishment",
+        "controlled forcing",
+        "substrate response",
+        "observation",
+        "prediction",
+        "residual"
+      ],
+      "optional_analysis": [
+        "coherence",
+        "drift",
+        "boundedness",
+        "regime"
+      ],
+      "classification": "analytical reorganization, not a new physical law"
+    },
+    "alignment_result": {
+      "coherence": "maintained",
+      "drift": "bounded as analytical posture",
+      "paradox": "structural",
+      "resonance": "undeclared",
+      "RTT": "analytical/test framework, not asserted mechanism"
+    }
+  },
+  "engineering_system": {
+    "symbol": "S_ITER",
+    "components": [
+      "coil",
+      "case",
+      "supports",
+      "joints",
+      "feeders",
+      "cryogenics",
+      "vacuum",
+      "power",
+      "instrumentation",
+      "control"
+    ],
+    "boundary_rule": "The exact boundary must be declared for each quantitative test."
+  },
+  "evidence_classes": [
+    {
+      "class": "Controlled",
+      "meaning": "Intentionally imposed or maintained"
+    },
+    {
+      "class": "Measured",
+      "meaning": "Directly obtained through instrumentation"
+    },
+    {
+      "class": "Derived",
+      "meaning": "Calculated from measurements using a declared model"
+    },
+    {
+      "class": "Proxy",
+      "meaning": "RTT-oriented quantity tied to engineering measurements or models"
+    },
+    {
+      "class": "Unknown",
+      "meaning": "Required information not available for the analysis"
+    }
+  ],
+  "evidence_rules": {
+    "semantic_promotion_prohibited": true,
+    "example": {
+      "input": "Proxy",
+      "operation": "rename",
+      "output": "Proxy",
+      "prohibited_output": "Measured"
+    }
+  },
+  "engineering_state": {
+    "symbol": "x_ITER(t)",
+    "variables": [
+      {
+        "symbol": "I(t)",
+        "meaning": "Coil current"
+      },
+      {
+        "symbol": "T(t)",
+        "meaning": "Thermal state"
+      },
+      {
+        "symbol": "V_e(t)",
+        "meaning": "Electrical voltage"
+      },
+      {
+        "symbol": "R_j(t)",
+        "meaning": "Joint resistance"
+      },
+      {
+        "symbol": "B(t)",
+        "meaning": "Magnetic state"
+      },
+      {
+        "symbol": "u(t)",
+        "meaning": "Structural displacement"
+      },
+      {
+        "symbol": "epsilon(t)",
+        "meaning": "Strain"
+      },
+      {
+        "symbol": "sigma(t)",
+        "meaning": "Stress"
+      }
+    ],
+    "measurement_boundary": "Not every variable must be directly measured; some may be model-derived."
+  },
+  "forcing": {
+    "symbol": "q(t)",
+    "variables": [
+      "I_cmd(t)",
+      "dI_cmd/dt",
+      "q_cryo(t)",
+      "p_env(t)",
+      "b(t)"
+    ],
+    "meaning": "Controlled electrical, thermal/environmental, and structural boundary conditions.",
+    "boundary": "Current is important but is not treated as the only input governing response."
+  },
+  "engineering_coupling": {
+    "simple_path": [
+      "I",
+      "B",
+      "L_EM",
+      "u"
+    ],
+    "operators": [
+      "K_I_to_B",
+      "K_B_to_L",
+      "K_L_to_u"
+    ],
+    "classification": "engineering causal chain",
+    "boundary": "RTT-compatible notation does not convert the pathway into an RTT-specific physical law."
+  },
+  "observation_and_prediction": {
+    "measured_response": "y(t)",
+    "engineering_prediction": "y_hat(t)",
+    "observation_model": "y(t) = H_O[x(t)] + eta(t)",
+    "observation_operator": "H_O",
+    "noise_error_unresolved": "eta(t)",
+    "boundary": "Measured response is not automatically the complete physical state."
+  },
+  "residual": {
+    "general": "e(t) = y(t) - y_hat(t)",
+    "displacement": "e_u(t) = u_obs(t) - u_pred(t)",
+    "strain": "e_epsilon(t) = epsilon_obs(t) - epsilon_pred(t)",
+    "rule": "The residual must remain visible and inspectable."
+  },
+  "uncertainty": {
+    "observation_covariance": "Sigma_obs(t)",
+    "model_covariance": "Sigma_mod(t)",
+    "combined_if_independent": "Sigma_e(t) = Sigma_obs(t) + Sigma_mod(t)",
+    "normalized_residual": "d_M(t) = sqrt(e(t)^T Sigma_e(t)^(-1) e(t))",
+    "requirements": [
+      "covariance model defined",
+      "covariance model usable"
+    ],
+    "missing_uncertainty": "Unknown",
+    "missing_uncertainty_is_not": 0
+  },
+  "RTT_structural_mapping": {
+    "sequence": [
+      "q(t)",
+      "x(t)",
+      "y(t)",
+      "y_hat(t)",
+      "e(t)"
+    ],
+    "outputs": [
+      "C_RTT",
+      "D",
+      "Omega_adm",
+      "rho"
+    ],
+    "plain_language": "Controlled conditions act on the engineering system. The system responds. Instruments observe part of that response. The observations are compared with conventional predictions. The residual and its behavior provide the measurable basis for possible RTT coherence, drift, boundedness, and regime analysis."
+  },
+  "coherence": {
+    "symbol": "C_RTT(t)",
+    "type": "relational analytical proxy",
+    "candidate_form": "exp[-0.5 * e(t)^T W_rho(t) e(t)]",
+    "weight_constraint": "W_rho >= 0",
+    "requirements": [
+      "defined engineering variables",
+      "consistent normalization",
+      "independently declared weights",
+      "uncertainty treatment",
+      "fixed evaluation thresholds"
+    ],
+    "boundary": "Not an ITER-defined engineering metric."
+  },
+  "drift": {
+    "residual_drift": "D_e(t) = de(t)/dt",
+    "normalized_form": "D_n(t) = ||d(e_tilde(t))/dt||_W",
+    "definition": "Change in the relationship to the declared reference trajectory or bounded regime.",
+    "not_equivalent_to": "ordinary state change"
+  },
+  "boundedness": {
+    "admissible_state": "Omega_adm(rho) = {x : g_rho(x) <= 0}",
+    "condition": "x(t) in Omega_adm(rho(t))",
+    "boundary": "Absence of a reported anomaly is insufficient; limits and measurements must be known."
+  },
+  "operating_regimes": [
+    "ambient",
+    "cooldown",
+    "superconducting",
+    "ramp",
+    "hold",
+    "discharge",
+    "recovery",
+    "fault"
+  ],
+  "regime_transition": {
+    "condition": "rho(t_k-) != rho(t_k+)",
+    "allowed_sources": [
+      "control states",
+      "declared thresholds",
+      "event logs",
+      "measurable physical conditions"
+    ],
+    "prohibited_method": "retrospective boundary invention to make a pattern appear meaningful"
+  },
+  "resonance_boundary": {
+    "cannot_be_inferred_from": [
+      "large current",
+      "superconductivity",
+      "magnetic field strength",
+      "deformation",
+      "periodicity",
+      "stability",
+      "agreement with a model"
+    ],
+    "physical_requirement": "suitable dynamic or frequency-domain discriminant",
+    "RTT_requirement": "declared discriminant separating a proposed resonant relationship from a reasonable non-resonant explanation",
+    "empirical_status": "Undeclared"
+  },
+  "formal_axiom_set": {
+    "range": "A0-A23",
+    "families": [
+      {
+        "family": "Physical and system boundaries",
+        "axioms": [
+          "A0 — Physical Primacy",
+          "A1 — Bounded System Identity",
+          "A5 — Observer Separation"
+        ]
+      },
+      {
+        "family": "RTT representation",
+        "axioms": [
+          "A2 — Triadic Field Representation",
+          "A3 — Operational Mapping",
+          "A8 — Operator Closure",
+          "A9 — Coupling Requires a Declared Channel"
+        ]
+      },
+      {
+        "family": "Evidence discipline",
+        "axioms": [
+          "A4 — Evidence-State Preservation",
+          "A19 — Uncertainty Propagation",
+          "A20 — Dimensional Consistency"
+        ]
+      },
+      {
+        "family": "Time and regime",
+        "axioms": [
+          "A6 — Temporal Ordering",
+          "A7 — Regime Dependence",
+          "A13 — Drift is Relative Change",
+          "A14 — Boundedness is Constraint Relative"
+        ]
+      },
+      {
+        "family": "Claim discipline",
+        "axioms": [
+          "A10 — Coherence is Relational",
+          "A11 — Resonance Requires Discrimination",
+          "A12 — Resonant-Time Triad Admissibility",
+          "A15 — Alignment is Not Identity",
+          "A22 — Minimum-Claim Principle"
+        ]
+      },
+      {
+        "family": "Testing discipline",
+        "axioms": [
+          "A16 — Prediction Precedes Evaluation",
+          "A17 — Independent Discrimination",
+          "A18 — Falsifiability",
+          "A21 — Null Preservation",
+          "A23 — Revision Under Evidence"
+        ]
+      }
+    ]
+  },
+  "derived_invariants": [
+    {
+      "id": "I",
+      "name": "Provenance",
+      "rule": "Every quantitative RTT variable must trace to control, measurement, derived model quantity, or declared proxy; otherwise it is Unknown."
+    },
+    {
+      "id": "II",
+      "name": "No semantic promotion",
+      "rule": "Renaming does not improve evidence status."
+    },
+    {
+      "id": "III",
+      "name": "No post-hoc prediction",
+      "rule": "If an observation was seen before the hypothesis was constructed, the relationship is interpretation, not prospective prediction."
+    },
+    {
+      "id": "IV",
+      "name": "Residual visibility",
+      "rule": "e = y - y_hat must remain inspectable."
+    },
+    {
+      "id": "V",
+      "name": "Null retention",
+      "rule": "Until discriminating evidence exists, conventional explanations remain active."
+    }
+  ],
+  "hypothesis_classes": [
+    {
+      "class": "I",
+      "name": "Mapping",
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "class": "II",
+      "name": "Structural response",
+      "hypotheses": [
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ]
+    },
+    {
+      "class": "III",
+      "name": "Comparative utility",
+      "hypotheses": [
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ]
+    },
+    {
+      "class": "IV",
+      "name": "Discriminating RTT tests",
+      "hypotheses": [
+        "H13",
+        "H14",
+        "H15",
+        "H16"
+      ]
+    },
+    {
+      "class": "negative_controls",
+      "name": "Negative controls",
+      "hypotheses": [
+        "H17",
+        "H18"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "Operational Mapping Completeness",
+      "question": "Are RTT variables operationally mapped?",
+      "method": "Audit every quantitative RTT variable",
+      "measure": "Mapping completeness",
+      "current_result": "Proposed"
+    },
+    {
+      "id": "H2",
+      "name": "Evidence-Lineage Preservation",
+      "question": "Is evidence lineage preserved?",
+      "method": "Trace inputs through all transformations",
+      "measure": "Provenance integrity",
+      "current_result": "Proposed"
+    },
+    {
+      "id": "H3",
+      "name": "Observer Sufficiency",
+      "question": "Can instrumentation test the claim?",
+      "method": "Compare required and available resolution",
+      "measure": "Sensitivity, timing, uncertainty",
+      "current_result": "Data dependent"
+    },
+    {
+      "id": "H4",
+      "name": "Regime Segmentation",
+      "question": "Are operating regimes measurably distinct?",
+      "method": "Compare preregistered response relations by regime",
+      "measure": "Regime-specific response",
+      "current_result": "Proposed"
+    },
+    {
+      "id": "H5",
+      "name": "Bounded Response",
+      "question": "Does the system remain bounded?",
+      "method": "Compare measured state with declared limits",
+      "measure": "Minimum constraint margin",
+      "current_result": "Data dependent"
+    },
+    {
+      "id": "H6",
+      "name": "Model-Observation Coherence",
+      "question": "Does measured response match the engineering model?",
+      "method": "Evaluate uncertainty-aware residual",
+      "measure": "d_M(t), residual distribution",
+      "current_result": "Data dependent"
+    },
+    {
+      "id": "H7",
+      "name": "Residual Drift",
+      "question": "Does residual drift during hold?",
+      "method": "Measure residual change through time",
+      "measure": "D_n(t)",
+      "current_result": "Data dependent"
+    },
+    {
+      "id": "H8",
+      "name": "Recovery",
+      "question": "Does the system recover after discharge?",
+      "method": "Compare recovery trajectory with reference",
+      "measure": "Recovery error",
+      "current_result": "Data dependent"
+    },
+    {
+      "id": "H9",
+      "name": "RTT Regime-Detection Advantage",
+      "question": "Does RTT detect regime changes better?",
+      "method": "Held-out comparison with baseline detector",
+      "measure": "Transition error",
+      "current_result": "Future test"
+    },
+    {
+      "id": "H10",
+      "name": "RTT Anomaly-Detection Advantage",
+      "question": "Does RTT improve anomaly detection?",
+      "method": "Compare RTT score with residual baseline",
+      "measure": "Detection performance",
+      "current_result": "Future test"
+    },
+    {
+      "id": "H11",
+      "name": "Cross-Ramp Generalization",
+      "question": "Does the mapping generalize across ramps?",
+      "method": "Train on one set, test on unseen ramps",
+      "measure": "Held-out performance",
+      "current_result": "Future test"
+    },
+    {
+      "id": "H12",
+      "name": "Cross-Coil Generalization",
+      "question": "Does the mapping generalize across coils?",
+      "method": "Transfer fixed mapping to another coil",
+      "measure": "Cross-coil performance",
+      "current_result": "Future test"
+    },
+    {
+      "id": "H13",
+      "name": "Residual-Transition Prediction",
+      "question": "Can RTT identify a transition earlier?",
+      "method": "Preregister transition rule and test held-out events",
+      "measure": "Lead interval",
+      "current_result": "Future preregistration"
+    },
+    {
+      "id": "H14",
+      "name": "Residual Geometry",
+      "question": "Does RTT predict residual geometry?",
+      "method": "Compare preregistered geometries on held-out data",
+      "measure": "Geometry error",
+      "current_result": "Exploratory"
+    },
+    {
+      "id": "H15",
+      "name": "Resonant-Time Triad",
+      "question": "Is a resonant-time triad testable?",
+      "method": "Fit and test f_R, tau_R, Q_R from dynamic data",
+      "measure": "Modal prediction",
+      "current_result": "Not yet testable"
+    },
+    {
+      "id": "H16",
+      "name": "Independent RTT Prediction",
+      "question": "Does RTT make a better independent prediction?",
+      "method": "Compare frozen RTT and engineering predictions",
+      "measure": "Prediction error",
+      "current_result": "Not yet specified"
+    },
+    {
+      "id": "H17",
+      "name": "No Semantic Resonance",
+      "question": "Is resonance terminology controlled?",
+      "method": "Audit every resonance classification",
+      "measure": "Independent discriminant present",
+      "current_result": "Immediately auditable"
+    },
+    {
+      "id": "H18",
+      "name": "No Post-Hoc Predictive Promotion",
+      "question": "Are predictions genuinely prospective?",
+      "method": "Compare registration and outcome-access records",
+      "measure": "Evidential sequence",
+      "current_result": "Immediately auditable"
+    }
+  ],
+  "result_states": [
+    {
+      "status": "Proposed",
+      "meaning": "Hypothesis defined but test eligibility not established"
+    },
+    {
+      "status": "Eligible",
+      "meaning": "Required data and comparator exist"
+    },
+    {
+      "status": "Preregistered",
+      "meaning": "Prediction and rules frozen before evaluation"
+    },
+    {
+      "status": "Supported",
+      "meaning": "Preregistered support criterion satisfied"
+    },
+    {
+      "status": "Not Supported",
+      "meaning": "Criterion not satisfied"
+    },
+    {
+      "status": "Inconclusive",
+      "meaning": "Evidence could not discriminate"
+    },
+    {
+      "status": "Replicated",
+      "meaning": "Supported result repeated independently"
+    }
+  ],
+  "result_state_boundaries": [
+    "NotSupported != FrameworkFalsified",
+    "Supported != FrameworkValidated"
+  ],
+  "minimum_dataset": [
+    {
+      "dataset": "Current",
+      "required_content": "I(t), ramps, holds, discharge"
+    },
+    {
+      "dataset": "Temperature",
+      "required_content": "Locations, T(t), calibration, uncertainty"
+    },
+    {
+      "dataset": "Voltage",
+      "required_content": "Channels, sampling, V_e(t)"
+    },
+    {
+      "dataset": "Joints",
+      "required_content": "Resistance measurements and uncertainty"
+    },
+    {
+      "dataset": "Structure",
+      "required_content": "Displacement and strain by time and location"
+    },
+    {
+      "dataset": "Predictions",
+      "required_content": "Predicted displacement, strain, stress"
+    },
+    {
+      "dataset": "Geometry",
+      "required_content": "Sensor and model coordinates"
+    },
+    {
+      "dataset": "Boundary conditions",
+      "required_content": "Supports, restraints, interfaces"
+    },
+    {
+      "dataset": "Limits",
+      "required_content": "Declared tolerances and safety boundaries"
+    },
+    {
+      "dataset": "Events",
+      "required_content": "Regime transitions, alarms, interventions"
+    },
+    {
+      "dataset": "Uncertainty",
+      "required_content": "Sensor, model, alignment, transformation uncertainty"
+    }
+  ],
+  "evaluation_order": [
+    {
+      "stage": 1,
+      "question": "Is the mapping legitimate?",
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "stop_rule": "If these fail, quantitative RTT testing stops."
+    },
+    {
+      "stage": 2,
+      "question": "Is measurable structural organization present?",
+      "hypotheses": [
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ],
+      "purpose": "Establish structural compatibility."
+    },
+    {
+      "stage": 3,
+      "question": "Does RTT add analytical utility?",
+      "hypotheses": [
+        "H9",
+        "H10",
+        "H11",
+        "H12"
+      ]
+    },
+    {
+      "stage": 4,
+      "question": "Does RTT make a distinct prediction?",
+      "hypotheses": [
+        "H13",
+        "H14",
+        "H15",
+        "H16"
+      ]
+    }
+  ],
+  "continuous_controls": [
+    "H17",
+    "H18"
+  ],
+  "claim_ladder": [
+    {
+      "level": "L0",
+      "label": "Observed"
+    },
+    {
+      "level": "L1",
+      "label": "RTT Representable"
+    },
+    {
+      "level": "L2",
+      "label": "Structurally Aligned"
+    },
+    {
+      "level": "L3",
+      "label": "Quantitatively Operationalized"
+    },
+    {
+      "level": "L4",
+      "label": "Discriminating Prediction"
+    },
+    {
+      "level": "L5",
+      "label": "Prospectively Supported"
+    },
+    {
+      "level": "L6",
+      "label": "Independently Replicated"
+    }
+  ],
+  "claim_ladder_rule": "No level automatically implies the next.",
+  "current_classification": {
+    "level": "L2",
+    "label": "Structurally Aligned",
+    "qualification": "Parts of L3 are defined methodologically but have not been established empirically from a complete measurement dataset."
+  },
+  "decision_boundary": [
+    {
+      "outcome": 1,
+      "name": "Mapping failure",
+      "condition": "H1, H2, or H3 fails",
+      "result": "Quantitative RTT evaluation is not justified."
+    },
+    {
+      "outcome": 2,
+      "name": "Structural compatibility",
+      "classification": "RTT-StructurallyCompatible",
+      "boundary": "Does not establish an independent RTT effect."
+    },
+    {
+      "outcome": 3,
+      "name": "Analytical utility",
+      "classification": "RTT-AnalyticalUtility",
+      "condition": "A comparative test such as H9-H12 is prospectively supported.",
+      "boundary": "Claim is limited to the tested scope."
+    },
+    {
+      "outcome": 4,
+      "name": "Independent predictive support",
+      "classification": "RTT-ProspectivelySupported",
+      "condition": "A preregistered discriminating test such as H13-H16 succeeds.",
+      "boundary": "Independent replication is still required for a stronger claim."
+    }
+  ],
+  "preregistration": {
+    "required_order": [
+      "Axiom",
+      "Hypothesis",
+      "Operationalization",
+      "Prediction",
+      "Freeze",
+      "Observation",
+      "Evaluation",
+      "Conclusion"
+    ],
+    "prohibited_order": [
+      "Observation",
+      "Pattern",
+      "RTT reinterpretation",
+      "prediction claim"
+    ],
+    "rule": "An unexpected observation may generate the next hypothesis but may not rewrite the hypothesis that produced it.",
+    "freeze_record_fields": [
+      "Study ID",
+      "Hypothesis ID",
+      "Hypothesis version",
+      "Registration timestamp",
+      "Dataset identifier",
+      "Dataset hash",
+      "Analysis/code version",
+      "Primary endpoint",
+      "RTT prediction",
+      "Conventional prediction",
+      "Discrimination threshold",
+      "Acceptance criterion",
+      "Non-support criterion",
+      "Inconclusive criterion",
+      "Preprocessing rules",
+      "Uncertainty treatment",
+      "Comparator",
+      "Held-out evaluation set"
+    ],
+    "freeze_declaration": "The hypothesis, RTT operators, input variables, preprocessing rules, comparator, prediction, uncertainty treatment, evaluation metric, and decision thresholds are frozen before evaluation of the designated held-out outcome. Any subsequent modification will be recorded as a deviation and will not be represented as part of the original prospective test."
+  },
+  "negative_controls": [
+    {
+      "name": "Semantic resonance control",
+      "rule": "Do not classify a result as resonance solely because it shows large current, strong magnetic field, superconductivity, periodic behavior, stability, or model agreement.",
+      "requirement": "An independent discriminant is required."
+    },
+    {
+      "name": "Post-hoc prediction control",
+      "rule": "A relationship constructed after seeing the evaluation outcome is Exploratory or PostHoc, not ProspectivePrediction."
+    }
+  ],
+  "falsification": {
+    "principle": "A useful RTT hypothesis must be able to fail.",
+    "formal_condition": "There must exist an admissible observation y_f such that y_f implies not-H or materially weakens H under the declared rule.",
+    "anti_immunization_rule": "Definitions of coherence, resonance, drift, alignment, or regime may not be revised after the outcome solely to preserve a preferred result."
+  },
+  "permitted_claims": [
+    {
+      "condition": "structurally compatible",
+      "permitted": "The ITER test can be represented consistently through the declared RTT structural mapping.",
+      "not_permitted": "ITER validates RTT."
+    },
+    {
+      "condition": "comparative test succeeds",
+      "permitted": "The preregistered RTT method provided analytical utility relative to the specified comparator under the tested conditions.",
+      "not_permitted": "RTT replaces the engineering model."
+    },
+    {
+      "condition": "discriminating test succeeds",
+      "permitted": "The preregistered RTT hypothesis was prospectively supported for the specified system, variables, regime, and evaluation rule.",
+      "not_permitted": "RTT is generally validated."
+    },
+    {
+      "condition": "test not supported",
+      "permitted": "The preregistered RTT hypothesis was not supported under the specified conditions.",
+      "interpretation": "Valid scientific result."
+    },
+    {
+      "condition": "insufficient evidence",
+      "permitted": "The available data could not discriminate the RTT hypothesis from the comparator.",
+      "interpretation": "Inconclusive, not support and not falsification."
+    }
+  ],
+  "limitations": [
+    "Publicly described engineering results do not provide every time series required for quantitative RTT evaluation.",
+    "Detailed observation and uncertainty models required for several hypotheses remain data dependent.",
+    "Proposed RTT coherence and drift functions are analytical constructions unless independently validated.",
+    "Structural correspondence between engineering relationships and RTT terminology does not establish a common physical mechanism.",
+    "The resonant-time triad cannot be evaluated without suitable dynamic or modal data.",
+    "Comparative RTT tests require declared baseline methods.",
+    "Prospective support requires held-out data not used to construct the tested relationship.",
+    "General claims require independent replication."
+  ],
+  "current_study_judgment": {
+    "strongest_defensible_conclusion": "The ITER coil case supports construction of testable RTT hypotheses.",
+    "not_established": [
+      "a measured RTT resonance",
+      "an independently supported RTT prediction"
+    ],
+    "engineering_chain": [
+      "forcing",
+      "response",
+      "measurement",
+      "prediction comparison"
+    ],
+    "next_scientific_step": "Determine whether RTT can do more than organize the engineering structure."
+  },
+  "final_structural_awareness": {
+    "order": [
+      "Engineering Ground Truth",
+      "Structural Mapping",
+      "Operational Definition",
+      "Testable Hypothesis",
+      "Preregistration",
+      "Measurement",
+      "Comparison",
+      "Bounded Claim"
+    ],
+    "governing_principles": [
+      "Resemblance is not evidence.",
+      "Mapping is not prediction.",
+      "Prediction is not support.",
+      "Support is not replication.",
+      "Interpretation is not validation."
+    ],
+    "purpose": "The purpose of structural awareness is not to make RTT difficult to support. It is to make any eventual support meaningful."
+  }
+}

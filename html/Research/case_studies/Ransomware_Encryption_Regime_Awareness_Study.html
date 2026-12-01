@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/Research/case_studies/Ransomware_Encryption_Regime_Awareness_Study.md">
-  <title>Ransomware_Encryption_Regime_Awareness_Study</title>
+  <title>Ransomware Encryption Regime Awareness Study</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -92,7 +92,1145 @@
   </aside>
 
   <main>
+<p><img width="1024" height="682" alt="Research_case_studies_Ransomware_Encryption_Regime_Awareness_Study_" src="https://github.com/user-attachments/assets/5147d806-111f-437d-831e-8c20e5404f97" /></p>
+<ul>
+<li><a href="Ransomware_Encryption_Regime_Awareness_Study.json"><code>Ransomware_Encryption_Regime_Awareness_Study.json</code></a> — Agentic module schema role assignments</li>
+</ul>
+<h1 id="ransomware-encryption-regime-awareness-study">Ransomware Encryption Regime Awareness Study</h1>
+<p><strong>Status:</strong> Research Study<br>
+<strong>Domain:</strong> Cryptography · Post-Quantum Cryptography · Network Transport · Regime Awareness<br>
+<strong>Framework:</strong> TriadicFrameworks / Resonance-Time Theory (RTT)<br>
+<strong>Study Type:</strong> Controlled simulation and comparative protocol study<br>
+<strong>Source lineage:</strong> Derived from <code>Ransomware_Encryption_Regime_Awareness_capture.md</code></p>
+<hr>
+<h2 id="abstract">Abstract</h2>
+<p>Ransomware encryption is often described as though a single cryptographic algorithm determines the security or recoverability of an encrypted system. In practice, ransomware can combine distinct cryptographic functions: symmetric encryption for bulk data, asymmetric or key-establishment mechanisms for protecting keys, protocol behavior for transmitting cryptographic material, and implementation choices that determine how those components interact.</p>
+<p>The transition from classical public-key cryptography to post-quantum cryptography introduces another regime boundary. Algorithms that occupy the same functional role may rely on different mathematical assumptions and may produce different key, ciphertext, computational, and transport characteristics.</p>
+<p>This study develops a controlled framework for examining those differences without treating post-quantum algorithms as interchangeable labels.</p>
+<p>The primary comparison centers on ML-KEM and HQC as two post-quantum key-establishment families with different mathematical foundations. The study then observes how cryptographic choice interacts with transport conditions, especially QUIC address validation, packet loss, packet reordering, Retry, and loss recovery.</p>
+<p>The goal is not to develop ransomware or improve malicious encryption. The ransomware scenario serves as a defensive regime-awareness case study for understanding cryptographic dependency, recoverability assumptions, protocol behavior, and resilience under changing computational and transport regimes.</p>
+<p>The study asks a broader structural question:</p>
+<blockquote>
+<p><strong>When the cryptographic regime changes, which relationships remain stable, which relationships change, and which observations can distinguish those changes?</strong></p>
+</blockquote>
+<hr>
+<h1 id="1-research-purpose">1. Research Purpose</h1>
+<p>The study has four goals:</p>
+<ol>
+<li>distinguish the functional roles of symmetric encryption and public-key or key-establishment cryptography in a ransomware-style encryption model;</li>
+<li>examine the transition from classical to post-quantum key establishment without assuming that all post-quantum algorithms behave identically;</li>
+<li>measure how cryptographic artifacts interact with network transport behavior under controlled impairment;</li>
+<li>develop a repeatable Regime Awareness method that separates observed evidence from interpretation.</li>
+</ol>
+<p>The study is intentionally defensive.</p>
+<p>It does not attempt to construct ransomware, evade detection, improve malicious encryption, or provide an operational deployment procedure.</p>
+<hr>
+<h1 id="2-research-questions">2. Research Questions</h1>
+<h2 id="rq1-functional-role">RQ1 — Functional role</h2>
+<p>Which parts of a ransomware-style encryption model are affected when the asymmetric or key-establishment layer changes while the symmetric bulk-encryption layer remains constant?</p>
+<hr>
+<h2 id="rq2-computational-regime">RQ2 — Computational regime</h2>
+<p>How does the interpretation of recoverability change when the assumed adversarial regime moves from classical computation to a future cryptographically relevant quantum regime?</p>
+<hr>
+<h2 id="rq3-assumption-diversity">RQ3 — Assumption diversity</h2>
+<p>Does replacing one post-quantum KEM with another merely change implementation properties, or can it also change the underlying mathematical assumption on which key establishment depends?</p>
+<hr>
+<h2 id="rq4-transport-behavior">RQ4 — Transport behavior</h2>
+<p>How do changes in cryptographic handshake material interact with QUIC behavior under:</p>
+<ul>
+<li>normal delivery;</li>
+<li>packet loss;</li>
+<li>packet reordering;</li>
+<li>address validation limits;</li>
+<li>Retry;</li>
+<li>retransmission and loss recovery?</li>
+</ul>
+<hr>
+<h2 id="rq5-hybridization">RQ5 — Hybridization</h2>
+<p>What additional dependency and failure relationships appear when two KEM families are combined rather than evaluated independently?</p>
+<hr>
+<h2 id="rq6-regime-awareness">RQ6 — Regime awareness</h2>
+<p>Can observable changes in handshake behavior distinguish:</p>
+<ul>
+<li>cryptographic effects;</li>
+<li>transport effects;</li>
+<li>implementation effects;</li>
+<li>network impairment effects?</li>
+</ul>
+<hr>
+<h1 id="3-scope-boundary">3. Scope Boundary</h1>
+<p>This study models the <strong>cryptographic and transport structure</strong> surrounding an encryption event.</p>
+<p>It does not model:</p>
+<ul>
+<li>malware delivery;</li>
+<li>exploitation;</li>
+<li>privilege escalation;</li>
+<li>persistence;</li>
+<li>command-and-control infrastructure;</li>
+<li>evasion;</li>
+<li>credential theft;</li>
+<li>destructive behavior;</li>
+<li>ransom negotiation;</li>
+<li>operational ransomware deployment.</li>
+</ul>
+<p>The ransomware context is used only to motivate the distinction between:</p>
+<ol>
+<li>bulk data encryption;</li>
+<li>protection or establishment of encryption keys;</li>
+<li>transport of associated cryptographic material;</li>
+<li>later recoverability under different computational assumptions.</li>
+</ol>
+<p>This boundary is important.</p>
+<p>The object of study is <strong>encryption-regime behavior</strong>, not ransomware capability.</p>
+<hr>
+<h1 id="4-cryptographic-model">4. Cryptographic Model</h1>
+<p>A simplified encryption model is:</p>
+<pre><code class="language-text">Data
+  |
+  v
+Symmetric encryption
+  |
+  +--&gt; encrypted data
 
+Symmetric key
+  |
+  v
+Key protection / key establishment
+  |
+  +--&gt; classical public-key regime
+  |
+  +--&gt; post-quantum KEM regime
+</code></pre>
+<p>The core distinction is functional:</p>
+<blockquote>
+<p><strong>The algorithm encrypting bulk data does not have to be the same algorithm protecting or establishing the key used for that encryption.</strong></p>
+</blockquote>
+<p>Changing the public-key or KEM layer therefore does not automatically imply changing the symmetric-data layer.</p>
+<p>This distinction is held constant throughout the study.</p>
+<hr>
+<h1 id="5-cryptographic-regimes">5. Cryptographic Regimes</h1>
+<h2 id="51-classical-baseline">5.1 Classical baseline</h2>
+<p>The classical baseline represents a conventional asymmetric key-protection or key-establishment regime.</p>
+<p>Its purpose is comparative.</p>
+<p>The study does not assume that changing the asymmetric regime changes the symmetric bulk-encryption algorithm.</p>
+<hr>
+<h2 id="52-ml-kem-regime">5.2 ML-KEM regime</h2>
+<p>ML-KEM is the key-encapsulation mechanism standardized in NIST FIPS 203.</p>
+<p>Its security is related to the Module Learning with Errors problem.</p>
+<p>The three standardized parameter sets are:</p>
+<ul>
+<li>ML-KEM-512;</li>
+<li>ML-KEM-768;</li>
+<li>ML-KEM-1024.</li>
+</ul>
+<p>For this study, ML-KEM represents the standardized structured-lattice KEM regime.</p>
+<hr>
+<h2 id="53-hqc-regime">5.3 HQC regime</h2>
+<p>HQC represents a second post-quantum KEM family based on different mathematics.</p>
+<p>NIST selected HQC for standardization as a second post-quantum KEM and as a backup to ML-KEM.</p>
+<p>This distinction matters structurally:</p>
+<pre><code class="language-text">ML-KEM
+   |
+   +--&gt; structured-lattice assumption
+
+HQC
+   |
+   +--&gt; code-based assumption
+</code></pre>
+<p>Therefore, varying ML-KEM and HQC tests more than parameter diversity.</p>
+<p>It introduces <strong>assumption diversity</strong>.</p>
+<p>HQC should not be represented in this study as replacing ML-KEM. The two occupy complementary positions in the post-quantum portfolio.</p>
+<hr>
+<h1 id="6-regime-model">6. Regime Model</h1>
+<p>The study distinguishes three broad computational regimes.</p>
+<h2 id="regime-a-classical">Regime A — Classical</h2>
+<pre><code class="language-text">classical adversary
+      |
+      v
+classical public-key assumptions
+</code></pre>
+<hr>
+<h2 id="regime-b-post-quantum-migration">Regime B — Post-quantum migration</h2>
+<pre><code class="language-text">classical systems
+      |
+      v
+PQC adoption
+      |
+      +--&gt; ML-KEM
+      |
+      +--&gt; HQC
+</code></pre>
+<hr>
+<h2 id="regime-c-cryptographically-relevant-quantum-adversary">Regime C — Cryptographically relevant quantum adversary</h2>
+<pre><code class="language-text">quantum-capable adversary
+      |
+      v
+classical public-key assumptions change
+      |
+      v
+post-quantum assumptions become critical
+</code></pre>
+<p>The study does not claim that such a quantum adversary presently exists.</p>
+<p>It treats the quantum case as a <strong>declared computational regime</strong>.</p>
+<hr>
+<h1 id="7-core-principle-regime-awareness">7. Core Principle: Regime Awareness</h1>
+<p>The study uses the following analytical sequence:</p>
+<pre><code class="language-text">1. Identify the regime.
+2. Identify the assumption.
+3. Identify the relationship.
+4. Change one controlled variable.
+5. Observe what changes.
+6. Separate observation from interpretation.
+7. Test whether the interpretation survives another regime.
+</code></pre>
+<p>This prevents a statement valid in one regime from being silently generalized into another.</p>
+<hr>
+<h1 id="8-primary-hypotheses">8. Primary Hypotheses</h1>
+<h2 id="h1-cryptographic-size-effect">H1 — Cryptographic-size effect</h2>
+<p>Changing the KEM regime will change the amount and distribution of cryptographic handshake material.</p>
+<p>The experiment measures this rather than assuming the size of the resulting transport effect.</p>
+<hr>
+<h2 id="h2-transport-interaction">H2 — Transport interaction</h2>
+<p>When cryptographic handshake material changes, QUIC packetization and handshake timing may also change.</p>
+<p>The magnitude and direction of the effect are empirical questions.</p>
+<hr>
+<h2 id="h3-loss-sensitivity">H3 — Loss sensitivity</h2>
+<p>Packet loss will not necessarily affect all cryptographic regimes identically because the handshake material and packet layout can differ.</p>
+<hr>
+<h2 id="h4-reordering-sensitivity">H4 — Reordering sensitivity</h2>
+<p>Packet reordering can delay acknowledgment-based loss decisions or cause packets to cross configured loss-detection thresholds.</p>
+<p>The resulting behavior must be distinguished from actual packet loss.</p>
+<hr>
+<h2 id="h5-address-validation-interaction">H5 — Address-validation interaction</h2>
+<p>Before address validation, QUIC's anti-amplification rule constrains how much data can be sent toward an unvalidated address.</p>
+<p>Larger server-side handshake material may interact with this constraint.</p>
+<p>Whether this produces a measurable difference is an experimental question.</p>
+<hr>
+<h2 id="h6-retry-interaction">H6 — Retry interaction</h2>
+<p>QUIC Retry can alter the path to address validation and therefore change handshake behavior.</p>
+<p>The effect may differ across cryptographic regimes if their handshake sizes differ.</p>
+<hr>
+<h2 id="h7-assumption-diversity">H7 — Assumption diversity</h2>
+<p>ML-KEM and HQC should not be treated as equivalent merely because both are KEMs.</p>
+<p>Their different mathematical foundations create a distinct security-assumption dimension.</p>
+<hr>
+<h2 id="h8-hybrid-cost">H8 — Hybrid cost</h2>
+<p>A hybrid construction is expected to introduce additional protocol material or computation relative to a single KEM.</p>
+<p>The study will measure the effect rather than assume its magnitude.</p>
+<hr>
+<h1 id="9-independent-variables">9. Independent Variables</h1>
+<p>The core study varies three dimensions.</p>
+<h2 id="91-cryptographic-regime">9.1 Cryptographic regime</h2>
+<p>Three levels:</p>
+<ol>
+<li>classical baseline;</li>
+<li>ML-KEM regime;</li>
+<li>HQC regime.</li>
+</ol>
+<hr>
+<h2 id="92-packet-loss-condition">9.2 Packet-loss condition</h2>
+<p>Three levels:</p>
+<ol>
+<li>no injected loss;</li>
+<li>lower controlled loss;</li>
+<li>higher controlled loss.</li>
+</ol>
+<p>Exact impairment values must be recorded in the run manifest rather than inferred after execution.</p>
+<hr>
+<h2 id="93-packet-reordering-condition">9.3 Packet-reordering condition</h2>
+<p>Three levels:</p>
+<ol>
+<li>no injected reordering;</li>
+<li>lower controlled reordering;</li>
+<li>higher controlled reordering.</li>
+</ol>
+<p>Again, the precise values belong in the experiment manifest.</p>
+<hr>
+<h1 id="10-core-factorial-matrix">10. Core Factorial Matrix</h1>
+<p>The core design is:</p>
+<pre><code class="language-text">3 cryptographic regimes
+×
+3 loss conditions
+×
+3 reordering conditions
+×
+2 address-validation modes
+=
+54 conditions
+</code></pre>
+<p>The address-validation modes are:</p>
+<ol>
+<li>normal handshake validation path;</li>
+<li>Retry-enabled path.</li>
+</ol>
+<p>This yields <strong>54 experimental conditions before replication</strong>.</p>
+<p>Replication count is deliberately not hard-coded here. It must be declared before execution and preserved with the dataset.</p>
+<hr>
+<h1 id="11-hybrid-sub-study">11. Hybrid Sub-Study</h1>
+<p>Hybridization is evaluated separately so that the main factorial experiment remains interpretable.</p>
+<p>Candidate comparison:</p>
+<pre><code class="language-text">ML-KEM
+HQC
+ML-KEM + HQC
+</code></pre>
+<p>The hybrid result must not be interpreted solely as:</p>
+<blockquote>
+<p>bigger is worse</p>
+</blockquote>
+<p>Instead, the study records:</p>
+<ul>
+<li>transmitted bytes;</li>
+<li>packet count;</li>
+<li>handshake timing;</li>
+<li>CPU time where measurable;</li>
+<li>memory where measurable;</li>
+<li>retransmissions;</li>
+<li>validation state;</li>
+<li>loss-recovery events.</li>
+</ul>
+<p>The purpose is to expose the tradeoff between <strong>assumption diversity</strong> and <strong>implementation/transport cost</strong>.</p>
+<hr>
+<h1 id="12-quic-transport-layer">12. QUIC Transport Layer</h1>
+<p>QUIC is used because its handshake behavior exposes several useful protocol boundaries.</p>
+<p>Important state includes:</p>
+<pre><code class="language-text">Initial
+   |
+   v
+Address unvalidated
+   |
+   +--&gt; anti-amplification limit
+   |
+   +--&gt; ordinary validation path
+   |
+   +--&gt; Retry path
+   |
+   v
+Address validated
+   |
+   v
+Handshake completion
+</code></pre>
+<p>The transport analysis must not treat all delay as cryptographic delay.</p>
+<p>Observed handshake time can contain contributions from:</p>
+<ul>
+<li>cryptographic computation;</li>
+<li>transmission time;</li>
+<li>packetization;</li>
+<li>congestion control;</li>
+<li>acknowledgment timing;</li>
+<li>packet loss;</li>
+<li>packet reordering;</li>
+<li>Retry;</li>
+<li>address validation;</li>
+<li>loss recovery.</li>
+</ul>
+<hr>
+<h1 id="13-quic-anti-amplification-boundary">13. QUIC Anti-Amplification Boundary</h1>
+<p>QUIC requires an endpoint to limit the amount of data it sends toward an unvalidated address to three times the amount of data it has received from that address.</p>
+<p>The study therefore records, before validation:</p>
+<pre><code class="language-text">bytes_received
+bytes_sent
+validation_state
+</code></pre>
+<p>and checks the invariant:</p>
+<pre><code class="language-text">bytes_sent &lt;= 3 × bytes_received
+</code></pre>
+<p>until the applicable address becomes validated.</p>
+<p>This boundary is particularly relevant when comparing cryptographic regimes that generate different handshake sizes.</p>
+<p>The study does not assume that a larger cryptographic artifact necessarily triggers the limit.</p>
+<p>It observes whether the limit becomes operationally relevant.</p>
+<hr>
+<h1 id="14-retry-sub-study">14. Retry Sub-Study</h1>
+<p>Retry is examined as a separate transport-state transition.</p>
+<p>Experimental comparison:</p>
+<pre><code class="language-text">Retry disabled
+      vs.
+Retry enabled
+</code></pre>
+<p>Record:</p>
+<ul>
+<li>Initial bytes received;</li>
+<li>Retry sent;</li>
+<li>token returned;</li>
+<li>second Initial received;</li>
+<li>validation state;</li>
+<li>time to validation;</li>
+<li>time to handshake completion;</li>
+<li>total bytes in each direction;</li>
+<li>packet count;</li>
+<li>retransmissions;</li>
+<li>loss events.</li>
+</ul>
+<p>The intended question is:</p>
+<blockquote>
+<p><strong>Does an explicit address-validation step alter the transport effect associated with different cryptographic regimes?</strong></p>
+</blockquote>
+<hr>
+<h1 id="15-loss-and-reordering">15. Loss and Reordering</h1>
+<p>Loss and reordering must be treated as separate phenomena.</p>
+<p>A delayed packet is not necessarily a lost packet.</p>
+<p>The study therefore keeps three event categories distinct:</p>
+<pre><code class="language-text">packet dropped
+packet delayed/reordered
+packet declared lost by endpoint
+</code></pre>
+<p>These are separate measurements.</p>
+<p>Endpoint loss detection should be reconstructed from endpoint telemetry rather than inferred solely from packet captures.</p>
+<hr>
+<h1 id="16-quic-loss-detection">16. QUIC Loss Detection</h1>
+<p>RFC 9002 defines acknowledgment-based loss detection and a Probe Timeout mechanism.</p>
+<p>The experiment should record the implementation's actual loss-detection configuration and behavior.</p>
+<p>Important measurements include:</p>
+<ul>
+<li>packet number;</li>
+<li>packet-number space;</li>
+<li>send time;</li>
+<li>acknowledgment time;</li>
+<li>loss declaration;</li>
+<li>retransmitted data;</li>
+<li>PTO events;</li>
+<li>RTT estimates.</li>
+</ul>
+<p>A PTO event must not automatically be labeled as proof that the corresponding packet was lost.</p>
+<p>The study maintains:</p>
+<pre><code class="language-text">network ground truth
+        !=
+endpoint loss inference
+</code></pre>
+<p>This distinction is essential for evaluating reordering.</p>
+<hr>
+<h1 id="17-ack-behavior">17. ACK Behavior</h1>
+<p>Acknowledgment behavior can modify observed loss and reordering outcomes.</p>
+<p>If an implementation uses an ACK-frequency extension or experimental acknowledgment policy, the exact specification and implementation version must be pinned in the run manifest.</p>
+<p>The study must not silently assume that one draft or extension version represents all QUIC implementations.</p>
+<hr>
+<h1 id="18-controlled-variables">18. Controlled Variables</h1>
+<p>The following should remain constant within a comparison set where practical:</p>
+<ul>
+<li>hardware;</li>
+<li>operating system;</li>
+<li>QUIC implementation;</li>
+<li>implementation version;</li>
+<li>TLS implementation;</li>
+<li>certificate configuration;</li>
+<li>symmetric cipher configuration;</li>
+<li>network namespace or simulation topology;</li>
+<li>MTU;</li>
+<li>baseline latency;</li>
+<li>bandwidth;</li>
+<li>congestion-control algorithm;</li>
+<li>server configuration;</li>
+<li>client configuration;</li>
+<li>logging level;</li>
+<li>measurement clock;</li>
+<li>application payload;</li>
+<li>connection setup procedure.</li>
+</ul>
+<p>Any variable that cannot be held constant must be recorded.</p>
+<hr>
+<h1 id="19-measurements">19. Measurements</h1>
+<h2 id="191-cryptographic-measurements">19.1 Cryptographic measurements</h2>
+<p>Record:</p>
+<ul>
+<li>KEM family;</li>
+<li>parameter set;</li>
+<li>public-key size;</li>
+<li>ciphertext size;</li>
+<li>encapsulation time;</li>
+<li>decapsulation time;</li>
+<li>failure status;</li>
+<li>implementation identity.</li>
+</ul>
+<hr>
+<h2 id="192-transport-measurements">19.2 Transport measurements</h2>
+<p>Record:</p>
+<ul>
+<li>total bytes client → server;</li>
+<li>total bytes server → client;</li>
+<li>packets client → server;</li>
+<li>packets server → client;</li>
+<li>Initial packet count;</li>
+<li>Handshake packet count;</li>
+<li>retransmitted data;</li>
+<li>Retry occurrence;</li>
+<li>validation time;</li>
+<li>handshake completion time;</li>
+<li>PTO count;</li>
+<li>loss declarations;</li>
+<li>reordered packets;</li>
+<li>dropped packets.</li>
+</ul>
+<hr>
+<h2 id="193-resource-measurements">19.3 Resource measurements</h2>
+<p>Where the environment permits reliable measurement:</p>
+<ul>
+<li>CPU time;</li>
+<li>wall-clock time;</li>
+<li>peak memory;</li>
+<li>process memory;</li>
+<li>allocation counts;</li>
+<li>system load.</li>
+</ul>
+<p>Resource metrics must not be compared across incompatible measurement environments.</p>
+<hr>
+<h1 id="20-ground-truth-event-model">20. Ground-Truth Event Model</h1>
+<p>Each run should produce a ground-truth event stream.</p>
+<p>Suggested event vocabulary:</p>
+<pre><code class="language-text">RUN_START
+PACKET_SENT
+PACKET_DELAYED
+PACKET_REORDERED
+PACKET_DROPPED
+PACKET_RECEIVED
+ACK_SENT
+ACK_RECEIVED
+PACKET_DECLARED_LOST
+PTO_FIRED
+RETRY_SENT
+RETRY_RECEIVED
+ADDRESS_VALIDATED
+HANDSHAKE_COMPLETE
+RUN_END
+</code></pre>
+<p>This creates a separation between:</p>
+<pre><code class="language-text">what the network did
+what the endpoint inferred
+what the researcher concluded
+</code></pre>
+<p>That separation is central to the study.</p>
+<hr>
+<h1 id="21-run-record">21. Run Record</h1>
+<p>Every run should receive a unique identifier.</p>
+<p>A minimal run record contains:</p>
+<pre><code class="language-text">run_id
+crypto_regime
+kem
+parameter_set
+implementation
+implementation_version
+quic_version
+retry_mode
+loss_condition
+reordering_condition
+latency_condition
+bandwidth_condition
+mtu
+random_seed
+start_time
+end_time
+result
+</code></pre>
+<p>Exact schema implementation is left to the experimental environment.</p>
+<hr>
+<h1 id="22-simulator-architecture">22. Simulator Architecture</h1>
+<p>A conceptual test environment is:</p>
+<pre><code class="language-text">        +----------------+
+        |     Client     |
+        +-------+--------+
+                |
+                v
+        +----------------+
+        | Network Fault  |
+        |    Layer       |
+        +-------+--------+
+                |
+                v
+        +----------------+
+        |     Server     |
+        +-------+--------+
+                |
+                v
+        +----------------+
+        | Telemetry /    |
+        | Event Logger   |
+        +----------------+
+</code></pre>
+<p>The fault layer controls only declared network conditions.</p>
+<p>It must not alter cryptographic results or fabricate endpoint events.</p>
+<hr>
+<h1 id="23-experimental-procedure">23. Experimental Procedure</h1>
+<p>For each declared condition:</p>
+<ol>
+<li>initialize a clean run;</li>
+<li>record software, cryptographic, and network configuration;</li>
+<li>initialize the declared network impairment;</li>
+<li>initiate the handshake;</li>
+<li>capture packet-level observations;</li>
+<li>capture endpoint telemetry;</li>
+<li>record address-validation transitions;</li>
+<li>record loss and PTO events;</li>
+<li>record handshake completion or failure;</li>
+<li>terminate the run;</li>
+<li>store the run manifest and measurements;</li>
+<li>reset state before the next run.</li>
+</ol>
+<p>The randomized or blocked ordering of conditions should be declared before execution.</p>
+<hr>
+<h1 id="24-analysis-plan">24. Analysis Plan</h1>
+<p>The study compares distributions rather than relying solely on averages.</p>
+<p>Primary outcome groups:</p>
+<h2 id="handshake-cost">Handshake cost</h2>
+<pre><code class="language-text">completion time
+bytes transferred
+packet count
+</code></pre>
+<h2 id="recovery-behavior">Recovery behavior</h2>
+<pre><code class="language-text">retransmission
+loss declaration
+PTO events
+completion under impairment
+</code></pre>
+<h2 id="address-validation">Address validation</h2>
+<pre><code class="language-text">time to validation
+bytes before validation
+Retry effect
+</code></pre>
+<h2 id="cryptographic-cost">Cryptographic cost</h2>
+<pre><code class="language-text">encapsulation
+decapsulation
+memory
+</code></pre>
+<p>where measurable.</p>
+<hr>
+<h1 id="25-comparison-structure">25. Comparison Structure</h1>
+<p>Each comparison should answer a narrow question.</p>
+<p>Examples:</p>
+<pre><code class="language-text">ML-KEM vs HQC
+under identical network conditions
+</code></pre>
+<pre><code class="language-text">Retry off vs Retry on
+under identical KEM and impairment
+</code></pre>
+<pre><code class="language-text">loss vs reordering
+at equal declared impairment class
+</code></pre>
+<pre><code class="language-text">single KEM vs hybrid
+under identical transport conditions
+</code></pre>
+<p>Multi-variable differences should not be attributed to one cause without a design or analysis that supports that attribution.</p>
+<hr>
+<h1 id="26-success-criteria">26. Success Criteria</h1>
+<p>The study succeeds if it can reliably distinguish:</p>
+<ol>
+<li>cryptographic-regime effects;</li>
+<li>transport-regime effects;</li>
+<li>network-impairment effects;</li>
+<li>address-validation effects;</li>
+<li>assumption diversity from parameter diversity.</li>
+</ol>
+<p>Success does <strong>not</strong> require finding that one algorithm is globally better.</p>
+<p>A null result is valid.</p>
+<p>For example:</p>
+<blockquote>
+<p>No measurable transport difference was observed under the tested conditions.</p>
+</blockquote>
+<p>would still be an informative result.</p>
+<hr>
+<h1 id="27-falsification-criteria">27. Falsification Criteria</h1>
+<p>The hypotheses should be considered unsupported where the measurements fail to show the predicted relationship.</p>
+<p>Examples:</p>
+<h3 id="h1-weakened">H1 weakened</h3>
+<p>If changing KEM regime produces no meaningful difference in the measured handshake artifacts under the tested implementation.</p>
+<h3 id="h2-weakened">H2 weakened</h3>
+<p>If cryptographic-regime changes do not produce measurable transport differences after controlling other variables.</p>
+<h3 id="h3-weakened">H3 weakened</h3>
+<p>If loss affects all tested cryptographic regimes equivalently within experimental uncertainty.</p>
+<h3 id="h4-weakened">H4 weakened</h3>
+<p>If controlled reordering does not measurably alter endpoint loss inference or completion behavior.</p>
+<h3 id="h5-weakened">H5 weakened</h3>
+<p>If the anti-amplification boundary never becomes relevant under any tested KEM condition.</p>
+<h3 id="h6-weakened">H6 weakened</h3>
+<p>If Retry produces no meaningful cross-regime difference beyond its general protocol cost.</p>
+<h3 id="h8-weakened">H8 weakened</h3>
+<p>If the hybrid regime introduces no measurable additional cost under the chosen implementation and conditions.</p>
+<p>Falsification is a feature of the study, not a failure of it.</p>
+<hr>
+<h1 id="28-regime-awareness-analysis">28. Regime Awareness Analysis</h1>
+<p>Each finding should be reported using the following structure.</p>
+<h2 id="regime">Regime</h2>
+<p>What computational, cryptographic, and network conditions were active?</p>
+<h2 id="observation">Observation</h2>
+<p>What was directly measured?</p>
+<h2 id="relationship">Relationship</h2>
+<p>What variables changed together?</p>
+<h2 id="interpretation">Interpretation</h2>
+<p>What explanation is proposed?</p>
+<h2 id="boundary">Boundary</h2>
+<p>Under what conditions does that interpretation stop being justified?</p>
+<h2 id="alternative">Alternative</h2>
+<p>What competing explanation remains possible?</p>
+<p>This creates a disciplined path:</p>
+<pre><code class="language-text">measurement
+   ↓
+relationship
+   ↓
+interpretation
+   ↓
+boundary
+</code></pre>
+<p>rather than:</p>
+<pre><code class="language-text">measurement
+   ↓
+universal claim
+</code></pre>
+<hr>
+<h1 id="29-expected-structural-findings">29. Expected Structural Findings</h1>
+<p>The study begins with several structural expectations, not conclusions.</p>
+<h2 id="291-role-separation">29.1 Role separation</h2>
+<p>Bulk symmetric encryption and public-key/key-establishment mechanisms occupy different roles.</p>
+<p>A weakness in one layer should not automatically be described as a weakness in every layer.</p>
+<hr>
+<h2 id="292-assumption-diversity">29.2 Assumption diversity</h2>
+<p>ML-KEM and HQC provide a useful comparison because their security foundations arise from different mathematical families.</p>
+<p>This is structurally different from comparing only parameter sets within one family.</p>
+<hr>
+<h2 id="293-transport-coupling">29.3 Transport coupling</h2>
+<p>Cryptographic artifacts exist inside protocols.</p>
+<p>Changes in their size or computation may therefore become visible through:</p>
+<ul>
+<li>packets;</li>
+<li>bytes;</li>
+<li>timing;</li>
+<li>validation behavior;</li>
+<li>recovery behavior.</li>
+</ul>
+<p>The strength of this coupling is an empirical result.</p>
+<hr>
+<h2 id="294-hybridization">29.4 Hybridization</h2>
+<p>Combining cryptographic mechanisms can increase assumption diversity while also increasing system complexity or resource cost.</p>
+<p>The study measures that tradeoff rather than presuming that hybridization is automatically safer or automatically too expensive.</p>
+<hr>
+<h1 id="30-ransomware-interpretation">30. Ransomware Interpretation</h1>
+<p>The ransomware framing exposes an important conceptual distinction.</p>
+<p>Suppose bulk data is encrypted with a symmetric algorithm, while the data-encryption key is protected through a public-key mechanism.</p>
+<p>Then:</p>
+<pre><code class="language-text">bulk encryption security
+        !=
+key-protection security
+</code></pre>
+<p>A future change in public-key cryptanalysis does not automatically imply a direct break of the symmetric cipher.</p>
+<p>Instead, it may change the ability to recover or derive the key that protects access to the encrypted data.</p>
+<p>That difference is central to regime-aware analysis.</p>
+<hr>
+<h1 id="31-defender-relevance">31. Defender Relevance</h1>
+<p>For defenders, the study encourages inventory at the level of <strong>cryptographic function</strong>, not merely algorithm name.</p>
+<p>Useful distinctions include:</p>
+<pre><code class="language-text">What encrypts the data?
+What protects the key?
+What establishes the shared secret?
+What authenticates the peer?
+What protocol carries the exchange?
+What assumption supports each mechanism?
+What migration path exists if that assumption changes?
+</code></pre>
+<p>This produces a more useful cryptographic inventory than a single label such as:</p>
+<pre><code class="language-text">uses PQC
+</code></pre>
+<hr>
+<h1 id="32-crypto-agility">32. Crypto-Agility</h1>
+<p>Crypto-agility is treated here as an architectural property.</p>
+<p>A system is easier to migrate when cryptographic functions can be changed without requiring unrelated components to be redesigned.</p>
+<p>The study therefore records boundaries between:</p>
+<pre><code class="language-text">application
+transport
+authentication
+key establishment
+symmetric encryption
+cryptographic provider
+</code></pre>
+<p>The goal is not simply algorithm replacement.</p>
+<p>It is preservation of <strong>clear substitution boundaries</strong>.</p>
+<hr>
+<h1 id="33-reproducibility-requirements">33. Reproducibility Requirements</h1>
+<p>A published result should include, where applicable:</p>
+<ul>
+<li>source revision;</li>
+<li>implementation revision;</li>
+<li>build configuration;</li>
+<li>compiler version;</li>
+<li>operating system;</li>
+<li>hardware;</li>
+<li>cryptographic library;</li>
+<li>QUIC implementation;</li>
+<li>TLS implementation;</li>
+<li>packet impairment configuration;</li>
+<li>random seeds;</li>
+<li>run manifest;</li>
+<li>raw measurements;</li>
+<li>analysis procedure.</li>
+</ul>
+<p>If any component cannot be published, that limitation should be declared.</p>
+<hr>
+<h1 id="34-evidence-classes">34. Evidence Classes</h1>
+<p>Every final claim should be classified.</p>
+<h2 id="e1-standard-defined">E1 — Standard-defined</h2>
+<p>Directly supported by a published standard or authoritative specification.</p>
+<h2 id="e2-implementation-observed">E2 — Implementation-observed</h2>
+<p>Observed in a specific implementation.</p>
+<h2 id="e3-experiment-observed">E3 — Experiment-observed</h2>
+<p>Measured in this study.</p>
+<h2 id="e4-derived">E4 — Derived</h2>
+<p>Calculated from observed results.</p>
+<h2 id="e5-interpretive">E5 — Interpretive</h2>
+<p>A structural explanation applied to the evidence.</p>
+<h2 id="e6-speculative">E6 — Speculative</h2>
+<p>A proposed relationship not yet established.</p>
+<p>Claims should not silently move upward in confidence.</p>
+<hr>
+<h1 id="35-provenance-rule">35. Provenance Rule</h1>
+<p>The study follows a strict provenance rule:</p>
+<blockquote>
+<p><strong>Observation is not interpretation.<br>
+Interpretation is not causation.<br>
+Simulation is not deployment.<br>
+Formal security is not implementation security.<br>
+Post-quantum is not assumption-free.</strong></p>
+</blockquote>
+<p>Every major conclusion should preserve these distinctions.</p>
+<hr>
+<h1 id="36-relationship-to-rtt">36. Relationship to RTT</h1>
+<p>RTT is used as an interpretive framework for detecting changes in relationships across regimes.</p>
+<p>It is not evidence for any cryptographic claim.</p>
+<p>The analytical pattern is:</p>
+<pre><code class="language-text">Regime A
+   |
+   +--&gt; relationship holds
+
+transition
+   |
+   v
+
+Regime B
+   |
+   +--&gt; relationship changes
+</code></pre>
+<p>The question becomes:</p>
+<blockquote>
+<p><strong>Did the object change, or did the regime governing its relationships change?</strong></p>
+</blockquote>
+<p>In this study, that question applies to:</p>
+<ul>
+<li>classical versus post-quantum key establishment;</li>
+<li>lattice-based versus code-based assumptions;</li>
+<li>single versus hybrid KEMs;</li>
+<li>validated versus unvalidated QUIC addresses;</li>
+<li>normal delivery versus loss;</li>
+<li>loss versus reordering.</li>
+</ul>
+<p>RTT remains downstream of measurement.</p>
+<hr>
+<h1 id="37-structural-paradoxes">37. Structural Paradoxes</h1>
+<p>The study deliberately preserves several apparent paradoxes.</p>
+<h2 id="paradox-1">Paradox 1</h2>
+<p>A stronger cryptographic assumption can produce higher transport cost.</p>
+<p>Both can be true because security and transport efficiency are different dimensions.</p>
+<hr>
+<h2 id="paradox-2">Paradox 2</h2>
+<p>Two algorithms can serve the same cryptographic function while depending on different mathematical assumptions.</p>
+<p>Functional equivalence does not imply assumption equivalence.</p>
+<hr>
+<h2 id="paradox-3">Paradox 3</h2>
+<p>A packet can arrive late enough to affect endpoint inference without having been dropped by the network.</p>
+<p>Transport inference is not identical to network ground truth.</p>
+<hr>
+<h2 id="paradox-4">Paradox 4</h2>
+<p>A formally secure cryptographic construction can still participate in a system with poor operational behavior.</p>
+<p>Proof scope and system scope are different regimes.</p>
+<hr>
+<h1 id="38-study-output">38. Study Output</h1>
+<p>The final study package should contain:</p>
+<pre><code class="language-text">Study.md
+run-manifest
+raw measurements
+event logs
+packet captures where appropriate
+analysis outputs
+figures
+results table
+limitations
+provenance record
+</code></pre>
+<p>Each derived artifact should identify the source data from which it was produced.</p>
+<hr>
+<h1 id="methods-and-results-table">Methods and Results Table</h1>
+<p>The following table links each study question to its method, measurements, and eventual result. <strong>No empirical result should be entered until the corresponding experiment has been completed.</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Question</th>
+<th>Method</th>
+<th>Main Measures</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MR1</strong></td>
+<td>Does the cryptographic regime change handshake cost?</td>
+<td>Compare the classical baseline, ML-KEM, and HQC under the same network conditions</td>
+<td>Bytes, packets, handshake time, encapsulation/decapsulation time</td>
+<td><strong>Pending experiment</strong></td>
+</tr>
+<tr>
+<td><strong>MR2</strong></td>
+<td>Does packet loss affect the regimes differently?</td>
+<td>Apply the declared loss conditions while holding the cryptographic and other network variables constant</td>
+<td>Completion time, retransmitted data, loss declarations, PTO events, completion/failure</td>
+<td><strong>Pending experiment</strong></td>
+</tr>
+<tr>
+<td><strong>MR3</strong></td>
+<td>Does packet reordering affect the regimes differently?</td>
+<td>Apply the declared reordering conditions without intentionally dropping packets</td>
+<td>Reordered packets, loss declarations, PTO events, retransmitted data, completion time</td>
+<td><strong>Pending experiment</strong></td>
+</tr>
+<tr>
+<td><strong>MR4</strong></td>
+<td>Does QUIC address validation interact with cryptographic size?</td>
+<td>Record bytes sent and received before address validation across cryptographic regimes</td>
+<td>Pre-validation bytes, validation state, validation time, handshake completion</td>
+<td><strong>Pending experiment</strong></td>
+</tr>
+<tr>
+<td><strong>MR5</strong></td>
+<td>Does Retry change cross-regime behavior?</td>
+<td>Compare Retry-disabled and Retry-enabled runs under otherwise matching conditions</td>
+<td>Retry events, bytes, packets, validation time, handshake time, retransmissions</td>
+<td><strong>Pending experiment</strong></td>
+</tr>
+<tr>
+<td><strong>MR6</strong></td>
+<td>Does KEM choice change the security-assumption regime?</td>
+<td>Compare ML-KEM and HQC by cryptographic family and declared security basis</td>
+<td>KEM family, parameter set, underlying assumption, implementation</td>
+<td><strong>Structural comparison; empirical transport result pending</strong></td>
+</tr>
+<tr>
+<td><strong>MR7</strong></td>
+<td>What changes when KEMs are combined?</td>
+<td>Compare single-KEM conditions with the declared hybrid condition</td>
+<td>Bytes, packets, timing, CPU, memory, retransmissions</td>
+<td><strong>Pending hybrid sub-study</strong></td>
+</tr>
+<tr>
+<td><strong>MR8</strong></td>
+<td>Can network behavior be separated from endpoint inference?</td>
+<td>Compare injected network events with endpoint telemetry</td>
+<td>Dropped packets, delayed/reordered packets, endpoint loss declarations, PTO events</td>
+<td><strong>Pending experiment</strong></td>
+</tr>
+<tr>
+<td><strong>MR9</strong></td>
+<td>Can cryptographic effects be separated from transport effects?</td>
+<td>Compare matched runs while changing one declared variable at a time</td>
+<td>Cryptographic timing, transport timing, bytes, packets, recovery events</td>
+<td><strong>Pending analysis</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="result-entry-rule">Result Entry Rule</h2>
+<p>Each completed result should preserve the full evidence chain:</p>
+<pre><code class="language-text">Method
+  ↓
+Measurement
+  ↓
+Observation
+  ↓
+Relationship
+  ↓
+Interpretation
+  ↓
+Boundary
+</code></pre>
+<p>The <strong>Result</strong> column should contain the measured finding, not the expected finding.</p>
+<p>For example, do not enter:</p>
+<blockquote>
+<p>ML-KEM performs better under loss.</p>
+</blockquote>
+<p>unless the experiment actually establishes that relationship under the declared conditions.</p>
+<p>Instead, record the bounded observation:</p>
+<blockquote>
+<p>Under condition X, implementation Y showed measurement Z.</p>
+</blockquote>
+<p>Then classify the interpretation separately.</p>
+<h2 id="result-status">Result Status</h2>
+<p>Use one of the following labels:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pending experiment</strong></td>
+<td>No measurement has been performed</td>
+</tr>
+<tr>
+<td><strong>Pending analysis</strong></td>
+<td>Measurements exist but analysis is incomplete</td>
+</tr>
+<tr>
+<td><strong>Observed</strong></td>
+<td>Directly measured in this study</td>
+</tr>
+<tr>
+<td><strong>Derived</strong></td>
+<td>Calculated from study measurements</td>
+</tr>
+<tr>
+<td><strong>Not observed</strong></td>
+<td>Predicted relationship was not detected</td>
+</tr>
+<tr>
+<td><strong>Inconclusive</strong></td>
+<td>Evidence does not support a stable interpretation</td>
+</tr>
+<tr>
+<td><strong>Replicated</strong></td>
+<td>Result was reproduced under the declared replication procedure</td>
+</tr>
+</tbody>
+</table>
+<p>A null or negative finding remains a valid result. <strong>“Not observed” should never be silently converted into “no relationship exists.”</strong></p>
+<h2 id="evidence-link">Evidence Link</h2>
+<p>When results are added, each row should be traceable to:</p>
+<p><code>run_id → run manifest → event log → raw measurement → analysis → result</code></p>
+<p>This keeps the table useful as both a student-facing summary and a machine-readable index into the study evidence.</p>
+<h1 id="39-results-template">39. Results Template</h1>
+<p>Results should not be written before measurements exist.</p>
+<p>Use:</p>
+<h2 id="result-r1">Result R1</h2>
+<p><strong>Regime:</strong><br>
+[declared conditions]</p>
+<p><strong>Observation:</strong><br>
+[measured result]</p>
+<p><strong>Evidence class:</strong><br>
+[E1–E6]</p>
+<p><strong>Relationship:</strong><br>
+[observed association]</p>
+<p><strong>Interpretation:</strong><br>
+[bounded explanation]</p>
+<p><strong>Alternative explanation:</strong><br>
+[credible alternative]</p>
+<p><strong>Boundary:</strong><br>
+[where the result should not be generalized]</p>
+<p>Repeat for each major result.</p>
+<hr>
+<h1 id="40-limitations">40. Limitations</h1>
+<p>Before execution, known limitations include:</p>
+<ol>
+<li>simulator behavior may not reproduce all public-network conditions;</li>
+<li>implementation-specific behavior may limit generalization;</li>
+<li>post-quantum implementations may differ in optimization maturity;</li>
+<li>resource measurements may contain platform-specific effects;</li>
+<li>network impairment models approximate rather than reproduce all real failures;</li>
+<li>formal cryptographic security does not guarantee correct implementation;</li>
+<li>an experimental hybrid does not automatically represent a standardized deployment profile;</li>
+<li>future cryptanalysis can change the interpretation of present assumptions.</li>
+</ol>
+<p>These limitations should remain attached to the results.</p>
+<hr>
+<h1 id="41-standards-baseline">41. Standards Baseline</h1>
+<p>The study should pin the exact specifications used during execution.</p>
+<p>At minimum, the standards baseline includes:</p>
+<ul>
+<li><strong>NIST FIPS 203</strong> for ML-KEM;</li>
+<li>the applicable NIST HQC specification or standardization artifact;</li>
+<li><strong>RFC 9000</strong> for QUIC transport and address validation;</li>
+<li><strong>RFC 9002</strong> for QUIC loss detection and congestion control;</li>
+<li>the exact TLS/QUIC post-quantum or hybrid specification implemented by the test environment.</li>
+</ul>
+<p>Draft specifications must be identified by exact revision.</p>
+<p>A later draft must not silently replace the one actually tested.</p>
+<hr>
+<h1 id="42-interpretation-ladder">42. Interpretation Ladder</h1>
+<p>The full Regime Awareness ladder for this study is:</p>
+<pre><code class="language-text">           CLAIM
+             |
+             v
+         ASSUMPTION
+             |
+             v
+           REGIME
+             |
+             v
+        MEASUREMENT
+             |
+             v
+        RELATIONSHIP
+             |
+             v
+       INTERPRETATION
+             |
+             v
+          BOUNDARY
+             |
+             v
+       REPLICATION
+</code></pre>
+<p>A claim that cannot be traced through this ladder should be treated cautiously.</p>
+<hr>
+<h1 id="43-study-judgment">43. Study Judgment</h1>
+<p>This study does not begin from the proposition that one cryptographic algorithm will defeat another.</p>
+<p>It begins from a more conservative proposition:</p>
+<blockquote>
+<p><strong>Cryptographic security exists inside a regime of assumptions, implementations, protocols, and computational capabilities.</strong></p>
+</blockquote>
+<p>Changing the regime can change the relationship between components without changing every component itself.</p>
+<p>For ransomware-defense analysis, this means separating:</p>
+<pre><code class="language-text">data encryption
+     from
+key protection
+
+mathematical hardness
+     from
+implementation behavior
+
+cryptographic cost
+     from
+transport cost
+
+packet loss
+     from
+loss inference
+
+algorithm diversity
+     from
+assumption diversity
+
+formal security
+     from
+operational resilience
+</code></pre>
+<p>The purpose of the experiment is to make those relationships observable.</p>
+<p>The purpose of Regime Awareness is to prevent those observations from being generalized beyond the regime in which they were obtained.</p>
+<hr>
+<h1 id="44-current-standards-notes">44. Current Standards Notes</h1>
+<p>ML-KEM is specified by NIST FIPS 203 as a KEM whose security is related to Module Learning with Errors. FIPS 203 specifies ML-KEM-512, ML-KEM-768, and ML-KEM-1024.</p>
+<p>NIST selected HQC for standardization as a second post-quantum KEM and describes it as a backup to ML-KEM based on different mathematics. HQC is not treated in this study as a replacement for ML-KEM.</p>
+<p>RFC 9000 defines QUIC's address-validation and anti-amplification behavior. An endpoint sending to an unvalidated address is limited to three times the amount of data received from that address.</p>
+<p>RFC 9002 defines QUIC loss detection and congestion control. The study therefore distinguishes packet loss, packet reordering, endpoint loss declarations, and Probe Timeout events rather than treating them as interchangeable observations.</p>
+<hr>
+<h1 id="45-final-boundary-statement">45. Final Boundary Statement</h1>
+<p>This study is a <strong>research protocol</strong>, not a completed empirical result.</p>
+<p>Until the experiment is executed:</p>
+<ul>
+<li>hypotheses remain hypotheses;</li>
+<li>expected effects remain expectations;</li>
+<li>simulated conditions remain simulated conditions;</li>
+<li>no performance ranking is established;</li>
+<li>no cryptographic break is established;</li>
+<li>no ransomware capability is demonstrated.</li>
+</ul>
+<p>The study becomes evidentiary only when measured results, configurations, provenance, and reproducible analysis are attached.</p>
+<p>Until then, its contribution is the structure of the question:</p>
+<blockquote>
+<p><strong>Declare the regime. Preserve the boundary. Measure the relationship. Then interpret what changed.</strong></p>
+</blockquote>
   </main>
 </body>
 </html>
