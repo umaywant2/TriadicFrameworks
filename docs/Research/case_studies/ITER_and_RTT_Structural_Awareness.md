@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Research_case_studies_ITER_and_RTT_Structural_Awareness_" src="https://github.com/user-attachments/assets/0f1979a9-03ca-428f-9f14-1e355abf0eef" />
+
 # ITER and RTT Structural Awareness
 
 **Status:** Structured Research Study  
