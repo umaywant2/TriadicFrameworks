@@ -98,14 +98,6 @@
 <strong>Session:</strong> <code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code><br>
 <strong>Scope:</strong> Research origin, paper relationships, formal-verification lineage, interpretive boundaries, and unresolved provenance questions</p>
 <hr>
-<h2 id="read-this-first">Read This First</h2>
-<p>This document maps the provenance and dependencies of four lattice-cryptography papers released by Anthropic. It separates what is <strong>declared</strong>, what is visible in the <strong>published artifacts</strong>, what is <strong>formally checked</strong>, and what is added later as <strong>interpretation</strong>.</p>
-<p>The central finding is not that lattice cryptography is “broken.” Paper 1 changes the known asymptotic picture for some structured lattice problems under specific quantum and parameter regimes. Papers 2–4 develop or strengthen relationships among other lattice problems and cryptographic foundations. These results can coexist because they concern different structures, assumptions, parameters, and computational regimes.</p>
-<p>Formal verification strengthens confidence that the encoded proofs establish the encoded statements. It does <strong>not</strong>, by itself, establish that the formal statements perfectly match the printed papers, that the algorithms are practical attacks on deployed systems, or that the complete discovery history is known.</p>
-<p>The provenance rule used throughout this map is simple:</p>
-<p><strong>Shared structure is not direct dependency. Direct dependency is not historical derivation. Formal proof is not practical cryptanalysis. Interpretation is not evidence.</strong></p>
-<p>RTT is therefore kept downstream. It is used here to ask <strong>what changed, under which regime, and with what evidence</strong>. It is not used as evidence for the mathematical claims in the four papers.</p>
-<hr>
 <h2 id="1-provenance-boundary">1. Provenance Boundary</h2>
 <p>This map distinguishes five evidence classes:</p>
 <ol>
@@ -131,6 +123,118 @@
 </li>
 </ol>
 <p>Interpretive provenance must not be presented as evidence that the mathematical results are correct.</p>
+<h2 id="read-this-first">Read This First</h2>
+<p>This document maps the provenance and dependencies of four lattice-cryptography papers released by Anthropic:</p>
+<ol>
+<li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"><strong>Paper 1 — Galactic quasi-polynomial quantum algorithms for integral and module lattices</strong></a></li>
+<li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/02-search-svp-to-sis-and-lwe.pdf"><strong>Paper 2 — Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP</strong></a></li>
+<li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/03-converse-of-the-dual-attack.pdf"><strong>Paper 3 — A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates</strong></a></li>
+<li><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/04-pke-from-gapsvp-classical.pdf"><strong>Paper 4 — Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus</strong></a></li>
+</ol>
+<p>The map separates what is <strong>declared</strong>, what is visible in the <strong>published artifacts</strong>, what is <strong>formally checked</strong>, and what is added later as <strong>interpretation</strong>.</p>
+<p>The central finding is not that lattice cryptography is “broken.” Paper 1 changes the known asymptotic picture for some structured lattice problems under specific quantum and parameter regimes. Papers 2–4 develop or strengthen relationships among other lattice problems and cryptographic foundations. These results can coexist because they concern different structures, assumptions, parameters, and computational regimes.</p>
+<p>Formal verification strengthens confidence that the encoded proofs establish the encoded statements. It does <strong>not</strong>, by itself, establish that the formal statements perfectly match the printed papers, that the algorithms are practical attacks on deployed systems, or that the complete discovery history is known.</p>
+<p>The provenance rule used throughout this map is simple:</p>
+<p><strong>Shared structure is not direct dependency. Direct dependency is not historical derivation. Formal proof is not practical cryptanalysis. Interpretation is not evidence.</strong></p>
+<p>RTT is therefore kept downstream. It is used here to ask <strong>what changed, under which regime, and with what evidence</strong>. It is not used as evidence for the mathematical claims in the four papers.</p>
+<h2 id="citation-table">Citation Table</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Source</th>
+<th>Primary link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P1</strong></td>
+<td><em>Galactic quasi-polynomial quantum algorithms for integral and module lattices</em></td>
+<td><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">Paper 1</a></td>
+</tr>
+<tr>
+<td><strong>P2</strong></td>
+<td><em>Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP</em></td>
+<td><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/02-search-svp-to-sis-and-lwe.pdf">Paper 2</a></td>
+</tr>
+<tr>
+<td><strong>P3</strong></td>
+<td><em>A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates</em></td>
+<td><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/03-converse-of-the-dual-attack.pdf">Paper 3</a></td>
+</tr>
+<tr>
+<td><strong>P4</strong></td>
+<td><em>Public-key encryption from GapSVP within Õ(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus</em></td>
+<td><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/04-pke-from-gapsvp-classical.pdf">Paper 4</a></td>
+</tr>
+<tr>
+<td><strong>R1</strong></td>
+<td>Repository documentation</td>
+<td><a href="https://github.com/anthropics/formal-math/blob/main/lattices/README.md">Lattices README</a></td>
+</tr>
+<tr>
+<td><strong>F1</strong></td>
+<td><code>PaperDefs</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/PaperDefs">PaperDefs</a></td>
+</tr>
+<tr>
+<td><strong>F2</strong></td>
+<td><code>PaperDetails</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/PaperDetails">PaperDetails</a></td>
+</tr>
+<tr>
+<td><strong>F3</strong></td>
+<td><code>CryptoDefs</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/CryptoDefs">CryptoDefs</a></td>
+</tr>
+<tr>
+<td><strong>F4a</strong></td>
+<td><code>proof/QLStatement</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/proof/QLStatement">QLStatement</a></td>
+</tr>
+<tr>
+<td><strong>F4b</strong></td>
+<td><code>proof/QL</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/proof/QL">QL proofs</a></td>
+</tr>
+<tr>
+<td><strong>V1a</strong></td>
+<td><code>Challenge</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/Challenge">Challenge</a></td>
+</tr>
+<tr>
+<td><strong>V1b</strong></td>
+<td><code>Solution</code></td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices/Solution">Solution</a></td>
+</tr>
+<tr>
+<td><strong>V1c</strong></td>
+<td>Comparator configurations and project files</td>
+<td><a href="https://github.com/anthropics/formal-math/tree/main/lattices">Lattices project</a></td>
+</tr>
+<tr>
+<td>### Citation Key</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>P</strong> = Primary paper</li>
+<li><strong>R</strong> = Repository documentation</li>
+<li><strong>F</strong> = Formalization artifact</li>
+<li><strong>V</strong> = Verification artifact</li>
+</ul>
+<h3 id="evidence-rule">Evidence Rule</h3>
+<p>A citation identifies the source supporting a claim. It does not increase the claim beyond what that source establishes.</p>
+<p>In particular:</p>
+<ul>
+<li><strong>P1–P4</strong> support claims about the printed research.</li>
+<li><strong>R1</strong> supports claims about the released research artifact and its declared provenance.</li>
+<li><strong>F1–F4</strong> support claims about the structure and content of the formalization.</li>
+<li><strong>V1</strong> supports claims about the released checking infrastructure.</li>
+<li><strong>RTT interpretations remain downstream analysis and should not be cited as evidence for the four papers themselves.</strong></li>
+</ul>
 <hr>
 <h2 id="2-root-lineage">2. Root Lineage</h2>
 <h3 id="declared-discovery-lineage">Declared discovery lineage</h3>
