@@ -1,5 +1,7 @@
 <img width="1024" height="682" alt="Research_case_studies_Ransomware_Encryption_Regime_Awareness_Study_" src="https://github.com/user-attachments/assets/5147d806-111f-437d-831e-8c20e5404f97" />
 
+- [`Ransomware_Encryption_Regime_Awareness_Study.json`](Ransomware_Encryption_Regime_Awareness_Study.json) — Agentic module schema role assignments
+
 # Ransomware Encryption Regime Awareness Study
 
 **Status:** Research Study  
