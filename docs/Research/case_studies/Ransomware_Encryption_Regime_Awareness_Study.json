@@ -1,1 +1,819 @@
+{
+  "title": "Ransomware Encryption Regime Awareness Study",
+  "artifact_type": "structured_research_study",
+  "status": "Research Study",
+  "domain": [
+    "Cryptography",
+    "Post-Quantum Cryptography",
+    "Network Transport",
+    "Regime Awareness"
+  ],
+  "framework": {
+    "name": "TriadicFrameworks / Resonance-Time Theory (RTT)",
+    "role": "downstream interpretive framework for relationship changes across declared regimes",
+    "boundary": "RTT interpretation is not cryptographic evidence"
+  },
+  "study_type": "Controlled simulation and comparative protocol study",
+  "source_lineage": {
+    "derived_from": "Ransomware_Encryption_Regime_Awareness_capture.md",
+    "markdown_source": "/docs/Research/case_studies/Ransomware_Encryption_Regime_Awareness_Study.md",
+    "json_target": "/docs/Research/case_studies/Ransomware_Encryption_Regime_Awareness_Study.json"
+  },
+  "abstract": {
+    "problem": "Ransomware encryption can combine bulk symmetric encryption, key protection or establishment, transport behavior, and implementation choices; one algorithm does not determine the whole system.",
+    "primary_comparison": [
+      "ML-KEM",
+      "HQC"
+    ],
+    "transport_context": [
+      "QUIC address validation",
+      "packet loss",
+      "packet reordering",
+      "Retry",
+      "loss recovery"
+    ],
+    "defensive_boundary": "The study examines cryptographic dependency, recoverability assumptions, protocol behavior, and resilience; it does not develop or improve ransomware.",
+    "structural_question": "When the cryptographic regime changes, which relationships remain stable, which relationships change, and which observations can distinguish those changes?"
+  },
+  "research_purpose": [
+    "Distinguish bulk symmetric encryption from public-key or key-establishment functions.",
+    "Examine classical-to-post-quantum migration without treating post-quantum algorithms as interchangeable.",
+    "Measure interaction between cryptographic artifacts and network transport under controlled impairment.",
+    "Develop a repeatable Regime Awareness method separating observation from interpretation."
+  ],
+  "safety_boundary": {
+    "intent": "defensive research",
+    "excluded_activities": [
+      "construct ransomware",
+      "evade detection",
+      "improve malicious encryption",
+      "provide an operational deployment procedure",
+      "malware delivery",
+      "exploitation",
+      "privilege escalation",
+      "persistence",
+      "command-and-control infrastructure",
+      "evasion",
+      "credential theft",
+      "destructive behavior",
+      "ransom negotiation",
+      "operational ransomware deployment"
+    ],
+    "object_of_study": "encryption-regime behavior, not ransomware capability"
+  },
+  "research_questions": [
+    {
+      "id": "RQ1",
+      "name": "Functional role",
+      "question": "Which parts of a ransomware-style encryption model are affected when the asymmetric or key-establishment layer changes while symmetric bulk encryption remains constant?"
+    },
+    {
+      "id": "RQ2",
+      "name": "Computational regime",
+      "question": "How does recoverability change when the assumed adversary moves from classical computation to a future cryptographically relevant quantum regime?"
+    },
+    {
+      "id": "RQ3",
+      "name": "Assumption diversity",
+      "question": "Does replacing one post-quantum KEM with another change only implementation properties, or also the underlying security assumption?"
+    },
+    {
+      "id": "RQ4",
+      "name": "Transport behavior",
+      "question": "How do cryptographic handshake changes interact with normal delivery, loss, reordering, address validation, Retry, retransmission, and loss recovery?"
+    },
+    {
+      "id": "RQ5",
+      "name": "Hybridization",
+      "question": "What additional dependencies and failure relationships appear when two KEM families are combined?"
+    },
+    {
+      "id": "RQ6",
+      "name": "Regime awareness",
+      "question": "Can handshake observations distinguish cryptographic, transport, implementation, and network-impairment effects?"
+    }
+  ],
+  "cryptographic_model": {
+    "bulk_layer": {
+      "function": "encrypt data",
+      "mechanism": "symmetric encryption"
+    },
+    "key_layer": {
+      "function": "protect or establish the symmetric key",
+      "regimes": [
+        "classical public-key",
+        "post-quantum KEM"
+      ]
+    },
+    "core_rule": "Changing the public-key or KEM layer does not automatically imply changing the symmetric-data layer."
+  },
+  "cryptographic_regimes": [
+    {
+      "id": "classical",
+      "label": "Classical baseline",
+      "role": "comparative conventional asymmetric key-protection or key-establishment regime"
+    },
+    {
+      "id": "ml_kem",
+      "label": "ML-KEM",
+      "role": "standardized structured-lattice KEM regime",
+      "assumption_family": "Module Learning with Errors",
+      "parameter_sets": [
+        "ML-KEM-512",
+        "ML-KEM-768",
+        "ML-KEM-1024"
+      ]
+    },
+    {
+      "id": "hqc",
+      "label": "HQC",
+      "role": "second post-quantum KEM family and complementary backup",
+      "assumption_family": "code-based",
+      "boundary": "not represented as replacing ML-KEM"
+    }
+  ],
+  "computational_regimes": [
+    {
+      "id": "A",
+      "label": "Classical",
+      "description": "Classical adversary under classical public-key assumptions."
+    },
+    {
+      "id": "B",
+      "label": "Post-quantum migration",
+      "description": "Classical systems adopt ML-KEM or HQC."
+    },
+    {
+      "id": "C",
+      "label": "Cryptographically relevant quantum adversary",
+      "description": "Classical public-key assumptions change and post-quantum assumptions become critical.",
+      "status": "declared future regime, not claimed present"
+    }
+  ],
+  "regime_awareness_sequence": [
+    "Identify the regime",
+    "Identify the assumption",
+    "Identify the relationship",
+    "Change one controlled variable",
+    "Observe what changes",
+    "Separate observation from interpretation",
+    "Test whether the interpretation survives another regime"
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "name": "Cryptographic-size effect",
+      "claim": "Changing KEM regime changes the amount or distribution of cryptographic handshake material.",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H2",
+      "name": "Transport interaction",
+      "claim": "Handshake-material changes may change QUIC packetization or timing.",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H3",
+      "name": "Loss sensitivity",
+      "claim": "Packet loss may affect cryptographic regimes differently because handshake material and packet layout differ.",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H4",
+      "name": "Reordering sensitivity",
+      "claim": "Reordering may affect acknowledgment-based loss decisions or cross configured thresholds and must be separated from actual loss.",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H5",
+      "name": "Address-validation interaction",
+      "claim": "Larger server handshake material may interact with QUIC anti-amplification limits before address validation.",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H6",
+      "name": "Retry interaction",
+      "claim": "Retry may alter cross-regime handshake behavior by changing the validation path.",
+      "status": "hypothesis"
+    },
+    {
+      "id": "H7",
+      "name": "Assumption diversity",
+      "claim": "ML-KEM and HQC occupy different security-assumption families even though both are KEMs.",
+      "status": "structural hypothesis"
+    },
+    {
+      "id": "H8",
+      "name": "Hybrid cost",
+      "claim": "A hybrid construction may add protocol material or computation relative to a single KEM.",
+      "status": "hypothesis"
+    }
+  ],
+  "independent_variables": {
+    "cryptographic_regime": [
+      "classical baseline",
+      "ML-KEM",
+      "HQC"
+    ],
+    "packet_loss": [
+      "none",
+      "lower controlled",
+      "higher controlled"
+    ],
+    "packet_reordering": [
+      "none",
+      "lower controlled",
+      "higher controlled"
+    ],
+    "address_validation_mode": [
+      "normal handshake path",
+      "Retry-enabled path"
+    ],
+    "manifest_rule": "Exact impairment values and replication count must be declared before execution."
+  },
+  "core_factorial_matrix": {
+    "cryptographic_regimes": 3,
+    "loss_conditions": 3,
+    "reordering_conditions": 3,
+    "address_validation_modes": 2,
+    "total_conditions_before_replication": 54
+  },
+  "hybrid_substudy": {
+    "conditions": [
+      "ML-KEM",
+      "HQC",
+      "ML-KEM + HQC"
+    ],
+    "measures": [
+      "transmitted bytes",
+      "packet count",
+      "handshake timing",
+      "CPU time",
+      "memory",
+      "retransmissions",
+      "validation state",
+      "loss-recovery events"
+    ],
+    "purpose": "Measure the tradeoff between assumption diversity and implementation or transport cost.",
+    "boundary": "Do not reduce the interpretation to 'bigger is worse'."
+  },
+  "quic_model": {
+    "state_sequence": [
+      "Initial",
+      "Address unvalidated",
+      "anti-amplification or validation path",
+      "Address validated",
+      "Handshake completion"
+    ],
+    "delay_contributors": [
+      "cryptographic computation",
+      "transmission time",
+      "packetization",
+      "congestion control",
+      "acknowledgment timing",
+      "packet loss",
+      "packet reordering",
+      "Retry",
+      "address validation",
+      "loss recovery"
+    ],
+    "anti_amplification_invariant": "bytes_sent <= 3 * bytes_received until address validation",
+    "retry_question": "Does an explicit address-validation step alter the transport effect associated with different cryptographic regimes?",
+    "loss_reordering_boundary": "packet dropped, packet delayed or reordered, and packet declared lost by endpoint are separate events",
+    "ground_truth_boundary": "network ground truth != endpoint loss inference",
+    "ack_rule": "Pin the exact acknowledgment-frequency specification and implementation version used."
+  },
+  "controlled_variables": [
+    "hardware",
+    "operating system",
+    "QUIC implementation",
+    "implementation version",
+    "TLS implementation",
+    "certificate configuration",
+    "symmetric cipher configuration",
+    "network topology",
+    "MTU",
+    "baseline latency",
+    "bandwidth",
+    "congestion-control algorithm",
+    "server configuration",
+    "client configuration",
+    "logging level",
+    "measurement clock",
+    "application payload",
+    "connection setup procedure"
+  ],
+  "measurements": {
+    "cryptographic": [
+      "KEM family",
+      "parameter set",
+      "public-key size",
+      "ciphertext size",
+      "encapsulation time",
+      "decapsulation time",
+      "failure status",
+      "implementation identity"
+    ],
+    "transport": [
+      "client-to-server bytes",
+      "server-to-client bytes",
+      "client-to-server packets",
+      "server-to-client packets",
+      "Initial packet count",
+      "Handshake packet count",
+      "retransmitted data",
+      "Retry occurrence",
+      "validation time",
+      "handshake completion time",
+      "PTO count",
+      "loss declarations",
+      "reordered packets",
+      "dropped packets"
+    ],
+    "resources": [
+      "CPU time",
+      "wall-clock time",
+      "peak memory",
+      "process memory",
+      "allocation counts",
+      "system load"
+    ],
+    "resource_boundary": "Do not compare resource metrics across incompatible measurement environments."
+  },
+  "event_vocabulary": [
+    "RUN_START",
+    "PACKET_SENT",
+    "PACKET_DELAYED",
+    "PACKET_REORDERED",
+    "PACKET_DROPPED",
+    "PACKET_RECEIVED",
+    "ACK_SENT",
+    "ACK_RECEIVED",
+    "PACKET_DECLARED_LOST",
+    "PTO_FIRED",
+    "RETRY_SENT",
+    "RETRY_RECEIVED",
+    "ADDRESS_VALIDATED",
+    "HANDSHAKE_COMPLETE",
+    "RUN_END"
+  ],
+  "run_record_fields": [
+    "run_id",
+    "crypto_regime",
+    "kem",
+    "parameter_set",
+    "implementation",
+    "implementation_version",
+    "quic_version",
+    "retry_mode",
+    "loss_condition",
+    "reordering_condition",
+    "latency_condition",
+    "bandwidth_condition",
+    "mtu",
+    "random_seed",
+    "start_time",
+    "end_time",
+    "result"
+  ],
+  "simulator_architecture": {
+    "flow": [
+      "Client",
+      "Network Fault Layer",
+      "Server",
+      "Telemetry / Event Logger"
+    ],
+    "fault_layer_boundary": "Controls only declared network conditions and must not alter cryptographic results or fabricate endpoint events."
+  },
+  "experimental_procedure": [
+    "Initialize a clean run",
+    "Record software, cryptographic, and network configuration",
+    "Initialize declared network impairment",
+    "Initiate handshake",
+    "Capture packet observations",
+    "Capture endpoint telemetry",
+    "Record address-validation transitions",
+    "Record loss and PTO events",
+    "Record completion or failure",
+    "Terminate run",
+    "Store manifest and measurements",
+    "Reset state"
+  ],
+  "analysis_plan": {
+    "distribution_rule": "Compare distributions rather than relying solely on averages.",
+    "outcomes": {
+      "handshake_cost": [
+        "completion time",
+        "bytes transferred",
+        "packet count"
+      ],
+      "recovery_behavior": [
+        "retransmission",
+        "loss declaration",
+        "PTO events",
+        "completion under impairment"
+      ],
+      "address_validation": [
+        "time to validation",
+        "bytes before validation",
+        "Retry effect"
+      ],
+      "cryptographic_cost": [
+        "encapsulation",
+        "decapsulation",
+        "memory"
+      ]
+    },
+    "attribution_rule": "Do not attribute multi-variable differences to one cause without supporting design or analysis."
+  },
+  "success_criteria": [
+    "distinguish cryptographic-regime effects",
+    "distinguish transport-regime effects",
+    "distinguish network-impairment effects",
+    "distinguish address-validation effects",
+    "distinguish assumption diversity from parameter diversity"
+  ],
+  "success_boundary": "Success does not require a globally best algorithm; null results are valid.",
+  "falsification_criteria": {
+    "H1": "No meaningful handshake-artifact difference under the tested implementation.",
+    "H2": "No measurable transport difference after controlling other variables.",
+    "H3": "Loss affects all tested regimes equivalently within uncertainty.",
+    "H4": "Controlled reordering does not alter endpoint inference or completion behavior measurably.",
+    "H5": "Anti-amplification never becomes relevant in tested KEM conditions.",
+    "H6": "Retry adds no meaningful cross-regime effect beyond general protocol cost.",
+    "H8": "Hybrid mode adds no measurable cost under tested conditions."
+  },
+  "finding_template": [
+    "Regime",
+    "Observation",
+    "Relationship",
+    "Interpretation",
+    "Boundary",
+    "Alternative"
+  ],
+  "expected_structural_findings": {
+    "role_separation": "Bulk encryption and key establishment occupy distinct functions.",
+    "assumption_diversity": "ML-KEM and HQC compare different mathematical families, not only parameters.",
+    "transport_coupling": "Cryptographic artifacts may be visible through packet, byte, timing, validation, and recovery behavior; strength is empirical.",
+    "hybridization": "Combining mechanisms may increase assumption diversity and complexity or resource cost; tradeoff must be measured."
+  },
+  "ransomware_interpretation": {
+    "core_distinction": "bulk encryption security != key-protection security",
+    "boundary": "A change in public-key cryptanalysis does not automatically imply a direct break of the symmetric cipher."
+  },
+  "defender_relevance": [
+    "What encrypts the data?",
+    "What protects the key?",
+    "What establishes the shared secret?",
+    "What authenticates the peer?",
+    "What protocol carries the exchange?",
+    "What assumption supports each mechanism?",
+    "What migration path exists if that assumption changes?"
+  ],
+  "crypto_agility": {
+    "type": "architectural property",
+    "boundaries": [
+      "application",
+      "transport",
+      "authentication",
+      "key establishment",
+      "symmetric encryption",
+      "cryptographic provider"
+    ],
+    "goal": "preserve clear substitution boundaries"
+  },
+  "reproducibility_requirements": [
+    "source revision",
+    "implementation revision",
+    "build configuration",
+    "compiler version",
+    "operating system",
+    "hardware",
+    "cryptographic library",
+    "QUIC implementation",
+    "TLS implementation",
+    "packet impairment configuration",
+    "random seeds",
+    "run manifest",
+    "raw measurements",
+    "analysis procedure"
+  ],
+  "evidence_classes": [
+    {
+      "id": "E1",
+      "label": "Standard-defined",
+      "meaning": "Supported by a published standard or authoritative specification."
+    },
+    {
+      "id": "E2",
+      "label": "Implementation-observed",
+      "meaning": "Observed in a specific implementation."
+    },
+    {
+      "id": "E3",
+      "label": "Experiment-observed",
+      "meaning": "Measured in this study."
+    },
+    {
+      "id": "E4",
+      "label": "Derived",
+      "meaning": "Calculated from observed results."
+    },
+    {
+      "id": "E5",
+      "label": "Interpretive",
+      "meaning": "Structural explanation applied to evidence."
+    },
+    {
+      "id": "E6",
+      "label": "Speculative",
+      "meaning": "Proposed relationship not yet established."
+    }
+  ],
+  "provenance_rules": [
+    "Observation is not interpretation.",
+    "Interpretation is not causation.",
+    "Simulation is not deployment.",
+    "Formal security is not implementation security.",
+    "Post-quantum is not assumption-free."
+  ],
+  "RTT_relationship": {
+    "pattern": [
+      "Regime A: relationship holds",
+      "transition",
+      "Regime B: relationship changes"
+    ],
+    "question": "Did the object change, or did the regime governing its relationships change?",
+    "applications": [
+      "classical vs post-quantum key establishment",
+      "lattice-based vs code-based assumptions",
+      "single vs hybrid KEMs",
+      "validated vs unvalidated QUIC addresses",
+      "normal delivery vs loss",
+      "loss vs reordering"
+    ],
+    "boundary": "RTT remains downstream of measurement."
+  },
+  "structural_paradoxes": [
+    {
+      "id": 1,
+      "statement": "A stronger cryptographic assumption can produce higher transport cost.",
+      "resolution": "Security and transport efficiency are different dimensions."
+    },
+    {
+      "id": 2,
+      "statement": "Two algorithms can serve the same function while relying on different assumptions.",
+      "resolution": "Functional equivalence does not imply assumption equivalence."
+    },
+    {
+      "id": 3,
+      "statement": "A late packet can affect endpoint inference without being dropped.",
+      "resolution": "Transport inference is not network ground truth."
+    },
+    {
+      "id": 4,
+      "statement": "A formally secure construction can participate in a system with poor operational behavior.",
+      "resolution": "Proof scope and system scope are different regimes."
+    }
+  ],
+  "study_outputs": [
+    "Study.md",
+    "run-manifest",
+    "raw measurements",
+    "event logs",
+    "packet captures where appropriate",
+    "analysis outputs",
+    "figures",
+    "results table",
+    "limitations",
+    "provenance record"
+  ],
+  "methods_and_results": [
+    {
+      "id": "MR1",
+      "question": "Does the cryptographic regime change handshake cost?",
+      "method": "Compare classical, ML-KEM, and HQC under matched network conditions.",
+      "measures": [
+        "bytes",
+        "packets",
+        "handshake time",
+        "encapsulation time",
+        "decapsulation time"
+      ],
+      "result": "Pending experiment"
+    },
+    {
+      "id": "MR2",
+      "question": "Does packet loss affect regimes differently?",
+      "method": "Apply declared loss conditions while holding other variables constant.",
+      "measures": [
+        "completion time",
+        "retransmitted data",
+        "loss declarations",
+        "PTO events",
+        "completion or failure"
+      ],
+      "result": "Pending experiment"
+    },
+    {
+      "id": "MR3",
+      "question": "Does packet reordering affect regimes differently?",
+      "method": "Apply reordering without intentional drops.",
+      "measures": [
+        "reordered packets",
+        "loss declarations",
+        "PTO events",
+        "retransmitted data",
+        "completion time"
+      ],
+      "result": "Pending experiment"
+    },
+    {
+      "id": "MR4",
+      "question": "Does address validation interact with cryptographic size?",
+      "method": "Record pre-validation bytes across cryptographic regimes.",
+      "measures": [
+        "pre-validation bytes",
+        "validation state",
+        "validation time",
+        "handshake completion"
+      ],
+      "result": "Pending experiment"
+    },
+    {
+      "id": "MR5",
+      "question": "Does Retry change cross-regime behavior?",
+      "method": "Compare Retry-disabled and Retry-enabled matched runs.",
+      "measures": [
+        "Retry events",
+        "bytes",
+        "packets",
+        "validation time",
+        "handshake time",
+        "retransmissions"
+      ],
+      "result": "Pending experiment"
+    },
+    {
+      "id": "MR6",
+      "question": "Does KEM choice change the security-assumption regime?",
+      "method": "Compare cryptographic family and declared security basis.",
+      "measures": [
+        "KEM family",
+        "parameter set",
+        "underlying assumption",
+        "implementation"
+      ],
+      "result": "Structural comparison; empirical transport result pending"
+    },
+    {
+      "id": "MR7",
+      "question": "What changes when KEMs are combined?",
+      "method": "Compare single-KEM and hybrid conditions.",
+      "measures": [
+        "bytes",
+        "packets",
+        "timing",
+        "CPU",
+        "memory",
+        "retransmissions"
+      ],
+      "result": "Pending hybrid sub-study"
+    },
+    {
+      "id": "MR8",
+      "question": "Can network behavior be separated from endpoint inference?",
+      "method": "Compare injected events with endpoint telemetry.",
+      "measures": [
+        "dropped packets",
+        "delayed or reordered packets",
+        "loss declarations",
+        "PTO events"
+      ],
+      "result": "Pending experiment"
+    },
+    {
+      "id": "MR9",
+      "question": "Can cryptographic effects be separated from transport effects?",
+      "method": "Compare matched runs while changing one variable at a time.",
+      "measures": [
+        "cryptographic timing",
+        "transport timing",
+        "bytes",
+        "packets",
+        "recovery events"
+      ],
+      "result": "Pending analysis"
+    }
+  ],
+  "result_entry_chain": [
+    "Method",
+    "Measurement",
+    "Observation",
+    "Relationship",
+    "Interpretation",
+    "Boundary"
+  ],
+  "result_statuses": [
+    {
+      "status": "Pending experiment",
+      "meaning": "No measurement has been performed."
+    },
+    {
+      "status": "Pending analysis",
+      "meaning": "Measurements exist but analysis is incomplete."
+    },
+    {
+      "status": "Observed",
+      "meaning": "Directly measured in this study."
+    },
+    {
+      "status": "Derived",
+      "meaning": "Calculated from study measurements."
+    },
+    {
+      "status": "Not observed",
+      "meaning": "Predicted relationship was not detected."
+    },
+    {
+      "status": "Inconclusive",
+      "meaning": "Evidence does not support a stable interpretation."
+    },
+    {
+      "status": "Replicated",
+      "meaning": "Result reproduced under the declared replication procedure."
+    }
+  ],
+  "result_status_boundary": "Not observed must not be silently converted into no relationship exists.",
+  "evidence_link_chain": [
+    "run_id",
+    "run manifest",
+    "event log",
+    "raw measurement",
+    "analysis",
+    "result"
+  ],
+  "results_template_fields": [
+    "Regime",
+    "Observation",
+    "Evidence class",
+    "Relationship",
+    "Interpretation",
+    "Alternative explanation",
+    "Boundary"
+  ],
+  "limitations": [
+    "Simulator behavior may not reproduce all public-network conditions.",
+    "Implementation-specific behavior may limit generalization.",
+    "Post-quantum implementations may differ in optimization maturity.",
+    "Resource measurements may contain platform-specific effects.",
+    "Network impairment models approximate real failures.",
+    "Formal security does not guarantee correct implementation.",
+    "An experimental hybrid does not automatically represent a standardized profile.",
+    "Future cryptanalysis can change present interpretations."
+  ],
+  "standards_baseline": [
+    "NIST FIPS 203 for ML-KEM",
+    "applicable NIST HQC artifact",
+    "RFC 9000 for QUIC transport and address validation",
+    "RFC 9002 for QUIC loss detection and congestion control",
+    "exact TLS/QUIC post-quantum or hybrid specification implemented"
+  ],
+  "standards_version_rule": "Drafts must be pinned by exact revision; later revisions must not silently replace the tested one.",
+  "interpretation_ladder": [
+    "CLAIM",
+    "ASSUMPTION",
+    "REGIME",
+    "MEASUREMENT",
+    "RELATIONSHIP",
+    "INTERPRETATION",
+    "BOUNDARY",
+    "REPLICATION"
+  ],
+  "study_judgment": {
+    "proposition": "Cryptographic security exists inside a regime of assumptions, implementations, protocols, and computational capabilities.",
+    "separations": [
+      "data encryption from key protection",
+      "mathematical hardness from implementation behavior",
+      "cryptographic cost from transport cost",
+      "packet loss from loss inference",
+      "algorithm diversity from assumption diversity",
+      "formal security from operational resilience"
+    ],
+    "purpose": "Make relationships observable and prevent generalization beyond the tested regime."
+  },
+  "final_boundary": {
+    "artifact_status": "research protocol, not completed empirical result",
+    "until_execution": [
+      "hypotheses remain hypotheses",
+      "expected effects remain expectations",
+      "simulated conditions remain simulated conditions",
+      "no performance ranking is established",
+      "no cryptographic break is established",
+      "no ransomware capability is demonstrated"
+    ],
+    "evidentiary_requirement": "Measured results, configurations, provenance, and reproducible analysis must be attached.",
+    "closing_principle": "Declare the regime. Preserve the boundary. Measure the relationship. Then interpret what changed."
+  }
+}
 
