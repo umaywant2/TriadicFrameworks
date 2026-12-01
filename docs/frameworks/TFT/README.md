@@ -1,3 +1,6 @@
+
+- [`tft_module.json`](tft_module.json) — Agentic module schema role assignments
+
 # TriadicFrameworks Technology (TFT)
 
 > The originating framework technology of TriadicFrameworks.
