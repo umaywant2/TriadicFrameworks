@@ -1,3 +1,6 @@
+
+- [`rtt_module.json`](rtt_module.json) — Agentic module schema role assignments
+
 # Resonance-Time Theory (RTT)
 
 > A TriadicFrameworks theory for investigating relationships, resonance, and change through time.
