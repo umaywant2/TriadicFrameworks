@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Articaf_Anthropics_Four_Lattice_Cryptography_Papers_" src="https://github.com/user-attachments/assets/71b4de4a-741e-46b2-b364-4a59aaa6b9bd" />
+
 # Provenance Map: Anthropic’s Four Lattice-Cryptography Papers
 
 **Status:** Initial provenance reconstruction  
