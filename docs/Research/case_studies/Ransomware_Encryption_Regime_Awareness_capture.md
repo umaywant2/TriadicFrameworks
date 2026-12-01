@@ -1,4 +1,4 @@
-# (exploring) Ransomware Encryption Regime Awareness capture
+# (exploring) Ransomware Encryption Regime Awareness 11/28/2026 capture
 
 > what do you recommend I create next?
 
