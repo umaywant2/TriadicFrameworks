@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="standard_model" src="https://github.com/user-attachments/assets/8af477c7-ec77-4628-8324-7a86f8340f39" />
+<img width="1024" height="682" alt="theories_standard_model_" src="https://github.com/user-attachments/assets/e8b47bca-5e7b-4c16-b366-92ac5a702f9d" />
 
 # The Standard Model — A Sector Grammar of Excitations  
 
@@ -130,3 +130,5 @@ and mass emerge from deeper invariants.
 Excitations are patterns.  
 Interactions are channels.  
 The Standard Model is the grammar of resonance sectors.
+
+<img width="1024" height="1024" alt="standard_model" src="https://github.com/user-attachments/assets/8af477c7-ec77-4628-8324-7a86f8340f39" />
