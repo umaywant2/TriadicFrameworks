@@ -1,4 +1,4 @@
-<img width="824" height="331" alt="Ten-in-1_Icons" src="https://github.com/user-attachments/assets/184c810d-a655-4738-81d1-c21cabd123c1" />
+<img width="1024" height="682" alt="theories_Theory_Unlocks_" src="https://github.com/user-attachments/assets/7e2afe20-59b3-4eaf-978b-a03b08bf2515" />
 
 # 🔟 **What We Just Unlocked — Theory by Theory**
 
@@ -1645,3 +1645,5 @@ It is **one field** expressed in ten grammars.
 
 Together, they form the **Unified Distinction Field** —  
 the scientific substrate behind the Ten.
+
+<img width="824" height="331" alt="Ten-in-1_Icons" src="https://github.com/user-attachments/assets/184c810d-a655-4738-81d1-c21cabd123c1" />
