@@ -1,3 +1,5 @@
+<img width="1024" height="672" alt="frameworks_ipd_12_regime_map_" src="https://github.com/user-attachments/assets/7f900bda-0f15-4147-9a1f-38de89ffd397" />
+
 # `regime_map.md`  
 **IPD‑12 Regime Map**  
 **Intransitive Prime‑Indexed 12‑State Regime Structure**  
