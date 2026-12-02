@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="frameworks_FFT_" src="https://github.com/user-attachments/assets/3174e19e-b6e1-4cd5-aad4-a6ea3271a73d" />
 
 - [`fft_module.json`](fft_module.json) — Agentic module schema role assignments
 
