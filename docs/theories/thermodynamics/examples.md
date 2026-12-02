@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_examples md_" src="https://github.com/user-attachments/assets/2728ff81-fde8-4b2e-b2f7-4877eea7e6ed" />
+
 # Examples — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/examples.md
 
