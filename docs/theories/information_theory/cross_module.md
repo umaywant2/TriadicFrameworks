@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_cross_module_" src="https://github.com/user-attachments/assets/2c445444-c821-415e-a040-e5a8e9c744d3" />
+
 # Cross‑Module Integration — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/cross_module.md
 
