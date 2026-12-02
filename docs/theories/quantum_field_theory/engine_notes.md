@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_engine_notes_" src="https://github.com/user-attachments/assets/bdfc5ded-f56c-404f-ae87-a06152ca6056" />
+
 # Engine Notes — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/engine_notes.md
 
