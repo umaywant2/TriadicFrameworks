@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_regimes_" src="https://github.com/user-attachments/assets/eee4fff7-6079-4718-959d-37e68428548f" />
+
 # Regime Behavior — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/regimes.md
 
