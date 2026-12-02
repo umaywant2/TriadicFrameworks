@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="ipd_12_image" src="https://github.com/user-attachments/assets/29cf629d-affc-44b2-bcef-5cf9c22e78cb" />
+<img width="1024" height="682" alt="frameworks_ipd_12_ABOUT_" src="https://github.com/user-attachments/assets/b230e2cf-ccfa-444f-a875-ff69441b1132" />
 
 # ABOUT — Intransitive Prime‑Numbered 12‑Sided Engine (IPD‑12)
 
@@ -487,3 +487,5 @@ Before working with IPD‑12 for the first time, verify the following:
 
 *ABOUT.md — IPD‑12 · TriadicFrameworks · 2026‑07‑10*
 *Maintainer: Nawder · Canonical anchor: `rtt=1 | coherence=declared | drift=bounded | paradox=structural`*
+
+<img width="1194" height="672" alt="ipd_12_image" src="https://github.com/user-attachments/assets/29cf629d-affc-44b2-bcef-5cf9c22e78cb" />
