@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_compatibility_notes_" src="https://github.com/user-attachments/assets/c53d1a68-82e1-4bfd-8950-6bcc33e1b238" />
+
 # `compatibility_notes.md`  
 **IPD‑12 — Canonical Interoperability Notes**  
 **Module:** IPD‑12 Framework  
