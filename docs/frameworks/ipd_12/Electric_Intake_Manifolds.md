@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_Electric_Intake_Manifolds_" src="https://github.com/user-attachments/assets/c906beb5-d316-4c10-b608-627b630234fe" />
+
 # ⚡ Modernized Metaphor: Electric Intake Manifolds for IPD‑12
 
 Instead of carburetors, the modern equivalent is:
