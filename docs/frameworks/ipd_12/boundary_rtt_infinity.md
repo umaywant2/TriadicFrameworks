@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_boundary_rtt_infinity_" src="https://github.com/user-attachments/assets/87936f33-a7d3-40db-9873-b33498ca3f3e" />
+
 # **IPD‑12 → RTT/∞ Boundary Map**  
 ### *Inter‑Process Drift ↔ Substrate‑Aware Infinite‑Regime Engine*
 
