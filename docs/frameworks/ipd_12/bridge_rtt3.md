@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_bridge_rtt3_" src="https://github.com/user-attachments/assets/848df5fd-4354-4ad8-b2d4-fde6f9db614c" />
+
 # **IPD‑12 → RTT/3 Bridge Document**  
 ### *Inter‑Process Drift → Cross‑Domain Structural Synthesis*
 
