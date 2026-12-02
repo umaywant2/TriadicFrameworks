@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_prime_state_icons_" src="https://github.com/user-attachments/assets/2ac8cd10-fcf4-4b01-8401-59424a24720d" />
+
 # IPD‑12 Prime‑State SVG Icons
 **Module:** IPD‑12 Framework  
 **File:** /docs/frameworks/ipd_12/prime_state_icons.svg  
