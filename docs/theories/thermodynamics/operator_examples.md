@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_operator_examples md_" src="https://github.com/user-attachments/assets/b936e5cc-2687-4678-8678-ed02ec0eab57" />
+
 # Operator‑Level Examples — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/operator_examples.md
 
