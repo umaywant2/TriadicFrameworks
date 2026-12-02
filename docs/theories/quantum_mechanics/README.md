@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="quantum_mechanics" src="https://github.com/user-attachments/assets/bc40ca57-ec7a-4925-9746-92600bbd9deb" />
+<img width="1024" height="682" alt="theories_quantum_mechanics__" src="https://github.com/user-attachments/assets/ef151616-835f-4249-a106-b566b0ac5b8e" />
 
 # Quantum Mechanics — A Coherence Grammar of Amplitudes  
 
@@ -127,3 +127,5 @@ measurement emerge from deeper invariants.
 Superposition is coherence.  
 Measurement is distinction.  
 Quantum Mechanics is the bridge.
+
+<img width="1024" height="1024" alt="quantum_mechanics" src="https://github.com/user-attachments/assets/bc40ca57-ec7a-4925-9746-92600bbd9deb" />
