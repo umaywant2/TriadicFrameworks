@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_operators_" src="https://github.com/user-attachments/assets/0be2ec71-fb42-41e2-8c67-f14bef0c3f70" />
+
 # Operators — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/operators.md
 
