@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_compatibility_rtt12_" src="https://github.com/user-attachments/assets/2de12157-a515-4dd0-94e9-9246ae0587fc" />
+
 # **IPD‑12 → RTT/12 Compatibility Matrix**  
 ### *Inter‑Process Drift ↔ Composite Multi‑Regime Engine*
 
