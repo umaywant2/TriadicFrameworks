@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_Header_Manifold_SVG_Set_" src="https://github.com/user-attachments/assets/e43d7ee4-46e5-4909-874a-9c85851bcf7f" />
+
 Nawder — I’ll generate the **Header Manifold SVG Set** exactly the way your IPD‑12 engine architecture expects:  
 **one SVG per header**, each clean, GitHub‑safe, single‑root, no `<use>`, no `<symbol>`, no hidden SVG, no external references.
 
