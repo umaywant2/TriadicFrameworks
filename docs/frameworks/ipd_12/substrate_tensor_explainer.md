@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_substrate_tensor_explainer_" src="https://github.com/user-attachments/assets/18c74cb1-5d4e-466e-8443-5b79a5ba43cb" />
+
 # **RTT/∞ Substrate‑Tensor Explainer**  
 ### *How RTT/∞ Extends IPD‑12 Drift‑Tensor Into Substrate Space*
 
