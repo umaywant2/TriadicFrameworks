@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_operators_composite_" src="https://github.com/user-attachments/assets/f0ab7b04-f33a-48cf-b720-7b892d4ad295" />
+
 # **IPD‑12 Composite Operator Grammar**  
 ### *Unified Drift‑Layer Grammar for Multi‑Domain Analysis*
 
