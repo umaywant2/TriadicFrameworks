@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_coherence_map_" src="https://github.com/user-attachments/assets/99d03314-b928-4b67-a19f-4d86edce281a" />
+
 # Coherence Map — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/coherence_map.md
 
