@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_session_context_" src="https://github.com/user-attachments/assets/be96794b-e0e5-41ee-b8e7-e9b52b057805" />
+
 # Session Context — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/session_context.md
 
