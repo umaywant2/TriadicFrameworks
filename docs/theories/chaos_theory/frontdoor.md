@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_frontdoor_" src="https://github.com/user-attachments/assets/1e4f4ab2-2ede-46d1-88da-d9c3412bcb96" />
+
 # Chaos Theory — Front Door  
 ### TriadicFrameworks /docs/theories/chaos_theory/frontdoor.md
 
