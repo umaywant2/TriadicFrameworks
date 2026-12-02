@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_hpc_qc_substrate_engine_" src="https://github.com/user-attachments/assets/c90147b1-7f15-44fb-b917-db44fe2d1fcf" />
+
 # IPD‑12 HPC+QC Substrate Engine Profile  
 **Module:** IPD‑12 Engine  
 **Role:** Hybrid HPC + Quantum Computing Substrate Integration  
