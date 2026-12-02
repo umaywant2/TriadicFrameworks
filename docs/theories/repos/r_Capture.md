@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_repos_r_Capture_" src="https://github.com/user-attachments/assets/8d4e7464-1cf8-44f6-b78f-f54e9f73d2e6" />
+
 # Repo's with quantum lattice
 
 > PerplexityAI informs me that We have some 'quantum lattice' repo's to examine :)
