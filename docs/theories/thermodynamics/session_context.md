@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_session_context md_" src="https://github.com/user-attachments/assets/c97e52e1-1438-46ae-93a7-ad61d889f420" />
+
 # Session Context — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/session_context.md
 
