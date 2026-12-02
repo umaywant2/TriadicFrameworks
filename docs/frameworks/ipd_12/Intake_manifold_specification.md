@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_Intake_manifold_specification_" src="https://github.com/user-attachments/assets/5b5d5239-4af7-41ee-9760-119dfa7c0815" />
+
 # Intake manifold specification document  
 **IPD‑12 Electric Intake Manifolds**  
 **SIM / DIM / TIM / QIM / FSI**  
