@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_engine_notes_" src="https://github.com/user-attachments/assets/34d4c4ae-4461-4199-88a7-f0024337caf2" />
+
 # Engine Notes — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/engine_notes.md
 
