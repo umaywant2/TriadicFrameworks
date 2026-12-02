@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_lineage_" src="https://github.com/user-attachments/assets/62e4a4e6-965e-4159-85d9-5ea64128d807" />
+
 # Lineage — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/lineage.md
 
