@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_Observer_Overhead_and_Gain_Spec_" src="https://github.com/user-attachments/assets/5f6283f4-be7d-48ad-84da-815203991026" />
+
 # **IPD‑12 Observer Overhead & Gain Spec (v0.1)**  
 **Module:** IPD‑12 Engine  
 **Role:** Research / Performance / Cross‑Domain Integration  
