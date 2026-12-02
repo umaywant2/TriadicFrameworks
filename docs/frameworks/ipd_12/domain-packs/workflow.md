@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_domain_packs_workflow_" src="https://github.com/user-attachments/assets/dcef852e-e3d9-410c-8997-1aab8868ce87" />
+
 # 🔁 **5. Workflow Domain Drift Pack**  
 ### `/frameworks/ipd_12/domain-packs/workflow.md`
 
