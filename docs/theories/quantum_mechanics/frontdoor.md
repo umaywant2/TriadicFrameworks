@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_frontdoor_" src="https://github.com/user-attachments/assets/279e2c6d-134a-44ea-ba53-0fe75e05915f" />
+
 # Quantum Mechanics  
 ### TriadicFrameworks — Amplitude Grammar • Operator‑First • AI‑Ready
 
