@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_faq_" src="https://github.com/user-attachments/assets/1c81ebba-7409-4a1f-9e21-179bf6ad2c4f" />
+
 # Frequently Asked Questions — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/faq.md
 
