@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_operators md_" src="https://github.com/user-attachments/assets/249ba917-8ffc-4415-bb13-f71fb69a51a9" />
+
 # Operators — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/operators.md
 
