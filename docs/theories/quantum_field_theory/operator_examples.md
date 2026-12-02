@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_operator_examples_" src="https://github.com/user-attachments/assets/8bf50c66-0fb2-4163-b4da-4121f140f8f6" />
+
 # Operator‑Level Examples — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/operator_examples.md
 
