@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_dimensional_lift_collapse_map_" src="https://github.com/user-attachments/assets/c143c6bc-d5c3-4a65-9e1d-8a70537e7718" />
+
 # `dimensional_lift_collapse_map.md`  
 **IPD‑12 Dimensional Lift/Collapse Map**  
 **Prime‑Indexed Dimensional Transitions Across the Full Paradox Cycle**  
