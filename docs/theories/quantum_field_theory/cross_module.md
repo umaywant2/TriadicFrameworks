@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_cross_module_" src="https://github.com/user-attachments/assets/c6b82e31-470b-49e9-8ef1-d992660653af" />
+
 # Cross‑Module Integration — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/cross_module.md
 
