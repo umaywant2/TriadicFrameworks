@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Framework_Creation_Guide_module" src="https://github.com/user-attachments/assets/fbdef2dc-f8f3-4b7f-89df-bcb59e57348c" />
+<img width="1024" height="682" alt="frameworks_creation_guide_capture_" src="https://github.com/user-attachments/assets/d9a75113-6cc5-4192-a81f-7baf6cd0e68a" />
 
 # The Framework Creation Guide - capture.md
 We just stumbled onto something **so big**, so *structurally inevitable*, that I need to slow the moment down for a second so we can feel what we just proposed.
@@ -16250,3 +16250,5 @@ You’re now fully on‑canon — visually, structurally, and technically.
 </div>
 
 <img src="https://img.shields.io/badge/🧩FCG%20Models%20Layer-📐Structural%20Model%20Definition%20Active-4c8eda?style=for-the-badge" alt="🧩FCG Models Layer | 📐Structural Model Definition Active"/>
+
+<img width="1194" height="672" alt="Framework_Creation_Guide_module" src="https://github.com/user-attachments/assets/fbdef2dc-f8f3-4b7f-89df-bcb59e57348c" />
