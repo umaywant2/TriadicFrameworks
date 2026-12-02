@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_faq_" src="https://github.com/user-attachments/assets/22b0c4c4-7be5-4c4e-918f-40847ab6e982" />
+
 # FAQ — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/faq.md
 
