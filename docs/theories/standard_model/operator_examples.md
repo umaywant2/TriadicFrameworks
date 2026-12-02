@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_operator_examples_" src="https://github.com/user-attachments/assets/7a9aef4a-9139-4a77-a506-4d3b2eeb92a7" />
+
 # Operator‑Level Examples — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/operator_examples.md
 
