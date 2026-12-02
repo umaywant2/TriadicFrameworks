@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_cross_module_" src="https://github.com/user-attachments/assets/f9922deb-d707-42fd-94fc-48610fbe219b" />
+
 # Cross‑Module Integration — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/cross_module.md
 
