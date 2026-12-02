@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_regimes_" src="https://github.com/user-attachments/assets/1562b700-9d40-4bb2-8e4a-246ba0b67e91" />
+
 # Regimes — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/regimes.md
 
