@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_repos_ABOUT_" src="https://github.com/user-attachments/assets/ce41d188-5dbc-4569-beda-f0f52d779fb8" />
+
 # ABOUT — `docs/theories/repos/`
 
 > **TriadicFrameworks Canonical Documentation**
