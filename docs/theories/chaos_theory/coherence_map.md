@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_coherence_map_" src="https://github.com/user-attachments/assets/c8897601-9952-4bfd-95a9-690ff1d99364" />
+
 # Coherence Map — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/coherence_map.md
 
