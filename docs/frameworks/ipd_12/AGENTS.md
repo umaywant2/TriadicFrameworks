@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_AGENTS_" src="https://github.com/user-attachments/assets/fa0d8db1-0bfa-4c2b-9792-ceeed1041d84" />
+
 # AGENTS.md — IPD_12 Framework
 **TriadicFrameworks · Resonance-Time Theory · Canon-Aligned Tools**
 *Canonical agent instruction manifest for the vST Micro-Agent engine (v2.0.0)*
