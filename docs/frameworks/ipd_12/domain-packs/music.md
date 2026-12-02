@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_domain_packs_music_" src="https://github.com/user-attachments/assets/7b8972ae-c47a-402a-ba3d-a8be279d8a91" />
+
 # **IPD‑12 Domain Drift Packs**  
 ### Canonical Pack Set for Inter‑Process Drift
 
