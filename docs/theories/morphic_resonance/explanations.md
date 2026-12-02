@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_explanations_" src="https://github.com/user-attachments/assets/0fb22a3f-e4c1-4a53-91f0-c66e84eb917e" />
+
 # Explanations — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/explanations.md
 
