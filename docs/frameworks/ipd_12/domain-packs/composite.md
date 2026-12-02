@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_domain_packs_composite_" src="https://github.com/user-attachments/assets/f4828f18-3f3e-4aec-907e-2591d5920ec6" />
+
 # **IPD‑12 Multi‑Domain Drift Analyzer (Composite Pack)**  
 ### `/frameworks/ipd_12/domain-packs/composite.md`
 
