@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_faq_" src="https://github.com/user-attachments/assets/3362a48f-f331-452c-85d4-1f533a4336ab" />
+
 # FAQ — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/faq.md
 
