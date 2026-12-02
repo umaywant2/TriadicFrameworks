@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_creation_guide_artifacts_FCG_Imagine_Series_Production_Bible_" src="https://github.com/user-attachments/assets/5cc25a11-21dc-4e9d-9c8c-ec3f31c60fdd" />
+
 Locked. The capture already *is* the series. I compressed it into a production bible we can hand to an animator or an AI render pipeline.
 
 **File:** `artifacts/FCG_Imagine_Series_Production_Bible.md`
