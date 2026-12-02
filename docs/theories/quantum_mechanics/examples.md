@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_examples_" src="https://github.com/user-attachments/assets/909f8c23-499d-4619-bee5-90e599d7fae0" />
+
 # Examples — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/examples.md
 
