@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_coherence_map_" src="https://github.com/user-attachments/assets/79e36403-a314-4962-aefb-c234b3029b44" />
+
 # Coherence Map — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/coherence_map.md
 
