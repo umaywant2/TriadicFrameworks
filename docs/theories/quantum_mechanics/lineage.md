@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_lineage_" src="https://github.com/user-attachments/assets/cee50ac8-c0b9-40fc-8542-67918828b9d5" />
+
 # Lineage — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/lineage.md
 
