@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_capture_autoformatter_" src="https://github.com/user-attachments/assets/8df71560-3d11-4696-b369-960264d76416" />
+
 # **IPD‑12 Capture Auto‑Formatter**  
 ### *Canonical Ordering Rules for All Capture Objects*
 
