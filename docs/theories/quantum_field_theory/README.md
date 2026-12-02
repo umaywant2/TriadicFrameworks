@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="quantum_field_theory" src="https://github.com/user-attachments/assets/055c74f4-7700-4a32-81d6-363ee9e41472" />
+<img width="1024" height="682" alt="theories_quantum_field_theory__" src="https://github.com/user-attachments/assets/e609d573-6bf5-47f7-a02f-d6b87a3ee214" />
 
 # Quantum Field Theory — A Coherence Grammar of Excitations  
 
@@ -127,3 +127,5 @@ symmetries emerge from deeper invariants.
 Particles are excitations.  
 Fields are grammars.  
 Coherence is the reality.
+
+<img width="1024" height="1024" alt="quantum_field_theory" src="https://github.com/user-attachments/assets/055c74f4-7700-4a32-81d6-363ee9e41472" />
