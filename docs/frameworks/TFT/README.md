@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="frameworks_TFT_" src="https://github.com/user-attachments/assets/97e869b4-68c6-4ec0-9e67-a810c6b1b776" />
 
 - [`tft_module.json`](tft_module.json) — Agentic module schema role assignments
 
