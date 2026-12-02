@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_paradox_registry_" src="https://github.com/user-attachments/assets/5344df17-169e-43a1-82ea-1daa400ce8c9" />
+
 # **IPD‑12 Paradox Registry (P‑Index)**  
 ### *Structural Paradox Index for Inter‑Process Drift*
 
