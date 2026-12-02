@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="frameworks_RTT_GUIDE_" src="https://github.com/user-attachments/assets/98808701-db60-487b-a4ec-e6c14a28331a" />
 
 # Resonance-Time Theory (RTT) Guide
 
