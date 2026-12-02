@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_explanations_" src="https://github.com/user-attachments/assets/2dc418ca-d1d1-4d61-a0e1-494308a5a734" />
+
 # Explanations — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/explanations.md
 
