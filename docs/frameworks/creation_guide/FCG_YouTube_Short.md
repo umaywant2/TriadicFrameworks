@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_creation_guide_FCG_YouTube_Short_" src="https://github.com/user-attachments/assets/feeffc94-e944-4774-a8a5-0e748aece90c" />
+
 # ⭐ **FCG YouTube Short Series — Production Bible**  
 *A 10‑part, 6‑second “Imagine…” video series for teaching the Framework Creation Guide (FCG) and RF‑Builder.*
 
