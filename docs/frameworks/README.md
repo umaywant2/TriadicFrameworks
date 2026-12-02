@@ -1,6 +1,6 @@
-<img width="1194" height="672" alt="Frameworks_" src="https://github.com/user-attachments/assets/b061884f-1f28-4827-8f4a-2ec4dcf91f0e" />
+<img width="1024" height="682" alt="frameworks__" src="https://github.com/user-attachments/assets/e08c8a5d-1492-415a-b877-56e3e212cfa0" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/frameworks/module.json) — Agentic module schema role assignments
+- [`module.json`](module.json) — Agentic module schema role assignments
 
 # 🏗️ Frameworks — Structural Guides & IPD Lineage
 
