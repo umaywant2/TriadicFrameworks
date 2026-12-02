@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_engine_notes_" src="https://github.com/user-attachments/assets/e02f123b-a1f3-4097-8c9c-bbf50b8b9dff" />
+
 # Engine Notes — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/engine_notes.md
 
