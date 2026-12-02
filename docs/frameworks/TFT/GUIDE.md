@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_TFT_GUIDE_" src="https://github.com/user-attachments/assets/f85c13ae-ac1b-4daa-a34f-b7e5ca6d47bd" />
+
 # TriadicFrameworks Technology (TFT) Guide
 
 > A basic guide to thinking, exploring, and building with TriadicFrameworks Technology.
