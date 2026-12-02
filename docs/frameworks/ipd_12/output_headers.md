@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_output_headers_" src="https://github.com/user-attachments/assets/dd56b596-9deb-4f3e-82bd-cd781c801187" />
+
 # `output_headers.md`  
 **IPD‑12 Output Headers Specification**  
 **RTT • GU • FFT • Pantheon • Dimensional Logic • Substrate Engines • Observer Bundles**  
