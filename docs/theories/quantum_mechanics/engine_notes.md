@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_engine_notes_" src="https://github.com/user-attachments/assets/6edbc569-fdab-432a-aedb-7d08fb86df51" />
+
 # Engine Notes — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/engine_notes.md
 
