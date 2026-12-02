@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_lineage_" src="https://github.com/user-attachments/assets/4d6d9199-f56a-4bb2-8947-c3dc48824c1e" />
+
 # Lineage — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/lineage.md
 
