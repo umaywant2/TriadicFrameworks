@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_substrate_cube_diagram_" src="https://github.com/user-attachments/assets/8768f326-5d72-46a6-9684-3ab483db8312" />
+
 # `substrate_cube_diagram.md`  
 **IPD‑12 Substrate Cube Diagram**  
 **4×4×4 Dimensional Substrate Engine**  
