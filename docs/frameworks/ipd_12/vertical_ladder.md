@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_vertical_ladder_" src="https://github.com/user-attachments/assets/6904cabc-5d32-47b2-9278-8b7d856d4aec" />
+
 # **LAYER 1 — IPD‑12 (Inter‑Process Drift)**  
 ### *Drift → Coherence → Paradox → Synthesis*
 
