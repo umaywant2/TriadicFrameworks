@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_explanations_" src="https://github.com/user-attachments/assets/ef257c81-ccef-4390-ab53-4ac837d4cf00" />
+
 # Explanations — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/explanations.md
 
