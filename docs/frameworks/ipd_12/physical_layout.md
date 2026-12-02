@@ -1,3 +1,5 @@
+<img width="1024" height="672" alt="frameworks_ipd_12_physical_layout_" src="https://github.com/user-attachments/assets/52616738-91d0-4f0a-8aae-73f61790ace7" />
+
 # IPD‑12 Physical Dice Layout (printable)
 **Module:** IPD‑12 Framework  
 **File:** /docs/frameworks/ipd_12/physical_layout.md  
