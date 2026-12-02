@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_examples_" src="https://github.com/user-attachments/assets/f07f0b54-40f1-475b-bcfa-f8513bc9f605" />
+
 # Examples — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/examples.md
 
