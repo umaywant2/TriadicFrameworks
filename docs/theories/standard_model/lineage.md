@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_lineage_" src="https://github.com/user-attachments/assets/cea9a14d-b90f-4e75-acf9-3489deaa5ce7" />
+
 # Lineage — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/lineage.md
 
