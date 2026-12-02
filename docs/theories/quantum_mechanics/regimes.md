@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_regimes_" src="https://github.com/user-attachments/assets/bedd9658-879e-4589-a157-fb83898f10b1" />
+
 # Regimes — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/regimes.md
 
