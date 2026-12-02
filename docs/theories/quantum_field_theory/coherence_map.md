@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_coherence_map_" src="https://github.com/user-attachments/assets/7d308977-9a35-4753-847b-0fd3d0108649" />
+
 # Coherence Map — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/coherence_map.md
 
