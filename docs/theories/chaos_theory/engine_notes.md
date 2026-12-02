@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_engine_notes_" src="https://github.com/user-attachments/assets/bea7eb2e-9636-4e58-9454-af99a91b48e2" />
+
 # Engine Notes — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/engine_notes.md
 
