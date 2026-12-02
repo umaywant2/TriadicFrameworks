@@ -1,11 +1,11 @@
-<img width="1024" height="1024" alt="thermodynamics_hero" src="https://github.com/user-attachments/assets/f57a99a5-632a-4b72-9be4-a7f2caf44655" />
+<img width="1024" height="682" alt="theories_thermodynamics__" src="https://github.com/user-attachments/assets/3fe45bd6-40c9-48c6-aa05-ee3f8901b047" />
 
 # Thermodynamics — The Grammar of Temperature, Entropy, and Coherence  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module.json) — Agentic module schema role assignments
-- [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module_rtt1.json) — Agentic module schema role assignments
-- [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module_rtt2.json) — Agentic module schema role assignments
-- [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module_rtt3.json) — Agentic module schema role assignments
+- [`module.json`](module.json) — Agentic module schema role assignments
+- [`module_rtt1.json`](module_rtt1.json) — Agentic module schema role assignments
+- [`module_rtt2.json`](module_rtt2.json) — Agentic module schema role assignments
+- [`module_rtt3.json`](module_rtt3.json) — Agentic module schema role assignments
 
 ### TriadicFrameworks /docs/theories/thermodynamics/
 
@@ -130,3 +130,5 @@ coherence, and constraint across scales.
 Temperature drives motion.  
 Entropy shapes possibility.  
 Thermodynamics is the law of what can persist.
+
+<img width="1024" height="1024" alt="thermodynamics_hero" src="https://github.com/user-attachments/assets/f57a99a5-632a-4b72-9be4-a7f2caf44655" />
