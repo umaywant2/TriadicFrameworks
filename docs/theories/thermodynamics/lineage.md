@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_lineage md_" src="https://github.com/user-attachments/assets/d22e0caa-17f3-4ebb-b824-4acb7eb6147f" />
+
 # Lineage — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/lineage.md
 
