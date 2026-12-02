@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_regimes_" src="https://github.com/user-attachments/assets/c4e11651-c501-4afc-ab79-7169cf5f501d" />
+
 # Regimes — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/regimes.md
 
