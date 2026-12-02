@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_operator_examples_" src="https://github.com/user-attachments/assets/9389e7d3-31bd-4a62-8381-7616ee21f496" />
+
 # Operator Examples — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/operator_examples.md
 
