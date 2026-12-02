@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_faq md_" src="https://github.com/user-attachments/assets/30d73407-4765-4dd7-9c9a-bac3c277ffa1" />
+
 # Frequently Asked Questions — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/faq.md
 
