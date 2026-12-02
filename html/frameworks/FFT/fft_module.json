@@ -1,1 +1,144 @@
-
+{
+  "id": "fft",
+  "name": "Framework Field Theory",
+  "acronym": "FFT",
+  "module": "frameworks/FFT",
+  "type": "meta-framework",
+  "status": "introductory",
+  "description": "The TriadicFrameworks meta-framework for examining frameworks as structured, relational, and evolving objects.",
+  "purpose": "Provide the minimum structure required to understand FFT, begin examining relationships among frameworks, and continue into the canonical FFT material.",
+  "scope": {
+    "level": "basic",
+    "includes": [
+      "framework identity",
+      "framework relationships",
+      "framework signatures",
+      "operators",
+      "dimensionality",
+      "translation",
+      "coherence and paradox",
+      "evolution and drift",
+      "provenance"
+    ],
+    "excludes": [
+      "complete FFT canon",
+      "complete operator formalism",
+      "complete dimensional architecture",
+      "mathematical foundations",
+      "simulations",
+      "domain-specific validation"
+    ]
+  },
+  "core": {
+    "focus": "frameworks and their relationships",
+    "workflow": [
+      "Identify",
+      "Preserve",
+      "Characterize",
+      "Compare",
+      "Translate",
+      "Test",
+      "Trace"
+    ],
+    "principle": "Frameworks should first be understood in their own terms before their structures are compared, translated, combined, or evaluated."
+  },
+  "lineage": {
+    "project": "TriadicFrameworks",
+    "position": "meta-framework layer",
+    "progression": [
+      "TFT",
+      "RTT",
+      "FFT"
+    ],
+    "conceptual_progression": [
+      "Structure",
+      "Structure-through-time",
+      "Frameworks-about-frameworks"
+    ]
+  },
+  "relationships": {
+    "TFT": {
+      "name": "TriadicFrameworks Technology",
+      "relationship": "originating structural framework in the TriadicFrameworks lineage"
+    },
+    "RTT": {
+      "name": "Resonance-Time Theory",
+      "relationship": "theory developed within the TriadicFrameworks lineage"
+    },
+    "5Guides": {
+      "relationship": "provides a complementary discipline for framework analysis",
+      "guides": [
+        "Awareness",
+        "Alignment",
+        "Coherence",
+        "Clarity",
+        "Continuity"
+      ]
+    }
+  },
+  "framework_analysis": {
+    "identity": "Preserve the framework as defined by its source before comparison or translation.",
+    "signature": "Characterize the concepts, relationships, assumptions, boundaries, dimensions, and operators that distinguish a framework.",
+    "translation": "Test what meaning survives when concepts or structures are mapped between frameworks.",
+    "dimensionality": "Check whether frameworks operate at compatible levels before assuming equivalence or contradiction.",
+    "coherence": "Distinguish internal structural consistency from external validation.",
+    "evolution": "Track intentional framework change while preserving lineage.",
+    "drift": "Identify untracked or structurally significant change without treating all revision as drift."
+  },
+  "validation": {
+    "distinction": [
+      "Framework",
+      "Description",
+      "Interpretation",
+      "Mapping",
+      "Evidence",
+      "Validation"
+    ],
+    "rules": [
+      "Structural similarity does not automatically establish equivalence.",
+      "Translation should preserve meaningful differences.",
+      "Internal coherence does not establish external validity.",
+      "Apparent conflict should be examined for dimensional, definitional, boundary, and assumption differences.",
+      "Failed mappings and unresolved differences remain valid analytical results."
+    ]
+  },
+  "operators": {
+    "role": "Operators act upon, transform, relate, or evaluate framework structure.",
+    "authority": "canonical FFT source",
+    "guidance": [
+      "Preserve canonical operator definitions.",
+      "Preserve operator assumptions and boundaries.",
+      "Distinguish formal operators from informal analogy.",
+      "Do not silently redefine operators during cross-framework translation."
+    ]
+  },
+  "files": {
+    "readme": "README.md",
+    "guide": "GUIDE.md",
+    "module": "fft_module.json"
+  },
+  "sources": [
+    {
+      "name": "Framework Field Theory",
+      "url": "https://docs.triadicframeworks.org/Framework_Field_Theory/",
+      "role": "canonical FFT source"
+    },
+    {
+      "name": "5Guides",
+      "url": "https://docs.triadicframeworks.org/5Guides/",
+      "role": "framework discipline and learning guidance"
+    }
+  ],
+  "provenance": {
+    "guidance": [
+      "Preserve source framework identity.",
+      "Distinguish canonical definitions from later interpretation.",
+      "Identify mappings and translations explicitly.",
+      "Distinguish structural similarity from equivalence.",
+      "Preserve failed mappings and unresolved differences.",
+      "Record meaningful framework evolution and drift.",
+      "Identify new propositions as new propositions."
+    ]
+  },
+  "entry_point": "GUIDE.md"
+}
