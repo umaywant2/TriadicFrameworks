@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_regimes md_" src="https://github.com/user-attachments/assets/630f3474-bc40-45ca-afd8-3d196b22c7a4" />
+
 # Regimes — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/regimes.md
 
