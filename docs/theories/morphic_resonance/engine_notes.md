@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_engine_notes_" src="https://github.com/user-attachments/assets/0b8baa3d-91cc-4800-b493-cdf8a09bb431" />
+
 # Engine Notes — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/engine_notes.md
 
