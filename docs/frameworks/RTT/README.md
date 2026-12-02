@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="frameworks_RTT_" src="https://github.com/user-attachments/assets/3488ed1d-92f5-4a46-a838-6f02f9f632cc" />
 
 - [`rtt_module.json`](rtt_module.json) — Agentic module schema role assignments
 
