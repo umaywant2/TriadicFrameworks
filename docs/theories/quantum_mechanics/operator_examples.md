@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_operator_examples_" src="https://github.com/user-attachments/assets/edb979ad-2300-4922-b6e9-2a423a6ded23" />
+
 # Operator‑Level Examples — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/operator_examples.md
 
