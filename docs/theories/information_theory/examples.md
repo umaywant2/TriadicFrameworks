@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_examples_" src="https://github.com/user-attachments/assets/c4f3d6b3-d23e-4371-995b-73a166dacf0c" />
+
 # Examples — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/examples.md
 
