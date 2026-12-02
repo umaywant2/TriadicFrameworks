@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_cross_module_" src="https://github.com/user-attachments/assets/d39ce31e-c391-4452-bab0-f4e194514dc2" />
+
 # Cross‑Module Integration — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/cross_module.md
 
