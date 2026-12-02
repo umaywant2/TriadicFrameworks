@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_cross_module_" src="https://github.com/user-attachments/assets/2790141b-b81e-4d0e-83f1-e5d9c1aeab3b" />
+
 # Cross‑Module Integration — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/cross_module.md
 
