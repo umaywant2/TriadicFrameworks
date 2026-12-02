@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_explanations_" src="https://github.com/user-attachments/assets/46545af8-c821-4c04-8aac-2c8c85a408bc" />
+
 # Explanations — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/explanations.md
 
