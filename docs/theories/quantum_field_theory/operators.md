@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_operators_" src="https://github.com/user-attachments/assets/b75f1583-a96a-472b-9cbd-8d9991c201e9" />
+
 # Operators — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/operators.md
 
