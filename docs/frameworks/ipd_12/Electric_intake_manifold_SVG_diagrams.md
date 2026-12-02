@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_Electric_intake_manifold_SVG_diagrams_" src="https://github.com/user-attachments/assets/6e1d1184-0525-4142-aa68-affa3ce6550c" />
+
 ### Electric intake manifold SVG diagrams
 
 Below are five minimal, canon‑aligned SVGs you can drop into separate files:
