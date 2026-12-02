@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_frontdoor_" src="https://github.com/user-attachments/assets/7887f35f-138f-4675-bf68-ff4d0fc7412a" />
+
 # Quantum Field Theory  
 ### TriadicFrameworks — Substrate Grammar • Excitation‑First • AI‑Ready
 
