@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_operators_" src="https://github.com/user-attachments/assets/5e870c0f-4580-48dd-99bb-5f1adf2f44e2" />
+
 # Operators — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/operators.md
 
