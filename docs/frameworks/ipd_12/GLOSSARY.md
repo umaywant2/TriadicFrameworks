@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_GLOSSARY_" src="https://github.com/user-attachments/assets/e84cb4fc-69d9-4a7c-841f-5c84ab221fcc" />
+
 # GLOSSARY — IPD‑12 · TriadicFrameworks
 
 **Module path:** `docs/frameworks/ipd_12/`
