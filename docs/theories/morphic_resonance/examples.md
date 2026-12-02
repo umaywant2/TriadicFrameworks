@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_examples_" src="https://github.com/user-attachments/assets/1e9bad86-6f13-4390-8862-418f3aaa775c" />
+
 # Examples — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/examples.md
 
