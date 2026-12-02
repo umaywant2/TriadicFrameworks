@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_repos_AGENTS_" src="https://github.com/user-attachments/assets/9e0ae2cc-e194-4ec5-a1c0-39c9543c6a16" />
+
 # AGENTS.md — Canonical Agent Specification
 ## `/docs/theories/repos/` · TriadicFrameworks Canon
 
