@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_mechanics_coherence_map_" src="https://github.com/user-attachments/assets/52d9b709-8016-4680-aa9c-827736220327" />
+
 # Coherence Map — Quantum Mechanics  
 ### TriadicFrameworks /docs/theories/quantum_mechanics/coherence_map.md
 
