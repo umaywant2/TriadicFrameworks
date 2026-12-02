@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="chaos_theory" src="https://github.com/user-attachments/assets/a7546a61-96c8-4b89-a415-e4a5186c54a8" />
+<img width="1024" height="682" alt="theories_chaos_theory_" src="https://github.com/user-attachments/assets/98c0c129-69d3-4939-862a-15b4dc2a153a" />
 
 # Chaos Theory — A Regime‑Aware Module  
 
@@ -118,3 +118,5 @@ Chaos is not the enemy of structure.
 Chaos is what structure looks like when resolution is low.
 
 This module helps you see the difference.
+
+<img width="1024" height="1024" alt="chaos_theory" src="https://github.com/user-attachments/assets/a7546a61-96c8-4b89-a415-e4a5186c54a8" />
