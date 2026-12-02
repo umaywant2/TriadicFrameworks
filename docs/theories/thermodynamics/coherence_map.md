@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_coherence_map md_" src="https://github.com/user-attachments/assets/6a752bfd-589c-4132-a6e0-4af0fafbe987" />
+
 # Coherence Map — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/coherence_map.md
 
