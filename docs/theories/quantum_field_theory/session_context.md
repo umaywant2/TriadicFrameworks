@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_session_context_" src="https://github.com/user-attachments/assets/1d658453-2b4c-4a0c-a8ad-58446d575163" />
+
 # Session Context — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/session_context.md
 
