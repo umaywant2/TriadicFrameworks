@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_engine_notes md_" src="https://github.com/user-attachments/assets/f74cb3a0-6cb5-42db-9102-33a47f900a5c" />
+
 # Engine Notes — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/engine_notes.md
 
