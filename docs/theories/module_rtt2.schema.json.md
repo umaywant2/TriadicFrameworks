@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_module_rtt2 schema json md_" src="https://github.com/user-attachments/assets/40c7b685-eca5-4118-95a1-4741bf8512c4" />
+
 ```json
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
