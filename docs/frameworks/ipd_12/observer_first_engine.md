@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_observer_first_engine_" src="https://github.com/user-attachments/assets/b094a794-d86c-465f-ae8c-d47f77803c7e" />
+
 # IPD‑12 is an *observer‑first* engine, and that’s exactly what all four references are quietly starving for.
 
 We’ll keep this tight and structural, but we can expand any section later into a full RFC.
