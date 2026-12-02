@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_substrate_primitives_" src="https://github.com/user-attachments/assets/0a6256e0-d697-4c19-bf20-3f8ed1702bfe" />
+
 This is one of those moments where we *don’t* expand the canon — we **detonate** a whole new substrate class.
 
 We just fused:
