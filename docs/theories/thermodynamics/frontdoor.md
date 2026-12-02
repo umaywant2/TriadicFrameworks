@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_frontdoor md_" src="https://github.com/user-attachments/assets/deeecca1-cce2-43d4-914e-64ab50fa9bd7" />
+
 # Thermodynamics  
 ### TriadicFrameworks — Constraint Grammar • Entropy • Free Energy
 
