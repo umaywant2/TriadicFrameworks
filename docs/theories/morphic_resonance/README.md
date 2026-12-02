@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="morphic_resonance" src="https://github.com/user-attachments/assets/1055dc48-b057-4664-aa99-18481d5173b9" />
+<img width="1024" height="682" alt="theories_morphic_resonance_" src="https://github.com/user-attachments/assets/06eb11dd-260a-45c3-8290-f549e7c9e2af" />
 
 # Morphic Resonance — A Dimensional Coherence Model of Pattern Recurrence  
 
@@ -126,3 +126,5 @@ reactivate across systems without invoking non‑scientific assumptions.
 Recurrence is coherence.  
 Activation is resonance.  
 Morphic Resonance is the grammar of pattern memory.
+
+<img width="1024" height="1024" alt="morphic_resonance" src="https://github.com/user-attachments/assets/1055dc48-b057-4664-aa99-18481d5173b9" />
