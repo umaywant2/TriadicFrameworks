@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_H_Med_header_manifold_specification_" src="https://github.com/user-attachments/assets/17893d77-94b2-49e7-8f33-51b2c3b6250b" />
+
 ### H‑Med header manifold specification
 
 **Role:** Medical output header for IPD‑12  
