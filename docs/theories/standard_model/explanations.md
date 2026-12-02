@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_explanations_" src="https://github.com/user-attachments/assets/b1f58b0b-30d5-4f4b-b55d-ed88c7902d90" />
+
 # Explanations — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/explanations.md
 
