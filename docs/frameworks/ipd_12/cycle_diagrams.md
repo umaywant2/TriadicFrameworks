@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_cycle_diagrams _" src="https://github.com/user-attachments/assets/57a745a1-f00e-4e00-9e1a-23061f2e3627" />
+
 # `cycle_diagrams.md`  
 **IPD‑12 Cycle Diagrams**  
 **Triads • Hexes • Full 12‑Cycle Paradox Loop**  
