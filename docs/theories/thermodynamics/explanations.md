@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_explanations md_" src="https://github.com/user-attachments/assets/59e410c5-cffd-4b5a-9552-6ce7febac350" />
+
 # Explanations — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/explanations.md
 
