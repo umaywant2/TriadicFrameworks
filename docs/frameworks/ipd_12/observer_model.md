@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_observer_model_" src="https://github.com/user-attachments/assets/d4966f57-2a72-4e9d-8a8c-d6119be90fa9" />
+
 # `observer_model.md`  
 **IPD‑12 Observer Model**  
 **Triadic + Apex Observer System for the Intransitive Prime Engine**  
