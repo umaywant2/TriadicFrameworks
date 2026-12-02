@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="information_theory" src="https://github.com/user-attachments/assets/cac6e130-9463-4d30-b6be-5141af4f4d6c" />
+<img width="1024" height="682" alt="theories_information_theory_" src="https://github.com/user-attachments/assets/5488343c-9381-4fbd-b02c-bf8ccdd83d1f" />
 
 # Information Theory — A 0D Regime of Distinctions  
 
@@ -123,3 +123,5 @@ This module treats Information Theory as a **0D‑style grammar of
 distinctions and constraints**, ready to couple into physics, biology,  
 computation, and beyond — without overreach, without metaphysics, and  
 with a clear place in the triadic substrate.
+
+<img width="1024" height="1024" alt="information_theory" src="https://github.com/user-attachments/assets/cac6e130-9463-4d30-b6be-5141af4f4d6c" />
