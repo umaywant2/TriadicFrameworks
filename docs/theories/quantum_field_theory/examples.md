@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_quantum_field_theory_examples_" src="https://github.com/user-attachments/assets/2bcd7682-e114-48ed-8bbb-ce3617dd0412" />
+
 # Examples — Quantum Field Theory  
 ### TriadicFrameworks /docs/theories/quantum_field_theory/examples.md
 
