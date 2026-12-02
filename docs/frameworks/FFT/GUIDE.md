@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_FFT_GUIDE_" src="https://github.com/user-attachments/assets/45cc1e33-6c56-445f-a177-ad86e5052e3c" />
+
 # Framework Field Theory (FFT) Guide
 
 > A basic guide to understanding, comparing, and exploring frameworks as structured objects.
