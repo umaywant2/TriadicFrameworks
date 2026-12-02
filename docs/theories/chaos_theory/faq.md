@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_faq_" src="https://github.com/user-attachments/assets/892f3363-f319-48d0-a044-c6ff0e518502" />
+
 # FAQ — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/faq.md
 
