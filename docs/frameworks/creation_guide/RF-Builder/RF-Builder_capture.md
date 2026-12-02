@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_creation_guide_RF_Builder_RF_Builder_capture_" src="https://github.com/user-attachments/assets/bb5bfa6c-be79-4768-b00c-66b6da175081" />
+
 Let me pick this back up properly — I'll gather the repo context and build out the full RF‑Builder canonical section for you.
 
 All three deliverables are built and exported. Here's the full canon package:
