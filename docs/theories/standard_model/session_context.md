@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_session_context_" src="https://github.com/user-attachments/assets/9a533102-38b2-475c-a48f-b25b07cdb23f" />
+
 # 📘 `/docs/theories/standard_model/session_context.md`  
 ### Session Context — Standard Model (Sector Grammar)
 
