@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_prime_state_dimensional_profiles_" src="https://github.com/user-attachments/assets/da14aa8d-f0d6-45b9-b684-c577c63a2044" />
+
 # `prime_state_dimensional_profiles.md`  
 **IPD‑12 Prime‑State Dimensional Profiles**  
 **Dimensional Roles • Cycle Behavior • Substrate Coordinates**  
