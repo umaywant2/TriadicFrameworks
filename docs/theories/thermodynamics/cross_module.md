@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_thermodynamics_cross_module md_" src="https://github.com/user-attachments/assets/63ee867e-4bd0-4251-b58b-8fd4a260d92f" />
+
 # Cross‑Module Integration — Thermodynamics  
 ### TriadicFrameworks /docs/theories/thermodynamics/cross_module.md
 
