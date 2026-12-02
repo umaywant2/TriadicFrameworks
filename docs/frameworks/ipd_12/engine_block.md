@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_engine_block_" src="https://github.com/user-attachments/assets/c50981a3-15ad-4969-9352-000bee46dd80" />
+
 # `engine_block.md`  
 **IPD‑12 Engine Block**  
 **Intake Ports • Substrate Feeds • Dimensional Rails • Observer Control Loops • Output Headers**  
