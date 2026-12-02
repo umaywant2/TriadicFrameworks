@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_repos_GLOSSARY_" src="https://github.com/user-attachments/assets/01ef358d-7e55-4be1-b020-f5d77367fd2f" />
+
 # GLOSSARY — docs/theories/repos/
 
 TriadicFrameworks Canonical Documentation
