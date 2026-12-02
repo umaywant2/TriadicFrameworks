@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_frontdoor_" src="https://github.com/user-attachments/assets/e203bdb6-eac4-43ad-903f-38fd910956a2" />
+
 # Standard Model  
 ### TriadicFrameworks — Sector Grammar • Excitation‑Based • AI‑Ready
 
