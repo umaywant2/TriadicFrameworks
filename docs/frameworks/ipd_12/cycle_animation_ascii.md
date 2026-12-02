@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_ipd_12_cycle_animation_ascii_" src="https://github.com/user-attachments/assets/ab29fa3e-c695-4691-b3c1-8e477f06efa5" />
+
 # IPD‑12 Cycle Animation (ASCII)
 **Module:** IPD‑12 Framework  
 **File:** /docs/frameworks/ipd_12/cycle_animation_ascii.md  
