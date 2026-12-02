@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_operators_" src="https://github.com/user-attachments/assets/d9f085cb-6d53-4420-9ac1-890d4b379410" />
+
 # Operator Grammar — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/operators.md
 
