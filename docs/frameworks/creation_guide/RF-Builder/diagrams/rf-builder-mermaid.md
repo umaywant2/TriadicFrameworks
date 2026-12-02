@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_creation_guide_RF_Builder_diagrams_rf_builder_mermaid_" src="https://github.com/user-attachments/assets/03f8c445-818b-4f89-a863-be5a22241d6c" />
+
 # RFâ€‘Builder â€” Resonance Framework Builder
 
 > **Module**: Framework Creation Guide (FCG)  
