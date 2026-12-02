@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_examples_" src="https://github.com/user-attachments/assets/335ea0c0-6588-45c6-adfe-be4303fb9866" />
+
 # Examples — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/examples.md
 
