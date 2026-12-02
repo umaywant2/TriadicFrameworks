@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_standard_model_cross_module_" src="https://github.com/user-attachments/assets/c37aedfa-46b2-44ff-9654-af86aac55694" />
+
 # Cross‑Module Integration — Standard Model  
 ### TriadicFrameworks /docs/theories/standard_model/cross_module.md
 
