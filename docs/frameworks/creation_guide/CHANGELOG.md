@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="frameworks_creation_guide_CHANGELOG_" src="https://github.com/user-attachments/assets/815f2410-3492-4b0c-b54a-4a317bcc6706" />
+
 # Changelog — `/docs/frameworks/creation_guide/`
 
 > Framework Creation Guide (FCG) — structural grammar for designing coherent, minimal, regime‑aware frameworks.
