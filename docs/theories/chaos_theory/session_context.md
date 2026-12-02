@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_chaos_theory_session_context_" src="https://github.com/user-attachments/assets/38a94fba-28e7-4add-b7ab-dc4e6594019f" />
+
 # Session Context — Chaos Theory  
 ### TriadicFrameworks /docs/theories/chaos_theory/session_context.md
 
