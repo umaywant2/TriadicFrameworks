@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_coherence_map_" src="https://github.com/user-attachments/assets/28e1e71e-1c6b-4846-a199-26fbb62717d5" />
+
 # Coherence Map — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/coherence_map.md
 
