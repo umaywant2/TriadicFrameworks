@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="evolutionary_biology" src="https://github.com/user-attachments/assets/5e0edece-2ba1-4e90-b3cb-4f2bdcd1f701" />
+<img width="1024" height="682" alt="theories_evolutionary_biology_" src="https://github.com/user-attachments/assets/d11545c5-7efe-431a-b9b2-82811c72d69c" />
 
 # Evolutionary Biology — A Regime‑Aware Module  
 
@@ -124,3 +124,5 @@ Resonance is the pattern.
 This module helps you see evolution as a structured, adaptive,  
 multi‑regime process — not randomness, not inevitability,  
 but **coherent change across time**.
+
+<img width="1024" height="1024" alt="evolutionary_biology" src="https://github.com/user-attachments/assets/5e0edece-2ba1-4e90-b3cb-4f2bdcd1f701" />
