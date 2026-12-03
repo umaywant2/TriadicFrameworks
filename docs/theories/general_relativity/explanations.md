@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_explanations_" src="https://github.com/user-attachments/assets/f70bce91-55ea-4c1e-8928-0d87bd394cc6" />
+
 # Explanations — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/explanations.md
 
