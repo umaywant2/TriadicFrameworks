@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_session_context_" src="https://github.com/user-attachments/assets/8e88fdb9-7fd2-464c-8da3-942a4a8f0759" />
+
 # Session Context — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/session_context.md
 
