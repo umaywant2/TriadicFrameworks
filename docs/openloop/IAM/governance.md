@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_IAM_governance_" src="https://github.com/user-attachments/assets/5009b231-9cc0-4d6d-b049-2548051f8954" />
+
 # 🛡️ **OpenIAM — governance.md**  
 **OpenWarden Suite — Identity & Access Substrate**  
 **Analyzer Layer:** structural  
