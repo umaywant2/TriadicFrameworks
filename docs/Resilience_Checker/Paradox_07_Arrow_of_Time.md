@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_07_Arrow_of_Time_" src="https://github.com/user-attachments/assets/04b6bc90-4cb8-411b-a9a8-a0ffb1926fa2" />
+
 # 🧩 Paradox 07 — The Arrow of Time  
 ### *Why time has a direction despite time‑symmetric micro‑laws*  
 ### RTT Paradox Resilience Checker — Candidate File  
