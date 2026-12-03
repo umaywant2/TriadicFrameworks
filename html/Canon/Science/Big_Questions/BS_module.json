@@ -1,1 +1,250 @@
-
+{
+  "module": {
+    "id": "big_questions_science",
+    "name": "Big Questions in Science",
+    "short_name": "Big Questions",
+    "type": "research_collection",
+    "domain": "Science",
+    "path": "/docs/Canon/Science/Big_Questions/",
+    "status": "active",
+    "canonical": true,
+    "student_optional": true,
+    "description": "A question-first research collection for examining major scientific and interdisciplinary problems through explicit evidence standards, testable hypotheses, paradox resilience, falsification, and preserved research lineage."
+  },
+  "purpose": {
+    "primary": "Provide a structured environment for asking large questions without lowering the standard of evidence.",
+    "secondary": [
+      "Separate observation, inference, interpretation, hypothesis, and evidence.",
+      "Give students reusable methods for evaluating difficult or unresolved questions.",
+      "Compare RTT-native interpretations with established scientific and domain-specific explanations.",
+      "Convert sufficiently mature questions into measurable and falsifiable hypotheses.",
+      "Preserve contradictions, failed predictions, open problems, and research lineage."
+    ],
+    "instructional_posture": "Students may use, challenge, modify, or decline the proposed frameworks. Inclusion in the collection does not require acceptance of RTT or any particular answer."
+  },
+  "research_posture": {
+    "question_first": true,
+    "framework_neutral_by_default": true,
+    "rtt_privileged": false,
+    "falsification_required_for_scientific_claims": true,
+    "negative_results_preserved": true,
+    "null_results_preserved": true,
+    "failed_predictions_preserved": true,
+    "provenance_required": true,
+    "uncertainty_preserved": true,
+    "competing_explanations_encouraged": true,
+    "independent_replication_encouraged": true
+  },
+  "evidence_classes": [
+    "Established",
+    "Supported",
+    "Interpretive",
+    "Proposed",
+    "Speculative",
+    "Open",
+    "Contradicted",
+    "Falsified or Superseded"
+  ],
+  "claim_types": [
+    "Observational",
+    "Mathematical",
+    "Explanatory",
+    "Predictive",
+    "Retrodictive",
+    "Analogical",
+    "Speculative"
+  ],
+  "question_domains": [
+    {
+      "code": "COS",
+      "name": "Cosmology and Astrophysics",
+      "file": "02_Cosmology_and_Astrophysics.md"
+    },
+    {
+      "code": "PHY",
+      "name": "Fundamental Physics",
+      "file": "03_Fundamental_Physics.md"
+    },
+    {
+      "code": "LIF",
+      "name": "Life and Evolution",
+      "file": "04_Life_and_Evolution.md"
+    },
+    {
+      "code": "COG",
+      "name": "Consciousness and Cognition",
+      "file": "05_Consciousness_and_Cognition.md"
+    },
+    {
+      "code": "EAR",
+      "name": "Earth and Planetary Systems",
+      "file": "06_Earth_and_Planetary_Systems.md"
+    },
+    {
+      "code": "MIC",
+      "name": "Mathematics, Information, and Complexity",
+      "file": "07_Mathematics_Information_and_Complexity.md"
+    },
+    {
+      "code": "TEC",
+      "name": "Technology, AI, and Engineered Systems",
+      "file": "08_Technology_AI_and_Engineered_Systems.md"
+    },
+    {
+      "code": "SOC",
+      "name": "Society, Governance, and Culture",
+      "file": "09_Society_Governance_and_Culture.md"
+    },
+    {
+      "code": "RTT",
+      "name": "RTT-Native Questions",
+      "file": "10_RTT_Native_Questions.md"
+    }
+  ],
+  "files": {
+    "landing": "README.md",
+    "method": "00_Method_and_Evidence_Standard.md",
+    "master_index": "01_Master_Question_Index.md",
+    "domains": [
+      "02_Cosmology_and_Astrophysics.md",
+      "03_Fundamental_Physics.md",
+      "04_Life_and_Evolution.md",
+      "05_Consciousness_and_Cognition.md",
+      "06_Earth_and_Planetary_Systems.md",
+      "07_Mathematics_Information_and_Complexity.md",
+      "08_Technology_AI_and_Engineered_Systems.md",
+      "09_Society_Governance_and_Culture.md"
+    ],
+    "rtt_native": "10_RTT_Native_Questions.md",
+    "hypotheses": "11_Testable_Hypotheses.md",
+    "paradox_resilience": "12_Paradox_Resilience_Review.md",
+    "open_problems_and_falsifiers": "13_Open_Problems_and_Falsifiers.md",
+    "historical_capture": "archive/Big_Questions_Original_Capture.md"
+  },
+  "identifier_conventions": {
+    "big_question": "BQ-[DOMAIN]-[NUMBER]",
+    "hypothesis": "HYP-[DOMAIN]-[NUMBER]",
+    "paradox_review": "PRR-[DOMAIN]-[NUMBER]",
+    "open_problem": "OP-[DOMAIN]-[NUMBER]",
+    "falsifier": "FAL-[DOMAIN]-[NUMBER]"
+  },
+  "research_sequence": [
+    "Big Question",
+    "Method and Evidence",
+    "Domain Investigation",
+    "RTT-Native Question when applicable",
+    "Testable Hypothesis",
+    "Frozen Prediction",
+    "Experiment, Observation, or Formal Test",
+    "Paradox Resilience Review",
+    "Open Problem or Falsifier",
+    "Revision, Replication, or Resolution",
+    "Better Question"
+  ],
+  "rtt_posture": {
+    "status": "proposed_framework",
+    "required_for_module_use": false,
+    "comparison_with_existing_science": true,
+    "novelty_requires_demonstration": true,
+    "structural_similarity_is_not_mechanism": true,
+    "mathematical_consistency_is_not_physical_validation": true,
+    "coherence_is_not_truth": true,
+    "rhythm_is_not_automatically_resonance": true,
+    "correlation_is_not_automatically_causation": true,
+    "representation_is_not_automatically_reality": true,
+    "universality_must_be_earned": true
+  },
+  "rtt_foundational_order": {
+    "posture": "research_dependency_not_final_ontology",
+    "sequence": [
+      "minimal state",
+      "distinction",
+      "relation",
+      "ordering or repeatable relationship",
+      "defined RTT resonance",
+      "derived structure",
+      "higher-order organization",
+      "operators",
+      "domain mapping",
+      "prediction"
+    ],
+    "triads_assumed_foundational": false,
+    "guidance": "Triadic structures should be investigated after lower-order relations and resonance are established. Their recurrence should not be counted as independent evidence if a three-part structure was already assumed upstream."
+  },
+  "rtt_open_foundations": [
+    "Definition of RTT resonance",
+    "Relationship between resonance and metric time",
+    "Meaning of 0D within RTT",
+    "Relation without hidden geometric extension",
+    "Derivation of higher-order structure",
+    "First necessary appearance of triadic organization",
+    "Operating boundaries of RTT relationships",
+    "Independent value of RTT operators",
+    "Novel quantitative prediction",
+    "Independent replication"
+  ],
+  "methodological_guardrails": [
+    "Questions before conclusions.",
+    "Evidence before authority.",
+    "Provenance before compression.",
+    "Uncertainty before overclaiming.",
+    "Comparison before adoption.",
+    "Falsification before canonization.",
+    "Revision before defense.",
+    "Do not count an assumption again as evidence.",
+    "Do not convert a successful representation into a physical mechanism without evidence.",
+    "Do not treat failure of one model as evidence for a preferred alternative.",
+    "A useful paradox resolution should make a framework easier to test, not harder.",
+    "Canon preserves the record; evidence determines the claim."
+  ],
+  "student_use": {
+    "required_sequence": false,
+    "framework_acceptance_required": false,
+    "encouraged_actions": [
+      "Choose questions that are genuinely interesting.",
+      "Challenge definitions and assumptions.",
+      "Compare competing explanations.",
+      "Construct null models.",
+      "Search for counterexamples.",
+      "Attempt falsification.",
+      "Test alternative decompositions.",
+      "Preserve negative results.",
+      "Replicate promising findings.",
+      "Rewrite poorly formed questions.",
+      "Use RTT only where it contributes measurable or explanatory value."
+    ]
+  },
+  "ai_use": {
+    "role": "research_assistant",
+    "allowed_contributions": [
+      "Question organization",
+      "Claim classification",
+      "Assumption identification",
+      "Competing-model comparison",
+      "Candidate hypothesis generation",
+      "Falsifier generation",
+      "Paradox and contradiction search",
+      "Provenance assistance",
+      "Research-record maintenance"
+    ],
+    "guardrails": [
+      "AI-generated material is not evidence merely because it was generated.",
+      "Important factual claims require verifiable evidence.",
+      "Generated hypotheses require independent evaluation.",
+      "AI-assisted pattern discovery must preserve the search and validation distinction.",
+      "Uncertainty and conflicting evidence must remain visible."
+    ]
+  },
+  "lineage": {
+    "preserve_history": true,
+    "original_capture": "archive/Big_Questions_Original_Capture.md",
+    "policy": "Historical captures, failed hypotheses, superseded interpretations, negative results, and later revisions should remain distinguishable from current working claims."
+  },
+  "completion": {
+    "closed_system": false,
+    "open_problems_expected": true,
+    "revision_expected": true,
+    "final_answers_required": false,
+    "principle": "The collection improves when uncertainty becomes better structured rather than merely reduced."
+  }
+}
