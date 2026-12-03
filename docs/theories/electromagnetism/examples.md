@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_examples_" src="https://github.com/user-attachments/assets/0fcee2ac-cf19-4d11-a3d2-274ce01bc231" />
+
 # Examples — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/examples.md
 
