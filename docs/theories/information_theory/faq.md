@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_faq_" src="https://github.com/user-attachments/assets/829fe504-3ac0-4e96-9bc8-626548f72ae8" />
+
 # FAQ — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/faq.md
 
