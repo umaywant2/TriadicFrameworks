@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_14_Ship_of_Theseus_" src="https://github.com/user-attachments/assets/4a0709e9-a730-43f5-93e8-58c64386d7f0" />
+
 # 🧩 Paradox 14 — Ship of Theseus  
 ### *Identity through change, continuity, and structural replacement*  
 ### RTT Paradox Resilience Checker — Candidate File  
