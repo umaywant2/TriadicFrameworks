@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_LLM_architecture_" src="https://github.com/user-attachments/assets/a3db782a-3867-4e88-b5bd-57b4159252cd" />
+
 # 🤖 **OpenLLM — architecture.md**  
 **OpenWarden Suite — Large Language Model Substrate**  
 **Analyzer Layer:** semantic‑structural  
