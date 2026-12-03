@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_operators_" src="https://github.com/user-attachments/assets/002d5ff9-03a0-4c18-9672-ffb9e28643ee" />
+
 # Operators — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/operators.md
 
