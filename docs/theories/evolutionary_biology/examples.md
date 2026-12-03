@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_examples_" src="https://github.com/user-attachments/assets/3d33e5d0-9c18-4a11-92dc-3c74e57381a6" />
+
 # Examples — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/examples.md
 
