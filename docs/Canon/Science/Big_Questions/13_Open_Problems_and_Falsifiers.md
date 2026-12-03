@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_13_Open_Problems_and_Falsifiers_" src="https://github.com/user-attachments/assets/02cf5016-575a-4562-8b92-3af7f45538df" />
+
 # Open Problems and Falsifiers
 
 > A living registry of unresolved problems, known weaknesses, missing evidence, failed predictions, operating boundaries, and observations capable of showing where a proposed explanation is wrong.
