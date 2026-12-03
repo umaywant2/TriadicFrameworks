@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_operator_examples_" src="https://github.com/user-attachments/assets/899f0290-f2c0-4400-a2bf-a08833c8fb2a" />
+
 # Operator Examples — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/operator_examples.md
 
