@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_11_Testable_Hypotheses_" src="https://github.com/user-attachments/assets/bb55a72e-bc4e-494e-a133-61ebd380a124" />
+
 # Testable Hypotheses
 
 > A working registry for turning Big Questions and RTT-native proposals into explicit, measurable, falsifiable tests.
