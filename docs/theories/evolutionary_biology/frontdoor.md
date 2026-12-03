@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_frontdoor_" src="https://github.com/user-attachments/assets/a294cf07-499f-4cb5-9396-d9dda6295d92" />
+
 # Evolutionary Biology — Front Door  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/frontdoor.md
 
