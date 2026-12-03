@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SoN_canonical_metadata_" src="https://github.com/user-attachments/assets/64b11144-0671-4787-a5dd-2b37ca0ea863" />
+
 # **canonical_metadata.md — OpenSoN**  
 **TriadicFrameworks Canon — Metadata Specification**  
 **Module:** OpenSoN  
