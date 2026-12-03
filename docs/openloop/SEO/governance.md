@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SEO_governance_" src="https://github.com/user-attachments/assets/66291b8a-1f1b-4ea8-9d50-2add893626e1" />
+
 # **governance.md — OpenSEO**  
 **TriadicFrameworks Canon — Governance Specification**  
 **Module:** OpenSEO  
