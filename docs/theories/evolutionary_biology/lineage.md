@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_lineage_" src="https://github.com/user-attachments/assets/b07841af-2656-4b35-b3bc-4a9674896e31" />
+
 # Lineage — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/lineage.md
 
