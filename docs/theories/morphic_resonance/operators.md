@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_operators_" src="https://github.com/user-attachments/assets/89088ba2-0607-462d-868b-00e56a982f3c" />
+
 # Operators — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/operators.md
 
