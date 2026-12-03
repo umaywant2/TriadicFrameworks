@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_06_Earth_and_Planetary_Systems_" src="https://github.com/user-attachments/assets/af0c2b9a-b7e0-4ebc-bf6e-2d09f9908a62" />
+
 # Earth and Planetary Systems
 
 > Big questions about planets as interacting systems: their formation, habitability, climate, geology, biospheres, hazards, stability, and change through time.
