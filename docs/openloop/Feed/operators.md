@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Feed_operators_" src="https://github.com/user-attachments/assets/53248b23-8bdf-4bf5-abd1-2febc4ee0743" />
+
 # 📡 **OpenFeed — operators.md**  
 **OpenWarden Suite — Social Feed Substrate**  
 **Analyzer Layer:** semantic  
