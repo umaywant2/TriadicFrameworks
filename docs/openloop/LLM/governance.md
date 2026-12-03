@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_LLM_governance_" src="https://github.com/user-attachments/assets/5c76b386-8bad-4a73-bab1-ac22f3500bb5" />
+
 # 🤖 **OpenLLM — governance.md**  
 **OpenWarden Suite — Large Language Model Substrate**  
 **Analyzer Layer:** semantic‑structural  
