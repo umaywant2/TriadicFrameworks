@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Risk_architecture_" src="https://github.com/user-attachments/assets/e80375ad-b323-4794-b817-fd4757458830" />
+
 # ⚠️ **OpenRisk — architecture.md**  
 **OpenWarden Suite — Risk Analysis Substrate**  
 **Analyzer Layer:** dimensional  
