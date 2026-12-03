@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_coherence_map_" src="https://github.com/user-attachments/assets/60e87b14-25ad-4388-9fbd-b98fe573d657" />
+
 # Coherence Map — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/coherence_map.md
 
