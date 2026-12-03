@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_28_Arrow_Paradox_" src="https://github.com/user-attachments/assets/a933d96f-d88c-4c2d-80f1-00385f8801aa" />
+
 # 🧩 Paradox 28 — The Arrow Paradox  
 ### *Instantaneous states, motionlessness, and the illusion of temporal slices*  
 ### RTT Paradox Resilience Checker — Candidate File  
