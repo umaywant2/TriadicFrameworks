@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_g_Capture_" src="https://github.com/user-attachments/assets/fbf0af48-6188-4211-a399-9adcf0b0e0b1" />
+
 # Geometric Unity Capture
 
 Three passes, clean sequence. Starting Pass 1 immediately — fetching the latest GU publication while building the plan.
