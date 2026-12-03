@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_engine_notes_" src="https://github.com/user-attachments/assets/07b84943-73f3-497a-85f2-6ff5f580e30e" />
+
 # Engine Notes — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/engine_notes.md
 
