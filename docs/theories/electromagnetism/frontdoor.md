@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_frontdoor_" src="https://github.com/user-attachments/assets/82bed3a9-204f-4864-86b7-103196c0c6b4" />
+
 # Electromagnetism — Front Door  
 ### TriadicFrameworks /docs/theories/electromagnetism/frontdoor.md
 
