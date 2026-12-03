@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_" src="https://github.com/user-attachments/assets/0508dd73-7e41-4b2f-9de6-8d3cae093ae7" />
 
 - [`BS_module.json`](BS_module.json) — Agentic module schema role assignments
 
