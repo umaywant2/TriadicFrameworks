@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_06_Frame_Problem_" src="https://github.com/user-attachments/assets/be9b4d25-b30c-4e3b-b4f1-a0292f5e2738" />
+
 # 🧩 Paradox 06 — The Frame Problem  
 ### *Relevance, context explosion, and bounded reasoning in dynamic worlds*  
 ### RTT Paradox Resilience Checker — Candidate File  
