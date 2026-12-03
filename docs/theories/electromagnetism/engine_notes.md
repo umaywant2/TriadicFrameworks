@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_engine_notes_" src="https://github.com/user-attachments/assets/4dc6efc9-cb6e-4852-89ab-67a932f1203c" />
+
 # Engine Notes — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/engine_notes.md
 
