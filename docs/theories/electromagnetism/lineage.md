@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_lineage_" src="https://github.com/user-attachments/assets/37bcf1f0-34c9-49fc-a166-88aa78f4a866" />
+
 # Lineage — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/lineage.md
 
