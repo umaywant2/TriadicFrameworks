@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_01_Master_Question_Index_" src="https://github.com/user-attachments/assets/c1fdad73-e8cd-4fbf-a2f8-9bec280f219c" />
+
 # Master Question Index
 
 > A navigational index of large scientific questions worth examining, testing, refining, or simply thinking about.
