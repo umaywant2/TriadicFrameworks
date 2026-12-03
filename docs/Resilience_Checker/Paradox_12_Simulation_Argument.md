@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_12_Simulation_Argument_" src="https://github.com/user-attachments/assets/c649063c-ad9d-4557-98d3-07e7c641fb48" />
+
 # 🧩 Paradox 12 — Simulation Argument  
 ### *Base‑reality uncertainty, observer probability, and substrate ambiguity*  
 ### RTT Paradox Resilience Checker — Candidate File  
