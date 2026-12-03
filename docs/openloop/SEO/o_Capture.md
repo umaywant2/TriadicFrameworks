@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SEO_o_Capture_" src="https://github.com/user-attachments/assets/d031a41b-8076-4895-aef4-406ac72b8e04" />
+
 # 🧩 **OpenSEO Architecture (TriadicFrameworks Canon)**  
 **Coherence:** declared  
 **Drift:** bounded  
