@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_18_Unexpected_Hanging_" src="https://github.com/user-attachments/assets/2d2f213c-f090-49f0-95c4-aa264f5619a6" />
+
 # 🧩 Paradox 18 — The Unexpected Hanging  
 ### *Self‑reference, epistemic recursion, and observer‑prediction collapse*  
 ### RTT Paradox Resilience Checker — Candidate File  
