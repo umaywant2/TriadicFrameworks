@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_coherence_map_" src="https://github.com/user-attachments/assets/4f435797-22b7-46f8-ba0a-fb1b5fdaae2f" />
+
 # Coherence Map — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/coherence_map.md
 
