@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_LLM_operators_" src="https://github.com/user-attachments/assets/a4b299cd-a2df-4dfd-8f50-f99a1e379ec1" />
+
 # 🤖 **OpenLLM — operators.md**  
 **OpenWarden Suite — Large Language Model Substrate**  
 **Analyzer Layer:** semantic‑structural  
