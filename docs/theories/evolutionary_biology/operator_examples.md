@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_operator_examples_" src="https://github.com/user-attachments/assets/95a69f79-1adf-422f-9801-99bf378c1047" />
+
 # Operator Examples — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/operator_examples.md
 
