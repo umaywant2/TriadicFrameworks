@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_LLM_canonical_metadata_" src="https://github.com/user-attachments/assets/b95a8ec7-cbf5-41c1-841c-a0fdac5e59f2" />
+
 # 🤖 **OpenLLM — canonical_metadata.md**  
 **OpenWarden Suite — Large Language Model Substrate**  
 **Analyzer Layer:** semantic‑structural  
