@@ -1,3 +1,5 @@
+<img width="1194" height="672" alt="Resilience_Checker_Paradox_24_Buridans_Ass" src="https://github.com/user-attachments/assets/2f091a98-5c21-4c10-87f9-21e6e1cf1556" />
+
 # 🧩 Paradox 24 — Buridan’s Ass  
 ### *Indifference, symmetry, and decision paralysis under perfect equivalence*  
 ### RTT Paradox Resilience Checker — Candidate File  
