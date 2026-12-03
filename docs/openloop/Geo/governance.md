@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Geo_governance_" src="https://github.com/user-attachments/assets/ae9eb88d-63f1-468f-b773-04777f876294" />
+
 # 🌍 **OpenGeo — governance.md**  
 **OpenWarden Suite — Geospatial Metadata Substrate**  
 **Analyzer Layer:** dimensional  
