@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SEO_architecture_" src="https://github.com/user-attachments/assets/c00321e8-f545-4992-bc6a-69b6bafeba0f" />
+
 # **architecture.md — OpenSEO**  
 **TriadicFrameworks Canon — Architecture Specification**  
 **Module:** OpenSEO  
