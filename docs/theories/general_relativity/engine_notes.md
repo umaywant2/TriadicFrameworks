@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_engine_notes_" src="https://github.com/user-attachments/assets/672d6ea1-37f6-4341-9777-dec7071f8223" />
+
 # Engine Notes — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/engine_notes.md
 
