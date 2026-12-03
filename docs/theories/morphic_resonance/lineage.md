@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_lineage_" src="https://github.com/user-attachments/assets/f24de76a-43ed-45ba-879e-592a427471d7" />
+
 # Lineage — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/lineage.md
 
