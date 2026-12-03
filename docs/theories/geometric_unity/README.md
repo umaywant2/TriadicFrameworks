@@ -1,4 +1,4 @@
-<img width="936" height="936" alt="Geometric_Unity" src="https://github.com/user-attachments/assets/caf39ccd-5aaf-4f5d-9986-8dcda7ccc2b6" />
+<img width="1024" height="682" alt="theories_geometric_unity__" src="https://github.com/user-attachments/assets/e667fbde-5a07-4120-8fb0-acb3fc5c8061" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/geometric_unity/module.json) — Agentic module schema role assignments
 
@@ -121,3 +121,5 @@ GU is now part of the Ten‑in‑1 theory collection.
 
 Open educational use permitted.  
 See `module.json` for full metadata.
+
+<img width="936" height="936" alt="Geometric_Unity" src="https://github.com/user-attachments/assets/caf39ccd-5aaf-4f5d-9986-8dcda7ccc2b6" />
