@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SoN_m_Source_" src="https://github.com/user-attachments/assets/fca04e60-6e18-4be9-94ef-af385439ee7d" />
+
 # **m_Source.md — OpenSoN Source Narrative**  
 **Module:** OpenSoN  
 **Layer:** Source (Origin Narrative)  
