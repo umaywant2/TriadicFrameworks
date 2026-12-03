@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="general_relativity" src="https://github.com/user-attachments/assets/095686d0-4e78-4ef4-8f0b-db09173528a3" />
+<img width="1024" height="682" alt="theories_general_relativity_" src="https://github.com/user-attachments/assets/c9f23dc6-0c54-4590-b7d2-0c754d23fb5a" />
 
 # General Relativity — A Regime‑Level Geometry of Gravity  
 
@@ -124,3 +124,5 @@ equations describe.
 
 Einstein gave us the geometry.  
 RTT gives it a place in the substrate.
+
+<img width="1024" height="1024" alt="general_relativity" src="https://github.com/user-attachments/assets/095686d0-4e78-4ef4-8f0b-db09173528a3" />
