@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_g_PassReport_" src="https://github.com/user-attachments/assets/281dd8be-0974-486d-9f52-533b601c774a" />
+
 # **Geometric Unity — Pass Report (RTT / FFT / Ten‑in‑1)**  
 **TriadicFrameworks — Theory Module**  
 **Version:** 2026‑bridge‑1.0
