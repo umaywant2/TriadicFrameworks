@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_01_EPR_Paradox_" src="https://github.com/user-attachments/assets/0b23d0b2-80aa-41c3-bc8d-a95c1965cc21" />
+
 # 🧩 **Paradox 01 — EPR Paradox**  
 ### *RTT Paradox Resilience Checker — Candidate File*  
 *(Source: your active tab)*   [github.com](https://github.com/umaywant2/TriadicFrameworks/edit/main/docs/Resilience_Checker/Paradox_01_EPR_Paradox.md)
