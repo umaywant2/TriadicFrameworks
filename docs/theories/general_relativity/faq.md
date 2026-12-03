@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_faq_" src="https://github.com/user-attachments/assets/aa68ae48-c19b-49dd-98c7-7f8c0f9bfcfc" />
+
 # FAQ — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/faq.md
 
