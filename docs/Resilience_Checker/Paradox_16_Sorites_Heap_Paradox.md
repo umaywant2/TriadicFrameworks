@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_16_Sorites_Heap_Paradox_" src="https://github.com/user-attachments/assets/06d4baca-636e-44a1-bec3-dad1efa4b8c0" />
+
 # 🧩 Paradox 16 — Sorites (Heap) Paradox  
 ### *Vagueness, boundary collapse, and identity under gradual change*  
 ### RTT Paradox Resilience Checker — Candidate File  
