@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_10_Infinite_Regress_Justification_" src="https://github.com/user-attachments/assets/1fde74d7-3dee-40e2-a093-16a3207f1bae" />
+
 # 🧩 Paradox 10 — Infinite Regress of Justification  
 ### *Epistemic grounding, recursive justification, and unstable knowledge frames*  
 ### RTT Paradox Resilience Checker — Candidate File  
