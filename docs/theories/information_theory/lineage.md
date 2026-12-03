@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_lineage_" src="https://github.com/user-attachments/assets/aaee1dc9-ddd4-49d8-879b-48efbccf4f05" />
+
 # Lineage — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/lineage.md
 
