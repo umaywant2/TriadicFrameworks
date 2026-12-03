@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_coherence_map_" src="https://github.com/user-attachments/assets/0c49bc2d-f5b2-4e05-8524-8e941bd57bcf" />
+
 # Coherence Map — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/coherence_map.md
 
