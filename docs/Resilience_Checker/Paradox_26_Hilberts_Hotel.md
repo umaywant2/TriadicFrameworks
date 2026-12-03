@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_26_Hilberts_Hotel_" src="https://github.com/user-attachments/assets/c5b17b11-1cc0-4f6a-948f-25b54740f7f0" />
+
 # 🧩 Paradox 26 — Hilbert’s Hotel  
 ### *Infinity, accommodation, and the counterintuitive behavior of infinite sets*  
 ### RTT Paradox Resilience Checker — Candidate File  
