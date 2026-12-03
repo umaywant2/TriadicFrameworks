@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Risk_governance_" src="https://github.com/user-attachments/assets/f278eeec-956e-4f41-8a79-b4ac14eae7f1" />
+<img width="1024" height="682" alt="openloop_Risk_governance_" src="https://github.com/user-attachments/assets/b88a2a77-e2a4-46b7-9609-b3100dc7e9a9" />
 
 # ⚠️ **OpenRisk — governance.md**  
 **OpenWarden Suite — Risk Analysis Substrate**  
