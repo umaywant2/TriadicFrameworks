@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_regimes_" src="https://github.com/user-attachments/assets/43acf047-bba1-4912-8201-1e2cb5e3748f" />
+
 # Regimes — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/regimes.md
 
