@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_faq_" src="https://github.com/user-attachments/assets/521012bb-0e73-492c-9f9f-53245e783296" />
+
 # Frequently Asked Questions — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/faq.md
 
