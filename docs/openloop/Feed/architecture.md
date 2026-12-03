@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Feed_architecture_" src="https://github.com/user-attachments/assets/890cdf79-944e-442f-a0de-1bf82e4435a2" />
+
 # 📡 **OpenFeed — architecture.md**  
 **OpenWarden Suite — Social Feed Substrate**  
 **Analyzer Layer:** semantic  
