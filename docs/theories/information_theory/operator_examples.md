@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_operator_examples_" src="https://github.com/user-attachments/assets/acd7727d-6613-480c-96ae-3b5476678f45" />
+
 # Operator Examples — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/operator_examples.md
 
