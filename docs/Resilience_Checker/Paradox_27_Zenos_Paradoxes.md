@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_27_Zenos_Paradoxes_" src="https://github.com/user-attachments/assets/21c37d86-8664-4546-8367-51def02a28f9" />
+
 # 🧩 Paradox 27 — Zeno’s Paradoxes  
 ### *Motion, infinite division, and the structure of continuity*  
 ### RTT Paradox Resilience Checker — Candidate File  
