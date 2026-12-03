@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_session_context_" src="https://github.com/user-attachments/assets/6e1daafc-1172-4cf4-be04-5f2380bf2a8a" />
+
 # Session Context — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/session_context.md
 
