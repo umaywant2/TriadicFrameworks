@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SoN_governance_" src="https://github.com/user-attachments/assets/351199dd-1ebb-4648-b698-16dd63dd9c8d" />
+
 # **OpenSoN Governance — Narrative Stewardship & Drift Control**
 
 **Module:** OpenSoN  
