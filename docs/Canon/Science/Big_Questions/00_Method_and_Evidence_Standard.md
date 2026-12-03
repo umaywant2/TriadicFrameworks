@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_00_Method_and_Evidence_Standard_" src="https://github.com/user-attachments/assets/689d4d31-698e-46d9-9348-e661e86daeb6" />
+
 # Method and Evidence Standard
 
 > A working standard for asking large questions without allowing the size of the question to lower the standard of evidence.
