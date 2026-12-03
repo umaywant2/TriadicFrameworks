@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_explanations_" src="https://github.com/user-attachments/assets/47d56509-9f30-4f9f-9393-15bf37e0d391" />
+
 # Explanations — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/explanations.md
 
