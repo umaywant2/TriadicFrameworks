@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_20_Liar_Paradox_" src="https://github.com/user-attachments/assets/30d8bac0-0118-4cc6-8c88-916c69362d11" />
+
 # 🧩 Paradox 20 — Liar Paradox  
 ### *Self‑reference, truth instability, and relational frame collapse*  
 ### RTT Paradox Resilience Checker — Candidate File  
