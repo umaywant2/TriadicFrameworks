@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_module_rtt1_" src="https://github.com/user-attachments/assets/77a76521-1ec7-424e-870f-64c6115a2116" />
+
 # Geometric Unity — RTT‑1 Structural Detection  
 **RTT Pass 1 · Drift / Regime / Coherence**
 
