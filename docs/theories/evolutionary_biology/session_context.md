@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_session_context_" src="https://github.com/user-attachments/assets/47bf5d81-b300-4310-8f69-e64c337f99bb" />
+
 # Session Context — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/session_context.md
 
