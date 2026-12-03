@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_faq_" src="https://github.com/user-attachments/assets/435e83dd-92d3-4a08-9b79-f2a319ef48fc" />
+
 # FAQ — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/faq.md
 
