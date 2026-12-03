@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_04_Halting_Problem_" src="https://github.com/user-attachments/assets/307eb3f8-ac5b-4c65-baa0-23e8837689eb" />
+
 # 🧩 Paradox 04 — The Halting Problem  
 ### *Undecidability, self‑reference, and computational limits*  
 ### RTT Paradox Resilience Checker — Candidate File  
