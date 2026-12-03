@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_02_Gibbs_Paradox_" src="https://github.com/user-attachments/assets/cc5929d6-f1b8-468f-91ac-4950c475c400" />
+
 # 🧩 **Paradox 02 — Gibbs Paradox**  
 ### *Identity, entropy, and indistinguishability in statistical mechanics*  
 ### RTT Paradox Resilience Checker — Candidate File  
