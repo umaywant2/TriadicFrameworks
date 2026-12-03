@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_frontdoor_" src="https://github.com/user-attachments/assets/4185e2e3-e53f-4538-b607-562b0292a6db" />
+
 # General Relativity — Front Door  
 ### TriadicFrameworks /docs/theories/general_relativity/frontdoor.md
 
