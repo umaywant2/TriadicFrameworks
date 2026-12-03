@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_regimes_" src="https://github.com/user-attachments/assets/9db97c27-9ceb-4f11-973d-5f44b2c32350" />
+
 # Regimes — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/regimes.md
 
