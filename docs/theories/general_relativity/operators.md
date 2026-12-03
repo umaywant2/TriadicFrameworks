@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_operators_" src="https://github.com/user-attachments/assets/57eeabc7-0c65-4879-8773-e96785a0545c" />
+
 # Operators — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/operators.md
 
