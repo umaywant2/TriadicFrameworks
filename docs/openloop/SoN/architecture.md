@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SoN_architecture_" src="https://github.com/user-attachments/assets/3c0984d7-da65-4ca5-b0d2-62a8bc2eaf98" />
+
 # **OpenSoN Architecture — Narrative Substrate Design**
 
 OpenSoN defines a **structural architecture** for narrative systems: a way to build, maintain, and evolve stories with the same rigor used for technical frameworks, governance substrates, and dimensional operators.
