@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_05_Consciousness_and_Cognition_" src="https://github.com/user-attachments/assets/374b1df8-4bb7-46e0-a6b4-f06c0d11edb8" />
+
 # Consciousness and Cognition
 
 > Big questions about awareness, subjective experience, intelligence, memory, agency, perception, and the relationship between experience and physical systems.
