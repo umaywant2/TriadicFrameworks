@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_frontdoor_" src="https://github.com/user-attachments/assets/c658c20e-c913-4826-bcaa-e4d53f66775c" />
+
 # Morphic Resonance  
 ### TriadicFrameworks — Dimensional Coherence • Pattern Activation
 
