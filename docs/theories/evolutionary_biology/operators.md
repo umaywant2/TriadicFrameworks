@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_operators_" src="https://github.com/user-attachments/assets/c2d5fb5b-ea9a-4d19-aaa3-2afcb0e43202" />
+
 # Operators — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/operators.md
 
