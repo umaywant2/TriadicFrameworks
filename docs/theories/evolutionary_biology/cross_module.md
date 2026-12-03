@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_cross_module_" src="https://github.com/user-attachments/assets/545bfb99-3ff1-400b-9b39-967f44cb1319" />
+
 # Cross‑Module Integration — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/cross_module.md
 
