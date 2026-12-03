@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Risk_operators_" src="https://github.com/user-attachments/assets/38a859a9-a28d-4035-ae11-6a99a7ebde9e" />
+
 # ⚠️ **OpenRisk — operators.md**  
 **OpenWarden Suite — Risk Analysis Substrate**  
 **Analyzer Layer:** dimensional  
