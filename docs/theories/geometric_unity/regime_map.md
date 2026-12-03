@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_regime_map_" src="https://github.com/user-attachments/assets/ac01c06e-2cb1-4972-9788-320198c727c3" />
+
 # Geometric Unity — Regime Map  
 **TriadicFrameworks — Theory Module**  
 **Version:** 2026‑bridge‑1.0
