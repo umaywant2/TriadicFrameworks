@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_explanations_" src="https://github.com/user-attachments/assets/65663aed-726c-4abd-8a08-43990ea82e1e" />
+
 # Explanations — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/explanations.md
 
