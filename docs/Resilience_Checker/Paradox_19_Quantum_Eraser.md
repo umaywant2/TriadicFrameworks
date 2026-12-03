@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_19_Quantum_Eraser_" src="https://github.com/user-attachments/assets/780a3553-9c0e-4b6a-a10c-424d080a6d1b" />
+
 # 🧩 Paradox 19 — Quantum Eraser  
 ### *Erasing which‑way information restores interference — even after detection*  
 ### RTT Paradox Resilience Checker — Candidate File  
