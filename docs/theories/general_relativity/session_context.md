@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_session_context_" src="https://github.com/user-attachments/assets/9431de4f-eef9-442f-b834-c8305730f6b1" />
+
 # Session Context — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/session_context.md
 
