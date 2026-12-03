@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_operator_examples_" src="https://github.com/user-attachments/assets/ddc81985-9a91-402f-907d-644128a3f8d0" />
+
 # Operator‑Level Examples — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/operator_examples.md
 
