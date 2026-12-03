@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_examples_" src="https://github.com/user-attachments/assets/c129e69c-4253-4f0b-9423-9bf138e50d18" />
+
 # Examples — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/examples.md
 
