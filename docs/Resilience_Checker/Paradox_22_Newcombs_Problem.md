@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_22_Newcombs_Problem_" src="https://github.com/user-attachments/assets/8dcf856a-4c0a-4382-b093-03d0fa17a465" />
+
 # 🧩 Paradox 22 — Newcomb’s Problem  
 ### *Prediction, free will, and dominance vs. expected utility*  
 ### RTT Paradox Resilience Checker — Candidate File  
