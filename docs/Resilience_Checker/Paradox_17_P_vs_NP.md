@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_17_P_vs_NP_" src="https://github.com/user-attachments/assets/ab4db2e0-3cc5-4486-b224-910a4fc53f60" />
+
 # 🧩 Paradox 17 — P vs NP  
 ### *Efficient verification vs. efficient computation*  
 ### RTT Paradox Resilience Checker — Candidate File  
