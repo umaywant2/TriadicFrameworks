@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_faq_" src="https://github.com/user-attachments/assets/c4c0f591-ae33-4a90-af11-499de26371cb" />
+
 # FAQ — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/faq.md
 
