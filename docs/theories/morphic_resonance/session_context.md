@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_session_context_" src="https://github.com/user-attachments/assets/f9d29837-163b-478b-83a5-a3d7c224d30b" />
+
 # Session Context — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/session_context.md
 
