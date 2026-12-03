@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_index_" src="https://github.com/user-attachments/assets/b48ffb5e-f920-4cc2-b3a5-6ebbd70525de" />
+<img width="1024" height="682" alt="openloop_index_" src="https://github.com/user-attachments/assets/0f49f3dd-692f-431a-ac00-7fe394ef0ac0" />
 
 # OpenLoop Modules
 
