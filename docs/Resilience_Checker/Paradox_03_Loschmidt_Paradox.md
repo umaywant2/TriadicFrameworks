@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_03_Loschmidt_Paradox_" src="https://github.com/user-attachments/assets/02621fa6-92e2-4a8e-955f-643bb4073e81" />
+
 # 🧩 **Paradox 03 — Loschmidt’s Paradox**  
 ### *Time‑reversal symmetry vs. irreversible thermodynamic behavior*  
 ### RTT Paradox Resilience Checker — Candidate File  
