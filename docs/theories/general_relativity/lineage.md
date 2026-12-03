@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_lineage_" src="https://github.com/user-attachments/assets/7509c26b-c4e6-4a28-89c7-7debd889e5d6" />
+
 # Lineage — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/lineage.md
 
