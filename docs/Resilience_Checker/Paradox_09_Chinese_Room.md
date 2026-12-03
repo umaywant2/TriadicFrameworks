@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_09_Chinese_Room_" src="https://github.com/user-attachments/assets/3c8ba779-dad8-46e3-bc40-4aa98c57a2d7" />
+
 # 🧩 Paradox 09 — The Chinese Room  
 ### *Syntax vs. semantics, symbol manipulation, and the nature of understanding*  
 ### RTT Paradox Resilience Checker — Candidate File  
