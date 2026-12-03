@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Geo_operators_" src="https://github.com/user-attachments/assets/4646c83e-acfa-4921-9429-469f307c9904" />
+
 # 🌍 **OpenGeo — operators.md**  
 **OpenWarden Suite — Geospatial Metadata Substrate**  
 **Analyzer Layer:** dimensional  
