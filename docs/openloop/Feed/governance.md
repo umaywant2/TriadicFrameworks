@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Feed_governance_" src="https://github.com/user-attachments/assets/887257ad-670a-49d8-a590-fc873fbaa8c9" />
+
 # 📡 **OpenFeed — governance.md**  
 **OpenWarden Suite — Social Feed Substrate**  
 **Analyzer Layer:** semantic  
