@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_morphic_resonance_regimes_" src="https://github.com/user-attachments/assets/afffa470-18df-4338-a63b-5f7ea162ebfc" />
+
 # Regimes — Morphic Resonance  
 ### TriadicFrameworks /docs/theories/morphic_resonance/regimes.md
 
