@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_25_Ravens_Paradox" src="https://github.com/user-attachments/assets/4a176254-53f8-4241-9231-bbb6c416f31a" />
+
 # 🧩 Paradox 25 — Raven’s Paradox  
 ### *Confirmation, equivalence, and the instability of inductive evidence*  
 ### RTT Paradox Resilience Checker — Candidate File  
