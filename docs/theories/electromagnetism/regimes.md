@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_regimes_" src="https://github.com/user-attachments/assets/52e1157f-0d99-47c6-ad84-e6f929ef0b91" />
+
 # Regimes — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/regimes.md
 
