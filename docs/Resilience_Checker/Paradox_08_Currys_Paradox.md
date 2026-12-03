@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_08_Currys_Paradox_" src="https://github.com/user-attachments/assets/10b6765f-84e8-4948-b463-97c15bc3574b" />
+
 # 🧩 Paradox 08 — Curry’s Paradox  
 ### *Self‑reference, implication collapse, and unstable logical frames*  
 ### RTT Paradox Resilience Checker — Candidate File  
