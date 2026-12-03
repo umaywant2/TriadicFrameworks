@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_electromagnetism_cross_module_" src="https://github.com/user-attachments/assets/0bf227c3-19dd-4ca6-8283-b7898bb22134" />
+
 # Cross‑Module Integration — Electromagnetism  
 ### TriadicFrameworks /docs/theories/electromagnetism/cross_module.md
 
