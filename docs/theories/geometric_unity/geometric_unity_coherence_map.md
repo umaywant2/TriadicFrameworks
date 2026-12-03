@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_geometric_unity_coherence_map_" src="https://github.com/user-attachments/assets/8b495ca3-77b0-4ed4-8baf-758e9ff8a060" />
+
 # Geometric Unity — RTT Coherence Map  
 **RTT Coherence Appendix · Unified Geometry Module**
 
