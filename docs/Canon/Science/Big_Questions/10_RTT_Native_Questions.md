@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_10_RTT_Native_Questions_" src="https://github.com/user-attachments/assets/0e39d737-5a9b-4689-b405-15ba6a2810d8" />
+
 # RTT-Native Questions
 
 > Questions that arise specifically from Resonance-Time Theory and can therefore be investigated only after RTT's own assumptions, structures, and proposed relationships are made explicit.
