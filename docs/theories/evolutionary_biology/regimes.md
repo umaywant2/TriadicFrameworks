@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_evolutionary_biology_regimes_" src="https://github.com/user-attachments/assets/1b8a4a62-9794-4e9b-8d89-26605c9938d2" />
+
 # Regimes — Evolutionary Biology  
 ### TriadicFrameworks /docs/theories/evolutionary_biology/regimes.md
 
