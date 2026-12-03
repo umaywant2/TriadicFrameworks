@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_15_Double_Slit_Which_Way_" src="https://github.com/user-attachments/assets/272c5136-b71d-4b7e-b8f8-3db39103c209" />
+
 # 🧩 Paradox 15 — Double‑Slit Which‑Way Paradox  
 ### *Interference, measurement, and the collapse of quantum coherence*  
 ### RTT Paradox Resilience Checker — Candidate File  
