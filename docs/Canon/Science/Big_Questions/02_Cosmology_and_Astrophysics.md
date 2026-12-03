@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_02_Cosmology_and_Astrophysics_" src="https://github.com/user-attachments/assets/ca8bdac9-cb9e-4209-b71a-6112016a2588" />
+
 # Cosmology and Astrophysics
 
 > Big questions about the universe: its beginnings, structure, evolution, contents, extremes, and possible future.
