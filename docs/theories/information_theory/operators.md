@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_operators_" src="https://github.com/user-attachments/assets/d4afd37c-b9de-41c5-a980-c4573b4cceb5" />
+
 # Operators — Information Theory  
 ### TriadicFrameworks /docs/theories/information_theory/operators.md
 
