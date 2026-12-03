@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_05_Russells_Paradox_" src="https://github.com/user-attachments/assets/cdfe48d1-1d9b-4f94-a77c-ed3eca59a566" />
+
 # 🧩 Paradox 05 — Russell’s Paradox  
 ### *Self‑reference, set membership, and structural inconsistency*  
 ### RTT Paradox Resilience Checker — Candidate File  
