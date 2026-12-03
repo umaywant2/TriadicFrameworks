@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_module_rtt2_" src="https://github.com/user-attachments/assets/418f9d62-1d6b-4433-84ce-f1f2c104f72b" />
+
 # Geometric Unity — RTT‑2 Operator & Regime Mapping  
 **RTT Pass 2 · Operator Cycle / Regime Map / Observer Alignment**
 
