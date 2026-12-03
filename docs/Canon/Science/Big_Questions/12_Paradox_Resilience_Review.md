@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_12_Paradox_Resilience_Review_" src="https://github.com/user-attachments/assets/9d70dc61-900d-485f-8efa-2f93bbe32045" />
+
 # Paradox Resilience Review
 
 > A structured method for testing whether an explanation survives contradiction, boundary changes, competing interpretations, hidden assumptions, scale shifts, and its own apparent paradoxes.
