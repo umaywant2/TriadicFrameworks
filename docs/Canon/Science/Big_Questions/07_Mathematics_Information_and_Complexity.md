@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_07_Mathematics_Information_and_Complexity_" src="https://github.com/user-attachments/assets/68a89a55-00ed-4d14-adbf-1a791af720f5" />
+
 # Mathematics, Information, and Complexity
 
 > Big questions about mathematical structure, information, computation, emergence, complexity, pattern, prediction, and the limits of formal description.
