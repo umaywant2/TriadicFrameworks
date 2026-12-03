@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_23_Prisoners_Dilemma_" src="https://github.com/user-attachments/assets/cefc8244-0bf5-4a49-b908-4e6fd87b81a1" />
+
 # 🧩 Paradox 23 — Prisoner’s Dilemma  
 ### *Cooperation vs. defection under rational self‑interest*  
 ### RTT Paradox Resilience Checker — Candidate File  
