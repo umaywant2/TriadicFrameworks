@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_13_Quantum_Zeno" src="https://github.com/user-attachments/assets/06e091bb-8f2e-4e0c-8bb5-1e65861f2b4d" />
+
 # 🧩 Paradox 13 — Quantum Zeno Effect  
 ### *Observation‑induced freezing of quantum evolution*  
 ### RTT Paradox Resilience Checker — Candidate File  
