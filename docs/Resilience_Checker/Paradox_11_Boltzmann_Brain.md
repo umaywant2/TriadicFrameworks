@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_11_Boltzmann_Brain_" src="https://github.com/user-attachments/assets/cbc2bd65-0285-490d-9257-72e1c952ef4b" />
+
 # 🧩 Paradox 11 — Boltzmann Brain  
 ### *Entropy fluctuations, observer probability, and cosmological instability*  
 ### RTT Paradox Resilience Checker — Candidate File  
