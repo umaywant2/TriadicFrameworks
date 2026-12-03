@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_cross_module_" src="https://github.com/user-attachments/assets/b810d25d-3bcd-4393-8bc9-d9fdaa54a211" />
+
 # Cross‑Module Integration — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/cross_module.md
 
