@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Science_Big_Questions_09_Society_Governance_and_Culture_" src="https://github.com/user-attachments/assets/96e03758-7d48-4772-9c42-5b50326b40c0" />
+
 # Society, Governance, and Culture
 
 > Big questions about trust, institutions, governance, culture, coordination, resilience, information, legitimacy, and how societies remain continuous while changing.
