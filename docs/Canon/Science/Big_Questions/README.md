@@ -1,3 +1,6 @@
+
+- [`BS_module.json`](BS_module.json) — Agentic module schema role assignments
+
 # Big Questions
 
 > A structured research space for identifying consequential questions, examining them across scientific domains, and converting promising ideas into testable, falsifiable inquiry.
