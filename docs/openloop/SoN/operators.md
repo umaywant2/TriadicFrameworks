@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_SoN_operators_" src="https://github.com/user-attachments/assets/1754d092-490d-4d9f-9098-1471778e05d5" />
+
 # **operators.md — OpenSoN Narrative Operators**  
 **Module:** OpenSoN  
 **Layer:** Operator  
