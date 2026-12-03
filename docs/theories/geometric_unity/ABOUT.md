@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_ABOUT_" src="https://github.com/user-attachments/assets/976142c7-53e5-4b9d-a0cb-d1e888b0008d" />
+
 # **ABOUT — Geometric Unity**  
 **TriadicFrameworks — Theory Module**  
 **Version:** 2026‑bridge‑1.0
