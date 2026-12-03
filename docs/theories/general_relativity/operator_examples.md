@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_general_relativity_operator_examples_" src="https://github.com/user-attachments/assets/321d68e6-8818-48fa-90d3-1a7cf154c17a" />
+
 # Operator Examples — General Relativity  
 ### TriadicFrameworks /docs/theories/general_relativity/operator_examples.md
 
