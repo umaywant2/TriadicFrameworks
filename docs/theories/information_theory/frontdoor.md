@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_information_theory_frontdoor_" src="https://github.com/user-attachments/assets/bdf409ac-f7d5-4975-84c1-0b094dbffed5" />
+
 # Information Theory — Front Door  
 ### TriadicFrameworks /docs/theories/information_theory/frontdoor.md
 
