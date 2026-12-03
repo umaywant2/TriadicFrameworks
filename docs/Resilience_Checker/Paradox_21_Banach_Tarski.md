@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_21_Banach_Tarski_" src="https://github.com/user-attachments/assets/e6a52bab-d1da-495c-8038-6e7ac482b994" />
+
 # 🧩 Paradox 21 — Banach–Tarski Paradox  
 ### *Decomposition, non‑measurable sets, and the limits of geometric intuition*  
 ### RTT Paradox Resilience Checker — Candidate File  
