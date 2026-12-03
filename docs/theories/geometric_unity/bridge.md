@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_bridge_" src="https://github.com/user-attachments/assets/abd66101-64af-4dfa-8c46-8e6ef97e8aea" />
+
 # **Geometric Unity ↔ IPD‑12 Bridge**  
 **TriadicFrameworks — Compatibility Layer**  
 **Version:** 2026‑bridge‑1.0
