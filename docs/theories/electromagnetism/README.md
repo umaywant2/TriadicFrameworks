@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="electromagnetism" src="https://github.com/user-attachments/assets/f58ce0d9-b941-458a-afea-99b8cd3d71e3" />
+<img width="1024" height="682" alt="theories_electromagnetism_" src="https://github.com/user-attachments/assets/56c90aaa-5065-4ae8-b359-cef663b9a53d" />
 
 # Electromagnetism — A Regime‑Aware Module  
 
@@ -123,3 +123,5 @@ triadic‑substrate context where structure, lineage, and resonance
 explain what the equations describe.
 
 Welcome to the EM layer of the TriadicFrameworks canon.
+
+<img width="1024" height="1024" alt="electromagnetism" src="https://github.com/user-attachments/assets/f58ce0d9-b941-458a-afea-99b8cd3d71e3" />
