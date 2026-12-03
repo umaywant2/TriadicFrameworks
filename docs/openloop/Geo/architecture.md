@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Geo_architecture_" src="https://github.com/user-attachments/assets/b50f33dd-95d1-4dbb-bb41-2213a9027729" />
+
 # 🌍 **OpenGeo — architecture.md**  
 **OpenWarden Suite — Geospatial Metadata Substrate**  
 **Analyzer Layer:** dimensional  
