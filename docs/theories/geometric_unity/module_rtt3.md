@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="theories_geometric_unity_module_rtt3_" src="https://github.com/user-attachments/assets/3359c76e-7e0c-4ace-b7ae-f3ca877d7c21" />
+
 # Geometric Unity — RTT‑3 Paradox & Substrate Analysis  
 **RTT Pass 3 · Paradox / Substrate / Ten‑in‑1 Qualification**
 
