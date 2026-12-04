@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_75_ER_EPR_vs_Classical_Spacetime_Intuition_" src="https://github.com/user-attachments/assets/8be90e79-d40d-4037-a7e7-39b32553c9d0" />
+
 # 🧩 Paradox 75 — ER = EPR vs. Classical Spacetime Intuition  
 ### *If entanglement creates wormholes, why doesn’t spacetime look like a tangled web of connections?*  
 ### RTT Paradox Resilience Checker — Candidate File  
