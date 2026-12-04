@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_108_Micro_Causality_vs_Macro_Causation_" src="https://github.com/user-attachments/assets/f67efae6-2094-4947-a136-4ea937b8029a" />
+
 # 🧩 Paradox 108 — Micro‑Causality vs. Macro‑Causation  
 ### *If all causation originates from microscopic interactions, how can macro‑level causes be real, autonomous, or explanatory?*  
 ### RTT Paradox Resilience Checker — Canonical Capstone
