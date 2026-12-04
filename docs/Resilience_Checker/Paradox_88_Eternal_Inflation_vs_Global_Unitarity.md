@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_88_Eternal_Inflation_vs_Global_Unitarity_" src="https://github.com/user-attachments/assets/8e686d92-71fa-4612-83dd-1df71d29ac56" />
+
 # 🧩 Paradox 88 — Eternal Inflation vs. Global Unitarity  
 ### *If inflation endlessly spawns new regions, how can the universe maintain a single globally unitary quantum state?*  
 ### RTT Paradox Resilience Checker — Candidate File  
