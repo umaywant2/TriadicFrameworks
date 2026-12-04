@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_35_Measure_Problem_in_Cosmology_" src="https://github.com/user-attachments/assets/71d481af-910a-48ae-925d-b35ff3204544" />
+
 # 🧩 Paradox 35 — The Measure Problem in Cosmology  
 ### *Infinite universes, probability breakdowns, and the instability of anthropic predictions*  
 ### RTT Paradox Resilience Checker — Candidate File  
