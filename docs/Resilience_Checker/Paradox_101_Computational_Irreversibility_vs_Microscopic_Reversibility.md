@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_101_Computational_Irreversibility_vs_Microscopic_Reversibility_" src="https://github.com/user-attachments/assets/dbf1afe8-5503-415a-a36a-2995f5d2c5cc" />
+
 # 🧩 Paradox 101 — Computational Irreversibility vs. Microscopic Reversibility  
 ### *If the microscopic laws of physics are reversible, why are most computations fundamentally irreversible?*  
 ### RTT Paradox Resilience Checker — Candidate File
