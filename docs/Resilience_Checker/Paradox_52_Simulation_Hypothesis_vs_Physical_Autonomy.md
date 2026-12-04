@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_52_Simulation_Hypothesis_vs_Physical_Autonomy_" src="https://github.com/user-attachments/assets/23649705-49e5-4e20-bd00-90699b3bd22a" />
+
 # 🧩 Paradox 52 — Simulation Hypothesis vs. Physical Autonomy  
 ### *Is the universe a computed artifact, or an autonomous physical reality?*  
 ### RTT Paradox Resilience Checker — Candidate File  
