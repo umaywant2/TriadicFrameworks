@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_98_No_Cloning_vs_Classical_Copying_" src="https://github.com/user-attachments/assets/a4516e18-2264-4747-bef2-257b3720b7bb" />
+
 # 🧩 Paradox 98 — No‑Cloning vs. Classical Copying  
 ### *If classical information can be copied freely, why can’t quantum states be cloned?*  
 ### RTT Paradox Resilience Checker — Candidate File  
