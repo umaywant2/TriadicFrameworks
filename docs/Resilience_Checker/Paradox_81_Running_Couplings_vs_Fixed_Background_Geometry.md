@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_81_Running_Couplings_vs_Fixed_Background_Geometry_" src="https://github.com/user-attachments/assets/88b26e7a-3e7e-48ce-9f80-bbf239ca622d" />
+
 # 🧩 Paradox 81 — Running Couplings vs. Fixed Background Geometry  
 ### *If coupling constants depend on energy scale, how can spacetime geometry remain fixed and independent of scale?*  
 ### RTT Paradox Resilience Checker — Candidate File  
