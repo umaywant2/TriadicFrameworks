@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_44_Singularity_Resolution_Quantum_Gravity_" src="https://github.com/user-attachments/assets/52849f9b-54b0-433b-9d9c-20eef2cc2596" />
+
 # 🧩 Paradox 44 — Singularity Resolution (Quantum Gravity)  
 ### *Do singularities really exist, or are they artifacts of incomplete theory?*  
 ### RTT Paradox Resilience Checker — Candidate File  
