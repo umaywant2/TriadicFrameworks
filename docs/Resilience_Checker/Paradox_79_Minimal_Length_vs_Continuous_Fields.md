@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_79_Minimal_Length_vs_Continuous_Fields_" src="https://github.com/user-attachments/assets/6e04dd8c-3f50-441d-829a-df3bf970f11f" />
+
 # 🧩 Paradox 79 — Minimal Length vs. Continuous Fields  
 ### *If nature has a smallest possible length, how can fields vary smoothly at every point in spacetime?*  
 ### RTT Paradox Resilience Checker — Candidate File  
@@ -13,6 +15,7 @@ Many quantum‑gravity frameworks predict the existence of a **minimal length sc
 - quantum geometry  
 - generalized uncertainty principles  
 - string‑theoretic minimal distances  
+
 
 A minimal length implies:
 
