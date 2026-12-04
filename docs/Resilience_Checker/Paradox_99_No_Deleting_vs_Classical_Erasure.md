@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_99_No_Deleting_vs_Classical_Erasure_" src="https://github.com/user-attachments/assets/fa6cb6df-f548-4fdc-950e-9e95360b463f" />
+
 # 🧩 Paradox 99 — No‑Deleting vs. Classical Erasure  
 ### *If classical information can be erased freely, why can’t quantum information be deleted?*  
 ### RTT Paradox Resilience Checker — Candidate File  
