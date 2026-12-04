@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_41_Spacetime_Emergence_" src="https://github.com/user-attachments/assets/244e3a52-46c5-497b-a12d-ed95d3f70cbd" />
+
 # 🧩 Paradox 41 — Spacetime Emergence  
 ### *How geometry arises from entanglement, information, and nonlocal coherence*  
 ### RTT Paradox Resilience Checker — Candidate File  
