@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_57_Quantum_Chaos_vs_Classical_Chaos_" src="https://github.com/user-attachments/assets/c6475eb0-bc92-4bb7-bff6-23be12d22739" />
+
 # 🧩 Paradox 57 — Quantum Chaos vs. Classical Chaos  
 ### *How can chaos exist in a theory that forbids trajectories?*  
 ### RTT Paradox Resilience Checker — Candidate File  
