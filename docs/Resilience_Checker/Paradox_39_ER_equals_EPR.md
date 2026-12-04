@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_39_ER_equals_EPR_" src="https://github.com/user-attachments/assets/d38bf8b7-c732-491b-86e2-4f4e4e77d4df" />
+
 # 🧩 Paradox 39 — ER = EPR  
 ### *Wormholes, entanglement, and the unification of geometry and quantum information*  
 ### RTT Paradox Resilience Checker — Candidate File  
