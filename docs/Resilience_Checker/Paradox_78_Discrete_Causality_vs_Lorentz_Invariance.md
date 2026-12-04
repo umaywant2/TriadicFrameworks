@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_78_Discrete_Causality_vs_Lorentz_Invariance_" src="https://github.com/user-attachments/assets/9f705878-92f4-4f17-86e1-832e7353b3d6" />
+
 # 🧩 Paradox 78 — Discrete Causality vs. Lorentz Invariance  
 ### *If spacetime is fundamentally discrete, how can Lorentz symmetry remain exact?*  
 ### RTT Paradox Resilience Checker — Candidate File  
