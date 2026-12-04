@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_54_Wigners_Friend_vs_Universal_Unitarity_" src="https://github.com/user-attachments/assets/c24fdc6e-9cb0-4a6c-a501-bb9c2d7ac391" />
+
 # 🧩 Paradox 54 — Wigner’s Friend vs. Universal Unitarity  
 ### *Can two observers disagree about reality while both being correct?*  
 ### RTT Paradox Resilience Checker — Candidate File  
