@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_43_Strong_vs_Weak_Cosmic_Censorship_" src="https://github.com/user-attachments/assets/8616370e-156d-4015-91c8-29db77816141" />
+
 # 🧩 Paradox 43 — Strong vs. Weak Cosmic Censorship  
 ### *Determinism, horizons, and the fragility of spacetime predictability*  
 ### RTT Paradox Resilience Checker — Candidate File  
