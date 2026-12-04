@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_107_Reductionism_vs_Emergent_Complexity_" src="https://github.com/user-attachments/assets/3f561e2d-e34b-497c-ae64-685f8831785e" />
+
 # 🧩 Paradox 107 — Reductionism vs. Emergent Complexity  
 ### *If all systems are built from simple parts obeying simple laws, why do higher‑level behaviors appear irreducible and unpredictable?*  
 ### RTT Paradox Resilience Checker — Candidate File  
