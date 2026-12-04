@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_66_Flatness_Problem_vs_Inflationary_Fine_Tuning_" src="https://github.com/user-attachments/assets/4e2ad0c4-7803-4398-9540-088c623c7bb1" />
+
 # 🧩 Paradox 66 — Flatness Problem vs. Inflationary Fine‑Tuning  
 ### *Why is the universe so geometrically flat if flatness is unstable?*  
 ### RTT Paradox Resilience Checker — Candidate File  
