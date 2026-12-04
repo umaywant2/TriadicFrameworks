@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_104_Chaos_Sensitivity_vs_Predictive_Determinism_" src="https://github.com/user-attachments/assets/5d861043-25e7-44a1-b2fb-cc1088211dba" />
+
 # 🧩 Paradox 104 — Chaos Sensitivity vs. Predictive Determinism  
 ### *If deterministic laws fully govern chaotic systems, why are their long‑term behaviors unpredictable?*  
 ### RTT Paradox Resilience Checker — Candidate File  
