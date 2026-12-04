@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_100_No_Hiding_vs_Classical_Forgetting_" src="https://github.com/user-attachments/assets/d08f5bed-7fbd-4ba1-83a2-01fe039912e3" />
+
 # 🧩 Paradox 100 — No‑Hiding vs. Classical Forgetting  
 ### *If quantum information can never be hidden, why does classical forgetting seem effortless and irreversible?*  
 ### RTT Paradox Resilience Checker — Candidate File  
