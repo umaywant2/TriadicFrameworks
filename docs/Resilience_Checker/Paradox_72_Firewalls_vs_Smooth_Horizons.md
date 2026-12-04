@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_72_Firewalls_vs_Smooth_Horizons_" src="https://github.com/user-attachments/assets/0a1a759b-da61-481a-9391-560f4899e22f" />
+
 # 🧩 Paradox 72 — Firewalls vs. Smooth Horizons  
 ### *Is the event horizon a peaceful boundary or a wall of high‑energy destruction?*  
 ### RTT Paradox Resilience Checker — Candidate File  
