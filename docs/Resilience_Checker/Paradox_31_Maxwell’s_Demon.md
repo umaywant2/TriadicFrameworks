@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_31_Maxwell’s_Demon_" src="https://github.com/user-attachments/assets/14dcbaff-9a0e-4cea-87dd-4e7bf51a27c9" />
+
 # 🧩 Paradox 31 — Maxwell’s Demon  
 ### *Information, entropy, and the illusion of free energy extraction*  
 ### RTT Paradox Resilience Checker — Candidate File  
