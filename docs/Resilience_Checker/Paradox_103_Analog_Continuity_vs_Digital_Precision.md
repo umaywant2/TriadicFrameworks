@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_103_Analog_Continuity_vs_Digital_Precision_" src="https://github.com/user-attachments/assets/e72f8926-1a6b-42c9-9d95-6d96a0976cb6" />
+
 # 🧩 Paradox 103 — Analog Continuity vs. Digital Precision  
 ### *If the physical world is continuous, why does digital computation require discrete, finite precision?*  
 ### RTT Paradox Resilience Checker — Candidate File  
