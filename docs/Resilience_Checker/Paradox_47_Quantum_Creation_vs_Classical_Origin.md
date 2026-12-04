@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_47_Quantum_Creation_vs_Classical_Origin_" src="https://github.com/user-attachments/assets/0408c6ef-fe43-4254-9049-459e789b94cc" />
+
 # 🧩 Paradox 47 — Quantum Creation vs. Classical Origin  
 ### *Did the universe arise from a quantum process, or from classical initial conditions?*  
 ### RTT Paradox Resilience Checker — Candidate File  
