@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_48_Vacuum_Selection_vs_Landscape_Degeneracy_" src="https://github.com/user-attachments/assets/3b30ae55-da55-4a2a-a873-678d163a9311" />
+
 # 🧩 Paradox 48 — Vacuum Selection vs. Landscape Degeneracy  
 ### *Why does our universe have these laws, these constants, and this vacuum?*  
 ### RTT Paradox Resilience Checker — Candidate File  
