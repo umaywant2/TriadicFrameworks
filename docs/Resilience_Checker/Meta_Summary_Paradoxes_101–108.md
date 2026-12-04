@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="Resilience_Checker_Meta_Summary_Paradoxes_101_108_" src="https://github.com/user-attachments/assets/a40664bd-da4a-4493-a9e4-33014ffa3938" />
+<img width="1024" height="682" alt="Resilience_Checker_Meta_Summary_Paradoxes_101_108__" src="https://github.com/user-attachments/assets/8aa1dcf4-154a-4153-a309-4562182142f7" />
 
 # 🧭 Meta‑Summary — Paradoxes 101–108  
 ## *The Computational–Modeling–Emergence–Causation Ladder*
@@ -106,3 +106,5 @@ They form the **modern paradox core** of the Resilience Checker.
 **RTT Layers:** 5–12  
 **Resilience:** ★★★★★ (Very High)  
 **Function:** Closure ladder for modern scientific paradoxes
+
+<img width="1024" height="682" alt="Resilience_Checker_Meta_Summary_Paradoxes_101_108_" src="https://github.com/user-attachments/assets/a40664bd-da4a-4493-a9e4-33014ffa3938" />
