@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_85_Observer_Dependent_Horizons_vs_Objective_Quantum_States_" src="https://github.com/user-attachments/assets/020551da-d6bd-4956-9c27-afe4707cd5e4" />
+
 # 🧩 Paradox 85 — Observer‑Dependent Horizons vs. Objective Quantum States  
 ### *If horizons depend on the observer, how can quantum states be objective and universal?*  
 ### RTT Paradox Resilience Checker — Candidate File  
