@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_83_Semiclassical_Gravity_vs_Quantum_Backreaction_" src="https://github.com/user-attachments/assets/25a6f783-7016-4b0b-825c-0b9e7b6a9544" />
+
 # 🧩 Paradox 83 — Semiclassical Gravity vs. Quantum Backreaction  
 ### *If gravity is classical and matter is quantum, how can quantum fluctuations consistently curve spacetime?*  
 ### RTT Paradox Resilience Checker — Candidate File  
