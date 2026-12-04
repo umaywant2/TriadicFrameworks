@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_95_Poincaré_Recurrence_vs_Macroscopic_Irreversibility_" src="https://github.com/user-attachments/assets/c7500750-cdca-4dd1-ab2b-d736748a7272" />
+
 # 🧩 Paradox 95 — Poincaré Recurrence vs. Macroscopic Irreversibility  
 ### *If isolated systems eventually return arbitrarily close to their initial state, why does macroscopic irreversibility persist?*  
 ### RTT Paradox Resilience Checker — Candidate File  
