@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_53_Observer_Dependence_vs_Objective_Reality_" src="https://github.com/user-attachments/assets/c3951c3a-613d-4909-bed5-f7efd817cf56" />
+
 # 🧩 Paradox 53 — Observer‑Dependence vs. Objective Reality  
 ### *Does reality exist independently of observers, or is it fundamentally shaped by observation?*  
 ### RTT Paradox Resilience Checker — Candidate File  
