@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_96_Maxwells_Demon_vs_Information_Conservation_" src="https://github.com/user-attachments/assets/8cb3cb92-ace7-4675-b496-7f14e513a0a1" />
+
 # 🧩 Paradox 96 — Maxwell’s Demon vs. Information Conservation  
 ### *If information can reduce entropy, why doesn’t a demon violate the Second Law?*  
 ### RTT Paradox Resilience Checker — Candidate File
