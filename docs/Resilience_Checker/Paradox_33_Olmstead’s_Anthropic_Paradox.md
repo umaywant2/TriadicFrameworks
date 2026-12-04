@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_33_Olmsteads_Anthropic_Paradox_" src="https://github.com/user-attachments/assets/d7da6210-e137-4eb6-b557-69d6a47a91a9" />
+
 # 🧩 Paradox 33 — Olmstead’s Anthropic Paradox  
 ### *Observer selection, fine‑tuning, and the instability of anthropic inference*  
 ### RTT Paradox Resilience Checker — Candidate File  
