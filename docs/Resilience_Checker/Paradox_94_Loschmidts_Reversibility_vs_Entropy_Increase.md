@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_94_Loschmidts_Reversibility_vs_Entropy_Increase_" src="https://github.com/user-attachments/assets/859cf678-2f18-4922-8143-be3632f26326" />
+
 # 🧩 Paradox 94 — Loschmidt’s Reversibility vs. Entropy Increase  
 ### *If microscopic laws are reversible, why does entropy always increase?*  
 ### RTT Paradox Resilience Checker — Candidate File  
