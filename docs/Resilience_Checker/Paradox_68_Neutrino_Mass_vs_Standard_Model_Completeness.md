@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_68_Neutrino_Mass_vs_Standard_Model_Completeness_" src="https://github.com/user-attachments/assets/4b69f032-2972-4027-8752-1d4a6d5b9e1c" />
+
 # 🧩 Paradox 68 — Neutrino Mass vs. Standard Model Completeness  
 ### *How can neutrinos have mass if the Standard Model forbids it?*  
 ### RTT Paradox Resilience Checker — Candidate File  
