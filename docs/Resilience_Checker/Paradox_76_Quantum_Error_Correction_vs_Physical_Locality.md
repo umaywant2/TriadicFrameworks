@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_76_Quantum_Error_Correction_vs_Physical_Locality_" src="https://github.com/user-attachments/assets/fbce6e56-f9b5-428e-a829-67e22a5b3abe" />
+
 # 🧩 Paradox 76 — Quantum Error Correction vs. Physical Locality  
 ### *If bulk spacetime is encoded redundantly, how can physics remain local?*  
 ### RTT Paradox Resilience Checker — Candidate File  
