@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_90_Anthropic_Selection_vs_Physical_Explanation_" src="https://github.com/user-attachments/assets/9b9f56a8-59ec-4a88-9847-35136ab45b6e" />
+
 # 🧩 Paradox 90 — Anthropic Selection vs. Physical Explanation  
 ### *If the universe’s parameters allow life because we exist to observe them, does that replace or undermine physical explanation?*  
 ### RTT Paradox Resilience Checker — Candidate File  
