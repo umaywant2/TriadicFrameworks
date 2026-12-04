@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_29_Arrow_of_Time_" src="https://github.com/user-attachments/assets/235ac261-cf07-45db-8ba2-75343f2e99cb" />
+
 # 🧩 Paradox 29 — Arrow of Time  
 ### *Entropy, temporal asymmetry, and the emergence of irreversible flow*  
 ### RTT Paradox Resilience Checker — Candidate File  
