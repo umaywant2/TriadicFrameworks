@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_92_Boltzmann_Brains_vs_Cognitive_Typicality_" src="https://github.com/user-attachments/assets/5762cc5f-57d7-46ec-a5dc-666e7e835e64" />
+
 # 🧩 Paradox 92 — Boltzmann Brains vs. Cognitive Typicality  
 ### *If random thermal fluctuations can produce observers, why aren’t we one of them?*  
 ### RTT Paradox Resilience Checker — Candidate File  
