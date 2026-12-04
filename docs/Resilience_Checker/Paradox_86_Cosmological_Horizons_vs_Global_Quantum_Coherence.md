@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_86_Cosmological_Horizons_vs_Global_Quantum_Coherence_" src="https://github.com/user-attachments/assets/d888b313-1447-46f2-931f-306e3c518ac5" />
+
 # 🧩 Paradox 86 — Cosmological Horizons vs. Global Quantum Coherence  
 ### *If the universe has horizons that limit causal contact, how can quantum states remain globally coherent?*  
 ### RTT Paradox Resilience Checker — Candidate File  
