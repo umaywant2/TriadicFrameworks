@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_37_Information_Paradox_Black_Holes_" src="https://github.com/user-attachments/assets/58b51e6a-2472-4306-a04c-aba52563b379" />
+
 # 🧩 Paradox 37 — Black Hole Information Paradox  
 ### *Quantum unitarity vs. gravitational evaporation and the fate of information*  
 ### RTT Paradox Resilience Checker — Candidate File  
