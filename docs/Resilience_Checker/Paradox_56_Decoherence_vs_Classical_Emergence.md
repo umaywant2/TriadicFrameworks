@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_56_Decoherence_vs_Classical_Emergence_" src="https://github.com/user-attachments/assets/e7181b6a-1ed8-44d8-9555-2a9e9690cd58" />
+
 # 🧩 Paradox 56 — Decoherence vs. Classical Emergence  
 ### *How does a quantum world give rise to a classical one without violating unitarity?*  
 ### RTT Paradox Resilience Checker — Candidate File  
