@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_82_Background_Independence_vs_Effective_Field_Theory_" src="https://github.com/user-attachments/assets/163fa97d-216f-4989-bfc7-70d26272a435" />
+
 # 🧩 Paradox 82 — Background Independence vs. Effective Field Theory  
 ### *If spacetime geometry is dynamical, how can physics rely on fixed backgrounds?*  
 ### RTT Paradox Resilience Checker — Candidate File  
