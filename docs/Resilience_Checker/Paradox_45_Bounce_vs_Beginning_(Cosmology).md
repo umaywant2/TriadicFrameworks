@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_45_Bounce_vs_Beginning_Cosmology_" src="https://github.com/user-attachments/assets/c6416630-dd5b-4c6b-b2f2-f87606acf71d" />
+
 # 🧩 Paradox 45 — Bounce vs. Beginning (Cosmology)  
 ### *Did the universe begin, or did it rebound from a prior phase?*  
 ### RTT Paradox Resilience Checker — Candidate File  
