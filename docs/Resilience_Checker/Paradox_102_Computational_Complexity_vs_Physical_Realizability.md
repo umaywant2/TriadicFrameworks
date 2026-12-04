@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_102_Computational_Complexity_vs_Physical_Realizability_" src="https://github.com/user-attachments/assets/0e32a9b9-21f4-415c-8207-dac24ed98205" />
+
 # 🧩 Paradox 102 — Computational Complexity vs. Physical Realizability  
 ### *If physics allows certain computations in principle, why are many of them impossible in practice?*  
 ### RTT Paradox Resilience Checker — Candidate File  
