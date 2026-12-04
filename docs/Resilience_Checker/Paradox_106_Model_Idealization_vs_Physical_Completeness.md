@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_106_Model_Idealization_vs_Physical_Completeness_" src="https://github.com/user-attachments/assets/be7fd1a3-7cda-4138-87e1-1360ef3c3f49" />
+
 # 🧩 Paradox 106 — Model Idealization vs. Physical Completeness  
 ### *If scientific models idealize reality to make predictions possible, how can they ever claim to describe the full physical world?*  
 ### RTT Paradox Resilience Checker — Candidate File  
