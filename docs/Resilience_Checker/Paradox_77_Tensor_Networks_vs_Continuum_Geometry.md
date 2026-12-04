@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_77_Tensor_Networks_vs_Continuum_Geometry_" src="https://github.com/user-attachments/assets/58546029-e8c7-4328-b444-3e5369ddd31f" />
+
 # 🧩 Paradox 77 — Tensor Networks vs. Continuum Geometry  
 ### *If spacetime emerges from discrete entanglement networks, how does smooth geometry arise?*  
 ### RTT Paradox Resilience Checker — Candidate File  
