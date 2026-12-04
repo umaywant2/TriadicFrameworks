@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_62_Typicality_vs_Anthropic_Selection_" src="https://github.com/user-attachments/assets/782e21ec-8e5d-4c91-9a30-2e434a2351ac" />
+
 # 🧩 Paradox 62 — Typicality vs. Anthropic Selection  
 ### *Are we typical observers in the universe, or are we selected by the conditions that allow us to exist?*  
 ### RTT Paradox Resilience Checker — Candidate File  
