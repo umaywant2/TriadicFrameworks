@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_74_Entanglement_Wedge_Reconstruction_vs_Bulk_Locality_" src="https://github.com/user-attachments/assets/00728c83-9d6c-4fba-b462-eafc41923d8a" />
+
 # 🧩 Paradox 74 — Entanglement Wedge Reconstruction vs. Bulk Locality  
 ### *How can boundary data reconstruct bulk regions without violating local spacetime physics?*  
 ### RTT Paradox Resilience Checker — Candidate File  
