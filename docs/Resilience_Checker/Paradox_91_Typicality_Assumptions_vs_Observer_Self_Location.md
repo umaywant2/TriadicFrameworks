@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_91_Typicality_Assumptions_vs_Observer_Self_Location_" src="https://github.com/user-attachments/assets/33f99b05-e791-49b8-930f-c066d25ed307" />
+
 # 🧩 Paradox 91 — Typicality Assumptions vs. Observer Self‑Location  
 ### *If predictions require assuming we are “typical observers,” how do we justify that assumption when we don’t know where we are in the multiverse?*  
 ### RTT Paradox Resilience Checker — Candidate File  
