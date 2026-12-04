@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_80_UV_IR_Mixing_vs_Scale_Separation_" src="https://github.com/user-attachments/assets/1c71d2f8-520f-43b1-b69f-d84f1bfecf8b" />
+
 # 🧩 Paradox 80 — UV/IR Mixing vs. Scale Separation  
 ### *If physics separates cleanly into short‑distance and long‑distance scales, why do some quantum‑gravity systems entangle them?*  
 ### RTT Paradox Resilience Checker — Candidate File  
