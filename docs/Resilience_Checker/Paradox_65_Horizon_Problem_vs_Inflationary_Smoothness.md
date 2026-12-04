@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_65_Horizon_Problem_vs_Inflationary_Smoothness_" src="https://github.com/user-attachments/assets/7c651263-3329-4653-bb1e-572b5f64d421" />
+
 # 🧩 Paradox 65 — Horizon Problem vs. Inflationary Smoothness  
 ### *How can distant regions of the universe look identical if they were never in causal contact?*  
 ### RTT Paradox Resilience Checker — Candidate File  
