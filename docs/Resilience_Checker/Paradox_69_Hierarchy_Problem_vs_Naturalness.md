@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_69_Hierarchy_Problem_vs_Naturalness_" src="https://github.com/user-attachments/assets/fb2c2d09-ab92-4c8d-8949-540bc9e2b6b7" />
+
 # 🧩 Paradox 69 — Hierarchy Problem vs. Naturalness  
 ### *Why is the Higgs mass so small when quantum corrections try to make it enormous?*  
 ### RTT Paradox Resilience Checker — Candidate File  
