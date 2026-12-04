@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_70_Vacuum_Energy_vs_Cosmological_Constant_" src="https://github.com/user-attachments/assets/adbaca0a-1c8c-4179-951d-00228bf27244" />
+
 # 🧩 Paradox 70 — Vacuum Energy vs. Cosmological Constant  
 ### *Why is the observed cosmological constant tiny when quantum field theory predicts it should be enormous?*  
 ### RTT Paradox Resilience Checker — Candidate File  
