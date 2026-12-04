@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_55_Schrödinger_Evolution_vs_Measurement_Collapse_" src="https://github.com/user-attachments/assets/2db68f97-4043-4d43-ab7b-5f4c565cd600" />
+
 # 🧩 Paradox 55 — Schrödinger Evolution vs. Measurement Collapse  
 ### *How can quantum systems evolve smoothly and discontinuously at the same time?*  
 ### RTT Paradox Resilience Checker — Candidate File  
