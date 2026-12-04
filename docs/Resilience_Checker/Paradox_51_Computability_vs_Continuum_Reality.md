@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_51_Computability_vs_Continuum_Reality_" src="https://github.com/user-attachments/assets/3551ff0f-72ce-44d5-ba60-b08f95f59d0b" />
+
 # 🧩 Paradox 51 — Computability vs. Continuum Reality  
 ### *Is the universe fundamentally discrete and computable, or continuous and uncomputable?*  
 ### RTT Paradox Resilience Checker — Candidate File  
