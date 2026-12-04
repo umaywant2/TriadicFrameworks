@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_60_Heat_Death_vs_Eternal_Fluctuations_" src="https://github.com/user-attachments/assets/f6f7299c-bd2a-46a6-b7ca-21f8270e80c7" />
+
 # 🧩 Paradox 60 — Heat Death vs. Eternal Fluctuations  
 ### *Does the universe end in stillness, or does it fluctuate forever?*  
 ### RTT Paradox Resilience Checker — Candidate File  
