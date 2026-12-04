@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_87_Inflationary_Mode_Freezing_vs_Quantum_Unitarity_" src="https://github.com/user-attachments/assets/521da7a3-c16d-437b-8147-0637152d6d8e" />
+
 # 🧩 Paradox 87 — Inflationary Mode Freezing vs. Quantum Unitarity  
 ### *If inflation freezes quantum fluctuations into classical perturbations, how can the universe remain globally unitary?*  
 ### RTT Paradox Resilience Checker — Candidate File  
