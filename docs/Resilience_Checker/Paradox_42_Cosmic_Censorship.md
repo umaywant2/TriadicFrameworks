@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_42_Cosmic_Censorship_" src="https://github.com/user-attachments/assets/74b75fd1-7852-492f-a3b4-356bdcd5fee5" />
+
 # 🧩 Paradox 42 — Cosmic Censorship  
 ### *Naked singularities, predictability, and the limits of classical spacetime*  
 ### RTT Paradox Resilience Checker — Candidate File  
