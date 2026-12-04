@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_61_Boltzmann_Brains_vs_Cosmological_Coherence_" src="https://github.com/user-attachments/assets/91f2dd31-30d3-42e3-a5bf-0b385e16c837" />
+
 # 🧩 Paradox 61 — Boltzmann Brains vs. Cosmological Coherence  
 ### *Why should we trust our observations if random observers vastly outnumber ordinary ones?*  
 ### RTT Paradox Resilience Checker — Candidate File  
