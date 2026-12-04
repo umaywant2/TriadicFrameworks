@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_71_Black_Hole_Information_vs_Unitarity_" src="https://github.com/user-attachments/assets/feaf8768-0a6e-44ad-a82a-d2c4c208b905" />
+
 # 🧩 Paradox 71 — Black Hole Information vs. Unitarity  
 ### *Does information disappear in black holes, or does quantum mechanics always preserve it?*  
 ### RTT Paradox Resilience Checker — Candidate File  
