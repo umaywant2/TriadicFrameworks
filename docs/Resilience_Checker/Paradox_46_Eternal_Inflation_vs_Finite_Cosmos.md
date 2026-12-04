@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_46_Eternal_Inflation_vs_Finite_Cosmos_" src="https://github.com/user-attachments/assets/574bc1b2-e28c-4274-b570-e8a50599ffa9" />
+
 # 🧩 Paradox 46 — Eternal Inflation vs. Finite Cosmos  
 ### *Does the universe endlessly spawn new regions, or is it a single finite whole?*  
 ### RTT Paradox Resilience Checker — Candidate File  
