@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_93_Arrow_of_Time_vs_Time_Symmetric_Laws_" src="https://github.com/user-attachments/assets/d94028b6-10c7-4d16-bd0a-82f54feafd17" />
+
 # 🧩 Paradox 93 — Arrow of Time vs. Time‑Symmetric Laws  
 ### *If the fundamental laws of physics are time‑reversible, why does the universe exhibit a clear direction of time?*  
 ### RTT Paradox Resilience Checker — Candidate File  
