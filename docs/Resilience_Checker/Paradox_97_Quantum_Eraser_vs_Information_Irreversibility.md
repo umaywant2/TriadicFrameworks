@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_97_Quantum_Eraser_vs_Information_Irreversibility_" src="https://github.com/user-attachments/assets/52f6f090-ec88-450a-ba23-a8d1c294f791" />
+
 # 🧩 Paradox 97 — Quantum Eraser vs. Information Irreversibility  
 ### *If quantum information can be “erased,” why does measurement produce irreversible outcomes?*  
 ### RTT Paradox Resilience Checker — Candidate File  
