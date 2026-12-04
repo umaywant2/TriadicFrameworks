@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_64_Eternal_Inflation_vs_Observable_Uniqueness_" src="https://github.com/user-attachments/assets/39d9715c-f244-46ed-afcc-c65c43d7c215" />
+
 # 🧩 Paradox 64 — Eternal Inflation vs. Observable Uniqueness  
 ### *If the multiverse produces infinitely many universes, why do we observe only one?*  
 ### RTT Paradox Resilience Checker — Candidate File  
