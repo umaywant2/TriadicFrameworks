@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_84_Quantum_State_Reduction_vs_Covariant_Dynamics_" src="https://github.com/user-attachments/assets/faa8f00b-e688-479e-9cf2-cab3d11a2994" />
+
 # 🧩 Paradox 84 — Quantum State Reduction vs. Covariant Dynamics  
 ### *If quantum states collapse instantaneously, how can physics remain Lorentz‑covariant?*  
 ### RTT Paradox Resilience Checker — Candidate File  
