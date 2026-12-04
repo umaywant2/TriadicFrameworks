@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_105_Simulation_Accuracy_vs_Physical_Fidelity_" src="https://github.com/user-attachments/assets/1d812f22-d98f-4461-8179-56995b8cf4d0" />
+
 # 🧩 Paradox 105 — Simulation Accuracy vs. Physical Fidelity  
 ### *If simulations can approximate physical systems arbitrarily well, why can’t they perfectly reproduce real‑world behavior?*  
 ### RTT Paradox Resilience Checker — Candidate File  
