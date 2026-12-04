@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_32_Boltzmann_Brain_" src="https://github.com/user-attachments/assets/de2a2e97-4685-41aa-b1ea-b38c8544d8fc" />
+
 # 🧩 Paradox 32 — Boltzmann Brain  
 ### *Entropy fluctuations, observer selection, and the instability of cosmological reasoning*  
 ### RTT Paradox Resilience Checker — Candidate File  
