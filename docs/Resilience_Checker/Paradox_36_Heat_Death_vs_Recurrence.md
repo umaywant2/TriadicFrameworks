@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_36_Heat_Death_vs_Recurrence_" src="https://github.com/user-attachments/assets/206d5f2f-a927-494a-b3c1-80f723d44707" />
+
 # 🧩 Paradox 36 — Heat Death vs. Recurrence  
 ### *Entropy maximization vs. eternal return in infinite dynamical systems*  
 ### RTT Paradox Resilience Checker — Candidate File  
