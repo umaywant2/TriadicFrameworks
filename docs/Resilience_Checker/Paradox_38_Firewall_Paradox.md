@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_38_Firewall_Paradox_" src="https://github.com/user-attachments/assets/ee5524da-a926-4a59-8a4c-a8458df10802" />
+
 # 🧩 Paradox 38 — The Firewall Paradox  
 ### *Unitarity, entanglement, and the fate of the event horizon*  
 ### RTT Paradox Resilience Checker — Candidate File  
