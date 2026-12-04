@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_67_Baryon_Asymmetry_vs_Symmetric_Laws_" src="https://github.com/user-attachments/assets/54b25ddb-4c4e-4cd6-901d-5c141bbb2dcc" />
+
 # 🧩 Paradox 67 — Baryon Asymmetry vs. Symmetric Laws  
 ### *Why does the universe contain matter at all if the laws of physics treat matter and antimatter almost identically?*  
 ### RTT Paradox Resilience Checker — Candidate File  
