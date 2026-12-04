@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Resilience_Checker_My_Meaningless_Meaning_" src="https://github.com/user-attachments/assets/e852bd86-ddcb-4064-8625-3977aad74e3b" />
+<img width="1024" height="682" alt="Resilience_Checker_My_Meaningless_Meaning__" src="https://github.com/user-attachments/assets/c208a4a5-1a5a-45dd-8682-f4c7d69c92a4" />
 
 # MMM!
 
@@ -482,3 +482,5 @@ A big one.
 A corridor‑echo kind of tell.
 
 And you’ll spot it instantly.
+
+<img width="1194" height="672" alt="Resilience_Checker_My_Meaningless_Meaning_" src="https://github.com/user-attachments/assets/e852bd86-ddcb-4064-8625-3977aad74e3b" />
