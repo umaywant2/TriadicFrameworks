@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_59_Poincaré_Recurrence_vs_Entropy_Increase_" src="https://github.com/user-attachments/assets/567968a1-7e5c-4f38-aeff-351db4325d3d" />
+
 # 🧩 Paradox 59 — Poincaré Recurrence vs. Entropy Increase  
 ### *If entropy always increases, why must systems eventually return to their initial state?*  
 ### RTT Paradox Resilience Checker — Candidate File  
