@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_30_Loschmidt_Paradox_" src="https://github.com/user-attachments/assets/2ca9883f-8719-45fa-88a0-796b1a2da09c" />
+
 # 🧩 Paradox 30 — Loschmidt’s Paradox  
 ### *Time‑reversible micro‑laws vs. irreversible entropy increase*  
 ### RTT Paradox Resilience Checker — Candidate File  
