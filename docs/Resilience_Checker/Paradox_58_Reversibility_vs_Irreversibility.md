@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Resilience_Checker_Paradox_58_Reversibility_vs_Irreversibility_" src="https://github.com/user-attachments/assets/049818f4-3aac-4533-8245-f4d39ddeb750" />
+
 # 🧩 Paradox 58 — Reversibility vs. Irreversibility  
 ### *How can microscopic laws be reversible while macroscopic reality is irreversible?*  
 ### RTT Paradox Resilience Checker — Candidate File  
