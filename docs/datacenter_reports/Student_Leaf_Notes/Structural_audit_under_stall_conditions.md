@@ -1,5 +1,7 @@
 <img width="1024" height="682" alt="datacenter_reports_Student_Leaf_Notes_Structural_audit_under_stall_conditions_" src="https://github.com/user-attachments/assets/e0ca9118-0dae-45dc-b44c-1b3e2fa8fc8d" />
 
+- [`Structural_audit_under_stall_conditions.json`](Structural_audit_under_stall_conditions.json) — Agentic module schema role assignments
+
 # Structural audit under stall conditions
 12/05/2026 - 3 responses
 
@@ -539,6 +541,13 @@ The central research question becomes:
 That is not simply an AI-bubble question.
 
 It is a question of **temporal coherence, financial resilience, reversibility, and regime survival.**
+
+---
+
+<img width="1024" height="682" alt="datacenter_reports_Student_Leaf_Notes_Structural_audit_under_stall_conditions_loss_waterfall_" src="https://github.com/user-attachments/assets/7e8a9896-942a-45d8-9fb7-d31e3e69154d" />
+
+
+--
 
 > 
 > Bonus question to Copilot: *"I know this isn't fair to ask like an imagined CEO senate hearing, if we were to examine the newer AI companies actuals...those w/o a Microsoft business history/experience...did the newer AI companies bend the banking rules around regulatory capital and liquidity requirements?"*
