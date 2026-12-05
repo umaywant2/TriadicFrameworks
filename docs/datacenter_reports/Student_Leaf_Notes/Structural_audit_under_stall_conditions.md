@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="datacenter_reports_Student_Leaf_Notes_Structural_audit_under_stall_conditions_" src="https://github.com/user-attachments/assets/e0ca9118-0dae-45dc-b44c-1b3e2fa8fc8d" />
+
 # Structural audit under stall conditions
 12/05/2026 - 3 responses
 
