@@ -24,7 +24,28 @@
   "ai.navigation": {
     "front_door": "docs/datacenter_reports/README.md",
     "regional_index": "docs/datacenter_reports/REGIONAL_INDEX.md",
-    "template": "docs/datacenter_reports/_TEMPLATE_Datacenter_Report.md"
+    "template": "docs/datacenter_reports/_TEMPLATE_Datacenter_Report.md",
+    "student_leaf_notes": [
+      {
+        "id": "structural-audit-under-stall-conditions",
+        "title": "Structural Audit Under Stall Conditions",
+        "path": "docs/datacenter_reports/Student_Leaf_Notes/Structural_audit_under_stall_conditions.json",
+        "document_type": "student_leaf_note",
+        "status": "complete",
+        "method": "before-perturbation-after-regime-change",
+        "modules": [
+          "Datacenter Reports",
+          "Inverted Economics"
+        ],
+        "topics": [
+          "AI and datacenter expansion",
+          "stall conditions",
+          "temporal coherence",
+          "loss absorption",
+          "financial firewalls"
+        ]
+      }
+    ]
   },
 
   "ai.visual_identity": {
