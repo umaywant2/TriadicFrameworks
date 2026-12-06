@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_018_mythmatical_university_charter_" src="https://github.com/user-attachments/assets/e128bc12-00ee-4086-9f68-97288b7da77e" />
+
 # 📜 **RFC‑018 — Mythmatical University Charter**  
 *RefId: turn0browsertab1*  
 **Status:** Drafted  
