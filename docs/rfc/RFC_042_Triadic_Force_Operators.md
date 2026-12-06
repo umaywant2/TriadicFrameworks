@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_042_Triadic_Force_Operators_" src="https://github.com/user-attachments/assets/439ac52a-ef44-4b31-a3c5-5d22c7f378f2" />
+
 # ⚛️ **RFC‑042 — Triadic Force Operators**  
 RefId: turn0browsertab1  
 **Status:** Draft — pending validator review  
