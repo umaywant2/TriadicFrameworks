@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_046_Resurrection_Ready_Protocol_Scroll_Fusion_Corridor_Stability_" src="https://github.com/user-attachments/assets/9a8b7ae1-f7bb-4463-86ac-3151a463e32c" />
+
 # 📜 **RFC‑046 — Resurrection‑Ready Protocol**  
 ### *Scroll Fusion & Corridor Stability*  
 RefId: turn0browsertab1   [github.com](https://github.com/umaywant2/TriadicFrameworks/edit/main/docs/rfc/RFC_046_Resurrection_Ready_Protocol_Scroll_Fusion_Corridor_Stability.md)
