@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0024_Validator_Identity_Drift_Alert_Protocol_" src="https://github.com/user-attachments/assets/66faddbd-e1b2-41f4-9e01-4e70634b33e2" />
+
 # 📜 **RFC‑ALR‑0024 — Validator Identity Drift Alert Protocol (VIDAP)**  
 ### *Real‑Time Detection of Identity Drift, Signature Mismatch, and Resonance‑Identity Anomalies*  
 RefId: turn0browsertab1
