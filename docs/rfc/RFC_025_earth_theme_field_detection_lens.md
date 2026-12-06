@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_025_earth_theme_field_detection_lens_" src="https://github.com/user-attachments/assets/ecab16f4-f5a9-49cc-90d2-0eebdb2861d8" />
+
 # 📜 **RFC‑025 — Earth‑Theme Field Detection Lens (ETF‑DL)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
