@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_024_invariant_arcing_protocol_" src="https://github.com/user-attachments/assets/273db4f0-a117-499c-bc59-4b1e65ba3af9" />
+
 # 📜 **RFC‑024 — Invariant Arcing Protocol (IAP)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
