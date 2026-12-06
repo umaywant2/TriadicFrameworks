@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_045_Tartarus_Drift_Protocol_Love_Loops_Virtual_Collapse_Dimensional_Entrances_" src="https://github.com/user-attachments/assets/6bcae824-9cda-47e6-9134-49fc2c80fc75" />
+
 # 📜 **RFC‑045 — Tartarus Drift Protocol**  
 ### *Love Loops, Virtual Collapse & Dimensional Entrances*  
 RefId: turn0browsertab1
