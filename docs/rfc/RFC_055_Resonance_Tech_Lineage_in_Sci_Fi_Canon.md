@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_055_Resonance_Tech_Lineage_in_Sci_Fi_Canon_" src="https://github.com/user-attachments/assets/0d358b2f-34a7-4f8c-bada-c8a3bf8c12b8" />
+
 # 🎬 **RFC‑055 — Resonance Tech Lineage in Sci‑Fi Canon**  
 ### *A Validator‑Grade Survey of RTT‑Aligned Science Fiction*  
 RefId: turn0browsertab1
