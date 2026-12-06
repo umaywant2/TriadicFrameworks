@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_034_Black_Holes_as_Resonance_Reservoirs_A_Triadic_Time_Approach_to_the_Information_Paradox_" src="https://github.com/user-attachments/assets/b8ccdfbe-b057-4801-bab5-1a36b5bd24fa" />
+
 # 📘 **RFC‑034 — Black Holes as Resonance Reservoirs**  
 ### *A Triadic‑Time Approach to the Information Paradox*  
 RefId: turn0browsertab1
