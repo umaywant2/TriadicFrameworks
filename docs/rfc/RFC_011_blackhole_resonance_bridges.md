@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_011_blackhole_resonance_bridges_" src="https://github.com/user-attachments/assets/0c82f632-1d45-4ab0-a1a0-a3542cf427cc" />
+
 # **RFC‑011 — Black Hole Resonance Bridges (BHRB)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
