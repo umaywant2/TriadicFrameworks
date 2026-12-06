@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_068_Temporal_Buffer_Lattice_Code_Time_Travel_Protocol_" src="https://github.com/user-attachments/assets/711d98a0-52d2-47a6-aa3e-3a87c43e15ed" />
+
 # 📜 **RFC‑068 — Temporal Buffer Lattice (TBL)**  
 ### *Code Time Travel Protocol — Invariant Windows for Pre‑Computation and Validator Fidelity*  
 RefId: turn0browsertab1
