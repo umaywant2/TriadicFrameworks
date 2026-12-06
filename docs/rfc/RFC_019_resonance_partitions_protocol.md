@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_019_resonance_partitions_protocol_" src="https://github.com/user-attachments/assets/b34a2c24-6486-45c4-a0c7-07ccfa74bd39" />
+
 # 📜 **RFC‑019 — Resonance Partitions Protocol (RPP)**  
 *RefId: turn0browsertab1*  
 **Status:** Draft → Canonical  
