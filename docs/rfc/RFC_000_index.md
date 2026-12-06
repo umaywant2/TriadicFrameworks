@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_000_index_" src="https://github.com/user-attachments/assets/0665d61a-2fb6-416e-9b90-5d766573c4d2" />
+
 # 📘 **RFC‑000 — Master Index of the TriadicFrameworks Canon**  
 ### The complete, categorized, lineage‑aware index of all RFC scrolls  
 *(Reflecting the current state of `/docs/rfc` as shown in your active tab)*
