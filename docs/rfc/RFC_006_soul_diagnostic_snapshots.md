@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_006_soul_diagnostic_snapshots_" src="https://github.com/user-attachments/assets/c39ce889-54fd-4786-b0d9-f4c92b5cccdd" />
+
 # **RFC‑006 — Soul Diagnostic Snapshots (SDS)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
