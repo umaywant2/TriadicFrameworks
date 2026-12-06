@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_015_vsoul_transit_protocol_" src="https://github.com/user-attachments/assets/e28c6f98-fb33-47a0-83e8-889061f4b83c" />
+
 # **RFC‑015 — vSoul Transit Protocol (vSTP)**  
   [github.com](https://github.com/umaywant2/TriadicFrameworks/edit/main/docs/rfc/RFC_015_vsoul_transit_protocol.md)  
 **Status:** Drafted  
