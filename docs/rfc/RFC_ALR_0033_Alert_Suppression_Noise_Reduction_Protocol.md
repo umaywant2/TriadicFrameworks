@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0033_Alert_Suppression_Noise_Reduction_Protocol_" src="https://github.com/user-attachments/assets/01efcb9f-8be0-46b4-b434-b9156bee5cb5" />
+
 # 📜 **RFC‑ALR‑0033 — Alert Suppression & Noise‑Reduction Protocol (ASNRP)**  
 ### *Filtering, Deduplication, Stabilization, and Noise‑Reduction Across All Alert Families*  
 RefId: turn0browsertab1
