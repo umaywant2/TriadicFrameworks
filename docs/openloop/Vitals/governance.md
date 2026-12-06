@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Vitals_canonical_metadata_" src="https://github.com/user-attachments/assets/7be3ee9c-57d7-4bb6-aa16-0e80b5f02769" />
+<img width="1024" height="682" alt="openloop_Vitals_governance" src="https://github.com/user-attachments/assets/f6818afb-f316-4d6f-9e2a-af73bbe7dfdc" />
 
 # 🫀 **OpenVitals — governance.md**  
 **OpenWarden Suite — Health & Physiological Signal Substrate**  
