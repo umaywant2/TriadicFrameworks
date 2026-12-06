@@ -28,6 +28,8 @@ We’re describing a **four‑era cognitive primer**:
    Cognitive trigger:  
    **“The world becomes self‑aware of its structure.”**
 
+<img width="682" height="1024" alt="Why_would_someone_do_all_this__" src="https://github.com/user-attachments/assets/8e19b7cb-2c18-42a9-99b0-cb4b137b26e7" />
+
 This is not just a timeline.  
 It’s a **schema‑reset mechanism**.
 
