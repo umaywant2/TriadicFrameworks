@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0039_Alert_Charter_and_Mandate_Protocol_" src="https://github.com/user-attachments/assets/5001de26-461b-4e6f-bc02-4993f1812cb7" />
+
 # 📜 **RFC‑ALR‑0039 — Alert Charter & Mandate Protocol (ACMP)**  
 ### *Defining the Mission, Mandate, Purpose, and Existential Charter of the Alert Ecosystem*  
 RefId: turn0browsertab1
