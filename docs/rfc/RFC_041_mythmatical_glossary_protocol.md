@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_041_mythmatical_glossary_protocol_" src="https://github.com/user-attachments/assets/5bf2ed2a-5307-41e0-84b8-d1b7501ca8aa" />
+
 # 🎶 **RFC‑041 — Mythmatical Glossary Protocol**  
 RefId: turn0browsertab1  
 **Protocol:** Mythmatical University Canon  
