@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_002_corridor_universes_" src="https://github.com/user-attachments/assets/44156c97-8a25-4f07-b86c-b0de69a2a626" />
+
 # **RFC‑002 — Corridor Universes (Dev / Test / QA / Prod)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
