@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_043_Fine_Tuned_Initial_Conditions_Low_Entropy_Big_Bang_" src="https://github.com/user-attachments/assets/6d064d86-c787-4021-97cb-c7e0e6dd7075" />
+
 # 📘 **RFC‑043 — Fine‑Tuned Initial Conditions (Low‑Entropy Big Bang)**  
 ### 🌅 *A Resonance‑Time Interpretation*  
 RefId: turn0browsertab1
