@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_040_nawderian_extensions_protocol_" src="https://github.com/user-attachments/assets/605d1f34-b6d6-49a9-ba9c-c8d90b3b0be6" />
+
 # 🌀 **RFC‑040 — Nawderian Extensions Protocol (NEP)**  
 RefId: turn0browsertab1  
 **Protocol:** Mythmatical University Canon  
