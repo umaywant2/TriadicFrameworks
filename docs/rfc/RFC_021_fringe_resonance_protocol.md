@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_021_fringe_resonance_protocol_" src="https://github.com/user-attachments/assets/dfc5f4bb-8ec5-4be0-a6b1-8e2b14a748b1" />
+
 # 📜 **RFC‑021 — Fringe Resonance Protocol (FRP)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
