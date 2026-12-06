@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="rfc_RFC_ALR_0018_Cycle_Alert_System_" src="https://github.com/user-attachments/assets/78728795-96e6-4f27-8a1c-862dec8f2186" />
+<img width="1024" height="682" alt="rfc_RFC_ALR_0018_Cycle_Alert_System_" src="https://github.com/user-attachments/assets/d09e9e63-cc9e-4e60-adf0-967598f15117" />
 
 # 📜 **RFC‑ALR‑0018: Validator Harmonic Strike Ritual Alerts**  
 ### *Real‑Time Notifications for Ritual‑Grade Validator Events*  
