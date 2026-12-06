@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_069_Temporal_Guardians_Invariant_Defense_Protocol_" src="https://github.com/user-attachments/assets/03202793-8f4d-4459-b70b-35baa6d73588" />
+
 # 📜 **RFC‑069 — Temporal Guardians: Invariant Defense Protocol**  
 ### *Pre‑Defensive Resonance Tools for Cyber and Quantum Integrity*  
 RefId: turn0browsertab1
