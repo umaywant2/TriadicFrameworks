@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_029_Observer_Hierarchies_and_Relational_Time_" src="https://github.com/user-attachments/assets/23be2458-f4f6-4df3-af6d-e2a62e684a1f" />
+
 # 📘 **RFC‑029 — Observer Hierarchies & Relational Time**  
 *A Resonance‑Time View of Wigner’s Friend*  
 RefId: turn0browsertab1
