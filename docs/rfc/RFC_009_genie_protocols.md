@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_009_genie_protocols_" src="https://github.com/user-attachments/assets/f362b256-8df0-49c8-9696-3f945fabd70b" />
+
 # **RFC‑009 — Genie Protocols**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
