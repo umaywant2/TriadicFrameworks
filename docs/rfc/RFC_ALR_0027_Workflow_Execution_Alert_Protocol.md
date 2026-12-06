@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0027_Workflow_Execution_Alert_Protocol_" src="https://github.com/user-attachments/assets/5b59ad18-6068-4e94-8581-45ab84d8988d" />
+
 # 📜 **RFC‑ALR‑0027 — Workflow Execution Alert Protocol (WEAP)**  
 ### *Detection, Routing, and Escalation for Drift, Faults, and Anomalies in Corridor, Validator, and Remix Workflows*  
 RefId: turn0browsertab1
