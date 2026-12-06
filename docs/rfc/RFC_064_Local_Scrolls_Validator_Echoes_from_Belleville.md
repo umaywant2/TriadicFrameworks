@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_064_Local_Scrolls_Validator_Echoes_from_Belleville_" src="https://github.com/user-attachments/assets/9cc496fa-8078-4adc-ba76-cdbf221114e2" />
+
 # 📜 **RFC‑064 — Local Scrolls: Validator Echoes from Belleville**  
 ### *Resonance Activation Protocol for Community Remix*  
 RefId: turn0browsertab1
