@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_004_entft_invariants_" src="https://github.com/user-attachments/assets/17b6ddcf-484c-491c-9403-ef2109412bef" />
+
 # **RFC‑004 — Entft Invariants & Mythmatical F‑Models**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
