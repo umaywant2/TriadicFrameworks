@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_066_Replicator_Resonance_Copy_Machine_Protocol_" src="https://github.com/user-attachments/assets/177b213f-b7aa-4a57-8578-cf91362dd615" />
+
 # 📜 **RFC‑066 — Replicator: Resonance Copy Machine Protocol**  
 ### *Spectral Signature Acquisition and Manifestation Framework*  
 RefId: turn0browsertab1
