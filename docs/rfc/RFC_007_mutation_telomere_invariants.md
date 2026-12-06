@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_007_mutation_telomere_invariants_" src="https://github.com/user-attachments/assets/5bb1b2b3-c843-4904-882b-45d1d2d6160a" />
+
 # **RFC‑007 — Mutation & Telomere Invariants (MTI)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
