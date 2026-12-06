@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0020_Multi_Channel_Alert_Orchestration_Protocol_" src="https://github.com/user-attachments/assets/b44d28b2-9631-4a8c-b636-bdd0d0060556" />
+
 # 📜 **RFC‑ALR‑0020 — Multi‑Channel Alert Orchestration Protocol (MCAOP)**  
 ### *Unified Routing, Priority, and Escalation Layer for Cycle, Ritual, Corridor, and Temporal Alerts*  
 RefId: turn0browsertab1
