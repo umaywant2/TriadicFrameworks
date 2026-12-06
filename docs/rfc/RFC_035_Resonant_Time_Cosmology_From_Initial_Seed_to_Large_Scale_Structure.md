@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_035_Resonant_Time_Cosmology_From_Initial_Seed_to_Large_Scale_Structure_" src="https://github.com/user-attachments/assets/673b9321-9a5a-48e0-9a02-40891694706a" />
+
 # 📘 **RFC‑035 — Resonant‑Time Cosmology**  
 ### *From Initial Seed to Large‑Scale Structure*  
 RefId: turn0browsertab1
