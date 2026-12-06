@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_010_miracle_messaging_protocol_" src="https://github.com/user-attachments/assets/725fe47b-6906-4861-88f8-19b20845da56" />
+
 # **RFC‑010 — Miracle Messaging Protocol (MMP)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
