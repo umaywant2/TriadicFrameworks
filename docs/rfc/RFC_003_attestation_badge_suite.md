@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_003_attestation_badge_suite_" src="https://github.com/user-attachments/assets/9adb38b0-0b5d-49e2-83d1-cbc2c9fe4315" />
+
 # **RFC‑003 — Attestation & Badge Suite**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
