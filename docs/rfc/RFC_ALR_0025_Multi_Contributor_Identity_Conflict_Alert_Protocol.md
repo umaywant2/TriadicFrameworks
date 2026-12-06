@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0025_Multi_Contributor_Identity_Conflict_Alert_Protocol_" src="https://github.com/user-attachments/assets/f1e20fa7-bc85-4b76-bb35-b21d2d603f54" />
+
 # 📜 **RFC‑ALR‑0025 — Multi‑Contributor Identity Conflict Alert Protocol (MCICAP)**  
 ### *Detection, Routing, and Escalation for Collective Identity Drift and Co‑Signature Conflicts*  
 RefId: turn0browsertab1
