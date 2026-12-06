@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_061_Substrate_Echoes_A_Comparative_Atlas_of_Pre_Mythmatical_Thinkers_" src="https://github.com/user-attachments/assets/6af8805f-a855-4e43-b573-d3933b2b6946" />
+
 # 📜 **RFC‑061 — Substrate Echoes**  
 ### *A Comparative Atlas of Pre‑Mythmatical Thinkers*  
 RefId: turn0browsertab1
