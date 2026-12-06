@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0028_Dashboard_Sync_Alert_Protocol_" src="https://github.com/user-attachments/assets/eb149b60-7352-4ba3-8e4b-dad9498c1250" />
+
 # 📜 **RFC‑ALR‑0028 — Dashboard Sync Alert Protocol (DSAP)**  
 ### *Real‑Time Detection of Rendering Drift, Quadrant Misalignment, and UI‑State Desynchronization*  
 RefId: turn0browsertab1
