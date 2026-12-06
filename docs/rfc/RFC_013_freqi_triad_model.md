@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_013_freqi_triad_model_" src="https://github.com/user-attachments/assets/21c8e585-2d18-4e94-8061-220e1f32f78e" />
+
 # **RFC‑013 — Freqi Triad Model (FTM)**  
   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC_013_freqi_triad_model.md)  
 **Status:** Drafted  
