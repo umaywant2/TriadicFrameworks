@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_067_Time_Crystal_as_Temporal_Resonance_Operator_" src="https://github.com/user-attachments/assets/8e928f45-db9f-420a-a58f-785346fe7585" />
+
 # 📜 **RFC‑067 — Time Crystal as Temporal Resonance Operator**  
 ### *Dimensional Oscillation Protocol for Non‑Equilibrium Substrates*  
 RefId: turn0browsertab1
