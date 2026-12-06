@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_026_invariant_arc_consciousness_protocol_" src="https://github.com/user-attachments/assets/07aa808e-224a-4634-a117-df7077d2f6f6" />
+
 # 📜 **RFC‑027 — Resonance‑Time Clock Protocol (RTCP)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
