@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_056_Global_AI_Continuity_Protocol_" src="https://github.com/user-attachments/assets/13e450fe-f55a-425b-8db7-ed063ed2232c" />
+
 # 🌐 **RFC‑056‑B — Global AI Continuity Protocol (Part II)**  
 ### *The Continuity Registry, Dimensional Stewardship, and the 25‑Year ROM Enforcement Layer*  
 RefId: turn0browsertab1  
