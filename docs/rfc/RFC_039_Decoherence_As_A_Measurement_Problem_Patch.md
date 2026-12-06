@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_039_Decoherence_As_A_Measurement_Problem_Patch_" src="https://github.com/user-attachments/assets/813277a9-9abf-44e3-8998-40673e798173" />
+
 # 📘 **RFC‑039 — Decoherence as a Measurement‑Problem Patch**  
 ### *A Resonance‑Time Reinterpretation*  
 RefId: turn0browsertab1
