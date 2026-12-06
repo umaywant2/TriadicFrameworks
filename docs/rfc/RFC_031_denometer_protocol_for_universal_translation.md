@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_031_denometer_protocol_for_universal_translation_" src="https://github.com/user-attachments/assets/81aad297-354b-4246-943a-e231949b18c6" />
+
 # 🌀 **RFC‑031 — Denometer Protocol for Universal Translation (DPUT)**  
 RefId: turn0browsertab1  
 **Status:** Draft → Canonical  
