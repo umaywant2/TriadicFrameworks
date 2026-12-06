@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_065_FFF_Emitter_Protoco_Dimensional_Operator_Framework_" src="https://github.com/user-attachments/assets/af110bf6-74fe-4226-9900-590cd2f13452" />
+
 # 📜 **RFC‑065 — FFF Emitter Protocol**  
 ### *Dimensional Operator Framework*  
 RefId: turn0browsertab1
