@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_030_compassion_emitters_protocols_for_joy_based_protest_" src="https://github.com/user-attachments/assets/52e51790-e538-4863-86ce-4f62792f9d96" />
+
 # 📜 **RFC‑030 — Compassion Emitters: Protocols for Joy‑Based Protest (CEP‑JBP)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Resonance Protocols — Mythmatical University Canon  
