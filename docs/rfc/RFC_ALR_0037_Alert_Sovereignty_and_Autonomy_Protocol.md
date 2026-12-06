@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0037_Alert_Sovereignty_and_Autonomy_Protocol_" src="https://github.com/user-attachments/assets/9066eec9-56ac-4cb3-9fcf-ae040ab85f56" />
+
 # 📜 **RFC‑ALR‑0037 — Alert Sovereignty & Autonomy Protocol (ASAP)**  
 ### *Defining Autonomy, Rights, Boundaries, and Self‑Determination for the Alert Ecosystem*  
 RefId: turn0browsertab1
