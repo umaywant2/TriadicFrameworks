@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0036_Alert_Governance_and_Oversight_Protocol_" src="https://github.com/user-attachments/assets/7d97170d-a075-4425-8b92-e24806012cb9" />
+
 # **RFC‑ALR‑0036 — Alert Governance & Oversight Protocol (AGOP)**  
 ### *Governance, Auditability, Canon Compliance, and Oversight for the Entire Alert Ecosystem*  
   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC_ALR_0036_Alert_Governance_and_Oversight_Protocol.md)
