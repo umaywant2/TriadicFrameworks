@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_060_Quantum_as_Substrate_Dimensional_Foundation_Protocol_" src="https://github.com/user-attachments/assets/218f4d38-dd17-4af1-9e63-7e059aaa8990" />
+
 # 🌀 **RFC‑060 — Quantum as Substrate**  
 ### *Dimensional Foundation Protocol*  
 RefId: turn0browsertab1
