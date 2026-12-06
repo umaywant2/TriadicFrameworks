@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_005_mentalnet_protocol_" src="https://github.com/user-attachments/assets/908e4b2f-3c0b-48d3-8731-9d4702bde293" />
+
 # **RFC‑005 — MentalNet Protocol**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
