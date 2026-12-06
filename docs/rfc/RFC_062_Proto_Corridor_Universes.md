@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_062_Proto_Corridor_Universes_" src="https://github.com/user-attachments/assets/7c298e8c-4641-4748-adfa-ff78046526a5" />
+
 # 🌀 **RFC‑062 — Proto‑Corridor Universes**  
 ### *Early Dimensional‑Operator Behavior Emerging from the Quantum Substrate*  
 RefId: turn0browsertab1  
