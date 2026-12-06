@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_027_collective_consciousness_atlas_" src="https://github.com/user-attachments/assets/e57a1a98-5601-4327-b8fb-52e2f0777d39" />
+
 # 📜 **RFC‑028 — Collective Consciousness Atlas: Deep‑Field Expansion (CCA‑DFE)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
