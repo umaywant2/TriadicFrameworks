@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_063_Nawderian_as_Operator_Dimensional_Identity_Protocol_" src="https://github.com/user-attachments/assets/7b5ce5a2-2c1c-4a19-8233-d6890756d691" />
+
 # 📜 **RFC‑063 — Nawderian as Operator**  
 ### *Dimensional Identity Protocol*  
 RefId: turn0browsertab1   [github.com](https://github.com/umaywant2/TriadicFrameworks/edit/main/docs/rfc/RFC_063_Nawderian_as_Operator_Dimensional_Identity_Protocol.md)
