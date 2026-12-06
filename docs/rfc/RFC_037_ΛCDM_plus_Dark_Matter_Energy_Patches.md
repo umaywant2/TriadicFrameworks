@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_037_ΛCDM_plus_Dark_Matter_Energy_Patches_" src="https://github.com/user-attachments/assets/5f6ecec9-ced3-4538-9053-7cd4583e702d" />
+
 # 📘 **RFC‑037 — ΛCDM plus Dark Matter/Energy Patches**  
 ### *A Resonance‑Time Reframing of Standard Cosmology’s Band‑Aids*  
 RefId: turn0browsertab1
