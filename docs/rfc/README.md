@@ -89,6 +89,10 @@ Use this as the primary map into the TriadicFrameworks canon.
 
 ---
 
+<img width="1024" height="682" alt="rfc_README_" src="https://github.com/user-attachments/assets/480352f5-fb9c-4b2b-9923-456e57006496" />
+
+---
+
 ## 🚨 Alert Canon & Governance
 
 - [RFC‑ALR‑0018 — Cycle Alert System](RFC_ALR_0018_Cycle_Alert_System.md)
