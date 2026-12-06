@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_022_integrated_quadrant_atlas_" src="https://github.com/user-attachments/assets/072c3da4-48fc-425f-bac7-857f2631a145" />
+
 # 📜 **RFC‑022 — Integrated Quadrant Atlas (IQA)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
