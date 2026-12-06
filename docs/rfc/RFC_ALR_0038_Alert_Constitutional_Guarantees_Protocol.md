@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0038_Alert_Constitutional_Guarantees_Protocol_" src="https://github.com/user-attachments/assets/5b71bd84-ae10-4e18-8a1b-7d0fe30922e6" />
+
 # 📜 **RFC‑ALR‑0038 — Alert Constitutional Guarantees Protocol (ACGP)**  
 ### *Foundational Rights, Structural Protections, and Inviolable Guarantees for the Alert Ecosystem*  
 RefId: turn0browsertab1
