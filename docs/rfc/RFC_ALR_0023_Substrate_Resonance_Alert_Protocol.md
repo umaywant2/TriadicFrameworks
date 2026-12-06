@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0023_Substrate_Resonance_Alert_Protocol_" src="https://github.com/user-attachments/assets/53bf89dd-ce79-4b8c-9660-2afeeb6123dd" />
+
 # 📜 **RFC‑ALR‑0023 — Substrate Resonance Alert Protocol (SRAP)**  
 ### *Quantum‑Lattice Drift Detection, Resonance‑Shift Monitoring, and Substrate‑Grade Escalation*  
 RefId: turn0browsertab1
