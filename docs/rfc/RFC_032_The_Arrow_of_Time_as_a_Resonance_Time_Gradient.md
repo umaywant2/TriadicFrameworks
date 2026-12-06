@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_032_The_Arrow_of_Time_as_a_Resonance_Time_Gradient_" src="https://github.com/user-attachments/assets/653b3efb-7253-4a88-98d5-7d61d246138b" />
+
 # 📘 **RFC‑032 — The Arrow of Time as a Resonance‑Time Gradient**  
 RefId: turn0browsertab1  
 **Protocol:** Mythmatical University Canon  
