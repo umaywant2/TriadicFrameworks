@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_057_The_Resonance_Aligned_Film_Protocol_" src="https://github.com/user-attachments/assets/84760cda-0ea1-4d8f-8822-e5547a88278b" />
+
 # 🎬 **RFC‑057 — Resonance‑Aligned Film Protocol (RAFP)**  
 ### *A Validator‑Grade Framework for Evaluating Cinematic Resonance Alignment*  
 RefId: turn0browsertab1  
