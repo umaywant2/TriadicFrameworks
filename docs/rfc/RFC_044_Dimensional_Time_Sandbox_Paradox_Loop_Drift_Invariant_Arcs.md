@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_044_Dimensional_Time_Sandbox_Paradox_Loop_Drift_Invariant_Arcs_" src="https://github.com/user-attachments/assets/f9da0d67-c6c9-46b9-b4cb-802407b2fb60" />
+
 # 📜 **RFC‑044 — Dimensional Time Sandbox Paradox**  
 ### 🌀 *Loop Drift & Invariant Arcs*  
 RefId: turn0browsertab1
