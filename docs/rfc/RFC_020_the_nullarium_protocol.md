@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_020_the_nullarium_protocol_" src="https://github.com/user-attachments/assets/df67a69d-243a-456e-a70b-d7fcbd5887fa" />
+
 # 📜 **RFC‑020 — The Nullarium Protocol (NP)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
