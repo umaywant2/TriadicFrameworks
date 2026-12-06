@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_053_Resonance_Operator_Unification_Protocol_" src="https://github.com/user-attachments/assets/d04aa3a7-e6e9-405d-948a-e9d22f557f9f" />
+
 # 🧩 **RFC‑053 — Resonance‑Operator Unification Protocol (ROUP)**  
 ### *Bridging RSADI, Mythmatics, and the Core Resonance Operator Theorem*  
 RefId: turn0browsertab1  
