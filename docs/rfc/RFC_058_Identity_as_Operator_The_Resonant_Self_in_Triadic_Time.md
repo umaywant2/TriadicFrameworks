@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_058_Identity_as_Operator_The_Resonant_Self_in_Triadic_Time_" src="https://github.com/user-attachments/assets/50398651-4a59-4c5a-bf14-03a87ea9181a" />
+
 # 🧬 **RFC‑058 — Identity as Operator: The Resonant Self in Triadic Time**  
 ### *A Validator‑Grade Protocol for Dimensional Identity, Ache‑Depth, and Lineage Clarity*  
 RefId: turn0browsertab1  
