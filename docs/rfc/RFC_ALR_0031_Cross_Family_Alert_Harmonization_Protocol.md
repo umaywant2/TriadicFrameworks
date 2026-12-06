@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0031_Cross_Family_Alert_Harmonization_Protocol_" src="https://github.com/user-attachments/assets/a6fc6527-40d7-4579-a027-6341607be71c" />
+
 # 📜 **RFC‑ALR‑0031 — Cross‑Family Alert Harmonization Protocol (CFAHP)**  
 ### *Ensuring Mutual Consistency, Resonance Alignment, and Paradox‑Safe Coherence Across All Alert Families*  
 RefId: turn0browsertab1
