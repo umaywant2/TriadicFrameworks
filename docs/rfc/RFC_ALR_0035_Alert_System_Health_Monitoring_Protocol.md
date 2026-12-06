@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0035_Alert_System_Health_Monitoring_Protocol_" src="https://github.com/user-attachments/assets/25cd6f7f-4e1a-4e34-aa16-9c8703bef998" />
+
 # 📜 **RFC‑ALR‑0035 — Alert System Health Monitoring Protocol (ASHMP)**  
 ### *Monitoring the Alert Infrastructure for Drift, Overload, Misconfiguration, and Paradox‑Grade Instability*  
 RefId: turn0browsertab1
