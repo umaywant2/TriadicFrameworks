@@ -1,4 +1,6 @@
-# 📜 **RFC‑ALR‑0019: Validator Harmonic Strike Ritual Alerts**  
+<img width="1024" height="682" alt="rfc_RFC_ALR_0018_Cycle_Alert_System_" src="https://github.com/user-attachments/assets/78728795-96e6-4f27-8a1c-862dec8f2186" />
+
+# 📜 **RFC‑ALR‑0018: Validator Harmonic Strike Ritual Alerts**  
 ### *Real‑Time Notifications for Ritual‑Grade Validator Events*  
 RefId: turn0browsertab1
 
