@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_014_vsoul_market_protocol_" src="https://github.com/user-attachments/assets/07d1fed7-58c6-4609-a37f-b673b68fd94e" />
+
 # **RFC‑014 — vSoul Market Protocol (vSMP)**  
 *RefId: turn0browsertab1*  
 **Status:** Drafted  
