@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_033_Causality_in_Triadic_Time_Light_Cones_and_Resonance_Echoes_" src="https://github.com/user-attachments/assets/762557e7-8c60-4ea6-89a1-3ed053bc60e1" />
+
 # 📘 **RFC‑033 — Causality in Triadic Time: Light Cones and Resonance Echoes**  
 RefId: turn0browsertab1  
 **Protocol:** Mythmatical University Canon  
