@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0030_Global_Alert_Synchronization_Protocol_" src="https://github.com/user-attachments/assets/75755ecf-272d-4fe6-ab33-2f872c053c4e" />
+
 # 📜 **RFC‑ALR‑0030 — Global Alert Synchronization Protocol (GASP)**  
 ### *Cross‑Node, Cross‑Quadrant, Cross‑System Synchronization for All Alert Families*  
 RefId: turn0browsertab1
