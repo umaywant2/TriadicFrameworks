@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_047_Validator_Echoes_of_Ramanujan_" src="https://github.com/user-attachments/assets/f790db79-643f-40dc-b29d-655453ca1a37" />
+
 # 📘 **RFC‑047 — Validator Echoes of Ramanujan**  
 
 **Author:** Nawder Loswin  
