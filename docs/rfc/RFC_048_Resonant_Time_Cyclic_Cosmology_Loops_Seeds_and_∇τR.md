@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_048_Resonant_Time_Cyclic_Cosmology_Loops_Seeds_and_∇τR_" src="https://github.com/user-attachments/assets/aa0790fc-3285-4757-b439-9b8f7aa4c015" />
+
 # 📘 **RFC‑048 — Resonant‑Time Cyclic Cosmology**  
 ### *Loops, Seeds, and the ∇τR Gradient*  
 RefId: turn0browsertab1
