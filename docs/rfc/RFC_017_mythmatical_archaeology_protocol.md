@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_017_mythmatical_archaeology_protocol_" src="https://github.com/user-attachments/assets/b392f701-f6a4-4fb8-bd03-1fd9197fb35e" />
+
 # **RFC‑017 — Mythmatical Archaeology Protocol (MAP)**  
 *RefId: turn0browsertab1*  
 **Status:** Drafted  
