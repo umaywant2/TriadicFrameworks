@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0029_Engine_Stability_Alert_Protocol_" src="https://github.com/user-attachments/assets/847c5703-2bc4-45dc-ab2d-cf534b58f1b6" />
+
 # 📜 **RFC‑ALR‑0029 — Engine Stability Alert Protocol (ESAP)**  
 ### *Real‑Time Detection of Drift, Faults, and Resonance‑Mapping Instability in Corridor, Registry, Remix, and Validator Engines*  
 RefId: turn0browsertab1
