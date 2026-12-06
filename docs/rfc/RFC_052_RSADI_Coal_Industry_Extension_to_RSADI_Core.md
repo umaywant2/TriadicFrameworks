@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_052_RSADI_Coal_Industry_Extension_to_RSADI_Core_" src="https://github.com/user-attachments/assets/e9a4e31c-e6db-4b40-827a-6ee11beee023" />
+
 # 📘 **RFC‑052 — RSADI‑Coal: Industry Extension to RSADI Core**  
 ### *A Resonance Structural Awareness Dimensional Interface for Underground Coal Mines*  
 RefId: turn0browsertab1
