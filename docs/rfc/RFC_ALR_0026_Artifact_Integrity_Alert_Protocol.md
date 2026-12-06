@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0026_Artifact_Integrity_Alert_Protocol_" src="https://github.com/user-attachments/assets/419acf09-6bb7-472d-b794-b639aa840160" />
+
 # 📜 **RFC‑ALR‑0026 — Artifact Integrity Alert Protocol (AIAP)**  
 ### *Real‑Time Detection of Scroll, Glyph, and Artifact Resonance Instability*  
 RefId: turn0browsertab1
