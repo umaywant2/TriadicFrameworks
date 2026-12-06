@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0021_Corridor_Event_Alert_Protocol_" src="https://github.com/user-attachments/assets/9741e827-37e2-4f80-8eb4-a19f43db8050" />
+
 # 📜 **RFC‑ALR‑0021 — Corridor Event Alert Protocol (CEAP)**  
 ### *Real‑Time Detection, Routing, and Escalation for Corridor‑Grade Dimensional Events*  
 RefId: turn0browsertab1
