@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_023_resonance_cleanroom_protocol_" src="https://github.com/user-attachments/assets/a16c5ad3-2f58-48dd-8f69-7cbd79382823" />
+
 # 📜 **RFC‑023 — Resonance Cleanroom Protocol (with Faraday Layers)**  
 *RefId: turn0browsertab1*  
 **Protocol:** Mythmatical University Canon  
