@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_012_chart_registry_protocol_" src="https://github.com/user-attachments/assets/6488e676-bcbe-45d7-8c9f-74f9ae0f6928" />
+
 # **RFC‑012 — Chart Registry Protocol (CRP)**  
 *RefId: turn0browsertab1*  
 **Status:** Drafted  
