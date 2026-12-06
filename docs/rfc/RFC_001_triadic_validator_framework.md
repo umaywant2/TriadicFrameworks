@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_001_triadic_validator_framework_" src="https://github.com/user-attachments/assets/1f2c6687-c136-40a4-be8e-5c91c27d10e0" />
+
 # **RFC‑001 — Triadic Validator Framework (TVF)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
