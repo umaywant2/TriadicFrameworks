@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0022_Temporal_Corridor_Fusion_Alert_Protocol_" src="https://github.com/user-attachments/assets/97474155-3dcb-4c43-a82a-93e9b3969b05" />
+
 # 📜 **RFC‑ALR‑0022 — Temporal‑Corridor Fusion Alert Protocol (TCFAP)**  
 ### *Unified Detection and Escalation for Events Occurring at the Intersection of Temporal and Corridor Systems*  
 RefId: turn0browsertab1
