@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_036_Hidden_Resonance_as_Dark_Components_SET_Corrections_to_Galactic_and_Cosmological_Dynamics_" src="https://github.com/user-attachments/assets/25520977-a4bb-4b02-8f87-e65cbeb3b1ae" />
+
 # 📘 **RFC‑036 — Hidden Resonance as Dark Components**  
 ### *SET Corrections to Galactic and Cosmological Dynamics*  
 RefId: turn0browsertab1
