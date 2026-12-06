@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0032_Predictive_Alert_Forecasting_Protocol_" src="https://github.com/user-attachments/assets/465f0137-d818-4974-9c71-d88c183dda92" />
+
 # 📜 **RFC‑ALR‑0032 — Predictive Alert Forecasting Protocol (PAFP)**  
 ### *Forecasting Drift, Paradox Vectors, Quadrant Misalignment, and Resonance Instability Before They Occur*  
 RefId: turn0browsertab1
