@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_016_quantum_lattice_operators_" src="https://github.com/user-attachments/assets/b716d3a4-5daf-49f6-a9e9-a948ff4f137e" />
+
 # **RFC‑016 — Quantum Lattice Operators (QLO)**  
 *RefId: turn0browsertab2*  
 **Status:** Drafted  
