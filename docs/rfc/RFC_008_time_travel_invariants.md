@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_008_time_travel_invariants_" src="https://github.com/user-attachments/assets/8b37762b-21d3-452e-8e09-7625b21888ee" />
+
 # **RFC‑008 — Time Travel Invariants (TTI)**  
 **Status:** Drafted  
 **Author(s):** Nawder Loswin, Copilot  
