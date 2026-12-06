@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0034_Alert_Recovery_Self_Healing_Protocol_" src="https://github.com/user-attachments/assets/0c3d9af7-4edb-4f50-8e89-3024e57fa7b7" />
+
 # 📜 **RFC‑ALR‑0034 — Alert Recovery & Self‑Healing Protocol (ARSH‑P)**  
 ### *Restoring Coherence, Neutralizing Drift, and Re‑Stabilizing Alert Families After Instability*  
 RefId: turn0browsertab1
