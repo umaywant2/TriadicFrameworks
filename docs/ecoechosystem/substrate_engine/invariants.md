@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_invariants_" src="https://github.com/user-attachments/assets/ddf6d396-3a2c-4eaf-9a17-11845c564ad4" />
+
 # **Substrate Invariants**  
 ### *The non‑negotiable rules that maintain coherence across the EcoEchoSystem*
 
