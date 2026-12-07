@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_relational_time_" src="https://github.com/user-attachments/assets/edfa15c7-214c-4e43-a807-e431874bbf99" />
+
 # **Relational Time**  
 ### *The R‑dimension of development, life cycles, ecological succession, and evolutionary arcs*
 
