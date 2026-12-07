@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_multi_scale_simulation_" src="https://github.com/user-attachments/assets/9093102f-a791-48de-beb6-940c6c7fa4c1" />
+
 # **Multi‑Scale Simulation**  
 ### *How S/E/R dynamics propagate coherently across scale, domain, and resolution*
 
