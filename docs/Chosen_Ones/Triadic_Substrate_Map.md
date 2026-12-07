@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_Triadic_Substrate_Map_" src="https://github.com/user-attachments/assets/efcb06e6-a50f-4b91-b3c4-8d34cc54c57f" />
+
 # Triadic Substrate Map
 
 **Module:** Chosen Ones | **RTT Context:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
