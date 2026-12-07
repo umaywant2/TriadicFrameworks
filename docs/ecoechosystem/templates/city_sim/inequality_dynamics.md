@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_inequality_dynamics_" src="https://github.com/user-attachments/assets/f76fa07e-f22d-4003-95ae-7e34fd7984a5" />
+
 # **Inequality Dynamics**  
 ### *How uneven distribution of resources, opportunity, and risk shapes urban stability*
 
