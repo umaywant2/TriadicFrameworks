@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_QEB_0006_Arc_Dynamics_Note_" src="https://github.com/user-attachments/assets/45210907-caa0-4f7f-9267-09fb1dc12557" />
+
 # **RFC‑QEB‑0006 — Arc Dynamics Note**  
 ### *Resonance‑Time Transitional Mechanics Between Dimensional Rings*  
 RefId: turn0browsertab1   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC_QEB_0006_Arc_Dynamics_Note.md)
