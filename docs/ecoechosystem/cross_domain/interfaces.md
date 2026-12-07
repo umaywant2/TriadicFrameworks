@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_interfaces_" src="https://github.com/user-attachments/assets/2446e0dd-b879-40c5-be46-3182581274de" />
+
 # **Cross‑Domain Interfaces**  
 ### *Explicit coupling channels that allow S/E/R dynamics to flow between domains*
 
