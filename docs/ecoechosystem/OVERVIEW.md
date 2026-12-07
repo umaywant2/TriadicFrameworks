@@ -1,4 +1,4 @@
-<img width="682" height="682" alt="rtt_ecoechosystem_module" src="https://github.com/user-attachments/assets/7540b0ad-5dba-400a-baca-2f496fca0bd0" />
+<img width="836" height="836" alt="ecoechosystem_OVERVIEW_" src="https://github.com/user-attachments/assets/010dfea7-2ee8-4719-bcc8-0012442c8c19" />
 
 # **EcoEchoSystem — Overview**  
 *A substrate‑aligned, cross‑domain simulation environment*
@@ -135,3 +135,5 @@ It is both a **sandbox** and a **framework**.
 ## **Status**
 This project is under active development.  
 Modules and templates will be filled in iteratively as the substrate stabilizes.
+
+<img width="682" height="682" alt="rtt_ecoechosystem_module" src="https://github.com/user-attachments/assets/7540b0ad-5dba-400a-baca-2f496fca0bd0" />
