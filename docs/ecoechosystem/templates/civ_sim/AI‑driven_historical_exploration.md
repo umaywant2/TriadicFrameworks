@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_AI_driven_historical_exploration_" src="https://github.com/user-attachments/assets/48c24e33-0bd4-4e3b-947f-227d223fc1bb" />
+
 # **AI‑Driven Historical Exploration**  
 ### *Using AI to traverse, interrogate, and illuminate historical possibility space*
 
