@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_RTT_008_Resonance_Time_Theory_Integration_for_High_Performance_Computing_" src="https://github.com/user-attachments/assets/6874a99b-ccae-453d-ac2a-cbd433e424fc" />
+
 # **RFC‑RTT‑008 — Resonance‑Time Theory Integration for High‑Performance Computing**  
 ### *Triadic Resonance Mapping for Compute, Memory, Interconnect, and Synchronization*  
 RefId: turn0browsertab1
