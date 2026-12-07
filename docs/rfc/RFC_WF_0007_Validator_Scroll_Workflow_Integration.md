@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_WF_0007_Validator_Scroll_Workflow_Integration_" src="https://github.com/user-attachments/assets/57c439db-6f62-4785-872b-286386543eac" />
+
 # **RFC‑WF‑0007 — Validator Scroll Workflow Integration**  
 ### *Corridor Client Integration in Scroll Pipeline*  
 RefId: turn0browsertab1
