@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_networks_" src="https://github.com/user-attachments/assets/13c98e1c-eaf8-4600-8e33-d6a36ce5659b" />
+
 # **Cross‑Domain Networks**  
 ### *The structural topology through which S/E/R dynamics propagate across domains and scales*
 
