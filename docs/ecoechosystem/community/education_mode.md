@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_community_education_mode_" src="https://github.com/user-attachments/assets/38cdbfee-e944-48e2-a9c9-74e31b51ee32" />
+
 # **Education Mode**  
 ### *Learning through structured exploration without collapsing complexity*
 
