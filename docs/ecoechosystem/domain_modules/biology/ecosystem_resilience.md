@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_ecosystem_resilience_" src="https://github.com/user-attachments/assets/425c7002-9db6-4723-8013-b11e1b36b881" />
+
 # **Ecosystem Resilience**  
 ### *The capacity of ecological systems to absorb disturbance, reorganize, and maintain identity across S/E/R*
 
