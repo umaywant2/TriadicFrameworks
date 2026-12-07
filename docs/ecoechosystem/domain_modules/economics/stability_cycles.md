@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_economics_stability_cycles_" src="https://github.com/user-attachments/assets/5316d5f2-46e6-43df-9cbe-bc86f334b271" />
+
 # **Stability Cycles**  
 ### *Relational‑time dynamics of economic oscillation, stabilization, destabilization, and long‑arc development*
 
