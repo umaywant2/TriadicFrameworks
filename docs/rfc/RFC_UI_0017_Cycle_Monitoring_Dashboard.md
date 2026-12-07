@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_UI_0017_Cycle_Monitoring_Dashboard_" src="https://github.com/user-attachments/assets/785d3b7f-e6ff-46d1-8a6e-7b1e6ce5df3b" />
+
 # **RFC‑UI‑0017 — Cycle Monitoring Dashboard**  
 ### *Real‑Time Visualization of Validator Cycle States*  
 RefId: turn0browsertab1
