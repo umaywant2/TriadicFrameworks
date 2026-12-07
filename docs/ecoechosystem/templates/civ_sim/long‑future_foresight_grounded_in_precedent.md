@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_long_future_foresight_grounded_in_precedent_" src="https://github.com/user-attachments/assets/f2664d26-e475-45e7-b8a1-6b372dd37282" />
+
 # **Long‑Future Foresight Grounded in Precedent**  
 ### *Exploring deep futures using historical structure rather than speculation*
 
