@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_structures_" src="https://github.com/user-attachments/assets/390ff544-a463-4cf5-8715-2763c2683d5f" />
+
 # **Structures**  
 ### *The S‑dimension architecture of living systems across molecular, organismal, ecological, and evolutionary scales*
 
