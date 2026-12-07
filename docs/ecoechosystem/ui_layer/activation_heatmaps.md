@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_ui_layer_activation_heatmaps_" src="https://github.com/user-attachments/assets/5eb90de6-a3c3-4c7d-a9e3-9a27c4de93b2" />
+
 # **Activation Heatmaps**  
 ### *Visualizing intensity, pressure, and activation across system layers*
 
