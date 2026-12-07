@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_SCHEMA_0001_Validator_Scroll_Artifact_Schema_" src="https://github.com/user-attachments/assets/6ab35842-92ff-4663-ba12-5057f8cf09c3" />
+
 # **RFC‑SCHEMA‑0001 — Validator Scroll Artifact Schema**  
 ### *Canonical Schema for Triadic Rails Scrolls*  
 RefId: turn0browsertab1
