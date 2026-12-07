@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_symptoms_" src="https://github.com/user-attachments/assets/07fd297b-62a4-4631-8440-408b44825cc8" />
+
 # **Symptoms of Regime Blindness**  
 *Recognizable patterns that emerge when old conceptual tools meet new structural regimes*
 
