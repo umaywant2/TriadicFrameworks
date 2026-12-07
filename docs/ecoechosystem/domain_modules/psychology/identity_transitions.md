@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_psychology_identity_transitions_" src="https://github.com/user-attachments/assets/7945ba20-2605-4aff-9b1b-8ddc143b3c2d" />
+
 # **Identity Transitions**  
 ### *How identity evolves, fractures, reorganizes, and stabilizes across S/E/R*
 
