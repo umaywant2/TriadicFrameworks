@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_population_activation_" src="https://github.com/user-attachments/assets/3705d97e-3e13-49a4-bbf2-2de109c13a03" />
+
 # **Population Activation**  
 ### *How collective human energy, stress, and behavior manifest and propagate within a city*
 
