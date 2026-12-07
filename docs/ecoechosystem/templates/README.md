@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_README_" src="https://github.com/user-attachments/assets/4448963c-f998-4cab-996c-38ef23a407f8" />
+
 # **EcoEchoSystem Templates**  
 ### *Canonical scaffolds for creating coherent, substrate‑aligned modules*
 
