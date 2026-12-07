@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_ecosystem_sim_species_interactions_" src="https://github.com/user-attachments/assets/38e4db61-3d39-4ad7-aec1-2df4ed67f58c" />
+
 # **Species Interactions**  
 ### *Modeling ecological relationships and population‑level dynamics*
 
