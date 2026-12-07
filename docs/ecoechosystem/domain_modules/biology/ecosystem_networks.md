@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_ecosystem_networks_" src="https://github.com/user-attachments/assets/e56cef91-9ca6-4747-b82f-3adcde9b6133" />
+
 # **Ecosystem Networks**  
 ### *The structural, activation, and temporal architecture of ecological connectivity across scales*
 
