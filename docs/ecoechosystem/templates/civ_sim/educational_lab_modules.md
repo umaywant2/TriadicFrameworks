@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_educational_lab_modules_" src="https://github.com/user-attachments/assets/ca302670-7ea8-4b5b-a287-a45ba8c22157" />
+
 # **Educational Lab Modules**  
 ### *Ready‑to‑run historical and civilizational learning modules*
 
