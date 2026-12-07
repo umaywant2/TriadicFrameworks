@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_overview_" src="https://github.com/user-attachments/assets/c5a0a71f-a6c9-4a57-9f64-abd54aecd7a8" />
+
 # **Cross‑Domain Overview**  
 ### *A unified substrate for coherent interaction across psychology, biology, physics, economics, governance, and AI*
 
