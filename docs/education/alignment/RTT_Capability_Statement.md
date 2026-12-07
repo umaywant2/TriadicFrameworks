@@ -59,5 +59,3 @@ These two pieces now function as:
 - A **drop‑in executive summary**
 - A **visual onboarding anchor**
 - A **bridge between intuition and formalism**
-
-<img width="1194" height="672" alt="education_alignment_RTT_Capability_" src="https://github.com/user-attachments/assets/38b9a00f-189e-429a-ae8d-f49d87f8e652" />
