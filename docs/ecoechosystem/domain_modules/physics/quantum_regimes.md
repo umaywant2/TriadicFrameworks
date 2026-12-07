@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_physics_quantum_regimes_" src="https://github.com/user-attachments/assets/be2c25a8-041d-4226-9b02-e10e9350dd5e" />
+
 # **Quantum Regimes**  
 ### *Substrate‑aligned models of discreteness, superposition, non‑classical activation, and high‑sensitivity dynamics*
 
