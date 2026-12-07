@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_psychology_emotional_activation_" src="https://github.com/user-attachments/assets/40cbaffe-bb83-43aa-8d97-64b83e583b64" />
+
 # **Emotional Activation**  
 ### *The E‑dimension of RTT‑Psych: intensity, arousal, volatility, and motivational flow*
 
