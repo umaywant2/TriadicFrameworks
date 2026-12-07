@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Ecoechosystem_" src="https://github.com/user-attachments/assets/0be0ae0e-fd20-4fb8-9746-b5f42595dcdf" />
+<img width="1024" height="682" alt="ecoechosystem_README_" src="https://github.com/user-attachments/assets/f8ab5a8b-2338-4921-a104-1ae777da1f44" />
 
 - [`eco_module.json`](eco_module.json) — Agentic module schema role assignments
 
@@ -147,3 +147,5 @@ Open‑source, aligned with the TriadicFrameworks philosophy of accessible, tran
 </div>
 
 <img src="https://img.shields.io/badge/🌍Simulation%20Core-🔄Cross%20Domain%20Regimes%20Active-4c8eda?style=for-the-badge" alt="🌍Simulation Core | 🔄Cross Domain Regimes Active"/>
+
+<img width="1194" height="672" alt="Ecoechosystem_" src="https://github.com/user-attachments/assets/0be0ae0e-fd20-4fb8-9746-b5f42595dcdf" />
