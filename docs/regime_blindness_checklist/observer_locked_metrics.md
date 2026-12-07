@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_observer_locked_metrics_" src="https://github.com/user-attachments/assets/dd330e6e-d172-4575-852e-305768599e45" />
+
 # **Observer‑Locked Metrics (OLMs)**  
 *How outdated measurement frames distort new‑regime behavior*
 
