@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_ecosystem_dynamics_" src="https://github.com/user-attachments/assets/dba65812-9f62-4f00-8b8b-dea90863a5a4" />
+
 # **Ecosystem Dynamics**  
 ### *How ecological systems self‑organize, stabilize, adapt, and transition across S/E/R*
 
