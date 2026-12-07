@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_physics_field_interactions_" src="https://github.com/user-attachments/assets/081bcba7-3d04-469c-bcc6-18fef53a6973" />
+
 # **Field Interactions**  
 ### *Substrate‑aligned models of forces, coupling, excitation, and cross‑regime dynamics*
 
