@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_transitions_" src="https://github.com/user-attachments/assets/ebbe7b37-8827-4887-9fc5-432e2e30b368" />
+
 # **Cross‑Domain Transitions**  
 ### *How regime shifts propagate, cascade, synchronize, and resolve across domains via S/E/R*
 
