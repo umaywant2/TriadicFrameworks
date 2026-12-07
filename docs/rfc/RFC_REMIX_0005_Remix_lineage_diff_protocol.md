@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_REMIX_0005_Remix_lineage_diff_protoco_" src="https://github.com/user-attachments/assets/d9a4926e-9394-4040-b2e5-a5f7449723db" />
+
 # **RFC‑REMIX‑0005 — Remix Lineage Diff Protocol**  
 ### *Canonical Genealogy Engine for Remixathon Scrolls*  
 RefId: turn0browsertab1
