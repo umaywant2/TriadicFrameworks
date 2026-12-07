@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_community_research_mode_" src="https://github.com/user-attachments/assets/e76d73e6-c4fc-413e-960b-6855e0823961" />
+
 # **Research Mode**  
 ### *A disciplined posture for inquiry, interpretation, and long‑arc understanding*
 
