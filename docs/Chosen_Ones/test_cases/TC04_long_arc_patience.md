@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_test_cases_TC04_long_arc_patience_" src="https://github.com/user-attachments/assets/d96c5a2b-025b-4522-8893-9763f76dbc5f" />
+
 # Test Case 04 — The Long Arc / Patience
 
 **Source URL:** https://www.youtube.com/watch?v=_LlfssWA67w
