@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_README_" src="https://github.com/user-attachments/assets/6c96ade7-4b50-426c-ad77-9f9a3f3c1b39" />
+
 # **Civilization Simulation Template**  
 ### *A substrate‑aligned scaffold for modeling civilizations as long‑arc, multi‑city systems*
 
