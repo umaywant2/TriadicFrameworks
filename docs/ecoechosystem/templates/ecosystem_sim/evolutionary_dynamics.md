@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_ecosystem_sim_evolutionary_dynamics_" src="https://github.com/user-attachments/assets/3aff60e4-4cc1-4488-9716-a190de95b34f" />
+
 # **Evolutionary Dynamics**  
 ### *Modeling adaptation, selection, and long‑term ecological change*
 
