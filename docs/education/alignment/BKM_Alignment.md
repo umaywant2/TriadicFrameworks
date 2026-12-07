@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_BKM_Alignment_" src="https://github.com/user-attachments/assets/11789a57-508a-4134-be8a-9193a6729dd2" />
+<img width="1024" height="682" alt="education_alignment_BKM_Alignment_" src="https://github.com/user-attachments/assets/d6e3b2a2-d2bd-444a-b86b-de207c80c45e" />
 
 ## Why RTT Aligns Naturally with Triads  
 **Being · Knowing · Meaning**
