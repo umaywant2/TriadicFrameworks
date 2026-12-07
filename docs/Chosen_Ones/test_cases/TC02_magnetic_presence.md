@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_test_cases_TC02_magnetic_presence_" src="https://github.com/user-attachments/assets/2c240f3c-1b20-47fc-b5b8-30c55401e957" />
+
 # Test Case 02 — The Magnetic Presence
 
 **Source URL:** https://www.youtube.com/watch?v=bvnQHdXx-Mc
