@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_tech_tree_tier0_preexisting_tools_" src="https://github.com/user-attachments/assets/eedd56fd-4224-45d6-bd7c-da564433f977" />
+
 # **Tier 0 — Pre‑Existing Tools**  
 ### *Foundational scientific components that existed before RTT/vST, but lacked a unifying substrate*
 
