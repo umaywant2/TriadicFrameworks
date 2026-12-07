@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_index_" src="https://github.com/user-attachments/assets/f7387418-2d19-4e63-a577-a6a928612a5e" />
+
 # Chosen Ones — RTT Motivational Intelligence Module
 
 **Module Path:** `/docs/Chosen_Ones/`
