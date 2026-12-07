@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_ui_layer_README_" src="https://github.com/user-attachments/assets/2829f52e-daff-41bd-9f4e-9dbc7e67ba8a" />
+
 # **UI Layer README**  
 ### *Rendering complex systems legible without collapsing them*
 
