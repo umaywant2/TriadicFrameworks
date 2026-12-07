@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_README_" src="https://github.com/user-attachments/assets/7df0a7dd-6abc-46b3-88fb-3b835135c56e" />
+
 # **RTT‑Biology — Substrate‑Aligned Living Systems**  
 ### *A unified model of life, adaptation, metabolism, and ecological dynamics built on the RTT/vST substrate*
 
