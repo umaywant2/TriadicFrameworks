@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_community_shared_templates_" src="https://github.com/user-attachments/assets/860ab7cd-029e-453f-9d3a-88e94fc6eb02" />
+
 # **Shared Community Templates**  
 ### *Reusable structures for collaborative exploration and stewardship*
 
