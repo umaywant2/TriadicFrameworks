@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_ecosystem_sim_ecosystem_dynamics_" src="https://github.com/user-attachments/assets/bf7c1903-fb33-4e5f-976e-5c927656f6d3" />
+
 # **Ecosystem Dynamics**  
 ### *Modeling regeneration, depletion, feedback, and regime transitions*
 
