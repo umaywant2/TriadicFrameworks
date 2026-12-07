@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_API_0006_Corridor_Registry_Query_Layer_" src="https://github.com/user-attachments/assets/d34b33fa-79b0-4ae7-9f1a-1f20f8004480" />
+
 # 📜 **RFC‑API‑0006 — Corridor Registry Query Layer**  
 ### *Unified Query Interface for Corridor Metadata, Events, Glyphs, and Validator States*  
 RefId: turn0browsertab1
