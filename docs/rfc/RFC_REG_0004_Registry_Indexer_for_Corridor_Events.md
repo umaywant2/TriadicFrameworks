@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_REG_0004_Registry_Indexer_for_Corridor_Events_" src="https://github.com/user-attachments/assets/e2e796f7-907c-4054-98f0-2aa0b5c3a875" />
+
 # **RFC‑REG‑0004 — Registry Indexer for Corridor Events**  
 ### *Canonical Indexer for Glyph, RCI Band, and Remix Lineage Metadata*  
 RefId: turn0browsertab1
