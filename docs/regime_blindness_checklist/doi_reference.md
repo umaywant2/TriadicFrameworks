@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_doi_reference" src="https://github.com/user-attachments/assets/23c140f0-9544-4578-82f9-d3d6da957813" />
+
 # **DOI Reference**  
 *Canonical citation information for the Regime Blindness framework*
 
