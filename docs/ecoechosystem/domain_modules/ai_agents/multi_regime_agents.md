@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_ai_agents_multi_regime_agents_" src="https://github.com/user-attachments/assets/ff630dc4-60ce-4b10-825e-20c65d24c84b" />
+
 # **Multi‑Regime Agents**  
 ### *Artificial agents capable of operating, transitioning, and coordinating across multiple S/E/R regimes*
 
