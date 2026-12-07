@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0041_Meta_Prime_Directive_Logic_Protocol_" src="https://github.com/user-attachments/assets/72e7607a-ad04-4ec9-8f46-e49f2243ca9a" />
+
 # 📜 **RFC‑ALR‑0041 — Meta‑Prime Directive Logic Protocol (MPDLP)**  
 ### *Meta‑Rules for Interpretation, Conflict Resolution, Recursion, and Coherence of Alert Prime Directives*  
 RefId: turn0browsertab1
