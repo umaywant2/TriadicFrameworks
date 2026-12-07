@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_TF_005_Micro_Resonance_Toolkit_" src="https://github.com/user-attachments/assets/e00df845-2a62-4e45-9e73-acfb5323426e" />
+
 # **RFC‑TF‑005 — Micro‑Resonance Toolkit (MRT)**  
 ### *Operational Toolkit for RTT Micro Core (0.3–0.9 Harmonic Layer)*  
 RefId: turn0browsertab1
