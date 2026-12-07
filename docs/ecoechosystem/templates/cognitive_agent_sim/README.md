@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_README_" src="https://github.com/user-attachments/assets/aed46703-59e5-4e22-b0f6-d621d7b65d7c" />
+
 # Cognitive agent simulation template README
 
 Welcome to the **Cognitive Agent Simulation** template set. This directory is where EcoEchoSystem stops being “a world that runs” and becomes “a world that notices.”
