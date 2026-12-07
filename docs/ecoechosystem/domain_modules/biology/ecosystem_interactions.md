@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_ecosystem_interactions_" src="https://github.com/user-attachments/assets/6fafe1a3-90ab-47e3-bfd7-fe6cfcedcca0" />
+
 # **Ecosystem Interactions**  
 ### *How organisms, populations, and environments co‑shape one another across S/E/R*
 
