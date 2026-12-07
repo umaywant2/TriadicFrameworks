@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_AI_assisted_foresight_workshops_" src="https://github.com/user-attachments/assets/2f3de694-7694-4787-9377-b06610dd4cd8" />
+
 # **AI‑Assisted Foresight Workshops**  
 ### *Structured, multi‑participant foresight using historical precedent and simulation*
 
