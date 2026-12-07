@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_Operator_Extraction_Pipeline_" src="https://github.com/user-attachments/assets/ba8ac07c-ee61-4155-ae40-6154be405721" />
+
 # Operator Extraction Pipeline
 
 **Module:** Chosen Ones | **RTT Context:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
