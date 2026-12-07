@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_README_" src="https://github.com/user-attachments/assets/5419c9f8-1b0b-4abd-9f30-11d1feecb63f" />
+
 # **City Simulation Template**  
 ### *A substrate‑aligned scaffold for modeling cities as living, multi‑domain systems*
 
