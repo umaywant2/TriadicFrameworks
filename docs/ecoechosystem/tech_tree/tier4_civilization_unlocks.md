@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_tech_tree_tier4_civilization_unlocks_" src="https://github.com/user-attachments/assets/560f7e32-7da5-46e2-b8e1-fec97f575a30" />
+
 # **Tier 4 — Civilization‑Level Unlocks**  
 ### *Capabilities that emerge only when cross‑domain systems stabilize into a coherent, substrate‑aligned civilization*
 
