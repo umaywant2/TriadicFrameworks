@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_city_simulation_loop_" src="https://github.com/user-attachments/assets/4c8e94b0-c55d-4c37-b290-57ded5006cb9" />
+
 # **City Simulation Loop**  
 ### *The unified execution cycle that advances all city subsystems through time*
 
