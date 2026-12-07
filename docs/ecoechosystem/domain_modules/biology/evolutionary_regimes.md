@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_evolutionary_regimes_" src="https://github.com/user-attachments/assets/f839eabb-913c-4078-a2d8-b7c626b893fa" />
+
 # **Evolutionary Regimes**  
 ### *Substrate‑aligned models of adaptation, selection, drift, and long‑arc biological transformation*
 
