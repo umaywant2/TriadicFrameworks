@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_definition_" src="https://github.com/user-attachments/assets/a8dad9f5-ee7b-4888-8005-d7ccb9a6bf11" />
+
 # **Regime Blindness — Definition**  
 *A structural failure mode arising at topology transitions*
 
