@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_regime_awareness_" src="https://github.com/user-attachments/assets/b26f2028-1e4c-4493-aeb1-fdc6f4d250bf" />
+
 # **Regime Awareness**  
 ### *The substrate’s ability to detect, represent, and respond to state boundaries*
 
