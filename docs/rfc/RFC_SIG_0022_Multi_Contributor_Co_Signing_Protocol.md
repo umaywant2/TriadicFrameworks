@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_SIG_0022_Multi_Contributor_Co_Signing_Protocol_" src="https://github.com/user-attachments/assets/7e178a4c-a254-40ce-982c-5eac220a6987" />
+
 # **RFC‑SIG‑0022 — Multi‑Contributor Co‑Signing Protocol**  
 ### *Validator‑Grade Shared Authorship for Remix Scrolls*  
 RefId: turn0browsertab1
