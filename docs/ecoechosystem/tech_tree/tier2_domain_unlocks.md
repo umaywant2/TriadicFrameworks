@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_tech_tree_tier2_domain_unlocks_" src="https://github.com/user-attachments/assets/127868ab-281a-4d67-9b45-8cf35dd76c7b" />
+
 # **Tier 2 — Domain Unlocks**  
 ### *Scientific domains rebuilt on the RTT/vST substrate*
 
