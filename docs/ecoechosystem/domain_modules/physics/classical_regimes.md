@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_physics_classical_regimes_" src="https://github.com/user-attachments/assets/0eb90ec1-dc24-4f81-8472-c7de7e14cbf6" />
+
 # **Classical Regimes**  
 ### *Substrate‑aligned models of classical mechanics, stability, and low‑activation physical behavior*
 
