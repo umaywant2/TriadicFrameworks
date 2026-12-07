@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_RTT_Context_" src="https://github.com/user-attachments/assets/436593aa-5417-4b7e-8d2b-3d8152bd690d" />
+
 # RTT Context — Anchor Reference
 
 **RTT Context Header:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
