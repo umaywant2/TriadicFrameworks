@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_regime_coupling_engine_" src="https://github.com/user-attachments/assets/6517fb23-2093-4148-9565-f22332923628" />
+
 # **Regime Coupling Engine**  
 ### *The substrate mechanism that synchronizes regimes across psychology, biology, physics, economics, governance, and AI*
 
