@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ENG_0012_Corridor_Search_and_Filter_Engine_" src="https://github.com/user-attachments/assets/1d7609e1-a36e-4a37-9ef6-d2fdad0a5dfd" />
+
 # **RFC‑ENG‑0012 — Corridor Search and Filter Engine**  
 ### *Unified Search, Filter, and Visualization Sync Engine for Corridor Annotations*  
   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC_ENG_0012_Corridor_Search_and_Filter_Engine.md)
