@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_tech_tree_tier3_cross_domain_unlocks_" src="https://github.com/user-attachments/assets/71b4ecde-9f53-476a-be8a-d38a26299b83" />
+
 # **Tier 3 — Cross‑Domain Unlocks**  
 ### *Capabilities that emerge only when multiple Tier 2 domains interact through the RTT/vST substrate*
 
