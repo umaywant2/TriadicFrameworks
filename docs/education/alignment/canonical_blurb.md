@@ -21,6 +21,3 @@ RTT provides a formal language for this phenomenon by modeling time and structur
 
 This triadic framing explains why deep learning is durable, transferable, and often accompanied by a sense of inevitability: the learner is not acquiring something foreign, but restoring coherence within an already‑present system. 🌌
 
-<img width="1194" height="672" alt="education_alignment_Canonical_Blurb_" src="https://github.com/user-attachments/assets/71024e1c-18f5-4ac8-b297-54195d82e319" />
-
-<img width="682" height="682" alt="rtt_education_alignment" src="https://github.com/user-attachments/assets/d3c95c5d-604e-407d-978c-034904c350dd" />
