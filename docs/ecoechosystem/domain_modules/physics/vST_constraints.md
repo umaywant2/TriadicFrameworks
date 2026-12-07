@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_physics_vST_constraints_" src="https://github.com/user-attachments/assets/5f86145d-9621-451c-b9ca-3dc386fe3800" />
+
 # **vST Constraints (Validated Spacetime Constraints)**  
 ### *Dimensional, temporal, and structural rules governing physical systems in RTT‑Physics*
 
