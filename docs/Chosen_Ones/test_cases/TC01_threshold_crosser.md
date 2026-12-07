@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_test_cases_TC01_threshold_crosser_" src="https://github.com/user-attachments/assets/c5304b10-6699-4f6c-b438-826c83db42b4" />
+
 # Test Case 01 — The Threshold Crosser
 
 **Source URL:** https://www.youtube.com/watch?v=y9SEykMNIeI
