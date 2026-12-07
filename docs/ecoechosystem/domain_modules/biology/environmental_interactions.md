@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_environmental_interactions_" src="https://github.com/user-attachments/assets/bbe6b6fb-9d6e-4f13-9436-cd7fe9478392" />
+
 # **Environmental Interactions**  
 ### *How living systems exchange energy, matter, information, and activation with their environments across S/E/R*
 
