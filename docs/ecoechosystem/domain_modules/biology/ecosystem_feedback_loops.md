@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_ecosystem_feedback_loops_" src="https://github.com/user-attachments/assets/5c2a7dbb-db33-4ffb-9660-77e9f8cd446c" />
+
 # **Ecosystem Feedback Loops**  
 ### *How ecological systems amplify, regulate, stabilize, and reorganize through S/E/R‑driven feedback mechanisms*
 
