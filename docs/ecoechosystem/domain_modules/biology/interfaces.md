@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_interfaces_" src="https://github.com/user-attachments/assets/88791d66-3f3d-424f-a6ac-ddc4c1c4b137" />
+
 # **Interfaces**  
 ### *Cross‑domain coupling between biological systems and the EcoEchoSystem substrate*
 
