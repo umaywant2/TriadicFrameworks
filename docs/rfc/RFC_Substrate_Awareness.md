@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_Substrate_Awareness_" src="https://github.com/user-attachments/assets/0357227a-f1d0-4463-aa07-f371be8bb29a" />
+
 # **RFC‑Substrate‑Awareness — Substrate‑Aware Transport Services (SATS)**  
 ### *EIS‑Aligned Substrate Consciousness Layering for TAPS (RFC 8095 / RFC 8923) and HTTP (RFC 9110)*  
 RefId: turn0browsertab1
