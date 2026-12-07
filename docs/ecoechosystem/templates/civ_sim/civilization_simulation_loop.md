@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_civilization_simulation_loop_" src="https://github.com/user-attachments/assets/9f89f9c9-80fd-4d32-aba9-32c53b973291" />
+
 # **Civilization Simulation Loop**  
 ### *The long‑arc execution cycle governing civilization‑scale evolution*
 
