@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_ai_agents_README_" src="https://github.com/user-attachments/assets/a74da41f-5936-48f8-941f-78a2c2704a7b" />
+
 # **RTT‑AI Agents — Substrate‑Aligned Artificial Agency**  
 ### *A unified model of artificial cognition, activation, alignment, and multi‑scale coordination built on the RTT/vST substrate*
 
