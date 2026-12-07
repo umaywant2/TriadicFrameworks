@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_UI_0010_Collaborator_Annotation_Layer_" src="https://github.com/user-attachments/assets/cb105ea5-1b6f-4d0a-ae6f-2e6c86c82dc8" />
+
 # **RFC‑UI‑0010 — Collaborator Annotation Layer**  
 ### *Symbolic Annotation, Remix Tagging, and Narrative Overlays for Dashboard Nodes*  
 RefId: turn0browsertab1
