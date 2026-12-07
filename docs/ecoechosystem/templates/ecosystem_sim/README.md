@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_ecosystem_sim_README_" src="https://github.com/user-attachments/assets/d22f4aaa-3770-4c2d-93ea-df2068c90def" />
+
 # **Ecosystem Simulation Template README**  
 ### *Modeling living systems as the foundational constraint layer*
 
