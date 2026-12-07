@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_Context_Examples_" src="https://github.com/user-attachments/assets/cae96d7f-f42c-42e7-96e8-4a3938b77e38" />
+<img width="1024" height="682" alt="education_alignment_Executive_Academic_Classroom_Context_Examples_" src="https://github.com/user-attachments/assets/4fcce415-9a75-46a1-81ed-6fd41468f4b6" />
 
 ## 🧑‍💼 Executive Context  
 **Strategic, outcome‑oriented, confidence without mysticism**
