@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_regime_transitions_" src="https://github.com/user-attachments/assets/38d9f9b8-470b-48f1-ba18-c814f4f93eaa" />
+
 # **Regime Transitions**  
 ### *The substrate’s mechanics for shifting between coherent states*
 
