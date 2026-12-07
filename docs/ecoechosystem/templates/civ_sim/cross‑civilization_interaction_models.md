@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_cross_civilization_interaction_models_" src="https://github.com/user-attachments/assets/b8a685c1-b07f-408e-a92c-5b9d47d11c57" />
+
 # **Cross‑Civilization Interaction Models**  
 ### *How civilizations interact, influence, and transform one another across deep time*
 
