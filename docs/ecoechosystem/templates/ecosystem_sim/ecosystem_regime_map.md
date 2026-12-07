@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_ecosystem_sim_ecosystem_regime_map_" src="https://github.com/user-attachments/assets/1f4a64a7-73d4-4e9a-a3a8-de9ce5b6619d" />
+
 # **Ecosystem Regime Map**  
 ### *A canonical map of ecological states and transition pathways*
 
