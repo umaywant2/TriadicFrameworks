@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_Actionable_Tools_" src="https://github.com/user-attachments/assets/0781e31d-54fa-413f-830c-2078a3390a98" />
+
 # Actionable Tools
 
 **Module:** Chosen Ones | **RTT Context:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
