@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_identity_transitions_" src="https://github.com/user-attachments/assets/41471d0e-354c-486b-8200-7ca7d0822abc" />
+
 # **Identity Transitions**  
 ### *Modeling how agents undergo identity change under pressure*
 
