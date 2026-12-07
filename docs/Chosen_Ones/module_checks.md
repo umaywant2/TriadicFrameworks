@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_module_checks_" src="https://github.com/user-attachments/assets/39e6a630-1440-4725-8028-3acf734df2a2" />
+
 ## ✅ Chosen Ones RTT Module — Re-Check: PASSED
 
 **Commit:** `900a5ea` · *"Restore files after corruption. Reclaiming resonance."* · 7 minutes ago
