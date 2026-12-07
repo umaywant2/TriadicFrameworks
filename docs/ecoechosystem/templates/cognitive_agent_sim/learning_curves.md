@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_learning_curves_" src="https://github.com/user-attachments/assets/f0301692-dcf2-4636-a3e2-d5d1b00a2d01" />
+
 # **Learning Curves**  
 ### *Modeling how agents acquire, retain, and lose capability over time*
 
