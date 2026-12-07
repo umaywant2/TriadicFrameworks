@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_Kid‑Friendly_Version_" src="https://github.com/user-attachments/assets/d8acf846-e642-487d-ae59-45ede3219b3c" />
+<img width="1024" height="682" alt="education_alignment_Kid_Friendly_Version_" src="https://github.com/user-attachments/assets/40597b3a-1d29-47d6-8119-d73076bc3a87" />
 
 ## 🌈 Kid‑Friendly Version  
 **Learning Is Remembering!**
