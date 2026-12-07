@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_regimes_" src="https://github.com/user-attachments/assets/2033c2b0-47ae-4ba6-b5d7-e77ac9adc839" />
+
 # **Biological Regimes**  
 ### *Canonical S/E/R configurations of living systems across metabolic, stress, ecological, and evolutionary dynamics*
 
