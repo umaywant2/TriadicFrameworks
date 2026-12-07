@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="rfc_RFC_WF_0008_Batch_Orchestration_for_Corridor_Validation_" src="https://github.com/user-attachments/assets/2a05312e-379f-4d2c-8e0c-cec5903c487c" />
+<img width="1024" height="682" alt="rfc_RFC_WF_0008_Batch_Orchestration_for_Corridor_Validation_" src="https://github.com/user-attachments/assets/57ced51e-6bc5-42e2-bf8f-61797c131ee1" />
 
 # **RFC‑WF‑0008 — Batch Orchestration for Corridor Validation**  
 ### *Batch Corridor Validation & Consolidated Remixathon Lineage Reporting*  
