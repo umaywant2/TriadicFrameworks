@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_QEB_0004_Wrapped_Triad_Core_and_Dimensional_Echo_Model_" src="https://github.com/user-attachments/assets/ecd5bc09-33a3-402f-b564-1d5cea87933a" />
+
 # **RFC‑QEB‑0004 — Wrapped Triad Core & Dimensional Echo Model**  
 ### *Spherical Substrate Geometry for Resonance‑Time Dimensional Inheritance*  
 RefId: turn0browsertab1
