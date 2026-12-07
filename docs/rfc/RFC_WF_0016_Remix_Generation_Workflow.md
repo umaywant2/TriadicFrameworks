@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_WF_0016_Remix_Generation_Workflow_" src="https://github.com/user-attachments/assets/e7cae42d-5441-40a2-a229-e436da3a2686" />
+
 # **RFC‑WF‑0016 — Remix Generation Workflow**  
 ### *Continuous Validator Cycle for Remixathons*  
 RefId: turn0browsertab1
