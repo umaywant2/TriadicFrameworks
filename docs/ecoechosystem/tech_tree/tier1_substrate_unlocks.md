@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_tech_tree_tier1_substrate_unlocks_" src="https://github.com/user-attachments/assets/6348a316-97b8-43c9-9072-12b0222f5997" />
+
 # **Tier 1 — Substrate Unlocks (RTT/vST)**  
 ### *The foundational breakthroughs that make cross‑domain science possible*
 
