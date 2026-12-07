@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_test_cases_TC03_chosen_recognition_" src="https://github.com/user-attachments/assets/8152d61c-5266-4ac5-934e-680731afe569" />
+
 # Test Case 03 — The Recognition Moment
 
 **Source URL:** https://www.youtube.com/watch?v=PeZyNW1NgGw
