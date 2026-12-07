@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_identity_development_" src="https://github.com/user-attachments/assets/8484c1f2-1f6b-429b-85d9-46214a5e4f52" />
+
 # **Identity Development**  
 ### *Modeling how agents form, maintain, and transform identity over time*
 
