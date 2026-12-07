@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_ui_layer_scenario_builder_" src="https://github.com/user-attachments/assets/a9fba333-2b8a-4b82-a895-88b56b4301c1" />
+
 # **Scenario Builder**  
 ### *Exploring counterfactual paths without collapsing causality*
 
