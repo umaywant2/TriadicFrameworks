@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_LIB_0011_Tag_Registry_and_Glyph_Library_" src="https://github.com/user-attachments/assets/271bfd98-dcea-4a70-8b9d-4df7ccf3d6f9" />
+
 # **RFC‑LIB‑0011 — Tag Registry and Glyph Library**  
 ### *Canonical Registry for Remixathon Tags and Corridor Glyphs*  
 RefId: turn0browsertab1
