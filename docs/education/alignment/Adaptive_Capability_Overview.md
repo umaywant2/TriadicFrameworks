@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_Adaptive_Capability_" src="https://github.com/user-attachments/assets/8433f68a-ad85-45e0-9afb-9678217d6b3d" />
+<img width="1024" height="682" alt="education_alignment_Adaptive_Capability_Overview_" src="https://github.com/user-attachments/assets/2a2c07e3-23b8-48ed-9f2e-3de10cb0291a" />
 
 ## 🌐 RTT — An Adaptive Capability Overview
 
