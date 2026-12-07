@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_VER_0023_Signature_Verification_Service_" src="https://github.com/user-attachments/assets/f0d92abd-a69e-456b-9995-c285ccdd37d3" />
+
 # **RFC‑VER‑0023 — Signature Verification Service**  
 ### *Validator‑Grade Multi‑Contributor Signature Authentication*  
 RefId: turn0browsertab1
