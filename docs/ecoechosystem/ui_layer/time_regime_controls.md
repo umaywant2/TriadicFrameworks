@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="ecoechosystem_ui_layer_time_regime_controls_" src="https://github.com/user-attachments/assets/3294e496-acb7-4b03-93e2-7f42dcc7022c" />
+
 # **Time & Regime Controls**  
 ### *Navigating temporal flow and regime context without collapsing causality*
 
