@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_ecosystem_stability_cycles_" src="https://github.com/user-attachments/assets/49943e38-4ece-4163-ab70-2a84f8cb0239" />
+
 # **Ecosystem Stability Cycles**  
 ### *Cyclical patterns of ecological equilibrium, stress, turnover, collapse, and renewal across S/E/R*
 
