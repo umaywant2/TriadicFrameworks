@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_corrective_actions_" src="https://github.com/user-attachments/assets/bcaeefa5-9003-4c23-9699-471ce5f881fb" />
+
 # **Corrective Actions**  
 *Practical steps for realigning the observer frame with the correct structural regime*
 
