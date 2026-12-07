@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_ecosystem_sim_environmental_feedback_" src="https://github.com/user-attachments/assets/dbfb2f74-26ed-425a-ae80-3aa9f2929750" />
+
 # **Environmental Feedback**  
 ### *Modeling how ecosystems respond to pressure through delayed, nonlinear feedback*
 
