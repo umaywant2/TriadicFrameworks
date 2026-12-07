@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_resource_dynamics_" src="https://github.com/user-attachments/assets/2b23ae3d-a31a-43d8-a3db-8969645487ec" />
+
 # **Resource Dynamics**  
 ### *How material, energy, and informational resources flow through a city across S/E/R*
 
