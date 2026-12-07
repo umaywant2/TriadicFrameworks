@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_physics_README_" src="https://github.com/user-attachments/assets/f2bb7de5-fdf7-453e-8fac-a616116f96b8" />
+
 # **RTT‑Physics — Substrate‑Aligned Physics**  
 ### *A unified model of spacetime, energy, fields, and transitions built on the RTT/vST substrate*
 
