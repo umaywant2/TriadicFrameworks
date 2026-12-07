@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_ui_layer_regime_overlays_" src="https://github.com/user-attachments/assets/918ca5e5-d098-429c-ac77-1f12e2889cb4" />
+
 # **Regime Overlays**  
 ### *Visualizing regime states and transitions across simulation layers*
 
