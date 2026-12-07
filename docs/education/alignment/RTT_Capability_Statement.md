@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_RTT_Capability_" src="https://github.com/user-attachments/assets/38b9a00f-189e-429a-ae8d-f49d87f8e652" />
+<img width="1024" height="682" alt="education_alignment_RTT_Capability_Statement_" src="https://github.com/user-attachments/assets/5c73995b-d121-48d5-9622-adcb850542e3" />
 
 ## 🚀 RTT Capability Statement (Single Paragraph)
 
@@ -59,3 +59,5 @@ These two pieces now function as:
 - A **drop‑in executive summary**
 - A **visual onboarding anchor**
 - A **bridge between intuition and formalism**
+
+<img width="1194" height="672" alt="education_alignment_RTT_Capability_" src="https://github.com/user-attachments/assets/38b9a00f-189e-429a-ae8d-f49d87f8e652" />
