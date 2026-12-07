@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_worked_historical_governance_arcs_" src="https://github.com/user-attachments/assets/40402c3a-a02b-4567-b044-beecb59f2f9a" />
+
 # **Worked Historical Governance Arcs**  
 ### *Canonical examples of governance transitions across real civilizations*
 
