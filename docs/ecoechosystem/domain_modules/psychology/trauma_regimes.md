@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_psychology_trauma_regimes_" src="https://github.com/user-attachments/assets/903d8b8e-b839-4bbb-b58e-d53535dd2813" />
+
 # **Trauma Regimes**  
 ### *Substrate‑aligned models of fracture, overload, dissociation, and long‑arc reintegration*
 
