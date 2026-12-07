@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_cultural_regimes_" src="https://github.com/user-attachments/assets/ec01841c-b435-4993-9d47-a4d89d38290e" />
+
 # **Cultural Regimes**  
 ### *How shared meaning, identity, and norms stabilize or destabilize civilizations*
 
