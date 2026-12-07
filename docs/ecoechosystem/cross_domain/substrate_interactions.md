@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_substrate_interactions_" src="https://github.com/user-attachments/assets/d09fa976-be49-4d9e-8dcf-a613b7f57fc1" />
+
 # **Substrate Interactions**  
 ### *How all domains interact through the shared S/E/R substrate itself*
 
