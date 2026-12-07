@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_ai_agents_learning_regimes_" src="https://github.com/user-attachments/assets/05588368-0af1-423a-a3c4-277a4b45f9f7" />
+
 # **Learning Regimes**  
 ### *Substrate‑aligned models of artificial learning, adaptation, stability, and activation dynamics*
 
