@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="ecoechosystem_templates_civ_sim_guided_AI_exploration_sessions_" src="https://github.com/user-attachments/assets/e04c4992-84f4-43f8-a0e5-80e17060d87e" />
+
 # **Guided AI Exploration Sessions**  
 ### *Structured workflows for AI‑assisted historical and civilizational inquiry*
 
