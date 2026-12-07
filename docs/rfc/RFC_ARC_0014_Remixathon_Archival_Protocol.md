@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ARC_0014_Remixathon_Archival_Protocol_" src="https://github.com/user-attachments/assets/d7847a0b-13e0-439c-aa23-1e6c96c194c3" />
+
 # **RFC‑ARC‑0014 — Remixathon Archival Protocol**  
 ### *Archival, Preservation, and Legacy Indexing of Remixathon Scrolls*  
 RefId: turn0browsertab1
