@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_governance_response_" src="https://github.com/user-attachments/assets/ea265a34-b33b-4392-a372-612df5dad8f8" />
+
 # **Governance Response**  
 ### *How institutions perceive, decide, and intervene under urban stress*
 
