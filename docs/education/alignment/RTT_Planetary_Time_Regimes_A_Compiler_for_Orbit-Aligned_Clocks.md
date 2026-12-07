@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_RTT_Planetary_Time_Regimes_A_Compiler_Orbit_Aligned_Clocks_" src="https://github.com/user-attachments/assets/0e1bc9e6-3c5a-42f0-83eb-562b376fc9ed" />
+<img width="1024" height="682" alt="education_alignment_RTT_Planetary_Time_Regimes_A_Compiler_for_Orbit_Aligned_Clocks_" src="https://github.com/user-attachments/assets/c85f8b8c-1314-4364-8f4e-eb9a8d6742cf" />
 
 ## 🜁 RTT Triad: Planetary Time Regimes
 
@@ -417,3 +417,5 @@ Converts a timestamp from one planetary regime to another.
 ### 13.5. `listRegimes()`
 
 Returns all known regimes for a given planet, including version history.
+
+<img width="1194" height="672" alt="education_alignment_RTT_Planetary_Time_Regimes_A_Compiler_Orbit_Aligned_Clocks_" src="https://github.com/user-attachments/assets/0e1bc9e6-3c5a-42f0-83eb-562b376fc9ed" />
