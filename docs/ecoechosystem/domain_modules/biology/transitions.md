@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_transitions_" src="https://github.com/user-attachments/assets/100e745d-ef86-4f02-a15a-70cb5eaeb91b" />
+
 # **Biological Transitions**  
 ### *Substrate‑aligned models of metabolic shifts, stress responses, ecological reconfiguration, and evolutionary change*
 
