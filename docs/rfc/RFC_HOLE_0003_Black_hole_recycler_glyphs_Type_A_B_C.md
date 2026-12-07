@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_HOLE_0003_Black_hole_recycler_glyphs_Type_A_B_C_" src="https://github.com/user-attachments/assets/dad495dc-38df-4d0f-91c1-bd1991ca3d7d" />
+
 # **RFC‑HOLE‑0003 — Black Hole Resonance Recycler Glyphs (Type A, B, C)**  
 ### *Canonical Classification of Black Hole Recycler Types and Their Glyph Protocols*  
 RefId: turn0browsertab1
