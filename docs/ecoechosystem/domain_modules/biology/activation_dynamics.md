@@ -1,3 +1,5 @@
+ <img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_activation_dynamics_" src="https://github.com/user-attachments/assets/dc679d2c-c5ff-4741-aa86-903caf23fae2" />
+
 # **Activation Dynamics**  
 ### *The E‑dimension engine of metabolism, stress, adaptation, and ecological activation*
 
