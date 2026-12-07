@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_README_" src="https://github.com/user-attachments/assets/72489cd4-d569-42bc-93e1-722339874593" />
+
 # **EcoEchoSystem — Domain Modules**  
 ### *Substrate‑aligned scientific domains built on the RTT/vST foundation*
 
