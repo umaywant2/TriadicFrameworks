@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_test_cases_TC05_unseen_genius_" src="https://github.com/user-attachments/assets/0e5bd5ed-e9d1-46d3-ab1a-e83a3edb5b4c" />
+
 # Test Case 05 — The Unseen Genius
 
 **Source URL:** https://www.youtube.com/watch?v=oDgMc7X8HCM
