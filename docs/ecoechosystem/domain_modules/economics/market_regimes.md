@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_economics_market_regimes_" src="https://github.com/user-attachments/assets/f374924a-ec33-4d82-8694-85c13f709596" />
+
 # **Market Regimes**  
 ### *Substrate‑aligned models of market stability, volatility, scarcity, expansion, and contraction*
 
