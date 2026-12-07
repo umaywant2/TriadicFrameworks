@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_triadic_substrate_" src="https://github.com/user-attachments/assets/6982d8e5-813d-485b-96aa-cea51000c62d" />
+
 # **Triadic Substrate**  
 ### *The foundational dimensional structure of the EcoEchoSystem*
 
