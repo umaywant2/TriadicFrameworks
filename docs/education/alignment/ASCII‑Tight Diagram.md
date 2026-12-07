@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="education_alignment_ASCII_Diagram_" src="https://github.com/user-attachments/assets/6ebc5800-c8d8-4b42-b2eb-64c57dcc3ec6" />
+<img width="1024" height="682" alt="education_alignment_ASCII_Tight_Diagram" src="https://github.com/user-attachments/assets/f582f457-5dcf-4759-8ad2-e3b406e3d7ff" />
 
 ## 🧩 ASCII‑Tight Diagram (Markdown‑Ready)
 
