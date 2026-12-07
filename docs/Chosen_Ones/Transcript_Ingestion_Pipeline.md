@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_Transcript_Ingestion_Pipeline_" src="https://github.com/user-attachments/assets/6593d8f1-7114-4f65-8865-a28b66f1297c" />
+
 # Transcript Ingestion Pipeline
 
 **Module:** Chosen Ones | **RTT Context:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
