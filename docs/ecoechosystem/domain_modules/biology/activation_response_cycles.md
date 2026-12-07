@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_biology_activation_response_cycles_" src="https://github.com/user-attachments/assets/d0f032fb-1153-4de8-8de1-2f430f1300fe" />
+
 # **Activation Response Cycles**  
 ### *Cyclical patterns of metabolic activation, stress response, recovery, adaptation, and ecological synchronization*
 
