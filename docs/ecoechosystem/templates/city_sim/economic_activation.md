@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_economic_activation_" src="https://github.com/user-attachments/assets/56771d05-9b7b-4d6b-8653-ca4c33cfc1ae" />
+
 # **Economic Activation**  
 ### *How market energy, volatility, and coordination manifest within a city*
 
