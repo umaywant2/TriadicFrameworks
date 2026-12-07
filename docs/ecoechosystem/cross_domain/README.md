@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_README_" src="https://github.com/user-attachments/assets/9fbc9187-68be-47cf-a4d4-0471a63a87df" />
+
 # **Cross‑Domain Systems**  
 ### *The substrate‑level architecture that synchronizes psychology, biology, physics, economics, governance, and AI across S/E/R*
 
