@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_economics_README_" src="https://github.com/user-attachments/assets/ac7f48b6-2b93-4e0d-800a-003c9dfdb6df" />
+
 # **RTT‑Economics — Substrate‑Aligned Economics**  
 ### *A regime‑aware model of incentives, flows, volatility, and development built on the RTT/vST substrate*
 
