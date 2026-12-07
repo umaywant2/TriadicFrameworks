@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_scenario_templates_" src="https://github.com/user-attachments/assets/49bbd0d7-aa12-4bdb-abc6-3bb9ff842998" />
+
 # **City Scenario Templates**  
 ### *Reusable narrative and execution scaffolds for city‑scale simulation scenarios*
 
