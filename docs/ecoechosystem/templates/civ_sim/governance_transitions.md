@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_governance_transitions_" src="https://github.com/user-attachments/assets/f358b9a9-d49d-4c77-94ff-cc47b6fddb04" />
+
 # **Governance Transitions**  
 ### *How civilizations shift governance structures under pressure and over time*
 
