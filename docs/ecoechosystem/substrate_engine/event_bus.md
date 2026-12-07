@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_event_bus_" src="https://github.com/user-attachments/assets/800539a5-cf73-4cec-893b-0f1edef7cf48" />
+
 # **Substrate Event Bus (SEB)**  
 ### *The universal signaling layer of the EcoEchoSystem*
 
