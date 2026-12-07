@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_transition_boundaries_" src="https://github.com/user-attachments/assets/55551144-c52e-4aa2-a685-74a1133e11bb" />
+
 # **Topology Transition Boundaries (TTBs)**  
 *Structural points where a system’s governing rules change*
 
