@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_educational_historical_labs_" src="https://github.com/user-attachments/assets/1e08fe24-9761-4111-9319-1acc71d4f091" />
+
 # **Educational Historical Labs**  
 ### *Structured learning environments for exploring history as a dynamic system*
 
