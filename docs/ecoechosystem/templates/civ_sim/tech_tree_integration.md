@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_tech_tree_integration_" src="https://github.com/user-attachments/assets/fece2dd3-edf6-46c8-986a-e1b6236ef900" />
+
 # **Technology Tree Integration**  
 ### *How technological capability emerges, unlocks, and reshapes civilization‑scale dynamics*
 
