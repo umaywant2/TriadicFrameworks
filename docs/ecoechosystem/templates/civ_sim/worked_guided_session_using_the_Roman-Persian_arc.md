@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_worked_guided_session_using_the_Roman_Persian_arc_" src="https://github.com/user-attachments/assets/37324434-5636-4ed4-90d3-0544c3e3dd3e" />
+
 # **Worked Guided Exploration Session — Roman–Persian Interaction Arc**  
 ### *A complete example of disciplined AI‑assisted historical inquiry*
 
