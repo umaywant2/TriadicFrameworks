@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_social_interactions_" src="https://github.com/user-attachments/assets/bee4c5d1-b9ef-4789-b9a2-d87d9e8f10bf" />
+
 # **Social Interactions**  
 ### *Modeling how agents influence, coordinate with, and conflict with one another*
 
