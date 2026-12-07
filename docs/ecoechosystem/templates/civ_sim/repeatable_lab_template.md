@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_repeatable_lab_template_" src="https://github.com/user-attachments/assets/644780fa-4ade-4fcc-adba-824cd9ed1dfb" />
+
 # **Repeatable Lab Template**  
 ### *A canonical scaffold for historical, civilizational, and foresight inquiry*
 
