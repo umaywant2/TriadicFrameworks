@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_Integration_Hooks_" src="https://github.com/user-attachments/assets/2ab50c25-2719-4a13-b19d-8fb1856a0757" />
+
 # Integration Hooks — Agentic AI Module Interface
 
 **Module:** Chosen Ones | **RTT Context:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
