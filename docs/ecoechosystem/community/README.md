@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_community_README_" src="https://github.com/user-attachments/assets/70144a84-fcd7-4f4f-853b-1fe28cde7d95" />
+
 # **EcoEchoSystem Community README**  
 ### *A shared space for stewardship, learning, and epistemic humility*
 
