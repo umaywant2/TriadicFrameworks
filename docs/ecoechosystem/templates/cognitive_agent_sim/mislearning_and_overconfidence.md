@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_mislearning_and_overconfidence_" src="https://github.com/user-attachments/assets/7eb474a7-f071-4673-b6b6-125383475623" />
+
 # **Mislearning and Overconfidence**  
 ### *Modeling how agents learn the wrong lessons and trust them too much*
 
