@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_UI_0009_Remixathon_Dashboard_Concept_" src="https://github.com/user-attachments/assets/52caaa21-a1f0-4399-9e6c-8f23273dd100" />
+
 # **RFC‑UI‑0009 — Remixathon Dashboard Concept**  
 ### *Interactive Dashboard for Corridor Resonance Exploration*  
 RefId: turn0browsertab1
