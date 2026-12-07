@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_API_0015_Legacy_Retrieval_API_" src="https://github.com/user-attachments/assets/fb90b7a4-e9c0-4cdf-90fc-4e3df84dbdb8" />
+
 # **RFC‑API‑0015 — Legacy Retrieval API**  
 ### *Retrieval and Remix Interface for Archived Scrolls*
 
