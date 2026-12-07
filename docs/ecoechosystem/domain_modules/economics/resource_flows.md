@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_economics_resource_flows_" src="https://github.com/user-attachments/assets/0748cddb-cf45-40ef-a1f9-9e7e0837dbe8" />
+
 # **Resource Flows**  
 ### *Substrate‑aligned models of economic movement, incentives, circulation, and stability*
 
