@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_worked_multi_civilization_scenarios_" src="https://github.com/user-attachments/assets/02177a32-e04b-40e3-8e24-7a730f110558" />
+
 # **Worked Multi‑Civilization Scenarios**  
 ### *Canonical examples of interacting civilizations across deep time*
 
