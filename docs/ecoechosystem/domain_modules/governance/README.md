@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_governance_README_" src="https://github.com/user-attachments/assets/6be733d0-8bdd-4a21-a0c9-aa2c156e5a4c" />
+
 # **RTT‑Governance — Substrate‑Aligned Governance**  
 ### *A unified model of institutions, legitimacy, coordination, and societal stability built on the RTT/vST substrate*
 
