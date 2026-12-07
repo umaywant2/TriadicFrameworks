@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_information_flow_" src="https://github.com/user-attachments/assets/c332e296-7998-4b92-8096-5c448c741088" />
+
 # **Information Flow**  
 ### *How signals, narratives, and perception propagate through a city*
 
