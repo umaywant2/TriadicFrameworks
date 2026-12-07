@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="triadicframeworks_Alignment_" src="https://github.com/user-attachments/assets/e84989e4-37b0-475c-b524-f3d4c8596726" />
+<img width="1024" height="682" alt="education_alignment_README_" src="https://github.com/user-attachments/assets/7ededfb3-4aeb-4889-9a56-3a413f23b968" />
 
 ## 🌐 Alignment - What RTT Unlocked  
 
@@ -51,3 +51,5 @@ A unifying geometry that allows patterns to remain consistent across domains and
 </div>
 
 <img src="https://img.shields.io/badge/🎯Education%20Core-🔺Alignment%20Pillars%20Active-4c8eda?style=for-the-badge" alt="🎯Education Core | 🔺Alignment Pillars Active"/>
+
+<img width="1194" height="672" alt="triadicframeworks_Alignment_" src="https://github.com/user-attachments/assets/e84989e4-37b0-475c-b524-f3d4c8596726" />
