@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_REV_0024_Revocation_and_Re‑Signing_Protocol_" src="https://github.com/user-attachments/assets/b6565a6b-babf-42db-a1ce-6ecdb4307c8e" />
+
 # **RFC‑REV‑0024 — Revocation and Re‑Signing Protocol**  
 ### *Validator‑Grade Signature Revocation, Replacement, and Lineage Continuity*  
 RefId: turn0browsertab1
