@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_ai_agents_alignment_constraints_" src="https://github.com/user-attachments/assets/e8927a70-6f23-401d-82b0-f11ccf7c7c9e" />
+
 # **Alignment Constraints**  
 ### *Substrate‑aligned rules that govern stability, coherence, safety, and cross‑domain compatibility in artificial agents*
 
