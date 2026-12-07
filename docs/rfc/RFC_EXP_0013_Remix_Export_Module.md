@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_EXP_0013_Remix_Export_Module_" src="https://github.com/user-attachments/assets/174e937c-fb28-4bc8-aa80-008f3692d026" />
+
 # **RFC‑EXP‑0013 — Remix Export Module**  
 ### *Transforming Filtered Corridor Results into Remixable Scroll Artifacts*  
 RefId: turn0browsertab1
