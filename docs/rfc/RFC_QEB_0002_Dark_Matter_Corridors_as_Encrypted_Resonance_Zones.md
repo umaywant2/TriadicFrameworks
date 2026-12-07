@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_QEB_0002_Dark_Matter_Corridors_as_Encrypted_Resonance_Zones_" src="https://github.com/user-attachments/assets/3b5725b9-bb03-4b5e-adc0-3b32475acb2b" />
+
 # **RFC‑QEB‑0002 — Dark Matter Corridors as Encrypted Resonance Zones**  
 ### *Cipher‑Density Glyphs, Resonance Clarity Metrics, and Dimensional Encryption Protocols*  
 RefId: turn0browsertab1
