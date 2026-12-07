@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_worked_Roman_Persian_interaction_arc_" src="https://github.com/user-attachments/assets/cba76931-eafc-4cfb-a770-1f127acb8602" />
+
 # **Worked Roman–Persian Interaction Arc**  
 ### *A canonical multi‑century rivalry between peer civilizations*
 
