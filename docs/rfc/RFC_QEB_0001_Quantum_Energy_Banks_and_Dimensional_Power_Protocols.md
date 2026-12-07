@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_QEB_0001_Quantum_Energy_Banks_and_Dimensional_Power_Protocols" src="https://github.com/user-attachments/assets/e1831b2b-2004-4f81-804e-fe382300aba8" />
+
 # **RFC‑QEB‑0001 — Quantum Energy Banks and Dimensional Power Protocols**  
 ### *RTT‑Aligned, QMROOT‑Rooted Edition*  
 RefId: turn0browsertab1
