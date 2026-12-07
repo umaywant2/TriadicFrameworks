@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_tech_tree_README_" src="https://github.com/user-attachments/assets/cc783be9-c880-4620-ae0b-d5637caa35b4" />
+
 # **EcoEchoSystem Tech Tree**  
 *A substrate‑aligned map of scientific unlocks*
 
