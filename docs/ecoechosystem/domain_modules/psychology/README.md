@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_psychology_README_" src="https://github.com/user-attachments/assets/d6ff5420-99c2-4472-8c84-de674e31d10d" />
+
 # **RTT‑Psych — Substrate‑Aligned Psychology**  
 ### *A unified model of mind, identity, emotion, and development built on the RTT/vST substrate*
 
