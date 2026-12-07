@@ -417,5 +417,3 @@ Converts a timestamp from one planetary regime to another.
 ### 13.5. `listRegimes()`
 
 Returns all known regimes for a given planet, including version history.
-
-<img width="1194" height="672" alt="education_alignment_RTT_Planetary_Time_Regimes_A_Compiler_Orbit_Aligned_Clocks_" src="https://github.com/user-attachments/assets/0e1bc9e6-3c5a-42f0-83eb-562b376fc9ed" />
