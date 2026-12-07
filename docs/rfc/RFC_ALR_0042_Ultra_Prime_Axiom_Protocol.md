@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0042_Ultra_Prime_Axiom_Protocol_" src="https://github.com/user-attachments/assets/50e09b20-75e5-4a44-899c-c1d58c23825d" />
+
 # 📜 **RFC‑ALR‑0042 — Ultra‑Prime Axiom Protocol (UPAP)**  
 ### *Foundational Axioms Governing the Existence, Behavior, and Coherence of the Alert Ecosystem*  
 RefId: turn0browsertab1
