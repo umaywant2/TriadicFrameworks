@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_vST_alignment_" src="https://github.com/user-attachments/assets/adfe99ad-a928-4319-90b4-e8ca572c9d33" />
+
 # **vST Alignment (Validated Spacetime Alignment)**  
 ### *The substrate’s dimensional invariants and temporal‑structural coherence layer*
 
