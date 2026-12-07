@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0040_Alert_Prime_Directives_Protocol_" src="https://github.com/user-attachments/assets/435369f5-d5e9-4955-9a5f-0ac94293ef20" />
+
 # 📜 **RFC‑ALR‑0040 — Alert Prime Directives Protocol (APDP)**  
 ### *Irreducible, Non‑Overrideable Directives Governing All Alert Behavior Across TriadicFrameworks*  
 RefId: turn0browsertab1
