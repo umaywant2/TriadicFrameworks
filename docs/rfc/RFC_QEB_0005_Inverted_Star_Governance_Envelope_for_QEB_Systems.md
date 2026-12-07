@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_QEB_0005_Inverted_Star_Governance_Envelope_for_QEB_Systems_" src="https://github.com/user-attachments/assets/ec4d12b2-eaa6-4900-80f0-e338323cf304" />
+
 # **RFC‑QEB‑0005 — Inverted Star Governance Envelope for QEB Systems**  
 ### *Observer‑Stance Safety Model for Quantum Energy Bank Research*  
 RefId: turn0browsertab1
