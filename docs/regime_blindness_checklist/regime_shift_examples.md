@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_regime_shift_examples_" src="https://github.com/user-attachments/assets/57f0f961-6f9c-42f7-a9fa-2fa76b225f3a" />
+
 # **Regime Shift Examples**  
 *Concrete illustrations of how systems behave when crossing structural boundaries*
 
