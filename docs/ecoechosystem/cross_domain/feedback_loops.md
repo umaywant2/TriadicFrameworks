@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_feedback_loops_" src="https://github.com/user-attachments/assets/7cda6b1d-8ee6-4c79-adf5-29eba231f0f9" />
+
 # **Cross‑Domain Feedback Loops**  
 ### *Amplification, regulation, learning, and collapse mechanisms operating across S/E/R*
 
