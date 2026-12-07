@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_agent_loop_" src="https://github.com/user-attachments/assets/f1629cfc-77e8-438b-ac88-04cad3eb769a" />
+
 # **Agent Loop**  
 ### *The canonical cognition cycle for EcoEchoSystem agents*
 
