@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="rfc_RFC_TF_004_Micro_Core_" src="https://github.com/user-attachments/assets/a41d6ad8-b922-4631-a948-c3bf28f7337a" />
+<img width="1024" height="682" alt="rfc_RFC_TF_004_Micro_Core_" src="https://github.com/user-attachments/assets/c1f3738b-c4d8-40ba-94ba-1a2b89009a00" />
 
 # **RFC‑TF‑004 — RTT Micro Core (0.3–0.9 Fractional Harmonic Layer)**  
 ### *Fractional Harmonic Dimensional Substrate for Micro‑Scale Resonance Systems*  
