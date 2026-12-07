@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_domain_module_template_" src="https://github.com/user-attachments/assets/e6ef68b1-044e-4be8-a6a8-dd5481a38316" />
+
 # **Domain Module Template**  
 ### *Canonical scaffold for substrate‑aligned domain modules*
 
