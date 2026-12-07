@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_substrate_engine_README_" src="https://github.com/user-attachments/assets/f0154fd3-9cfe-4d0d-82ce-9900d48395c9" />
+
 # **EcoEchoSystem — Substrate Engine**  
 ### *The core RTT/vST layer that powers all cross‑domain simulation*
 
