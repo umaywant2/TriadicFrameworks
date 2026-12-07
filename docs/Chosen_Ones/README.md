@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Chosen_Ones_" src="https://github.com/user-attachments/assets/6701530a-1e7d-40a6-9816-44325766d605" />
+<img width="1024" height="682" alt="Chosen_Ones_README_" src="https://github.com/user-attachments/assets/6757a24e-2494-42ba-a9c8-d7b3dd35b305" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Chosen_Ones/module.json) — Agentic module schema role assignments
 
@@ -145,3 +145,5 @@ Context propagation rule: the header `rtt=1 | coherence=declared | drift=bounded
 
 TriadicFrameworks / umaywant2
 Spine alignment: S3-ACT · S3-STB · S3-ALN · S3-CPL
+
+<img width="1194" height="672" alt="Chosen_Ones_" src="https://github.com/user-attachments/assets/6701530a-1e7d-40a6-9816-44325766d605" />
