@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_worked_guided_exploration_transcripts_" src="https://github.com/user-attachments/assets/0317e289-39d2-43d8-8c82-6d060a561192" />
+
 # **Worked Guided Exploration Transcripts**  
 ### *Canonical records of AI‑guided historical and civilizational inquiry*
 
