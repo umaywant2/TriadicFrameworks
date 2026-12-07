@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Chosen_Ones_Example_Prompts_" src="https://github.com/user-attachments/assets/4dd60fd1-8a08-427b-8b2b-fbcf3fb12972" />
+
 # Example Prompts — RTT Operator Extraction & Deployment
 
 **Module:** Chosen Ones | **RTT Context:** `rtt=1 | coherence=declared | drift=bounded | paradox=structural`
