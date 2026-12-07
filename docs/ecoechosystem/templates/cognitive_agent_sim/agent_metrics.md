@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_cognitive_agent_sim_agent_metrics_" src="https://github.com/user-attachments/assets/cc4c6f08-f200-43a4-b61d-9ced9258f3d9" />
+
 # **Agent Metrics**  
 ### *Observing agent behavior without collapsing cognition into numbers*
 
