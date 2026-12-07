@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_cross_domain_stability_cycles_" src="https://github.com/user-attachments/assets/d1780463-807e-4f4b-8143-564e6840cb87" />
+
 # **Cross‑Domain Stability Cycles**  
 ### *Recurring S/E/R rhythms that preserve coherence, absorb stress, and enable renewal across domains*
 
