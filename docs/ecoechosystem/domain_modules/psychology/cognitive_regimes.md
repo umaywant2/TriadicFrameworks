@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_psychology_cognitive_regimes_" src="https://github.com/user-attachments/assets/e78d6555-e092-4b81-ae0c-1e2791ef9a98" />
+
 # **Cognitive Regimes**  
 ### *Substrate‑aligned modes of thought, perception, and internal organization*
 
