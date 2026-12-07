@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_civilization_scale_scenario_templates_" src="https://github.com/user-attachments/assets/b441c11c-bdc7-472a-b0c1-d27db166ef76" />
+
 # **Civilization‑Scale Scenario Templates**  
 ### *Reusable historical and speculative scenario scaffolds for civilization‑level simulation*
 
