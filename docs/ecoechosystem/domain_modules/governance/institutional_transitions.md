@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_governance_institutional_transitions_" src="https://github.com/user-attachments/assets/2aeac2bb-a07b-4e2e-b366-ec8641a37f4a" />
+
 # **Institutional Transitions**  
 ### *How institutions evolve, fracture, reform, and reorganize across S/E/R*
 
