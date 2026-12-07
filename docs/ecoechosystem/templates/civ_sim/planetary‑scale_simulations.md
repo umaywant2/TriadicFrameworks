@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_civ_sim_planetary_scale_simulations_" src="https://github.com/user-attachments/assets/38e78039-3cfa-4491-be24-94f4ff95b417" />
+
 # **Planetary‑Scale Simulations**  
 ### *Modeling civilizations, ecology, and technology as a single planetary system*
 
