@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_governance_policy_regimes_" src="https://github.com/user-attachments/assets/334eac9f-fcfe-47b6-aa27-574d22e453fc" />
+
 # **Policy Regimes**  
 ### *Substrate‑aligned models of policy stability, activation, legitimacy, and structural evolution*
 
