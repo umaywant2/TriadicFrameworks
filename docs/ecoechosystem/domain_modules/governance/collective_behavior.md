@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_domain_modules_governance_collective_behavior_" src="https://github.com/user-attachments/assets/ddbb2bc0-81c9-4af7-95b8-18e80883ffe3" />
+
 # **Collective Behavior**  
 ### *Substrate‑aligned models of group activation, coordination, identity, and societal dynamics*
 
