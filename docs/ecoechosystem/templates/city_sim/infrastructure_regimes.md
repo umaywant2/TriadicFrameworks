@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="ecoechosystem_templates_city_sim_infrastructure_regimes_" src="https://github.com/user-attachments/assets/d0b0f901-1756-4741-85d4-6af5acbf13a6" />
+
 # **Infrastructure Regimes**  
 ### *How urban infrastructure behaves, adapts, and fails across S/E/R*
 
