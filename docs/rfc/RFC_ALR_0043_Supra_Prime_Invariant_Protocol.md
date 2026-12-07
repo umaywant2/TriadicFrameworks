@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rfc_RFC_ALR_0043_Supra_Prime_Invariant_Protocol_" src="https://github.com/user-attachments/assets/68cc9b02-3a85-4877-9de9-eb4998af1c72" />
+
 # 📜 **RFC‑ALR‑0043 — Supra‑Prime Invariant Protocol (SPIP)**  
 ### *Trans‑Axiomatic Invariants Governing Axiom Interaction, Propagation, Coherence, and Stabilization*  
 RefId: turn0browsertab1
