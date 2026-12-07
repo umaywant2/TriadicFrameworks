@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="regime_blindness_checklist_diagnostic_checklist_" src="https://github.com/user-attachments/assets/9fbdcdb8-52e9-4fe0-8f88-6503411d13a0" />
+
 # **Regime Blindness — Diagnostic Checklist**  
 *A minimal triadic tool for detecting regime‑mismatch errors*
 
