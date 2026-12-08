@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VII_Examples_INDEX_" src="https://github.com/user-attachments/assets/30659794-b131-4337-8052-0140ae80bbf4" />
+
 # **PART VII — Examples — INDEX.md**
 
 ## 📚 PART VII — Examples  
