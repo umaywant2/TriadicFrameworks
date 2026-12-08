@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_Q_Dimensional_Music_Engine_" src="https://github.com/user-attachments/assets/76c7ba0a-440b-4132-a9da-f58a3ba9cb2b" />
+
 # **Appendix Q — Dimensional Music Engine (Full Spec)**  
 ### *The complete technical specification for the operator‑driven, wave‑exact, multi‑dimensional music engine of Framework Field Theory*
 
