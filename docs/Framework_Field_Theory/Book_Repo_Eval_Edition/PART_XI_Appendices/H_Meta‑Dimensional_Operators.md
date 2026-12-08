@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_H_Meta_Dimensional_Operators_" src="https://github.com/user-attachments/assets/ebcb4ced-1291-489d-a14d-7bd24f9dc554" />
+
 # **Appendix H — Meta‑Dimensional Operators**  
 ### *The operators that activate only in 7D–9D systems, enabling modulation, field‑level coherence, and generative evolution*
 
