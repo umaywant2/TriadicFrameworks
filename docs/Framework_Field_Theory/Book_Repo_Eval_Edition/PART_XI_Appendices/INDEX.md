@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_INDEX_" src="https://github.com/user-attachments/assets/68c22a4a-0628-480c-9d9a-9a9f50a52696" />
+
 # **PART XI — Appendices — INDEX.md**
 
 ## 🗄️ PART XI — Appendices  
