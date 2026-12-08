@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_II_Definition_03_What_Is_FFT_" src="https://github.com/user-attachments/assets/0693ccaf-aa3c-47e6-9289-b306cf449d01" />
+
 # **Chapter 3 — What Framework Field Theory Is**  
 ### *A field‑generative discipline for understanding how frameworks behave, evolve, and connect*
 
