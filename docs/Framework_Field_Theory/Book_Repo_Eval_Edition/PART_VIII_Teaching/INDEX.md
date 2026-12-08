@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VIII_Teaching_INDEX_" src="https://github.com/user-attachments/assets/68751ba1-87a1-4fe8-b25d-3c36a71530eb" />
+
 # **PART VIII — Teaching — INDEX.md**
 
 ## 🎓 PART VIII — Teaching  
