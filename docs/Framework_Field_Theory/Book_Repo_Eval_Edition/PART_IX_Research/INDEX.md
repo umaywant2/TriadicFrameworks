@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IX_Research_INDEX_" src="https://github.com/user-attachments/assets/142547d8-5133-432c-a9c7-d89187652562" />
+
 # **PART IX — Research — INDEX.md**
 
 ## 🔬 PART IX — Research  
