@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XII_3_AI_Reviews_Perplexity_" src="https://github.com/user-attachments/assets/b7865192-6a65-4dc1-a091-44d47411a756" />
+
 # Perplexity 3‑AI Review Protocol — Framework Field Theory
 
 Below is a **review in the requested style**: direct, publication-ready, and aimed at both students and AI readers. It focuses on the repository’s structure, pedagogical value, and limits as a conceptual framework. [triadicframeworks](https://www.triadicframeworks.org)
