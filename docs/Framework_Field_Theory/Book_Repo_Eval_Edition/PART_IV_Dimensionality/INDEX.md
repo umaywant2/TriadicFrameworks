@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IV_Dimensionality_INDEX_" src="https://github.com/user-attachments/assets/a462d88e-bf7d-46c8-a4f8-362d815ab807" />
+
 # **PART IV — Dimensionality — INDEX.md**
 
 ## 🧩 PART IV — Dimensionality  
