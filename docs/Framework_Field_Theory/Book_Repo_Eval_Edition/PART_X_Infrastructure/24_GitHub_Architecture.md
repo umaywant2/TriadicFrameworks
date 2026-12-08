@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_X_Infrastructure_24_GitHub_Architecture_" src="https://github.com/user-attachments/assets/82763e9c-50f6-44ce-b725-f3676f5a7ad8" />
+
 # **Chapter 24 — Research Methodology for Framework Field Theory**  
 ### *How to study frameworks as field objects using operators, dimensions, regimes, and coherence engines*
 
