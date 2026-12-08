@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_G_Evolution_Pathways_" src="https://github.com/user-attachments/assets/a39f8cab-8b5c-4a98-ad5e-6052c2411f92" />
+
 # **Appendix G — Evolution Pathways**  
 ### *Canonical pathways of drift, upgrade, collapse, reorganization, hybridization, and field‑level evolution in Framework Field Theory*
 
