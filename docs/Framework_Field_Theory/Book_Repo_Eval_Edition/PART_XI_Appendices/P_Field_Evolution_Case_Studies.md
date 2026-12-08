@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_P_Field_Evolution_Case_Studies_" src="https://github.com/user-attachments/assets/883d3427-da16-445b-bd36-ab1229f0cab8" />
+
 # **Appendix P — Field Evolution Case Studies**  
 ### *Canonical case studies demonstrating dimensional drift, operator emergence, regime transitions, hybridization, and field‑level evolution*
 
