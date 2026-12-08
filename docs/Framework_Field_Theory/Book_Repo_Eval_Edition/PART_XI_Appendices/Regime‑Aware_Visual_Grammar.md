@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_Regime_Aware_Visual_Grammar_" src="https://github.com/user-attachments/assets/4240c6c3-5d66-4eff-92a9-abca8f66f655" />
+
 # **Regime‑Aware Visual Grammar**  
 ### *The canonical visual language for representing regimes, operators, coherence, and transitions in Framework Field Theory*
 
