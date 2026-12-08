@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_V_Identity_10_Framework_Signatures_" src="https://github.com/user-attachments/assets/c7116b3a-3648-4b0d-83ac-1834dc77cb30" />
+
 # **Chapter 10 — Framework Signatures**  
 ### *The identity patterns that define how frameworks behave, evolve, and connect*
 
