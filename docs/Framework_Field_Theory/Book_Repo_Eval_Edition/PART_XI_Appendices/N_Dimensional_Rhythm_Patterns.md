@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_N_Dimensional_Rhythm_Patterns_" src="https://github.com/user-attachments/assets/8dd10d5a-ecbc-4fec-97d9-e88038408d48" />
+
 # **Appendix N — Dimensional Rhythm Patterns**  
 ### *Canonical rhythmic structures governing oscillation, cadence, synchronization, drift, and coherence across the 0D–9D dimensional stack*
 
