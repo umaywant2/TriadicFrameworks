@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_A_Field_Glossary_" src="https://github.com/user-attachments/assets/55283c96-cde6-4e98-a2b1-f7eec90759b1" />
+
 # **A — Field Glossary**  
 ### *The canonical definitions of operators, dimensions, regimes, coherence structures, and field‑level concepts in Framework Field Theory*
 
