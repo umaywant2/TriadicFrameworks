@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_J_Generative_Engine_Blueprints_" src="https://github.com/user-attachments/assets/28a796fd-353b-4503-a12b-77d9596853f4" />
+
 # **Appendix J — Generative Engine Blueprints**  
 ### *Canonical blueprints for constructing, scaling, and operating generative engines in Framework Field Theory*
 
