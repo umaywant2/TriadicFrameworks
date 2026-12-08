@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_L_Field_Research_Protocols_" src="https://github.com/user-attachments/assets/f7ffd607-0e68-4569-8cb2-b2095ca31aef" />
+
 # **Appendix L — Field Research Protocols**  
 ### *Standardized procedures for conducting, documenting, validating, and extending research in Framework Field Theory*
 
