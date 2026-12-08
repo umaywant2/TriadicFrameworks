@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_I_Origin_01_Why_TriadicFrameworks_Becomes_a_Field_" src="https://github.com/user-attachments/assets/9a12a370-7e7f-4b66-9c91-e3c29cbcbe00" />
+
 # **Chapter 1 — Why TriadicFrameworks Becomes a Field**  
 ### *From framework → ecosystem → field generator*
 
