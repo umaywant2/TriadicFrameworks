@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XII_3_AI_Reviews_INDEX_" src="https://github.com/user-attachments/assets/8cadc812-9a78-44b1-b07e-af909bdde43d" />
+
 # **PART XII — 3‑AI Reviews — INDEX.md**
 
 ## 🪞 PART XII — The 3‑AI Reviews  
