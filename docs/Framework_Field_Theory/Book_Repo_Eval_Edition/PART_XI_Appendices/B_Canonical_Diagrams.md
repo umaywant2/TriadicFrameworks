@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_B_Canonical_Diagrams_" src="https://github.com/user-attachments/assets/9e862525-c6a8-402c-a59e-18fd384addea" />
+
 # **Appendix B — Operator Tables**  
 ### *Canonical tables for operators, sub‑operators, dimensional behaviors, regime interactions, and coherence functions*
 
