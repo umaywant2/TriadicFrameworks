@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_E_Coherence_Engines_" src="https://github.com/user-attachments/assets/fe29a4d5-e459-4f15-9af3-4137218ecc22" />
+
 # **Appendix E — Coherence Engines (Diagram‑Ready)**  
 ### *Canonical structures, cycles, components, and dimensional behaviors of coherence engines in Framework Field Theory*
 
