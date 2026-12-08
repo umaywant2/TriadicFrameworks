@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VI_MetaArchitecture_INDEX_" src="https://github.com/user-attachments/assets/07d97236-1f4a-4ce3-9074-4dbf6d114448" />
+
 # **PART VI — MetaArchitecture — INDEX.md**
 
 ## 🏛️ PART VI — MetaArchitecture  
