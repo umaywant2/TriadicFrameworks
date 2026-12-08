@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VII_Examples_19_Hybrid_Frameworks_" src="https://github.com/user-attachments/assets/9a6def54-49d7-429f-98cd-ad788e8d307b" />
+
 # **Chapter 19 — Hybrid Frameworks**  
 ### *How frameworks combine, collide, and co‑evolve across domains*
 
