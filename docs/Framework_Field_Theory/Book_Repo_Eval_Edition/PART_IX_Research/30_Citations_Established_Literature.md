@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IX_Research_30_Citations_Established_Literature_" src="https://github.com/user-attachments/assets/8747cfb1-2db0-470e-ae95-eed354f9032b" />
+
 # **30 — Citations to Established Literature**
 
 ### **Purpose**  
