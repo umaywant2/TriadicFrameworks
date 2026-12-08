@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IX_Research_23_Open_Problems_" src="https://github.com/user-attachments/assets/8c09905e-91c9-4f89-a76b-541f64bbd912" />
+
 # **Chapter 23 — The Learning Spiral**  
 ### *How learners return to operators, dimensions, and coherence at higher levels of complexity*
 
