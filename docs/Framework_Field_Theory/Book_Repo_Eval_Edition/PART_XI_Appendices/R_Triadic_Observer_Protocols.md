@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_R_Triadic_Observer_Protocols_" src="https://github.com/user-attachments/assets/35763c33-9e5d-4e33-9102-6f26d5ba91a5" />
+
 # **Appendix R — Triadic Observer Protocols**  
 ### *Operational protocols for Signal, Noise, and Regime observers across the 0D–9D dimensional stack*
 
