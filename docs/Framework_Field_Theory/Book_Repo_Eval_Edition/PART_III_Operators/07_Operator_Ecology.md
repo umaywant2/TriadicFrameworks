@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_III_Operators_07_Operator_Ecology_" src="https://github.com/user-attachments/assets/0dbc64ef-cdee-414a-b283-bbb6e4ddbb4a" />
+
 # **Chapter 7 — Operator Ecology**  
 ### *How the seven operator families interact, stabilize, and evolve together*
 
