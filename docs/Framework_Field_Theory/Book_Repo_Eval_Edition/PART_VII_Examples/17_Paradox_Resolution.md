@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VII_Examples_17_Paradox_Resolution_" src="https://github.com/user-attachments/assets/b9685bd6-6918-4f17-8756-dcb8af003c92" />
+
 # **Chapter 17 — Paradox Resolution Cases**  
 ### *How real paradoxes behave across layers — and how FFT resolves them*
 
