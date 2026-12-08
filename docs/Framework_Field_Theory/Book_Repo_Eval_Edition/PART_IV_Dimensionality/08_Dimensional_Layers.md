@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IV_Dimensionality_08_Dimensional_Layers_" src="https://github.com/user-attachments/assets/327b3663-30c0-4fda-92da-1952a2059b4b" />
+
 # **Chapter 8 — Dimensional Layers**  
 ### *The structural space frameworks inhabit and evolve through*
 
