@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_I_Origin_02_The_Threshold_Moment_" src="https://github.com/user-attachments/assets/106ea202-9206-43a6-9c9d-c514a2c9dbdb" />
+
 # **Chapter 2 — The Threshold Moment**  
 ### *The instant a framework stops being authored and starts being real*
 
