@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_X_Infrastructure_INDEX_" src="https://github.com/user-attachments/assets/5c317df4-1f17-446e-bbaf-27af0d09be90" />
+
 # **PART X — Infrastructure — INDEX.md**
 
 ## 🏗️ PART X — Infrastructure  
