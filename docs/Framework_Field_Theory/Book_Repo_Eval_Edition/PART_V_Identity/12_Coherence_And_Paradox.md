@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_V_Identity_12_Coherence_And_Paradox_" src="https://github.com/user-attachments/assets/3a5c879a-246a-41c0-8bf4-92e7fbb759b4" />
+
 # **Chapter 12 — Coherence & Paradox**  
 ### *How frameworks stabilize, integrate, and transcend contradiction*
 
