@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XIII_External_Reviewer_INDEX_" src="https://github.com/user-attachments/assets/d081abbc-151b-4b1d-bf6d-1d52302d7b75" />
+
 # **PART XIII — External Reviewer — INDEX.md**
 
 ## 🌄 PART XIII — The External Reviewer  
