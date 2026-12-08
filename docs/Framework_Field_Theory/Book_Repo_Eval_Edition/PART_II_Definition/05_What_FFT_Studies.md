@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_II_Definition_05_What_FFT_Studies_" src="https://github.com/user-attachments/assets/f1b4e7ee-4a0b-426e-aa1a-e6debf96da9d" />
+
 # **Chapter 5 — What Framework Field Theory Studies**  
 ### *The objects, behaviors, and dynamics that define the field*
 
