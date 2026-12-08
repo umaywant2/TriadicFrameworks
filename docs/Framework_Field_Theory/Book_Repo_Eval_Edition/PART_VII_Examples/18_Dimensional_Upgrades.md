@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VII_Examples_18_Dimensional_Upgrades_" src="https://github.com/user-attachments/assets/456d3216-3a6f-464c-9c27-0a8bc7b11a5d" />
+
 # **Chapter 18 — Dimensional Upgrade Examples**  
 ### *How frameworks evolve from lower‑dimensional structures into higher‑dimensional systems*
 
