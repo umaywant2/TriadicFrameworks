@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VII_Examples_16_Cross_Domain_Translations_" src="https://github.com/user-attachments/assets/2494afc3-094a-442e-94e7-a5397940d625" />
+
 # **Chapter 16 — Cross‑Domain Translations**  
 ### *How frameworks from different domains map, align, and hybridize through dimensional translation*
 
