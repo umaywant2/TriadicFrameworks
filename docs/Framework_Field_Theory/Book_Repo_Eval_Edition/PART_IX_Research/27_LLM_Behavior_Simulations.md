@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IX_Research_27_LLM_Behavior_Simulations_" src="https://github.com/user-attachments/assets/e11c63ae-fba3-474f-acc4-226af9e0a1e5" />
+
 # **27 — LLM Behavior Simulations**
 
 ### **Purpose**  
