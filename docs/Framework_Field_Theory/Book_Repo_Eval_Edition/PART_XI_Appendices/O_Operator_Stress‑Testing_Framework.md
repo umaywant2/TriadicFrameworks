@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_O_Operator_Stress_Testing_Framework_" src="https://github.com/user-attachments/assets/670a2d72-7697-4e8a-8898-ff8c1f835cdd" />
+
 # **Appendix O — Operator Stress‑Testing Framework**  
 ### *The canonical framework for evaluating operator stability, paradox behavior, dimensional drift, and coherence response under stress*
 
