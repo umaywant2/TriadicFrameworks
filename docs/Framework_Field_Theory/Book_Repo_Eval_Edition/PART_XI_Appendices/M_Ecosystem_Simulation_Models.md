@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_M_Ecosystem_Simulation_Models_" src="https://github.com/user-attachments/assets/a9190ce5-b59e-4af4-9b71-8cd507315945" />
+
 # **Appendix M — Ecosystem Simulation Models**  
 ### *Canonical models for simulating multi‑framework ecosystems, coherence dynamics, paradox fields, hybridization, and field evolution*
 
