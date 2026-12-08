@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IX_Research_26_Testable_Predictions_" src="https://github.com/user-attachments/assets/9a9a2067-e9d2-41ef-89f8-12859479f800" />
+
 # **26 — Testable Predictions**
 
 ### **Purpose**  
