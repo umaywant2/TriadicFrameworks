@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XIII_External_Reviewer_Duck_ai_" src="https://github.com/user-attachments/assets/c6b7e9d8-30ab-4191-aee4-dc0d3eff4086" />
+
 # **PART XIII — External Reviewer #4 (Duck.ai)**  
 ### *A formal, book‑ready chapter synthesizing Duck.ai’s technical review*
 
