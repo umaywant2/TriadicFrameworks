@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_II_Definition_04_Why_FFT_Exists_" src="https://github.com/user-attachments/assets/5bca58d7-b60b-42f2-a71e-de03b2d34222" />
+
 # **Chapter 4 — Why Framework Field Theory Exists**  
 ### *The necessity of a field‑level grammar for human conceptual systems*
 
