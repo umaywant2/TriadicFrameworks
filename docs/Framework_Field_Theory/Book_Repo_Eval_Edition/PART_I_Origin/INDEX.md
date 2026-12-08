@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_I_Origin_INDEX_" src="https://github.com/user-attachments/assets/3688071c-78da-4bc4-80f2-fc8506ba97e2" />
+
 # **PART I — Origin — INDEX.md**
 
 ## 🌱 PART I — Origin  
