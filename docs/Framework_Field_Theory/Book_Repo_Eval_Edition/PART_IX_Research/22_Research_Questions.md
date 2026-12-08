@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IX_Research_22_Research_Questions_" src="https://github.com/user-attachments/assets/f4109bc2-e1b6-4614-b45d-008a66341dd6" />
+
 # **Chapter 22 — Teaching Field‑Generative Thinking**  
 ### *How to teach operators, dimensions, coherence, and field‑level reasoning as a unified cognitive discipline*
 
