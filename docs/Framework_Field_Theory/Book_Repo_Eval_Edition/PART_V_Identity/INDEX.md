@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_V_Identity_INDEX_" src="https://github.com/user-attachments/assets/4f13b33a-9e1c-47cc-8858-40b248517d05" />
+
 # **PART V — Identity — INDEX.md**
 
 ## 🧬 PART V — Identity  
