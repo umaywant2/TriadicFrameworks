@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_III_Operators_INDEX_" src="https://github.com/user-attachments/assets/d0aad2e9-0d87-4170-9a46-960781812890" />
+
 # **PART III — Operators — INDEX.md**
 
 ## ⚙️ PART III — Operators  
