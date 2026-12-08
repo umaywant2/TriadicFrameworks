@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XII_3_AI_Reviews_Gemini_" src="https://github.com/user-attachments/assets/17529efc-026c-47d7-b781-24f419982136" />
+
 # Gemini 3‑AI Review Protocol — Framework Field Theory
 
 # BOOK REVIEW: Framework Field Theory (FFT)
