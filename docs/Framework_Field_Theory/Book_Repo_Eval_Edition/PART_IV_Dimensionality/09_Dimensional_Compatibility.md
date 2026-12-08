@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_IV_Dimensionality_09_Dimensional_Compatibility_" src="https://github.com/user-attachments/assets/0eda6b21-4608-46b7-bc59-d076204bb4bf" />
+
 # **Chapter 9 — Dimensional Compatibility & Translation**  
 ### *How frameworks connect, collide, and translate across dimensional layers*
 
