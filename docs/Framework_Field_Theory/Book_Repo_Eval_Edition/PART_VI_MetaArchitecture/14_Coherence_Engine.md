@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VI_MetaArchitecture_14_Coherence_Engine_" src="https://github.com/user-attachments/assets/6c1fff80-fcf9-4399-9e35-5dde1f58b24d" />
+
 # **Chapter 14 — The Coherence Engine**  
 ### *The stabilizing mechanism that integrates paradox, updates structure, and maintains identity across dimensional layers*
 
