@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_D_Dimensional_Stack_" src="https://github.com/user-attachments/assets/5cf3903e-ba69-4d0b-908b-9a05e81de8e9" />
+
 # **Appendix D — Regime Atlases**  
 ### *Canonical atlases of stability, transition, paradox, interference, and coherence across the 0D–9D dimensional stack*
 
