@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XII_3_AI_Reviews_Comparisons_" src="https://github.com/user-attachments/assets/6394c776-387b-4de6-9486-d267f2a2351c" />
+
 # **Triadic Review Comparison Chart (Grok • Perplexity • Gemini)**  
 ### *A cross‑architecture comparison of the three AI reviewers*
 
