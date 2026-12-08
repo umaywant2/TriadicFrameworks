@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_III_Operators_06_Operator_Families_" src="https://github.com/user-attachments/assets/fc3bef2d-0150-41cb-9e1a-71338b73657d" />
+
 # **Chapter 6 — The Seven Operator Families of Framework Field Theory**  
 ### *The universal grammar of framework behavior*
 
