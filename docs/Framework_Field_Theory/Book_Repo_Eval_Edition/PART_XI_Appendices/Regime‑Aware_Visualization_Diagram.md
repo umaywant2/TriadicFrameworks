@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_Regime_Aware_Visualization_Diagram_" src="https://github.com/user-attachments/assets/30063977-dbb1-430e-b984-dec78fe88975" />
+
 # **Regime‑Aware Visualization Diagram (Canonical)**  
 ### *A unified visual map of FFT’s five regimes, operator dominance, and transition dynamics*
 
