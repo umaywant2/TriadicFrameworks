@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_I_Field_Diagnostics_Toolkit_" src="https://github.com/user-attachments/assets/f8d5f6eb-3929-4492-8a71-b5db268894e1" />
+
 # **Appendix I — Field Diagnostics Toolkit**  
 ### *The complete diagnostic suite for analyzing frameworks, coherence engines, dimensional drift, paradox load, and ecosystem behavior*
 
