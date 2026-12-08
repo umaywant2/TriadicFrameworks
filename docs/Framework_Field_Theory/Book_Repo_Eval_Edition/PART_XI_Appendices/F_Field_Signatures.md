@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_F_Field_Signatures_" src="https://github.com/user-attachments/assets/65a79b3f-b7f0-49c7-a348-b4dd4492bc04" />
+
 # **Appendix F — Field Signatures**  
 ### *Canonical identity structures for frameworks, ecosystems, and generative fields*
 
