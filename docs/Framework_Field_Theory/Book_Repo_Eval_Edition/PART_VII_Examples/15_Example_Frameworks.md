@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VII_Examples_15_Example_Frameworks_" src="https://github.com/user-attachments/assets/b7ac7d93-67c4-48fe-9dd3-5adcf860bf6b" />
+
 # **Chapter 15 — Example Framework Analyses**  
 ### *Applying Framework Field Theory to real frameworks across domains*
 
