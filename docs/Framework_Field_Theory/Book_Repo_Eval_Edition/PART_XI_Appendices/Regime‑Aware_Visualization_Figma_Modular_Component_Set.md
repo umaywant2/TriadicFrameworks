@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_Regime_Aware_Visualization_Figma_Modular_Component_Set_" src="https://github.com/user-attachments/assets/0a5f9131-25f0-454d-8d0d-1f0e5c9414d0" />
+
 # **Regime‑Aware Visualization — Figma Modular Component Set**  
 ### *A complete component architecture for assembling the full diagram inside Figma*
 
