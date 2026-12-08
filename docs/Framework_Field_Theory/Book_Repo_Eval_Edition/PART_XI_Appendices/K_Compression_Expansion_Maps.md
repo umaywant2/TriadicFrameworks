@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_K_Compression_Expansion_Maps_" src="https://github.com/user-attachments/assets/f40d59a9-9684-44ea-968f-035447aa3484" />
+
 # **Appendix K — Compression & Expansion Maps**  
 ### *Canonical maps for dimensional compression, expansion, translation, and cross‑layer coherence in Framework Field Theory*
 
