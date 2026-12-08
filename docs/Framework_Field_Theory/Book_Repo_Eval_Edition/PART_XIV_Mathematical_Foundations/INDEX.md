@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XIV_Mathematical_Foundations_INDEX_" src="https://github.com/user-attachments/assets/6d2b948e-f827-4de6-8201-9f4c7d1baf21" />
+
 # **PART XIV — Mathematical Foundations — INDEX.md**
 
 ## ∮ PART XIV — Mathematical Foundations  
