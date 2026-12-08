@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_C_Operator_Ecology_Map_" src="https://github.com/user-attachments/assets/74d88dd1-06a9-48a6-a0c0-1bf06208cc15" />
+
 # **Appendix C — Dimensional Maps**  
 ### *Canonical maps of operators, dimensions, regimes, coherence waves, and field‑level structures*
 
