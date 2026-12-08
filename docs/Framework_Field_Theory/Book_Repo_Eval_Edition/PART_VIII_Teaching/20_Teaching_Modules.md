@@ -1,3 +1,5 @@
+<img width="682" height="1024" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_VIII_Teaching_20_Teaching_Modules_" src="https://github.com/user-attachments/assets/27827e66-9589-43e6-be7d-5ac363ea1691" />
+
 # **Chapter 20 — Field‑Generative Systems**  
 ### *How frameworks become engines that generate new frameworks, new operators, and new dimensional architectures*
 
