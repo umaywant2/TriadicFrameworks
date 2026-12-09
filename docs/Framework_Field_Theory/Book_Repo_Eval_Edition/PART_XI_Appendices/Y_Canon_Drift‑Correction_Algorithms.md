@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_Y_Canon_Drift_Correction_Algorithms_" src="https://github.com/user-attachments/assets/b6ee0b23-672e-4d9a-a5aa-daec8162f591" />
+
 # **Appendix Y — Canon Drift‑Correction Algorithms**  
 ### *Algorithms for detecting, classifying, routing, and correcting drift across the full Framework Field Theory canon*
 
