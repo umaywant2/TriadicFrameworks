@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AF_Regime_Dependent_Operator_Scaling_" src="https://github.com/user-attachments/assets/6514916d-c694-42f0-a95d-d5d6ef339536" />
+
 # **Appendix AF — Regime‑Dependent Operator Scaling**  
 ### *How operator families transform across FFT’s five canonical regimes*
 
