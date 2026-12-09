@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_Operator_Dominance_" src="https://github.com/user-attachments/assets/18660d88-d19d-4d27-95c3-5259c195d014" />
+
 # **Operator Dominance**  
 ### Dominant Operators, Suppressed Operators, and Operator‑Driven Drift (FFT 2026 Edition)
 
