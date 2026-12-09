@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_Drift_Cases_" src="https://github.com/user-attachments/assets/d2021480-9721-4c4b-a717-a1813d1ef29b" />
+
 # **Drift Cases**  
 ### Worked Drift‑Classification Examples (FFT 2026 Edition)
 
