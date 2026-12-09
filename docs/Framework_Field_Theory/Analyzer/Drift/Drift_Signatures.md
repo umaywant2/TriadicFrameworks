@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_Drift_Signatures_" src="https://github.com/user-attachments/assets/af2b925d-ebd3-4851-b95d-148b8c1d8d7e" />
+
 # **Drift Signatures**  
 ### Final Drift‑Envelope Identities (FFT 2026 Edition)
 
