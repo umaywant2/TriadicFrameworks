@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_INDEX_" src="https://github.com/user-attachments/assets/67f01b8c-09ab-4119-8ff7-d6f76db0dec8" />
+
 # **Operators — INDEX.md**
 
 ## ⚙️ Operators in Framework Field Theory  
