@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_incidentals_tiny_badge_style_logo_final_canonical_version_" src="https://github.com/user-attachments/assets/767a0894-b5b7-438d-a2e1-75829e136563" />
+
 ```text
 ╭─ FFT ─╮
 │ ▲ ● ▼ │
