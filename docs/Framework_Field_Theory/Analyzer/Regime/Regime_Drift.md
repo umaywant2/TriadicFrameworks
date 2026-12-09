@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Drift_" src="https://github.com/user-attachments/assets/180112ed-3ddf-46e3-a8c8-f9c03e346a20" />
+
 # **Regime Drift**  
 ### Downward Regime Pressure, Oscillation, Regression, and Collapse‑Stage Drift (FFT 2026 Edition)
 
