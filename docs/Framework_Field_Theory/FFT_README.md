@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_FFT_README_" src="https://github.com/user-attachments/assets/29ab4bd0-f2c4-4946-b7e3-58a380939f44" />
+
 # Framework Field Theory (FFT)
 
 ## Canonical Module README (2026 Edition)
