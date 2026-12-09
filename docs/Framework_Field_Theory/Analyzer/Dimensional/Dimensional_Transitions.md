@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_Dimensional_Transitions_" src="https://github.com/user-attachments/assets/d63e92fc-c833-4259-a18b-543c84c72a8a" />
+
 # **Dimensional Transitions**  
 ### Upward/Downward Dimensional Movement, Transition Gates, and Resonance Thresholds (FFT 2026 Edition)
 
