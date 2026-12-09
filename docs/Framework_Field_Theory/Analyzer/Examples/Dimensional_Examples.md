@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_Dimensional_Examples_" src="https://github.com/user-attachments/assets/6a23543d-d593-4011-876b-663e714c3ad3" />
+
 # **Dimensional Examples**  
 ### Worked Dimensional‑Envelope Cases (2026 Edition)
 
