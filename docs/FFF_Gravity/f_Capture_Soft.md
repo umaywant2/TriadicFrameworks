@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Soft_" src="https://github.com/user-attachments/assets/463badd8-7697-4866-a36c-9e97c4b364a7" />
+
 # f_Capture_Soft — Provisional Binding Variant
 
 ```
