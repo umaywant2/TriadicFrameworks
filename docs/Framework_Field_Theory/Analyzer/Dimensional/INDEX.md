@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_INDEX_" src="https://github.com/user-attachments/assets/271f2912-5ffb-4cd7-bec8-a6911decd935" />
+
 # **Dimensional — INDEX.md**
 
 ## 🧩 Dimensional Analysis in Framework Field Theory  
