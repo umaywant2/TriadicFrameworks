@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_INDEX_" src="https://github.com/user-attachments/assets/2d0b0282-36d2-4c9b-adb6-38b396df466c" />
+
 # **Regime — INDEX.md**
 
 ## 🜂 Regimes in Framework Field Theory  
