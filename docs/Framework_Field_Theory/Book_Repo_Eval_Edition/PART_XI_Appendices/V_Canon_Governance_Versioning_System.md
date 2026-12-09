@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_V_Canon_Governance_Versioning_System_" src="https://github.com/user-attachments/assets/d78ec821-488f-42d4-92b2-fcf6516e6051" />
+
 # **Appendix V — Canon Governance & Versioning System**  
 ### *The governance architecture, versioning rules, drift‑bounds, and stewardship protocols that maintain coherence across the Framework Field Theory canon*
 
