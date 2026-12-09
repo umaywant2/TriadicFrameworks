@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_README_" src="https://github.com/user-attachments/assets/af6d143f-3f2a-4971-867a-41875c28a422" />
+
 # Coherence Analyzer
 
 > **Module path:** `Framework_Field_Theory/Analyzer/Coherence/`
