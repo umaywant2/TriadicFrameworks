@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Examples_" src="https://github.com/user-attachments/assets/f8ea49da-2d54-4a65-8410-3aa7485f1417" />
+
 # **Regime Examples**  
 ### Worked Regime‑Layer Analyses (FFT 2026 Edition)
 
