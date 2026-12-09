@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_03_biospheric_scaling_law_" src="https://github.com/user-attachments/assets/bf2b6770-699e-410c-bd94-fbdc023bfcfb" />
+<img width="1024" height="682" alt="Light_03_biospheric_scaling_law_" src="https://github.com/user-attachments/assets/4189b963-263f-48ae-8d36-673afee06f10" />
 
 # Section 3 — Biospheric Scaling Law
 
