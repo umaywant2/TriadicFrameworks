@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_unlocks_INDEX_" src="https://github.com/user-attachments/assets/f84c29d6-b3e9-4b78-a269-ae97cba502af" />
+
 # **Unlocks — INDEX.md**
 
 ## 🔓 Unlocks in Framework Field Theory  
