@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="FFT_Analyzer_module" src="https://github.com/user-attachments/assets/8a5da174-e14f-4dcb-b68a-de20944431c3" />
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_README_" src="https://github.com/user-attachments/assets/072d4b25-3f23-438e-ae23-bc0d7e64511f" />
 
 # Analyzer
 
