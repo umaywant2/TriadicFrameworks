@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_" src="https://github.com/user-attachments/assets/a4c171e2-5dfa-4820-83bc-9e5dfd469f4e" />
+
 # FFF_Gravity · f_Capture
 
 **Module:** `FFF_Gravity`
