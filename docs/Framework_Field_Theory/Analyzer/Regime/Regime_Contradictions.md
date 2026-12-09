@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Contradictions_" src="https://github.com/user-attachments/assets/23d90ee1-f4d8-4f5d-b870-c50420425a4c" />
+
 # **Regime Contradictions**  
 ### Contradiction Formation, Paradox–Regime Conflict, and Collapse‑Stage Regime Failure (FFT 2026 Edition)
 
