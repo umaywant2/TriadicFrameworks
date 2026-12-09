@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AC_Simulation_Protocols_" src="https://github.com/user-attachments/assets/c9a87db4-aa83-43c6-ba52-89737171c8b1" />
+
 # **Appendix AC — Simulation Protocols**  
 ### *Standardized procedures for simulating Framework Field Theory (FFT) systems*
 
