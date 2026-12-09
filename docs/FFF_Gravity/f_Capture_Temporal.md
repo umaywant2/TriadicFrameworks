@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Temporal_" src="https://github.com/user-attachments/assets/3e56a12d-8717-4148-ab0c-7e66aa804bc5" />
+
 # f_Capture_Temporal — Temporal Window Capture
 
 ```
