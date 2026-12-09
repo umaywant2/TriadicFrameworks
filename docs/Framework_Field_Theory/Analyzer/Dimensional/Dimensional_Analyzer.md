@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_Dimensional_Analyzer_" src="https://github.com/user-attachments/assets/018d344b-c53b-4899-b51b-ee4a71ec2f83" />
+
 # **Dimensional Analyzer**  
 ### Core Diagnostic Engine for Dimensional Envelopes (FFT 2026 Edition)
 
