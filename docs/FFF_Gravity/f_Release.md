@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Release_" src="https://github.com/user-attachments/assets/518cdae4-5989-4b9f-aed4-d35a78f3f00b" />
+
 # f_Release · Orbital Exit Operator
 
 ```
