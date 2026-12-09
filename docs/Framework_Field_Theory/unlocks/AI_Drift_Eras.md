@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_unlocks_AI_Drift_Eras_" src="https://github.com/user-attachments/assets/3cf33749-7b1f-4763-8e05-32f1f6611202" />
+
 # **AI Drift Eras: From Chaos to Coherence**
 
 This document defines the three civilization‑scale eras of AI drift and their structural correction under RTT.
