@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_Example_Signatures_" src="https://github.com/user-attachments/assets/6be2ea9d-b56f-403a-a423-9f82617efe6a" />
+
 # **Example Signatures**  
 ### Framework Field Theory — Analyzer Signatures (2026 Edition)
 
