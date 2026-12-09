@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_INDEX_" src="https://github.com/user-attachments/assets/04bc0115-cdd2-4f2f-87fd-d6e927170c4d" />
+
 # **Book Repo Evaluation Edition — INDEX.md**
 
 ## 📚 Framework Field Theory — Book Repo Evaluation Edition  
