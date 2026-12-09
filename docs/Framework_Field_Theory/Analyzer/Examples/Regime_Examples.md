@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_Regime_Examples_" src="https://github.com/user-attachments/assets/c8a0701f-92c4-4f00-9c5c-f2dcdd76c48c" />
+
 # **Regime Examples**  
 ### Worked Regime‑State Cases (2026 Edition)
 
