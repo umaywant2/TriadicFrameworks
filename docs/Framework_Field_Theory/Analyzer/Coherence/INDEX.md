@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_INDEX_" src="https://github.com/user-attachments/assets/e16ef011-770d-42e6-93fb-b14b8d3a7adc" />
+
 # **Coherence — INDEX.md**
 
 ## 🔮 Coherence in Framework Field Theory  
