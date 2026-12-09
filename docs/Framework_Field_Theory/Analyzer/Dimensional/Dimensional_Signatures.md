@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_Dimensional_Signatures_" src="https://github.com/user-attachments/assets/f29d713b-2c10-453c-8e0b-5423fd200fd8" />
+
 # **Dimensional Signatures**  
 ### Final Dimensional‑Envelope Identities (FFT 2026 Edition)
 
