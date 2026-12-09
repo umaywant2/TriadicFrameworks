@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Dampen_" src="https://github.com/user-attachments/assets/e3f07e34-db65-4baa-b561-07ba72d6b20f" />
+
 # f_Dampen — Field Suppression Primitive
 
 ```
