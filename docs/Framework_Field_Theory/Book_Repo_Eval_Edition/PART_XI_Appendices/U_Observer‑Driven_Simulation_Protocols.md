@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_U_Observer_Driven_Simulation_Protocols_" src="https://github.com/user-attachments/assets/331876cc-70bc-447c-acbf-26fb157e98aa" />
+
 # **Appendix U — Observer‑Driven Simulation Protocols**  
 ### *Protocols for integrating Signal, Noise, and Regime observers into multi‑layer simulations across the 0D–9D stack*
 
