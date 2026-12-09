@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Analyzer_" src="https://github.com/user-attachments/assets/6a03f39e-eab2-408b-b8a1-cd9d68732d13" />
+
 # **Regime Analyzer**  
 ### Regime Identification, Regime Drift, Regime Boundaries, and Regime Stability (FFT 2026 Edition)
 
