@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="Light_README_" src="https://github.com/user-attachments/assets/20067472-afd4-4f3c-ad6b-92c2b5a9a8bf" />
 
 - [`module.json`](module.json) — Agentic module schema role assignments
 
