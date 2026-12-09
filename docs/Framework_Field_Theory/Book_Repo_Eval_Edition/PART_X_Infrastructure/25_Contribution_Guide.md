@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_X_Infrastructure_25_Contribution_Guide_" src="https://github.com/user-attachments/assets/75eb44dd-5da0-4152-8eba-df699edeafe6" />
+
 # **Chapter 25 — Open Problems in Framework Science**  
 ### *The unresolved questions, unexplored structures, and frontier challenges of Framework Field Theory*
 
