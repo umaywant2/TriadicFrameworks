@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_Paradox_Drift_" src="https://github.com/user-attachments/assets/004a95df-eace-44dd-80b8-836149149f40" />
+
 # **Paradox Drift**  
 ### Paradox‑Induced Drift, Paradox Vectors, and Collapse Pressure (FFT 2026 Edition)
 
