@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_Operator_Signatures_" src="https://github.com/user-attachments/assets/ef6dfafb-2be2-4131-a823-12a71157a15e" />
+
 # **Operator Signatures**  
 ### Final Operator‑Pattern Identities (FFT 2026 Edition)
 
