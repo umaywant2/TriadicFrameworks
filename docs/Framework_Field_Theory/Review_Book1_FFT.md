@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Review_Book1_FFT_" src="https://github.com/user-attachments/assets/888c6fe0-c384-45c7-a2a7-7fe9cb2d2df6" />
+
 ### Book 1. Framework Field Theory (FFT) — triadic field architecture
 
 Framework Field Theory reads like the meta‑book of the TriadicFrameworks canon—a field manual for building, validating, and evolving structured systems rather than a single “theory paper.” It’s strongest where it is most unapologetically architectural: the session context, module spine (origins → definition → operators → dimensionality → identity → meta‑architecture → examples → teaching → research → infrastructure → appendices → reviews → mathematical foundations), and the insistence on drift, coherence, and paradox as first‑class citizens.   [triadicframeworks.org](https://www.triadicframeworks.org/Framework_Field_Theory/)  [docs.triadicframeworks.org](https://docs.triadicframeworks.org/docs/Framework_Field_Theory/)  
