@@ -1,16 +1,35 @@
-<img width="1194" height="672" alt="Light_" src="https://github.com/user-attachments/assets/4d6ee46b-7e0d-47a4-a60c-e0a326676d93" />
 
 - [`module.json`](module.json) — Agentic module schema role assignments
 
-# Light
 ### TriadicFrameworks Canon · Capstone Field Module
 
 > *"Light is not illumination. Light is the universe's most ancient carrier of field structure, gradient behavior, and metabolic potential."*
 
 Light is the **capstone** of the TriadicFrameworks single-field sequence — the field that ties stellar physics to biospheric metabolism, gradient theory to organism scale, and substrate theory to artificial habitats.
 
-This module is not about photons, brightness, or illumination.  
-**Light is information** — the universe's original communication protocol.
+# Light 🌞🌈🌱
+### A journey from stars to life
+
+Have you ever wondered what happens to sunlight after it leaves a star?
+
+It travels through space, passes through an atmosphere, reaches plants and ecosystems, and becomes part of the living world around us.
+
+The **Light** module explores that amazing journey.
+
+Along the way, we'll investigate:
+
+- how stars make light
+- why light comes in different colors and wavelengths
+- how atmospheres change the light that reaches a planet
+- how plants use light to grow
+- how changing environments affect ecosystems
+- how scientists and engineers might design light environments for future habitats
+
+Some ideas in this module come from established science. Others are **TriadicFrameworks hypotheses and exploratory models** that ask new questions about how light, environments, and living systems may connect.
+
+So bring your curiosity.
+
+**Follow the light, see where it goes, and imagine what we might discover.**
 
 ---
 
