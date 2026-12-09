@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_02_spectral_fingerprint_theory_" src="https://github.com/user-attachments/assets/e9312d28-8f4d-405e-9a79-1808a2b50b53" />
+<img width="1024" height="682" alt="Light_02_spectral_fingerprint_theory_" src="https://github.com/user-attachments/assets/580e62b9-505e-476c-a93b-800ba10ecf30" />
 
 # Section 2 — Spectral Fingerprint Theory
 
