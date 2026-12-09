@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_Operator_Cascades_" src="https://github.com/user-attachments/assets/4f45e16f-bead-4e6c-8b55-26cb42c1979c" />
+
 # **Operator Cascades**  
 ### Stabilizing, Destabilizing, and Paradox‑Triggered Cascades (FFT 2026 Edition)
 
