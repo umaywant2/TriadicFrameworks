@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Amplify_" src="https://github.com/user-attachments/assets/f66f6c94-dcf2-4c13-82a1-5498131215c9" />
+
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- [FFF:GRAVITY:AMPLIFY] — CANONICAL SPECIFICATION                           -->
 <!-- F_fluid Engineering Primitive — Binding Coefficient Amplification         -->
