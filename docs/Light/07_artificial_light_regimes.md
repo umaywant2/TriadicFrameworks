@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_07_artificial_light_regimes_" src="https://github.com/user-attachments/assets/cb19f85a-4625-4632-b803-8849dd647a6e" />
+<img width="1024" height="682" alt="Light_07_artificial_light_regimes_" src="https://github.com/user-attachments/assets/bedb06f3-867e-48a1-ba23-5f00d5af5b95" />
 
 # Section 7 — Artificial Light Regimes
 
