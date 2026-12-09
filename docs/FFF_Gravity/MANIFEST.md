@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_MANIFEST_" src="https://github.com/user-attachments/assets/59576a86-349c-4254-a52c-b595c97f2573" />
+
 # FFF_Gravity Module — MANIFEST.md
 **Complete Registry: PRIMs · Operators · Conditions · FMs · INVs · State Flags**
 > Sealed: 2026-08-14 · Session: SES-20260814-MANIFEST-001
