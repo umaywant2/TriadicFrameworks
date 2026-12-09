@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Boundary_Diagnostics_" src="https://github.com/user-attachments/assets/eb79c544-bcd6-425a-9e6b-261e59ed8d02" />
+
 # **Boundary Diagnostics**  
 ### Detecting Regime Boundary Strength, Breaches, and Collapse‑Stage Boundary Failure (FFT 2026 Edition)
 
