@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Resonant_" src="https://github.com/user-attachments/assets/b453f184-b6d1-4a25-b1f6-8d1a55e82586" />
+
 # f_Capture_Resonant — Resonance-Locked Capture
 
 ```
