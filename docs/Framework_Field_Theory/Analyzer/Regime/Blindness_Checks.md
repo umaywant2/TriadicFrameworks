@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Blindness_Checks_" src="https://github.com/user-attachments/assets/50b37dd3-bf51-4192-b281-1e8b40a39860" />
+
 # **Regime Blindness Checks**  
 ### Detecting Regime‑Layer Blind Spots, Contradictions, and Hidden Regime Drift (FFT 2026 Edition)
 
