@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_CHANGELOG_" src="https://github.com/user-attachments/assets/eb348398-8f85-48d5-a4ab-34aabdcbf6ea" />
+
 # FFF_Gravity · Changelog
 
 ```
