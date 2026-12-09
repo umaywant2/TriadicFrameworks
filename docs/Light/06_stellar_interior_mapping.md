@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_06_stellar_interior_mapping_" src="https://github.com/user-attachments/assets/e091a4a2-8c18-4b0f-b35b-82913249ec29" />
+<img width="1024" height="682" alt="Light_06_stellar_interior_mapping_" src="https://github.com/user-attachments/assets/147c8ebe-3eac-4621-944c-833561e7fea1" />
 
 # Section 6 — Stellar Interior Mapping
 
