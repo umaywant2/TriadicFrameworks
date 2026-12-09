@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AK_FFT_Simulation_Benchmark_Suite_" src="https://github.com/user-attachments/assets/feca38d3-a7bf-41e7-afb1-40f075344f1a" />
+
 # **Appendix AK — FFT Simulation Benchmark Suite**  
 ### *Standardized benchmark problems for validating FFT solvers, operators, kernels, and regime‑aware dynamics*
 
