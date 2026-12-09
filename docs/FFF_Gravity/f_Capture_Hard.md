@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Hard_" src="https://github.com/user-attachments/assets/d8e946dd-cede-4ef4-b32d-72a2d067c5ed" />
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Hard_" src="https://github.com/user-attachments/assets/68888c8f-60a4-4812-9814-b88a2de965bf" />
 
 # f_Capture_Hard — Hard Lock Capture Variant
 
