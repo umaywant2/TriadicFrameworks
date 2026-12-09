@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AL_Canonical_Diagram_Templates_" src="https://github.com/user-attachments/assets/a62821d5-4b1f-4250-a013-fb8ac5085bc1" />
+
 # **Appendix AL — Canonical Diagram Templates**  
 ### *Standardized visual scaffolds for representing fields, operators, regimes, kernels, and transitions in FFT*
 
