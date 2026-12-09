@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AD_Kernel_Families_Nonlocality_" src="https://github.com/user-attachments/assets/a06611f3-c358-4b3c-9cd1-51dcb3069719" />
+
 # **Appendix AD — Kernel Families & Nonlocality**  
 ### *Formalizing the nonlocal structures that govern coherence propagation in FFT*
 
