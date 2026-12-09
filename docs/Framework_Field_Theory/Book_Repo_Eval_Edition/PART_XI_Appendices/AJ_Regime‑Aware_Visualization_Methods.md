@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AJ_Regime_Aware_Visualization_Methods_" src="https://github.com/user-attachments/assets/43ab17a8-41c5-4084-ac17-aa70cf5adcab" />
+
 # **Appendix AJ — Regime‑Aware Visualization Methods**  
 ### *Canonical visualization techniques for representing FFT’s regimes, transitions, and operator dynamics*
 
