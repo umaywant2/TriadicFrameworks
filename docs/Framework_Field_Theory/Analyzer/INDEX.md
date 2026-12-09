@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_INDEX_" src="https://github.com/user-attachments/assets/140b1b88-dce1-4214-8f62-a8a8558afcd6" />
+
 # **Analyzer — INDEX.md**
 
 ## 🔍 Framework Field Theory — Analyzer  
