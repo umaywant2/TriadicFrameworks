@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_Operator_Analyzer_" src="https://github.com/user-attachments/assets/b359b4ce-6248-48ef-b194-2634abc99b24" />
+
 # **Operator Analyzer**  
 ### Structural Operator Diagnostics, Operator Balance, and Operator‑Driven Drift (FFT 2026 Edition)
 
