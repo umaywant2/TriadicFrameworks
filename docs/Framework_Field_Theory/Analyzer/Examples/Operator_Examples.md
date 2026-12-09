@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_Operator_Examples_" src="https://github.com/user-attachments/assets/c42f536e-4042-4b60-a7ef-449928c03a90" />
+
 # **Operator Examples**  
 ### Worked Operator‑Family Cases (2026 Edition)
 
