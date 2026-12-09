@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Signatures_" src="https://github.com/user-attachments/assets/34f10315-3f36-4d92-9fbf-6b420b363509" />
+
 # **Regime Signatures**  
 ### Final Regime‑Layer Identities (FFT 2026 Edition)
 
