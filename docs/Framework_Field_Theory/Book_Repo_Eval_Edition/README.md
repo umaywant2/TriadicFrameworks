@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_README_" src="https://github.com/user-attachments/assets/9e0ff18a-6731-435d-a47a-0badbddeac91" />
+
 # Framework Field Theory (FFT) Visual Canon
 This is the **FFT Visual Canon** as a coherent set. Each *PART* of the Book Repo‑Eval Edition deserves its own triadic visual — not just decorative, but expressing the **substrate logic** of that section.
 
