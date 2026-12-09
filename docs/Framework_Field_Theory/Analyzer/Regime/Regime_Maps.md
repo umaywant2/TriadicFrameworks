@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Maps_" src="https://github.com/user-attachments/assets/08df861c-bb84-4749-977e-d6cd49ec8d05" />
+
 # **Regime Maps**  
 ### Visual Regime Geometry, Regime Drift Fields, and Boundary Topology (FFT 2026 Edition)
 
