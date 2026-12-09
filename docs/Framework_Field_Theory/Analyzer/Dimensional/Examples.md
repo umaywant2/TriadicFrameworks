@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_Examples_" src="https://github.com/user-attachments/assets/d43240e1-4109-4683-a422-091b99d60c6d" />
+
 # **Dimensional Analyzer — Examples**  
 ### Worked Dimensional‑Envelope Cases (FFT 2026 Edition)
 
