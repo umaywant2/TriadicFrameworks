@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AB_ΔSET_Parameterization_" src="https://github.com/user-attachments/assets/1b4a457b-e2b5-48f4-8974-dd40f30c72c5" />
+
 # **Appendix AB — ΔSET Parameterization**  
 ### *Formalizing the SET engine as a measurable, model‑ready contribution*
 
