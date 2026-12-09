@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_Drift_Examples_" src="https://github.com/user-attachments/assets/3b0219f9-5718-4a41-a18d-20f23e10a9b9" />
+
 # **Drift Examples**  
 ### Worked Drift‑Classification Cases (2026 Edition)
 
