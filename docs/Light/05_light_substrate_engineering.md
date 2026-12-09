@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_05_light_substrate_engineering_" src="https://github.com/user-attachments/assets/cd4af74f-c97f-4a84-a4c5-05e175cf9715" />
+<img width="1024" height="682" alt="Light_05_light_substrate_engineering_" src="https://github.com/user-attachments/assets/e52c5647-7465-4d8b-9a67-940f3adbbd89" />
 
 # Section 5 — Light Substrate Engineering
 
