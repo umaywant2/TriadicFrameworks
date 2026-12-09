@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_capture_the_light_" src="https://github.com/user-attachments/assets/8adda992-45d2-48c7-aa72-8f818f329adb" />
+<img width="1024" height="682" alt="Light_capture_the_light_" src="https://github.com/user-attachments/assets/f9ce5148-f825-4b00-b835-7d97604b71fa" />
 
 # ⭐ Why Light ~Is~ Was the Final Module
 
