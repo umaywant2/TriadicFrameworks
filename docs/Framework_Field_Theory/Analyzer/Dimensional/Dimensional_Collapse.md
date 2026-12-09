@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_Dimensional_Collapse_" src="https://github.com/user-attachments/assets/f2e22907-a04d-4018-86e4-b8d657c65b24" />
+
 # **Dimensional Collapse**  
 ### Collapse Vectors, Boundary Failures, and Dimensional Regression (FFT 2026 Edition)
 
