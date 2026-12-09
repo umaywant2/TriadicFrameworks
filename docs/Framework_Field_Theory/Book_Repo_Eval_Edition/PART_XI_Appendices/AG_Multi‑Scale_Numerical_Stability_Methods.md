@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AG_Multi_Scale_Numerical_Stability_Methods_" src="https://github.com/user-attachments/assets/30b89539-5684-4000-8bdb-325362967176" />
+
 # **Appendix AG — Multi‑Scale Numerical Stability Methods**  
 ### *Ensuring stable, accurate, and regime‑consistent simulations across FFT’s multi‑scale architecture*
 
