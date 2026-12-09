@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_incidentals_README_" src="https://github.com/user-attachments/assets/9632f473-441c-4974-9cce-cda50a41797a" />
+
 # **Incidentals — Supporting Artifacts for Framework Field Theory (FFT)**
 
 The **Incidentals** directory contains all *non‑core but publication‑critical* artifacts that orbit the main Framework Field Theory (FFT) canon.  
