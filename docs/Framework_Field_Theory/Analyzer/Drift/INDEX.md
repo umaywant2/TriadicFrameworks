@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_INDEX_" src="https://github.com/user-attachments/assets/e12d7038-2d4b-41bc-becd-aac610eaf2cf" />
+
 # **Drift — INDEX.md**
 
 ## 🌪 Drift in Framework Field Theory  
