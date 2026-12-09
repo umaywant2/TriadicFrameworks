@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Decay_" src="https://github.com/user-attachments/assets/f5a68ce8-7a37-41b3-8f4d-f9a8d0d27ecd" />
+
 # f_Decay — Orbital Energy Loss Operator
 
 ```
