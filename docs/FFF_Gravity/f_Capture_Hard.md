@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Cascade_" src="https://github.com/user-attachments/assets/4e2f81b0-1c24-4ad9-8161-6f9bcaa5e9df" />
+
 # f_Capture_Hard — Hard Lock Capture Variant
 
 ---
