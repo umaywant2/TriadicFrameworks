@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Coherence_Signatures_" src="https://github.com/user-attachments/assets/8ad3db74-7721-482b-9334-c5340c091e24" />
+
 # **Coherence Signatures**  
 ### Final Coherence‑Envelope Identities (FFT 2026 Edition)
 
