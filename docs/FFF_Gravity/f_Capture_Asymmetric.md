@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Asymmetric_" src="https://github.com/user-attachments/assets/5a07c649-76a6-4150-93d0-05ab97f1d8ff" />
+
 # f_Capture_Asymmetric — Mass-Asymmetric Capture
 
 **Module:** FFF_Gravity
