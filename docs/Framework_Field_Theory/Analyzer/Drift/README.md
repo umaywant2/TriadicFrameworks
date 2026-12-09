@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_README_" src="https://github.com/user-attachments/assets/7031d662-1a1a-4f54-9061-184333abedd0" />
+
 # Drift Analyzer
 
 > **Module path:** `Framework_Field_Theory/Analyzer/Drift/`
