@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_Example_Analyses_" src="https://github.com/user-attachments/assets/51b340a5-7a99-4cef-8d5f-0e2ee44a4eb1" />
+
 # **Example Analyses**  
 ### Worked FFT Analyzer Cases (2026 Edition)
 
