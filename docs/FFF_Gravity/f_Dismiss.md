@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Dismiss_" src="https://github.com/user-attachments/assets/aadba967-5ce6-48ef-b897-0e0475289895" />
+
 # `f_Dismiss.md` — Dismissal Primitive
 
 **FFF_Gravity Module · Wave 5 Opener**
