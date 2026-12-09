@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_01_light_regime_epochs_" src="https://github.com/user-attachments/assets/82c66c86-05d6-4af3-b2bc-c89f609b560f" />
+<img width="1024" height="682" alt="Light_01_light_regime_epochs_" src="https://github.com/user-attachments/assets/8488196c-44b6-47c6-96f3-91ee153db647" />
 
 # Section 1 — Light Regime Epochs: The Spectral History of Life
 
