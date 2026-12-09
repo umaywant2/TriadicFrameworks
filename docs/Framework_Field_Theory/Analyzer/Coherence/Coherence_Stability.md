@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Coherence_Stability_" src="https://github.com/user-attachments/assets/a7158fd5-b641-4ea7-8635-5219d506bb2e" />
+
 # **Coherence Stability**  
 ### Harmonic Stability, Collapse Curves, and Resonance Behavior (FFT 2026 Edition)
 
