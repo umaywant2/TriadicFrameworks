@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_INDEX_" src="https://github.com/user-attachments/assets/b722ebcc-e854-4e70-a2c6-1e149efe3935" />
+
 # **Framework Field Theory — INDEX.md**
 
 ## 🌐 Framework Field Theory (FFT)
