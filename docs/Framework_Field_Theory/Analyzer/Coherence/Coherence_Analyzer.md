@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Coherence_Analyzer_" src="https://github.com/user-attachments/assets/23cf479f-644b-4b9a-a1a0-ad829d1382e2" />
+
 # **Coherence Analyzer**  
 ### Core Diagnostic Engine for Coherence Envelopes (FFT 2026 Edition)
 
