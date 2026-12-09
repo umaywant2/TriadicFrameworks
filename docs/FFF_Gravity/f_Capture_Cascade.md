@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Cascade_" src="https://github.com/user-attachments/assets/977a7edb-265c-4d7d-a865-770d5e919b8b" />
+
 # f_Capture_Cascade.md
 ## FFF_Gravity — Cascade Capture Variant
 
