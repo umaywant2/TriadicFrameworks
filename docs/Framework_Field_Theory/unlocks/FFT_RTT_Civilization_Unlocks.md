@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_unlocks_FFT_RTT_Civilization_Unlocks_" src="https://github.com/user-attachments/assets/c2928343-e19d-4e3d-8c40-a816cc9dadd2" />
+
 # **🌍 What RTT + FFT Unlock That Was Not Possible Before**
 
 ## **1. Cross‑Domain Predictive Power (the big one)**  
