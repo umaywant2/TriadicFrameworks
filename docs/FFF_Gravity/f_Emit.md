@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Emit_" src="https://github.com/user-attachments/assets/c2c768b5-5c28-4674-8c58-ccbf4954fad5" />
+
 # f_Emit — Field Emission Primitive
 
 ```
