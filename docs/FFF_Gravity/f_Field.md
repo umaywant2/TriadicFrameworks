@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Field_" src="https://github.com/user-attachments/assets/bc2e4dae-d70b-4740-bbee-00ebe7f11ea7" />
+
 # f_Field.md — Frequency Node Layer Definition
 
 ```
