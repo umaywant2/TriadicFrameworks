@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_Drift_Maps_" src="https://github.com/user-attachments/assets/d0888a77-abf1-4da8-8c0f-f4ced2723797" />
+
 # **Drift Maps**  
 ### Visual Drift Geometry, Drift Vector Fields, and Collapse Pathways (FFT 2026 Edition)
 
