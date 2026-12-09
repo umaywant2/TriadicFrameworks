@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AH_Regime_Transition_Surfaces_" src="https://github.com/user-attachments/assets/c36808d9-4c55-4aaf-8f08-e380440147ed" />
+
 # **Appendix AH — Regime Transition Surfaces**  
 ### *Geometric structures that define regime boundaries and transition dynamics in FFT*
 
