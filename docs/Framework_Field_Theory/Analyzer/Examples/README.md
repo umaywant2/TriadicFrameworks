@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_README_" src="https://github.com/user-attachments/assets/f66ea4bb-fbef-484a-8966-f98ce6e70cc3" />
+
 # Analyzer Examples
 
 > **Module path:** `Framework_Field_Theory/Analyzer/Examples/`
