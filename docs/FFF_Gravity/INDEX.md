@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_INDEX_" src="https://github.com/user-attachments/assets/cac38dae-7c94-487e-94f1-261811c8bdb5" />
+
 # FFF_Gravity · Index
 
 ```
