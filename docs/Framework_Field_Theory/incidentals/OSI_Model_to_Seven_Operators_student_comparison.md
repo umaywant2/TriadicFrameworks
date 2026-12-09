@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_incidentals_OSI_Model_to_Seven_Operators_student_comparison_" src="https://github.com/user-attachments/assets/ad5e4967-2cda-4aff-aaf9-d7b1fb459c19" />
+
 # ⭐ OSI Model ↔ Seven Operators  
 ### *A structural comparison between network communication and coherence formation*
 
