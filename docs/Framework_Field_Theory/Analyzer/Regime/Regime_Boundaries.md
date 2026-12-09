@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Boundaries_" src="https://github.com/user-attachments/assets/bd0ce6f0-4fe8-413b-8b52-d6d9091832ff" />
+
 # **Regime Boundaries**  
 ### Boundary Structure, Boundary Strength, Boundary Failure, and Collapse‑Stage Boundary Dynamics (FFT 2026 Edition)
 
