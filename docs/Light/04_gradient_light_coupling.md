@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_04_gradient_light_coupling_" src="https://github.com/user-attachments/assets/af39256d-1709-4d08-84b4-08c3c543e810" />
+<img width="1024" height="682" alt="Light_04_gradient_light_coupling_" src="https://github.com/user-attachments/assets/7c9a38e6-b7a9-465f-8c0f-e980a6ca923d" />
 
 # Section 4 — Gradient–Light Coupling
 
