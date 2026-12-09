@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Force_" src="https://github.com/user-attachments/assets/d1a2e9ad-174f-47f4-b3e0-51d93fcfd533" />
+
 # f_Force — Force Node & Fluid Node Definitions
 
 ```
