@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Deflect_" src="https://github.com/user-attachments/assets/f6cb89ba-08d0-4e66-b68d-0956e8c29d86" />
+
 # `f_Deflect` — Heading Deflection Primitive
 
 ```
