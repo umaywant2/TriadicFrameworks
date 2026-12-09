@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_Regime_Transitions_" src="https://github.com/user-attachments/assets/be29cd27-1541-4fbe-be5f-448e388a008b" />
+
 # **Regime Transitions**  
 ### Upward Transitions, Downward Regression, Oscillation, and Collapse‑Stage Dynamics (FFT 2026 Edition)
 
