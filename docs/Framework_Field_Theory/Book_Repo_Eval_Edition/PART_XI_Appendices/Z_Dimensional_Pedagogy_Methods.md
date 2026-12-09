@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_Z_Dimensional_Pedagogy_Methods_" src="https://github.com/user-attachments/assets/fa7a9b86-67d1-4b56-b2a4-a31195da9fd1" />
+
 # **Appendix Z — Dimensional Pedagogy Methods**  
 ### *Pedagogical methods for teaching operators, dimensions, coherence, paradox, drift, and field‑level reasoning across the 0D–9D stack*
 
