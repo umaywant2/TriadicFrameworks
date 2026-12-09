@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_T_Dimensional_Audio_Notation_System_" src="https://github.com/user-attachments/assets/cdbe4742-b65e-42db-be4b-f37da4e88f46" />
+
 # **Appendix T — Dimensional Audio Notation System**  
 ### *The symbolic notation language for encoding operators, dimensions, coherence waves, paradox fields, and generative structures in the Dimensional Music Engine*
 
