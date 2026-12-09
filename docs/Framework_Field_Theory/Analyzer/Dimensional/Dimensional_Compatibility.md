@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_Dimensional_Compatibility_" src="https://github.com/user-attachments/assets/a4f4cdf4-5eea-4b06-aa4a-73f0c7877c55" />
+
 # **Dimensional Compatibility**  
 ### Operator–Dimension Alignment, Substrate Fit, and Envelope Stability (FFT 2026 Edition)
 
