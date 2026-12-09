@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Capture_Networked_" src="https://github.com/user-attachments/assets/850fd4d9-7fce-4572-9304-bb8ca92ccf6c" />
+
 # f_Capture_Networked — Distributed Network Capture Variant
 
 ---
