@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_GLOSSARY_" src="https://github.com/user-attachments/assets/7a27a4d3-f4cf-4161-8388-f5f0fa4f96b1" />
+
 # FFF_Gravity · Glossary
 
 ```
