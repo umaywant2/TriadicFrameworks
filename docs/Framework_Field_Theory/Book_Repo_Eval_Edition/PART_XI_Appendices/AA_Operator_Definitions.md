@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AA_Operator_Definitions_" src="https://github.com/user-attachments/assets/3760e740-c623-4b42-96a1-d57c92136d26" />
+
 # **Appendix AA — Operator Definitions**  
 ### *Formal mathematical definitions of the operator families in Framework Field Theory*
 
