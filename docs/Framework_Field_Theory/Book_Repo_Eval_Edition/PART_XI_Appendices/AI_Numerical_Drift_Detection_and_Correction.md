@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AI_Numerical_Drift_Detection_and_Correction_" src="https://github.com/user-attachments/assets/92196c4b-fec9-41ad-baa4-20850711191f" />
+
 # **Appendix AI — Numerical Drift Detection & Correction**  
 ### *Protocols for identifying, classifying, and correcting numerical drift in FFT simulations*
 
