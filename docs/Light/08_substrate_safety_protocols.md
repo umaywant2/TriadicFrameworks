@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_08_substrate_safety_protocols_" src="https://github.com/user-attachments/assets/aa05456d-01cb-4f87-90fb-3c46b7d3821e" />
+<img width="1024" height="682" alt="Light_08_substrate_safety_protocols_" src="https://github.com/user-attachments/assets/14f67ded-f56c-4d25-b869-1f77161677e5" />
 
 # Section 8 — Substrate Safety Protocols
 
