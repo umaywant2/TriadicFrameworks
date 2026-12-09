@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Examples_INDEX_" src="https://github.com/user-attachments/assets/99e96090-3942-44bc-bc2b-947e4ac5b28e" />
+
 # **Examples — INDEX.md**
 
 ## 📘 Examples in Framework Field Theory  
