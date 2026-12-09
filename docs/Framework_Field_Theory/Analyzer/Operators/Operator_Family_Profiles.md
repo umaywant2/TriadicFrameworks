@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_Operator_Family_Profiles_" src="https://github.com/user-attachments/assets/f6e0702f-e94a-4a7f-9d21-2df152a0dd50" />
+
 # **Operator Family Profiles**  
 ### Detailed Behavioral Profiles for D / A / C / α / S (FFT 2026 Edition)
 
