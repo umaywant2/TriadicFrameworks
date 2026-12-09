@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_Operator_Regime_Coupling_" src="https://github.com/user-attachments/assets/06062381-aa9d-4cc0-b3d2-1c7f729365b7" />
+
 # **Operator–Regime Coupling**  
 ### How Operators Interact With Regime Layers (FFT 2026 Edition)
 
