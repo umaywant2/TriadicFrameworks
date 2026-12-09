@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Harmonic_Profiles_" src="https://github.com/user-attachments/assets/f1a1daf7-7205-4ae0-bae9-a6d0c3a99112" />
+
 # **Harmonic Profiles**  
 ### Harmonic Patterns, Resonance Modes, and Stability Archetypes (FFT 2026 Edition)
 
