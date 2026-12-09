@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Orbit_" src="https://github.com/user-attachments/assets/869ac4fe-a09d-41b7-aeb9-0cbe13150b2c" />
+
 # f_Orbit — Orbit Characterization Operator
 
 ```
