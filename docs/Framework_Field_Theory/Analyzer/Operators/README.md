@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Operators_README_" src="https://github.com/user-attachments/assets/a3bf12f7-1b4f-4ea7-9c33-074aa1f1f84e" />
+
 # Operator Analyzer
 
 > **Module path:** `Framework_Field_Theory/Analyzer/Operators/`
