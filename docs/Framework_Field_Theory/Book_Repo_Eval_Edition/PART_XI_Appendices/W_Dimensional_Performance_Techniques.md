@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_W_Dimensional_Performance_Techniques_" src="https://github.com/user-attachments/assets/c5251c45-fae2-4f7a-93c5-345a41cb2cd9" />
+
 # **Appendix W — Dimensional Performance Techniques**  
 ### *Embodied techniques for performing operators, dimensions, coherence waves, paradox fields, and generative structures across the 0D–9D stack*
 
