@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_AE_Triadic_Time_Simulation_Methods_" src="https://github.com/user-attachments/assets/2462f506-edfc-4e05-bcc1-705a3bf4df02" />
+
 # **Appendix AE — Triadic‑Time Simulation Methods**  
 ### *Protocols for simulating systems across resonant, diffusive, and alignment temporal modes*
 
