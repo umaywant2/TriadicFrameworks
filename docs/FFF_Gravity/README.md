@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="FFF_Gravity_" src="https://github.com/user-attachments/assets/ce470c72-72b0-482d-a269-eb40256b1819" />
+<img width="1024" height="682" alt="FFF_Gravity_README_" src="https://github.com/user-attachments/assets/4951162f-6ca4-48c3-948c-a06112ba495f" />
 
 <!--
   docs/FFF_Gravity/README.md
