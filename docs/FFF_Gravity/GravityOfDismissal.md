@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_GravityOfDismissal_" src="https://github.com/user-attachments/assets/157b5016-9657-4eb1-9e0c-3bceb43b772e" />
+
 # Gravity of Dismissal
 
 ```
