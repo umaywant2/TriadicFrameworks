@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_Collapse_Diagnostics_" src="https://github.com/user-attachments/assets/2191fafe-6ef1-44d6-838e-306229fa36fd" />
+
 # **Collapse Diagnostics**  
 ### Detecting Collapse Vectors, Collapse Boundaries, and Drift‑Driven Regression (FFT 2026 Edition)
 
