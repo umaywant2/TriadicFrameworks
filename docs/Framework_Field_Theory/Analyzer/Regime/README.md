@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Regime_README_" src="https://github.com/user-attachments/assets/bcfbf6e8-de98-4797-9096-3a9a1a10ad88" />
+
 # Regime Analyzer
 
 > **Module path:** `Framework_Field_Theory/Analyzer/Regime/`
