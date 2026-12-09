@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Light_index_" src="https://github.com/user-attachments/assets/17471fec-ed8f-4b31-b979-9c4103789a59" />
+<img width="1024" height="682" alt="Light_index_" src="https://github.com/user-attachments/assets/5ce11846-3a31-4de8-9751-5b7c5d55e739" />
 
 # Light Module
 ### TriadicFrameworks Canon · Capstone Field Module
