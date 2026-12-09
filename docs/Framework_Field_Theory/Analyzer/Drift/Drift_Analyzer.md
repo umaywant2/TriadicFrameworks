@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Drift_Drift_Analyzer_" src="https://github.com/user-attachments/assets/0afaa7b6-0ac3-4ebf-83c1-fd2ab970ff2c" />
+
 # **Drift Analyzer**  
 ### Core Engine for Drift Detection, Drift Classification, and Collapse Prediction (FFT 2026 Edition)
 
