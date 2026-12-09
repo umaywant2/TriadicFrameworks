@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Book_Repo_Eval_Edition_PART_XI_Appendices_S_Field_Canon_Architecture_" src="https://github.com/user-attachments/assets/939b3a7d-9c12-4197-ac85-e39f824b396f" />
+
 # **Appendix S — Field Canon Architecture**  
 ### *The structural architecture, expansion logic, and coherence scaffolding of the Framework Field Theory canon*
 
