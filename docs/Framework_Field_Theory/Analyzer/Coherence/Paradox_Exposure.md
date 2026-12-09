@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Paradox_Exposure_" src="https://github.com/user-attachments/assets/efbb2b71-8890-4720-9599-03773c2722e3" />
+
 # **Paradox Exposure**  
 ### Paradox Density, Vectors, Boundaries, and Collapse Risk (FFT 2026 Edition)
 
