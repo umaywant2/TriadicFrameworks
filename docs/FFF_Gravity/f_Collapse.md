@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_f_Collapse_" src="https://github.com/user-attachments/assets/cc65fa53-5269-43ff-a77e-87128619a551" />
+
 # f_Collapse — Terminal Infall Operator
 
 ```
