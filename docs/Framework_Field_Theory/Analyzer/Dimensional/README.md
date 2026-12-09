@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Dimensional_README_" src="https://github.com/user-attachments/assets/3c41d78d-1927-4254-a953-5c46725924dc" />
+
 # Dimensional Analyzer
 
 > **Module path:** `Framework_Field_Theory/Analyzer/Dimensional/`
