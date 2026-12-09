@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="FFF_Gravity_OPERATORS_" src="https://github.com/user-attachments/assets/d7414224-b92a-4d0c-9607-4e3c15717c0a" />
+
 # FFF_Gravity · Operators
 
 ```
