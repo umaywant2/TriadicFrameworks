@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_overview_" src="https://github.com/user-attachments/assets/e230ce78-bb8b-4be6-8601-78633a17f63a" />
+
 ---
 title: "Framework Field Theory"
 description: "The operator grammar of TriadicFrameworks — seven families, three zones, and nine dimensional layers that define every field interaction."
