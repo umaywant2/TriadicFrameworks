@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Coherence_Drift_" src="https://github.com/user-attachments/assets/1d7dfe72-154e-4b9a-8cfd-4f261e87e44b" />
+
 # **Coherence Drift**  
 ### Drift Vectors, Collapse Dynamics, and Coherence Degradation (FFT 2026 Edition)
 
