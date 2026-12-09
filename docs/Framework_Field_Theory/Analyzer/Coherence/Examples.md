@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Framework_Field_Theory_Analyzer_Coherence_Examples_" src="https://github.com/user-attachments/assets/e351a7a1-fa19-4279-b5ca-c7b32d07efb5" />
+
 # **Coherence Analyzer — Examples**  
 ### Worked Coherence‑Envelope Cases (FFT 2026 Edition)
 
