@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC Lean Lab 5: Continuity
 Question: What remains valid when the transformation changes?
@@ -37,3 +39,4 @@ theorem transformation_respects_equality
   rw [h]
 
 end AACCC.Continuity
+```
