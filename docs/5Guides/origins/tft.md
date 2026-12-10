@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_origins_tft_" src="https://github.com/user-attachments/assets/77fbc2b9-0779-4e14-b9e5-0b1a9312a384" />
+<img width="1024" height="682" alt="5Guides_origins_tft_" src="https://github.com/user-attachments/assets/e64d6b32-2776-447a-8d90-86b15de70b7f" />
 
 # TFT — Triadic Framework for Everything
 
