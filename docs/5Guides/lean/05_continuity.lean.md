@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_05_continuity lean_" src="https://github.com/user-attachments/assets/b7dac023-a32a-40d3-b5c1-d4b88a29f3b3" />
 
 ```lean
 /-
