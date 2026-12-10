@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC Lean Lab 3: Coherence
 Question: Does the claim follow from the definitions and hypotheses?
@@ -35,3 +37,4 @@ theorem no_unstated_extra
   simpa [double] using congrArg (fun n : Nat => n + n) h
 
 end AACCC.Coherence
+```
