@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_origins_formalization_" src="https://github.com/user-attachments/assets/c91d2d82-7c19-4a90-802f-20a79b3f601f" />
+<img width="1024" height="682" alt="5Guides_origins_formalization_" src="https://github.com/user-attachments/assets/ed93e1d5-5d84-4ba5-bb1b-63370e313dcd" />
 
 # Formalization
 
