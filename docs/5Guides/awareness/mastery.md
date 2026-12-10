@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_awareness_mastery_" src="https://github.com/user-attachments/assets/c696ee3b-f76f-4c5c-a77b-72e1467df0db" />
+<img width="1024" height="682" alt="5Guides_awareness_mastery_" src="https://github.com/user-attachments/assets/3fb945a1-d83d-43dd-b6ff-7485fa330692" />
 
 # Awareness Mastery
 
