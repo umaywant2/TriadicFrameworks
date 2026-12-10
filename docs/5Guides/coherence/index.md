@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_coherence_index_" src="https://github.com/user-attachments/assets/20535eac-ab55-4001-9b92-4bdbe090a8d2" />
+<img width="1024" height="682" alt="5Guides_coherence_index_" src="https://github.com/user-attachments/assets/876c9fbb-9643-492d-8e4f-4759e2fa25eb" />
 
 # Coherence
 
