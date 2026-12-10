@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC / 5Guides Lean Origin Example
 06_tft_origin.lean
@@ -263,3 +265,4 @@ This distinction is part of the exercise:
 The little model is useful precisely because we can see
 what we declared, what followed from it, and where our claims stop.
 -/
+```
