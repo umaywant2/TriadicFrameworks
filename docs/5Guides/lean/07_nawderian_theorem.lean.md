@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC / 5Guides Lean Origin Example
 07_nawderian_theorem.lean
@@ -206,3 +208,4 @@ and:
 
     A named relationship needs explicit semantics before it can be proved.
 -/
+```
