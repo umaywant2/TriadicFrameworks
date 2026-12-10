@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_03_coherence lean_" src="https://github.com/user-attachments/assets/4f3b1d16-9aa3-4db4-9ec9-73ae5d55f2e4" />
 
 ```lean
 /-
