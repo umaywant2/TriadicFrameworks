@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/5Guides/lean/03_coherence.lean.md">
+  <title>03_coherence.lean</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/5Guides/lean/03_coherence.lean.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/5Guides/lean/03_coherence.lean.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<p><img width="1024" height="682" alt="5Guides_lean_03_coherence lean_" src="https://github.com/user-attachments/assets/4f3b1d16-9aa3-4db4-9ec9-73ae5d55f2e4" /></p>
+<pre><code class="language-text">/-
+AACCC Lean Lab 3: Coherence
+Question: Does the claim follow from the definitions and hypotheses?
+-/
+
+namespace AACCC.Coherence
+
+/-- The transformation used in this guide. -/
+def double (n : Nat) : Nat := n + n
+
+/--
+This claim is coherent: after using `h`, both sides reduce to the same
+expression supported by the definition of `double`.
+-/
+theorem supported_claim
+    (a b : Nat)
+    (h : a = b) :
+    double a = b + b := by
+  rw [h]
+  rfl
+
+/--
+A tempting but unsupported target would be:
+
+  double a = b + b + 1
+
+The extra `+ 1` is not supplied by the definition or by `h`, so that
+statement is intentionally not asserted as a theorem in this file.
+-/
+
+theorem no_unstated_extra
+    (a b : Nat)
+    (h : a = b) :
+    double a = b + b := by
+  simpa [double] using congrArg (fun n : Nat =&gt; n + n) h
+
+end AACCC.Coherence
+</code></pre>
+  </main>
+</body>
+</html>

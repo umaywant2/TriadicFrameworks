@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/5Guides/lean/04_clarity.lean.md">
+  <title>04_clarity.lean</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/5Guides/lean/04_clarity.lean.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/5Guides/lean/04_clarity.lean.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<p><img width="1024" height="682" alt="5Guides_lean_04_clarity lean_" src="https://github.com/user-attachments/assets/32f2c307-331a-44c8-8f7a-a56c188412f2" /></p>
+<pre><code class="language-text">/-
+AACCC Lean Lab 4: Clarity
+Question: Can another reader inspect the proof without guessing?
+-/
+
+namespace AACCC.Clarity
+
+/-- A clearly named transformation. -/
+def double (n : Nat) : Nat := n + n
+
+/--
+A step-by-step proof. The intermediate expressions make the reasoning
+visible while preserving exactly the original claim.
+-/
+theorem double_respects_equality_clear
+    (left right : Nat)
+    (same_input : left = right) :
+    double left = double right := by
+  calc
+    double left = left + left := rfl
+    _ = right + right := by rw [same_input]
+    _ = double right := rfl
+
+/-- A shorter proof of the same statement for comparison. -/
+theorem double_respects_equality_compact
+    (left right : Nat)
+    (same_input : left = right) :
+    double left = double right := by
+  rw [same_input]
+
+end AACCC.Clarity
+</code></pre>
+  </main>
+</body>
+</html>

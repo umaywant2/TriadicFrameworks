@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/5Guides/lean/05_continuity.lean.md">
+  <title>05_continuity.lean</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/5Guides/lean/05_continuity.lean.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/5Guides/lean/05_continuity.lean.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<p><img width="1024" height="682" alt="5Guides_lean_05_continuity lean_" src="https://github.com/user-attachments/assets/b7dac023-a32a-40d3-b5c1-d4b88a29f3b3" /></p>
+<pre><code class="language-text">/-
+AACCC Lean Lab 5: Continuity
+Question: What remains valid when the transformation changes?
+-/
+
+namespace AACCC.Continuity
+
+/-- The original transformation. -/
+def double (n : Nat) : Nat := n + n
+
+/-- A changed transformation. -/
+def triple (n : Nat) : Nat := n + n + n
+
+/-- Equality is preserved through the original transformation. -/
+theorem double_respects_equality
+    (a b : Nat)
+    (h : a = b) :
+    double a = double b := by
+  rw [h]
+
+/-- The same proof structure survives the change from `double` to `triple`. -/
+theorem triple_respects_equality
+    (a b : Nat)
+    (h : a = b) :
+    triple a = triple b := by
+  rw [h]
+
+/--
+A general continuity result: every function preserves equality of inputs.
+The specific double and triple theorems are instances of this structure.
+-/
+theorem transformation_respects_equality
+    (transform : Nat → Nat)
+    (a b : Nat)
+    (h : a = b) :
+    transform a = transform b := by
+  rw [h]
+
+end AACCC.Continuity
+</code></pre>
+  </main>
+</body>
+</html>
