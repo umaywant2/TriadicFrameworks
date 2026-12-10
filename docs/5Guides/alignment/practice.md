@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_alignment_practice_" src="https://github.com/user-attachments/assets/68fef6c3-17ae-4d02-b59f-d013b51d2414" />
+<img width="1024" height="682" alt="5Guides_alignment_practice_" src="https://github.com/user-attachments/assets/4e606c69-e2e1-4c8b-af8a-452ee5319c48" />
 
 # Alignment Practice
 
