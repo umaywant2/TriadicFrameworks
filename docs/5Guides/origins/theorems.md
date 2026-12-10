@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_origins_theorems_" src="https://github.com/user-attachments/assets/0034596c-8c2c-4352-afc5-b90c2ce69582" />
+<img width="1024" height="682" alt="5Guides_origins_theorems_" src="https://github.com/user-attachments/assets/5350941d-6790-45f1-a1ee-9ade5f7a1489" />
 
 # Theorems
 
