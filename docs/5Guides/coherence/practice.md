@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_coherence_practice_" src="https://github.com/user-attachments/assets/ea21f853-959c-4ee6-aefe-75c5f3708f6d" />
+<img width="1024" height="682" alt="5Guides_coherence_practice_" src="https://github.com/user-attachments/assets/1866b5c9-5f71-4da0-8485-31ffb66c7015" />
 
 # Coherence Practice
 
