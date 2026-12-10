@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_10_unified_resonance_theorem lean_" src="https://github.com/user-attachments/assets/55702469-ae06-427d-a654-c2cbc435bf57" />
 
 ```lean
 /-
