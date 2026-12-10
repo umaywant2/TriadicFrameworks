@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC Lean Lab 2: Alignment
 Question: What corresponds?
@@ -23,3 +25,4 @@ example (a b : Nat) (h : a = b) : a + a = b + b := by
   rw [h]
 
 end AACCC.Alignment
+```
