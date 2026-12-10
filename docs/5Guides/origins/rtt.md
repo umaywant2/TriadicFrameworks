@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_origins_rtt_" src="https://github.com/user-attachments/assets/75f2aa92-a349-46a5-b976-f178ff59ace6" />
+<img width="1024" height="682" alt="5Guides_origins_rtt_" src="https://github.com/user-attachments/assets/91380339-4087-4a45-89a3-08bd2e1a5a8c" />
 
 # RTT — Resonance-Time Theory
 
