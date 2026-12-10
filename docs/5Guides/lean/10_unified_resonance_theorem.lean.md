@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC / 5Guides Lean Origin Example
 10_unified_resonance_theorem.lean
@@ -268,3 +270,4 @@ import, we make the required structure visible.
 
 That is exactly what the AACCC exercise is meant to expose.
 -/
+```
