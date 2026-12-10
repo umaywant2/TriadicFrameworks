@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_alignment_mastery_" src="https://github.com/user-attachments/assets/2e4c367f-9a6c-4caa-ae51-c265742d2880" />
+<img width="1024" height="682" alt="5Guides_alignment_mastery_" src="https://github.com/user-attachments/assets/f17341c7-5caa-478a-94d1-93f8c72921c0" />
 
 # Alignment Mastery
 
