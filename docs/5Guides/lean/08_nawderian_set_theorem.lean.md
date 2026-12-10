@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_08_nawderian_set_theorem lean_" src="https://github.com/user-attachments/assets/21892a64-5a6b-4b3d-9380-fc68bf9baf6e" />
 
 ```lean
 /-
