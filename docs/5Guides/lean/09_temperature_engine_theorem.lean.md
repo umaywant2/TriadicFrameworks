@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC / 5Guides Lean Origin Example
 09_temperature_engine_theorem.lean
@@ -278,6 +280,3 @@ theorem reverse_gradient (coupling gradient : Int) :
   simp only [temperatureForce]
   rw [Int.mul_neg]
 ```
-
----
-
