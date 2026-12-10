@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_lean_index_" src="https://github.com/user-attachments/assets/87ce92aa-1612-47a6-b963-a39dc0e1d010" />
+<img width="1024" height="682" alt="5Guides_lean_index_" src="https://github.com/user-attachments/assets/34824278-46d2-4c37-b55f-47da5130b91c" />
 
 # Lean 4 Lab
 
