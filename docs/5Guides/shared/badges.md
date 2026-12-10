@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_shared_badges_" src="https://github.com/user-attachments/assets/13062555-f831-4cc6-b86f-1a8fdf3f759d" />
+<img width="1024" height="682" alt="5Guides_shared_badges_" src="https://github.com/user-attachments/assets/11e8f076-6ffe-4772-acfa-d81f21a049ed" />
 
 # Badges
 
