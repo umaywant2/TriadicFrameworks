@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_continuity_practice_" src="https://github.com/user-attachments/assets/af371a33-0af1-4cfa-bcf1-c215b17bd8b9" />
+<img width="1024" height="682" alt="5Guides_continuity_practice_" src="https://github.com/user-attachments/assets/87a1b5b2-bb9f-409d-8c36-38b645508c61" />
 
 # Continuity Practice
 
