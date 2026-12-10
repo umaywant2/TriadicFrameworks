@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_shared_assessment_" src="https://github.com/user-attachments/assets/91be0697-08f8-42b3-9ba9-419dbeb2e605" />
+<img width="1024" height="682" alt="5Guides_shared_assessment_" src="https://github.com/user-attachments/assets/e75519fb-b8ee-42c8-a58c-ef6d6194f59d" />
 
 # Assessment
 
