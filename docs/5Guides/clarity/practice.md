@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_clarity_practice_" src="https://github.com/user-attachments/assets/cb9622cc-1159-4053-987c-27c0aa5380d7" />
+<img width="1024" height="682" alt="5Guides_clarity_practice_" src="https://github.com/user-attachments/assets/706e06d4-fa2b-47e4-85cd-e36c0fad1585" />
 
 # Clarity Practice
 
