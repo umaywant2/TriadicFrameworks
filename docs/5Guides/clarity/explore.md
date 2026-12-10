@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_clarity_explore_" src="https://github.com/user-attachments/assets/0d89e510-943d-45e1-a9a2-091e1bb14c73" />
+<img width="1024" height="682" alt="5Guides_clarity_explore_" src="https://github.com/user-attachments/assets/ee82888a-465e-4104-922a-558272c7d476" />
 
 # Clarity Explore
 
