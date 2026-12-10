@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_awareness_explore_" src="https://github.com/user-attachments/assets/b907fb51-dd95-4372-93ea-fbed573bb0aa" />
+<img width="1024" height="682" alt="5Guides_awareness_explore_" src="https://github.com/user-attachments/assets/78411283-6c87-45f9-a6aa-9aaa016b365e" />
 
 # Awareness Explore
 
