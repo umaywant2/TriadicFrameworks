@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_origins_index_" src="https://github.com/user-attachments/assets/864b07a8-45bc-41eb-a72c-827267041052" />
+<img width="1024" height="682" alt="5Guides_origins_index_" src="https://github.com/user-attachments/assets/22cbbf6c-4583-4690-a119-07381385e1f9" />
 
 # Origins
 
