@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_shared_student_footprint_" src="https://github.com/user-attachments/assets/66c2d316-9f90-4e56-8903-06039f25cc50" />
+<img width="1024" height="682" alt="5Guides_shared_student_footprint_" src="https://github.com/user-attachments/assets/11603012-700d-4d9c-8a14-69933c2c4c5e" />
 
 # Student Footprint
 
