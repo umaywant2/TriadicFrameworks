@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_shared_ai_companion_" src="https://github.com/user-attachments/assets/9b66acb1-e59c-41cc-a7b1-69b7721066be" />
+<img width="1024" height="682" alt="5Guides_shared_ai_companion_" src="https://github.com/user-attachments/assets/6c34a726-9b7e-4c1f-adf4-01d44fc5c971" />
 
 # AI Companion
 
