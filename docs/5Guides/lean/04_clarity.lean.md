@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="5Guides_lean_04_clarity lean_" src="https://github.com/user-attachments/assets/32f2c307-331a-44c8-8f7a-a56c188412f2" />
 
-```lean
+```text
 /-
 AACCC Lean Lab 4: Clarity
 Question: Can another reader inspect the proof without guessing?
