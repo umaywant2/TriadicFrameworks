@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC Lean Lab 4: Clarity
 Question: Can another reader inspect the proof without guessing?
@@ -29,3 +31,4 @@ theorem double_respects_equality_compact
   rw [same_input]
 
 end AACCC.Clarity
+```
