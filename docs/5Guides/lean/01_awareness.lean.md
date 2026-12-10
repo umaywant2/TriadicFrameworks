@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_01_awareness lean_" src="https://github.com/user-attachments/assets/a1801b0d-91a3-4fd8-91f9-1f68e6e4766f" />
 
 ```lean
 /-
