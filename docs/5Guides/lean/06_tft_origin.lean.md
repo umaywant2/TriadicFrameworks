@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_06_tft_origin lean_" src="https://github.com/user-attachments/assets/189edf7a-cc7f-4dfd-9595-2129eeaee170" />
 
 ```lean
 /-
