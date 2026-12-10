@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_index_" src="https://github.com/user-attachments/assets/b37f1fc2-8adf-442d-9097-725c1bbd8c0f" />
+<img width="1024" height="682" alt="5Guides_index_" src="https://github.com/user-attachments/assets/c20b35ad-0a15-447b-9d10-07495a0d40ef" />
 
 # 5Guides
 
