@@ -1,3 +1,5 @@
+
+```lean
 /-
 AACCC Lean Lab 1: Awareness
 Question: What is actually given, and what must be proved?
@@ -22,3 +24,4 @@ example : double 4 = 8 := by
   decide
 
 end AACCC.Awareness
+```
