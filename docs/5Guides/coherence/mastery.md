@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_coherence_mastery_" src="https://github.com/user-attachments/assets/96c3b93a-e909-4c40-80b6-bbb72a2e26bb" />
+<img width="1024" height="682" alt="5Guides_coherence_mastery_" src="https://github.com/user-attachments/assets/5963d9b6-e5a3-4789-8f71-b9ccd3f7e698" />
 
 # Coherence Mastery
 
