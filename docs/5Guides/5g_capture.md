@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_5g_capture_" src="https://github.com/user-attachments/assets/c8dfd816-a1c3-444d-8f13-72e7e42de0b8" />
+<img width="1024" height="682" alt="5Guides_5g_capture_" src="https://github.com/user-attachments/assets/2a21dcd9-0bfe-4363-a060-5eb0918728ba" />
 
 # 5g capture
 
