@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_" src="https://github.com/user-attachments/assets/c6cb8a28-46a6-4fd1-b224-9cd1e63d64dc" />
+<img width="1024" height="682" alt="5Guides_README_" src="https://github.com/user-attachments/assets/5b66ad7a-b08c-49b4-974b-c9f3984da847" />
 
 - [`5G_module.json`](5G_module.json) — Agentic module schema role assignments
 
