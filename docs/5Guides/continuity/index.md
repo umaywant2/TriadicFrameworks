@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_continuity_index_" src="https://github.com/user-attachments/assets/b633b033-f61d-4218-923b-7691c091551b" />
+<img width="1024" height="682" alt="5Guides_continuity_index_" src="https://github.com/user-attachments/assets/041ce79e-8d60-46f3-be60-dffcaf53ccc9" />
 
 # Continuity
 
