@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="5Guides_lean_09_temperature_engine_theorem lean_" src="https://github.com/user-attachments/assets/18a16a72-a215-41b1-8885-2f3a16a68d3d" />
 
 ```lean
 /-
