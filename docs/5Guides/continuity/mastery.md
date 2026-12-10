@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_continuity_mastery_" src="https://github.com/user-attachments/assets/e316c384-aa50-4d41-875a-402eb8ad490c" />
+<img width="1024" height="682" alt="5Guides_continuity_mastery_" src="https://github.com/user-attachments/assets/e54c1ccd-ba2c-4ee1-8aa8-1f39f9ffaf87" />
 
 # Continuity Mastery
 
