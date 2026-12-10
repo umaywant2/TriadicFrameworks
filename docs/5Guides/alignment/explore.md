@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="5Guides_alignment_explore_" src="https://github.com/user-attachments/assets/cfaa4cc4-3c81-49bd-8fd5-d4e5b4c27ed6" />
+<img width="1024" height="682" alt="5Guides_alignment_explore_" src="https://github.com/user-attachments/assets/c8eed029-9cae-4677-bf57-870f161e006d" />
 
 # Alignment Explore
 
