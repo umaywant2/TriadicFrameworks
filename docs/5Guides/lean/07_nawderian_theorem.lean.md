@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="5Guides_lean_07_nawderian_theorem lean_" src="https://github.com/user-attachments/assets/c13241d5-8644-4c0a-ab62-5cc4dc922ce0" />
 
-```lean
+```text
 /-
 AACCC / 5Guides Lean Origin Example
 07_nawderian_theorem.lean
