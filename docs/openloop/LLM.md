@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_LLM_" src="https://github.com/user-attachments/assets/320d4f68-9150-4847-94ea-236e4d2f45c4" />
+
 # OpenLLM: TriadicFrameworks OpenLoop Surface
 
 **Module ID:** `openloop/LLM`  
