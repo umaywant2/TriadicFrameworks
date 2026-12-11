@@ -2,18 +2,34 @@
   "$schema": "../schemas/module.schema.json",
   "nav_id": "openloop/nav",
   "suite": "openloop",
-  "version": "1.0.0",
-  "generated": "2026-09-27T22:38:00-04:00",
+  "suite_name": "TriadicFrameworks OpenLoop Suite",
+  "version": "1.1.0",
+  "generated": "2026-12-11",
   "author": "Nawder Loswin",
-  "description": "Suite navigation structure for the TriadicFrameworks Open Loop suite. Used by site nav, AI agents, and sitemap generators.",
+  "description": "Navigation registry for the OpenLoop Suite. Preserves six canonical operational pipeline modules while providing separate discovery for supporting capabilities, educational resources, and suite metadata.",
+  "canonical_url": "https://www.triadicframeworks.org/docs/openloop/",
+  "status": "active",
+
+  "navigation_policy": {
+    "canonical_pipeline_modules": 6,
+    "preserve_pipeline_order": true,
+    "supporting_modules_separate": true,
+    "supporting_modules_in_pipeline": false,
+    "canonical_operator_registration_required": true,
+    "lineage_terminal": "OpenData",
+    "discovery_policy": "distinguish-canonical-supporting-and-reference"
+  },
+
   "root": {
-    "label": "Open Loop Suite",
+    "label": "OpenLoop Suite",
     "url": "/docs/openloop/",
     "file": "index.md",
     "html": "index.html",
     "canonical_url": "https://www.triadicframeworks.org/docs/openloop/",
-    "description": "Open-aperture surface suite root. Entry point for all Open* domain modules."
+    "description": "Entry point for the six canonical OpenLoop pipeline modules, supporting capabilities, educational resources, and suite governance.",
+    "version": "1.1.0"
   },
+
   "primary_nav": [
     {
       "id": "openloop/IAM",
@@ -25,6 +41,7 @@
       "ring_primary": "Trust",
       "regime": "governance",
       "pipeline_step": 1,
+      "classification": "canonical-pipeline",
       "badge": "🔑",
       "note": "Suite Trust-ring anchor. Highest coherence floor (0.85)."
     },
@@ -38,6 +55,7 @@
       "ring_primary": "Trust",
       "regime": "classification",
       "pipeline_step": 2,
+      "classification": "canonical-pipeline",
       "badge": "⚖️"
     },
     {
@@ -50,6 +68,7 @@
       "ring_primary": "Motion",
       "regime": "grounding",
       "pipeline_step": 3,
+      "classification": "canonical-pipeline",
       "badge": "🌐"
     },
     {
@@ -62,6 +81,7 @@
       "ring_primary": "Motion",
       "regime": "generative",
       "pipeline_step": 4,
+      "classification": "canonical-pipeline",
       "badge": "🧠"
     },
     {
@@ -74,6 +94,7 @@
       "ring_primary": "Motion",
       "regime": "execution",
       "pipeline_step": 5,
+      "classification": "canonical-pipeline",
       "badge": "⚡"
     },
     {
@@ -86,46 +107,264 @@
       "ring_primary": "Meaning",
       "regime": "registry",
       "pipeline_step": 6,
+      "classification": "canonical-pipeline",
       "badge": "📦",
       "note": "Terminal step of every open loop."
     }
   ],
+
+  "supporting_nav": [
+    {
+      "id": "openloop-observe",
+      "label": "Observe",
+      "url": "/docs/openloop/Observe/",
+      "file": "Observe/README.md",
+      "manifest": "Observe/module.json",
+      "repository_url": "https://github.com/umaywant2/TriadicFrameworks/tree/main/docs/openloop/Observe",
+      "domain": "Observation, Behavioral Drift, and AACCC Evidence",
+      "classification": "supporting-capability",
+      "status": "development",
+      "version": "0.1.0",
+      "pipeline_membership": false,
+      "pipeline_step": null,
+      "ring_primary": null,
+      "ring_relationship": "cross-cutting",
+      "regime": "bounded-observation",
+      "analyzer_layer": "observation",
+      "badge": "🔎",
+      "description": "Establish historical baselines, detect behavioral drift, evaluate apparent functional continuity, and produce inspectable AACCC observation traces.",
+      "framework_context": {
+        "rtt": true,
+        "coherence": "declared",
+        "drift": "bounded",
+        "paradox": "structural"
+      },
+      "operating_levels": [
+        "AA",
+        "AAC",
+        "AACC",
+        "AACCC"
+      ],
+      "governance": {
+        "observation_before_action": true,
+        "automated_enforcement": false,
+        "intent_attribution": false,
+        "canonical_operator_authority": false,
+        "lineage_policy": "preserve-observation-history"
+      },
+      "children": [
+        {
+          "id": "openloop-observe-readme",
+          "label": "Observe Overview",
+          "url": "/docs/openloop/Observe/README.md",
+          "file": "Observe/README.md",
+          "type": "reference",
+          "description": "Observe architecture, AACCC operating levels, behavioral drift analysis, and suite integration."
+        },
+        {
+          "id": "openloop-observe-example",
+          "label": "Minimal Account Review",
+          "url": "/docs/openloop/Observe/examples/minimal-account-review.md",
+          "file": "Observe/examples/minimal-account-review.md",
+          "type": "example",
+          "description": "Synthetic account-review demonstration comparing static rules with baseline-relative observation.",
+          "operating_level": "AACCC"
+        },
+        {
+          "id": "openloop-observe-exercise-01",
+          "label": "Exercise 01: Baseline and Drift",
+          "url": "/docs/openloop/Observe/exercises/01-baseline-and-drift.md",
+          "file": "Observe/exercises/01-baseline-and-drift.md",
+          "type": "exercise",
+          "sequence": 1,
+          "operating_level": "AA",
+          "description": "Establish behavioral baselines, recognize measurable drift, and evaluate apparent functional continuity."
+        },
+        {
+          "id": "openloop-observe-exercise-02",
+          "label": "Exercise 02: Statistical Detection",
+          "url": "/docs/openloop/Observe/exercises/02-statistical-detection.md",
+          "file": "Observe/exercises/02-statistical-detection.md",
+          "type": "exercise",
+          "sequence": 2,
+          "operating_level": "AACC",
+          "description": "Apply statistical comparisons, evaluate assumptions, and produce reproducible evidence."
+        },
+        {
+          "id": "openloop-observe-exercise-03",
+          "label": "Exercise 03: AACCC Review Trace",
+          "url": "/docs/openloop/Observe/exercises/03-aaccc-review-trace.md",
+          "file": "Observe/exercises/03-aaccc-review-trace.md",
+          "type": "exercise",
+          "sequence": 3,
+          "operating_level": "AACCC",
+          "description": "Preserve observation history, evaluate changing evidence, and revise conclusions through full AACCC review."
+        },
+        {
+          "id": "openloop-observe-template",
+          "label": "Observation Log Template",
+          "url": "/docs/openloop/Observe/templates/observation-log.md",
+          "file": "Observe/templates/observation-log.md",
+          "type": "template",
+          "operating_levels": [
+            "AA",
+            "AAC",
+            "AACC",
+            "AACCC"
+          ],
+          "description": "Reusable graduated observation record supporting evidence, uncertainty, review, and continuity."
+        }
+      ],
+      "note": "Observe is a supporting suite capability, not a seventh canonical pipeline module. Educational resources do not imply production integration."
+    }
+  ],
+
   "meta_nav": [
     {
       "label": "Module Manifest",
       "url": "/docs/openloop/module.json",
       "file": "module.json",
-      "description": "Per-module file registry with roles and analyzer layers"
+      "description": "Suite architecture, file roles, and supporting-capability declarations."
     },
     {
       "label": "Modules Registry",
       "url": "/docs/openloop/modules.json",
       "file": "modules.json",
-      "description": "Cross-suite registry of all Open* modules"
+      "description": "Registry of six canonical operational modules and separately declared supporting capabilities."
+    },
+    {
+      "label": "Structured Index",
+      "url": "/docs/openloop/index.json",
+      "file": "index.json",
+      "description": "Machine-readable suite discovery index."
+    },
+    {
+      "label": "Suite Index",
+      "url": "/docs/openloop/index.md",
+      "file": "index.md",
+      "description": "Human-readable navigation hub for canonical and supporting modules."
+    },
+    {
+      "label": "HTML Front Door",
+      "url": "/docs/openloop/index.html",
+      "file": "index.html",
+      "description": "HTML entry point for the OpenLoop Suite."
     },
     {
       "label": "Quad Map",
       "url": "/docs/openloop/quad.json",
       "file": "quad.json",
-      "description": "Four-quadrant view by ring and regime"
+      "description": "Four-quadrant view of canonical operational modules by ring and regime."
+    },
+    {
+      "label": "Health Registry",
+      "url": "/docs/openloop/health.json",
+      "file": "health.json",
+      "description": "Suite health and status metadata."
     },
     {
       "label": "Sitemap",
       "url": "/docs/openloop/sitemap.xml",
       "file": "sitemap.xml",
-      "description": "XML sitemap for search engines and AI crawlers"
+      "description": "XML sitemap for published suite resources."
     },
     {
       "label": "README",
       "url": "/docs/openloop/README.md",
       "file": "README.md",
-      "description": "Developer guide — contribution, operator grammar, setup"
+      "description": "Suite architecture, governance, operator grammar, supporting capabilities, and contribution guidance."
     }
   ],
+
   "breadcrumb_template": [
-    {"label": "TriadicFrameworks", "url": "/"},
-    {"label": "Docs", "url": "/docs/"},
-    {"label": "Open Loop Suite", "url": "/docs/openloop/"},
-    {"label": "{module}", "url": "/docs/openloop/{module_id}"}
-  ]
+    {
+      "label": "TriadicFrameworks",
+      "url": "/"
+    },
+    {
+      "label": "Docs",
+      "url": "/docs/"
+    },
+    {
+      "label": "OpenLoop Suite",
+      "url": "/docs/openloop/"
+    },
+    {
+      "label": "{module}",
+      "url": "/docs/openloop/{module_id}"
+    }
+  ],
+
+  "supporting_breadcrumb_template": [
+    {
+      "label": "TriadicFrameworks",
+      "url": "/"
+    },
+    {
+      "label": "Docs",
+      "url": "/docs/"
+    },
+    {
+      "label": "OpenLoop Suite",
+      "url": "/docs/openloop/"
+    },
+    {
+      "label": "{supporting_module}",
+      "url": "/docs/openloop/{supporting_module_id}/"
+    },
+    {
+      "label": "{resource}",
+      "url": "/docs/openloop/{supporting_module_id}/{resource_path}"
+    }
+  ],
+
+  "navigation_governance": {
+    "canonical_pipeline": {
+      "source": "modules.json",
+      "navigation_array": "primary_nav",
+      "preserve_order": true,
+      "pipeline_steps": 6,
+      "membership_policy": "explicit-architectural-approval"
+    },
+    "supporting_capabilities": {
+      "source": "modules.json/supporting_modules",
+      "navigation_array": "supporting_nav",
+      "pipeline_membership": false,
+      "pipeline_position_required": false,
+      "ring_assignment_required": false,
+      "operator_authority_default": false,
+      "registration_policy": "separate-from-canonical-pipeline"
+    },
+    "educational_resources": {
+      "nest_under_parent_module": true,
+      "preserve_sequence": true,
+      "distinguish-educational-from-operational": true
+    },
+    "url_policy": {
+      "canonical_domain": "https://www.triadicframeworks.org/",
+      "canonical_pipeline_style": "extensionless",
+      "supporting_resource_style": "explicit-file-path",
+      "published_url_verification_required": true
+    }
+  },
+
+  "refresh": {
+    "version": "1.1.0",
+    "date": "2026-12-11",
+    "type": "supporting-capability-navigation",
+    "changes": [
+      "Preserved six canonical primary navigation entries.",
+      "Preserved pipeline order and ring assignments.",
+      "Added supporting_nav for Observe.",
+      "Nested Observe reference example and three student exercises.",
+      "Registered the graduated observation-log template.",
+      "Expanded metadata navigation.",
+      "Preserved existing canonical breadcrumb structure.",
+      "Added supporting-module breadcrumb guidance.",
+      "Clarified navigation governance and implementation boundaries."
+    ],
+    "architectural_breaking_change": false,
+    "pending_schema_alignment": true,
+    "pending_published_url_verification": true
+  }
 }
