@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Catalog_operators_" src="https://github.com/user-attachments/assets/d66ab4cd-0aca-4aa2-8baa-5cf4be85b670" />
+<img width="1024" height="682" alt="openloop_Catalog_operators_" src="https://github.com/user-attachments/assets/f8c6fee9-a9f9-4474-ab3c-938592e0e251" />
 
 # 🛒 **OpenCatalog — operators.md**  
 **OpenWarden Suite — Product Catalog Substrate**  
