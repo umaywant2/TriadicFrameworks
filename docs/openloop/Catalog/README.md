@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="OpenCatalog_" src="https://github.com/user-attachments/assets/90cd3fdb-1c0e-4b1d-99b7-5cdba16103e9" />
+<img width="1024" height="682" alt="openloop_Catalog_README_" src="https://github.com/user-attachments/assets/89ab680e-881d-4612-a61c-54937a65d7de" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenCatalog/module.json) — Agentic module schema role assignments
 
