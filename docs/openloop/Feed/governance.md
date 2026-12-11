@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Feed_governance_" src="https://github.com/user-attachments/assets/77bfc13e-d7be-4cc9-af43-3f69ba8183d8" />
+<img width="1024" height="682" alt="openloop_Feed_governance_" src="https://github.com/user-attachments/assets/cbe12108-8cc1-4a6a-8bd2-4264296eedef" />
 
 # 📡 **OpenFeed — governance.md**  
 **OpenWarden Suite — Social Feed Substrate**  
