@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Geo_" src="https://github.com/user-attachments/assets/f452422c-94d3-45ba-9e04-abfa66c81dc5" />
+<img width="1024" height="682" alt="openloop_Geo_" src="https://github.com/user-attachments/assets/097b279f-91d1-4896-99d7-b36d8d8293d7" />
 
 # OpenGeo — TriadicFrameworks OpenLoop Surface
 
