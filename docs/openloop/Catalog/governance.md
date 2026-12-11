@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Catalog_governance_" src="https://github.com/user-attachments/assets/3d947f28-6750-4a5f-b3ed-8f15fd313fd2" />
+<img width="1024" height="682" alt="openloop_Catalog_governance_" src="https://github.com/user-attachments/assets/22e3ccfd-a0ac-41d9-9ff5-143175201dbb" />
 
 # 🛒 **OpenCatalog — governance.md**  
 **OpenWarden Suite — Product Catalog Substrate**  
