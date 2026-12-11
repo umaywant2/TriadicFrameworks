@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_index_" src="https://github.com/user-attachments/assets/0f49f3dd-692f-431a-ac00-7fe394ef0ac0" />
+<img width="1024" height="682" alt="openloop_index_" src="https://github.com/user-attachments/assets/d3709c25-3acc-4b2c-8067-31aca6f5b836" />
 
 # TriadicFrameworks · OpenLoop Suite
 ## Cross-Domain Operations, Observation & Evidence Lineage
