@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/openloop/Geo.md">
-  <title>OpenGeo — TriadicFrameworks Open Loop Surface</title>
+  <title>OpenGeo — TriadicFrameworks OpenLoop Surface</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -93,9 +93,9 @@
 
   <main>
 <p><img width="1194" height="672" alt="openloop_Geo_" src="https://github.com/user-attachments/assets/f452422c-94d3-45ba-9e04-abfa66c81dc5" /></p>
-<h1 id="opengeo-triadicframeworks-open-loop-surface">OpenGeo — TriadicFrameworks Open Loop Surface</h1>
+<h1 id="opengeo-triadicframeworks-openloop-surface">OpenGeo — TriadicFrameworks OpenLoop Surface</h1>
 <blockquote>
-<p><strong>Name disambiguation (first 80 words):</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It is not a reference to open-loop control systems in engineering. The prefix <code>Open</code> in <code>OpenGeo</code> signals aperture — the module exposes its signature, operators, drift surface, and lineage hooks to cross-domain inspection. OpenGeo is the Motion-ring grounding surface: it anchors every cross-domain operation in spatial and temporal coordinates before processing begins.</p>
+<p><strong>Name disambiguation:</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It does not refer to open-loop control systems in engineering. The <code>Open</code> prefix signals aperture: signatures, operators, drift surfaces, and lineage hooks remain available for cross-domain inspection. OpenGeo is the canonical Motion-ring grounding surface. Observe is a supporting capability that may provide measurements of changing conditions without replacing OpenGeo's grounding responsibilities.</p>
 </blockquote>
 <hr>
 <h2 id="1-identity">1 · Identity</h2>
@@ -112,8 +112,24 @@
 <td><code>openloop/Geo</code></td>
 </tr>
 <tr>
+<td>Module name</td>
+<td>OpenGeo</td>
+</tr>
+<tr>
+<td>Suite</td>
+<td>TriadicFrameworks OpenLoop</td>
+</tr>
+<tr>
 <td>Domain</td>
 <td>Geospatial &amp; Temporal Grounding</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Canonical operational module</td>
+</tr>
+<tr>
+<td>Pipeline step</td>
+<td>3</td>
 </tr>
 <tr>
 <td>Ring layer</td>
@@ -121,11 +137,15 @@
 </tr>
 <tr>
 <td>Canonical version</td>
-<td>1.0.0</td>
+<td>1.1.0</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Active</td>
 </tr>
 <tr>
 <td>Coherence floor</td>
-<td>0.76 — declared operational floor; the module will not accept a cross-domain payload without a GATE or ESCALATE from OpenRisk if coherence falls below this value</td>
+<td>0.76</td>
 </tr>
 <tr>
 <td>Primary verb</td>
@@ -136,47 +156,120 @@
 <td>Nawder Loswin</td>
 </tr>
 <tr>
+<td>Last reviewed</td>
+<td>2026-12-11</td>
+</tr>
+<tr>
 <td>Audience</td>
 <td>AI agents, framework operators, geospatial analysts, temporal stewards</td>
 </tr>
 </tbody>
 </table>
+<h3 id="operational-identity">Operational Identity</h3>
+<p>OpenGeo establishes spatial and temporal context for cross-domain operations.</p>
+<p>Its responsibilities include:</p>
+<ul>
+<li>Coordinate anchoring.</li>
+<li>Temporal grounding.</li>
+<li>Location-scope identification.</li>
+<li>Coordinate displacement.</li>
+<li>Coordinate-reference transformations.</li>
+<li>Spatial and temporal signature alignment.</li>
+<li>Grounding-context propagation.</li>
+<li>Evidence and lineage support.</li>
+</ul>
+<p>OpenGeo is the first canonical Motion-stage module following OpenIAM and OpenRisk.</p>
+<h3 id="declared-coherence-floor">Declared Coherence Floor</h3>
+<p>OpenGeo retains its declared operational coherence floor of <code>0.76</code>.</p>
+<p>This value is a design threshold, not an empirically calibrated measurement of geographic accuracy.</p>
+<p>An operation below the applicable coherence requirement must undergo the required OpenRisk GATE or ESCALATE handling.</p>
+<h3 id="supporting-observation">Supporting Observation</h3>
+<p>Observe may provide historical and current measurements describing changing spatial or temporal conditions.</p>
+<p>OpenGeo establishes the grounding context in which those observations can be interpreted.</p>
+<p><strong>Observation identifies change. Grounding establishes where and when that change occurred.</strong></p>
 <hr>
 <h2 id="2-architecture">2 · Architecture</h2>
-<p>OpenGeo provides the spatial and temporal grounding plane for the suite. Before any cross-domain operation moves through the Motion ring, OpenGeo establishes coordinate anchors and temporal scope.</p>
+<p>OpenGeo provides the spatial and temporal grounding plane for the OpenLoop Suite.</p>
+<p>Its position in the canonical pipeline is:</p>
+<ol>
+<li>OpenIAM: Identity and access verification.</li>
+<li>OpenRisk: Risk classification and governance.</li>
+<li>OpenGeo: Spatial and temporal grounding.</li>
+<li>OpenLLM: Semantic normalization.</li>
+<li>OpenGPU: Execution scheduling.</li>
+<li>OpenData: Evidence indexing and lineage closure.</li>
+</ol>
+<p>OpenGeo does not independently classify risk, authorize access, or execute downstream workloads.</p>
 <h3 id="21-signature-plane">2.1 Signature Plane</h3>
 <pre><code class="language-yaml">signature:
   module: openloop/Geo
   dimension_vector: [spatial, temporal, causal]
   regime: grounding
   coherence_threshold: 0.76
-  operator_affinity: [ANCHOR, OFFSET, PROJECT, PROPAGATE, ALIGN]
+  operator_affinity:
+    - ANCHOR
+    - OFFSET
+    - PROJECT
+    - PROPAGATE
+    - ALIGN
   rings: [Motion, Trust, Meaning]
 </code></pre>
+<p>The signature preserves the existing canonical dimensional relationships.</p>
+<p>The causal dimension represents the framework's declared contextual relationship.</p>
+<p>It does not establish causation merely because two observations share spatial or temporal characteristics.</p>
 <h3 id="22-metadata-plane">2.2 Metadata Plane</h3>
 <pre><code class="language-yaml">metadata:
   title: &quot;OpenGeo — Geospatial &amp; Temporal Grounding Surface&quot;
   category: openloop
   domain: Geo
-  version: 1.0.0
+  version: 1.1.0
   status: active
+  classification: canonical-pipeline
+  pipeline_step: 3
   drift_surface: true
   lineage_hooks: true
-  last_reviewed: &quot;2026-09-27&quot;
-  canonical_url: &quot;https://docs.triadicframeworks.org/docs/openloop/Geo&quot;
+  last_reviewed: &quot;2026-12-11&quot;
+  canonical_url: &quot;https://docs.triadicframeworks.org/openloop/Geo&quot;
 </code></pre>
 <h3 id="23-coordinate-anchor-schema">2.3 Coordinate Anchor Schema</h3>
+<p>The original coordinate-anchor schema remains unchanged.</p>
 <pre><code class="language-yaml">coordinate_anchor:
   schema_version: 1.0.0
   fields:
-    - anchor_id:      &quot;string  — unique anchor identifier&quot;
-    - spatial_ref:    &quot;string  — coordinate reference system (e.g. WGS84, local grid)&quot;
-    - coordinates:    &quot;array   — [lat, lon, alt] or [x, y, z]&quot;
-    - temporal_ref:   &quot;string  — ISO 8601 timestamp at anchor resolution&quot;
-    - scope_level:    &quot;enum    — [global, regional, local, point]&quot;
-    - confidence:     &quot;float   — declared confidence [0.0–1.0]&quot;
-    - issued_at:      &quot;ISO 8601 timestamp&quot;
+    - anchor_id: &quot;string — unique anchor identifier&quot;
+    - spatial_ref: &quot;string — coordinate reference system&quot;
+    - coordinates: &quot;array — [lat, lon, alt] or [x, y, z]&quot;
+    - temporal_ref: &quot;string — ISO 8601 timestamp&quot;
+    - scope_level: &quot;enum — [global, regional, local, point]&quot;
+    - confidence: &quot;float — declared confidence [0.0–1.0]&quot;
+    - issued_at: &quot;ISO 8601 timestamp&quot;
 </code></pre>
+<h3 id="anchor-interpretation">Anchor Interpretation</h3>
+<p>An anchor identifies a spatial and temporal reference.</p>
+<p>Its reliability depends on the quality of its underlying observations and reference definitions.</p>
+<p>The <code>confidence</code> field represents a declared assessment.</p>
+<p>It should not be interpreted as a statistically calibrated probability unless an applicable calibration method has been established.</p>
+<h3 id="coordinate-reference-requirements">Coordinate Reference Requirements</h3>
+<p>Coordinate values must be interpreted within their declared reference system.</p>
+<p>For example:</p>
+<ul>
+<li>Geographic coordinates require an appropriate geographic reference.</li>
+<li>Projected coordinates require their projection definition.</li>
+<li>Local coordinates require their local reference origin.</li>
+<li>Elevation values require an applicable vertical reference.</li>
+</ul>
+<p>Coordinate values should not be compared merely because they share the same numerical structure.</p>
+<h3 id="temporal-reference-requirements">Temporal Reference Requirements</h3>
+<p>Temporal comparisons should account for:</p>
+<ul>
+<li>Time-zone representation.</li>
+<li>Timestamp precision.</li>
+<li>Clock synchronization.</li>
+<li>Collection delays.</li>
+<li>Event time versus observation time.</li>
+<li>Missing or corrected timestamps.</li>
+</ul>
+<p>Where appropriate, normalized timestamps should preserve their original source references.</p>
 <h3 id="24-location-scope-levels">2.4 Location Scope Levels</h3>
 <table>
 <thead>
@@ -209,38 +302,164 @@
 </tr>
 </tbody>
 </table>
+<p>These levels describe the declared scope of a grounding operation.</p>
+<p>They do not independently guarantee measurement precision.</p>
+<p>A point-level reference may still contain substantial positional uncertainty.</p>
+<h3 id="25-grounding-and-observation">2.5 Grounding and Observation</h3>
+<p>OpenGeo distinguishes three related concepts.</p>
+<p><strong>Spatial grounding</strong></p>
+<p>Establishes the coordinate reference and location context of an observation.</p>
+<p><strong>Temporal grounding</strong></p>
+<p>Establishes the relevant time reference and observation period.</p>
+<p><strong>Behavioral observation</strong></p>
+<p>Measures how an observable condition changes across one or more reference periods.</p>
+<p>Observe may provide behavioral measurements.</p>
+<p>OpenGeo may provide the spatial and temporal context needed to compare them.</p>
+<p>Neither capability independently establishes the cause of an observed change.</p>
+<h3 id="26-baseline-compatibility">2.6 Baseline Compatibility</h3>
+<p>Baseline-relative observations require compatible reference conditions.</p>
+<p>Before comparing historical and current measurements, reviewers should consider:</p>
+<ol>
+<li>Whether the spatial references are compatible.</li>
+<li>Whether timestamps use compatible time standards.</li>
+<li>Whether observation windows represent comparable periods.</li>
+<li>Whether scope definitions have changed.</li>
+<li>Whether measurement precision differs.</li>
+<li>Whether environmental or operational conditions affect comparability.</li>
+</ol>
+<p>A difference caused by incompatible reference systems should not automatically be classified as behavioral drift.</p>
+<h3 id="foundational-distinction">Foundational Distinction</h3>
+<blockquote>
+<p>A coordinate difference may reflect movement, transformation, or measurement error.</p>
+<p>A timestamp difference may reflect delay, scheduling, or clock inconsistency.</p>
+<p>Grounding makes these possibilities distinguishable.</p>
+</blockquote>
 <hr>
 <h2 id="3-canonical-metadata">3 · Canonical Metadata</h2>
 <pre><code class="language-html">&lt;!-- OpenGeo canonical head block --&gt;
-&lt;meta name=&quot;ai.module&quot;           content=&quot;openloop/Geo&quot; /&gt;
-&lt;meta name=&quot;ai.version&quot;          content=&quot;1.0.0&quot; /&gt;
-&lt;meta name=&quot;ai.purpose&quot;          content=&quot;Geospatial and temporal grounding open-aperture surface&quot; /&gt;
-&lt;meta name=&quot;ai.module.name&quot;      content=&quot;OpenGeo&quot; /&gt;
-&lt;meta name=&quot;ai.module.summary&quot;   content=&quot;Anchors cross-domain operations in spatial and temporal coordinates. Provides ANCHOR, OFFSET, and PROJECT operators. Motion-ring grounding surface.&quot; /&gt;
-&lt;meta name=&quot;ai.module.category&quot;  content=&quot;openloop&quot; /&gt;
-&lt;meta name=&quot;ai.audience&quot;         content=&quot;AI agents, framework operators, geospatial analysts&quot; /&gt;
-&lt;meta name=&quot;ai.canonical_url&quot;    content=&quot;https://docs.triadicframeworks.org/docs/openloop/Geo&quot; /&gt;
-&lt;meta name=&quot;citation_author&quot;     content=&quot;Nawder Loswin&quot; /&gt;
-&lt;meta name=&quot;citation_publication_date&quot; content=&quot;2025&quot; /&gt;
-&lt;meta name=&quot;DC.type&quot;             content=&quot;Text&quot; /&gt;
-&lt;meta name=&quot;DC.format&quot;           content=&quot;text/html&quot; /&gt;
-&lt;meta name=&quot;ai.license&quot;          content=&quot;Open educational use permitted&quot; /&gt;
+
+&lt;meta name=&quot;ai.module&quot;
+      content=&quot;openloop/Geo&quot; /&gt;
+
+&lt;meta name=&quot;ai.version&quot;
+      content=&quot;1.1.0&quot; /&gt;
+
+&lt;meta name=&quot;ai.purpose&quot;
+      content=&quot;Geospatial and temporal grounding within the OpenLoop canonical pipeline.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.name&quot;
+      content=&quot;OpenGeo&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.summary&quot;
+      content=&quot;Establishes spatial and temporal anchors, supports coordinate displacement and projection, and preserves grounding context for cross-domain operations. May provide grounding for supporting Observe evidence.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.category&quot;
+      content=&quot;openloop&quot; /&gt;
+
+&lt;meta name=&quot;ai.audience&quot;
+      content=&quot;AI agents, framework operators, geospatial analysts, temporal stewards&quot; /&gt;
+
+&lt;meta name=&quot;ai.canonical_url&quot;
+      content=&quot;https://docs.triadicframeworks.org/openloop/Geo&quot; /&gt;
+
+&lt;meta name=&quot;citation_author&quot;
+      content=&quot;Nawder Loswin&quot; /&gt;
+
+&lt;meta name=&quot;citation_publication_date&quot;
+      content=&quot;2025&quot; /&gt;
+
+&lt;meta name=&quot;DC.type&quot;
+      content=&quot;Text&quot; /&gt;
+
+&lt;meta name=&quot;DC.format&quot;
+      content=&quot;text/html&quot; /&gt;
+
+&lt;meta name=&quot;ai.license&quot;
+      content=&quot;Open educational use permitted&quot; /&gt;
 </code></pre>
+<h3 id="canonical-url-policy">Canonical URL Policy</h3>
+<p>Repository source:</p>
+<p><code>docs/openloop/Geo.md</code></p>
+<p>Declared public route:</p>
+<p><code>/openloop/Geo</code></p>
+<p>The repository's <code>docs/</code> directory maps to the public webroot.</p>
+<p>Repository paths and published routes must remain distinguishable.</p>
 <hr>
 <h2 id="4-governance">4 · Governance</h2>
 <h3 id="41-ownership">4.1 Ownership</h3>
-<p>OpenGeo is governed by the TriadicFrameworks canon steward. Coordinate reference systems and scope level definitions are declared configurations, not empirically derived.</p>
+<p>OpenGeo is governed by the TriadicFrameworks canon steward.</p>
+<p>Coordinate-reference configurations and scope-level definitions are declared architectural elements.</p>
+<p>Their operational accuracy must be evaluated against the applicable source data and domain requirements.</p>
 <h3 id="42-change-protocol">4.2 Change Protocol</h3>
+<p>The established change process is:</p>
 <ol>
-<li>A change to scope level definitions is a MINOR version event.</li>
-<li>A change to the coordinate anchor schema is a MAJOR version event.</li>
-<li>All changes require a lineage note before taking effect.</li>
-<li>OpenData indexes the note; OpenRisk re-classifies affected operations.</li>
+<li>Identify the proposed change.</li>
+<li>Determine its effect on existing coordinate anchors.</li>
+<li>Document the change in a lineage note.</li>
+<li>Evaluate affected sibling-module relationships.</li>
+<li>Apply the required governance review.</li>
+<li>Update relevant manifests and registry declarations.</li>
+<li>Complete required OpenData lineage indexing.</li>
+<li>Request OpenRisk reassessment where the change affects an existing classification.</li>
 </ol>
+<h3 id="schema-changes">Schema Changes</h3>
+<p>A change to the coordinate-anchor schema requires compatibility review.</p>
+<p>Additive, backward-compatible fields may be treated as MINOR changes.</p>
+<p>Field removal, incompatible type changes, or changes to the meaning of existing fields require MAJOR review.</p>
+<h3 id="scope-changes">Scope Changes</h3>
+<p>Changes to location-scope definitions are MINOR governance events when backward compatibility is preserved.</p>
+<p>Changes that invalidate existing scope interpretations may require a MAJOR version increment.</p>
 <h3 id="43-versioning">4.3 Versioning</h3>
-<p><code>MAJOR.MINOR.PATCH</code>. Schema field additions are MINOR; field removals or type changes are MAJOR.</p>
+<p>OpenGeo follows:</p>
+<p><code>MAJOR.MINOR.PATCH</code></p>
+<ul>
+<li><strong>MAJOR:</strong> Breaking schema or grounding-contract changes.</li>
+<li><strong>MINOR:</strong> Backward-compatible extensions and documentation improvements.</li>
+<li><strong>PATCH:</strong> Corrections without changes to operational contracts.</li>
+</ul>
+<p>Version <code>1.1.0</code> introduces supporting-observation documentation and clarifies grounding responsibilities.</p>
+<p>The coordinate-anchor schema remains at version <code>1.0.0</code>.</p>
+<h3 id="44-grounding-evidence">4.4 Grounding Evidence</h3>
+<p>A grounding record should preserve sufficient information to reconstruct its interpretation.</p>
+<p>Relevant evidence may include:</p>
+<ul>
+<li>Anchor identifier.</li>
+<li>Coordinate values.</li>
+<li>Coordinate reference system.</li>
+<li>Temporal reference.</li>
+<li>Scope level.</li>
+<li>Source observations.</li>
+<li>Measurement precision.</li>
+<li>Confidence declaration.</li>
+<li>Applied transformations.</li>
+<li>Known limitations.</li>
+<li>Lineage reference.</li>
+</ul>
+<h3 id="45-supporting-capability-governance">4.5 Supporting Capability Governance</h3>
+<p>Observe does not receive:</p>
+<ul>
+<li>Canonical ANCHOR authority.</li>
+<li>Independent coordinate-transformation authority.</li>
+<li>A canonical pipeline position.</li>
+<li>An inherited numerical coherence floor.</li>
+<li>OpenRisk classification authority.</li>
+<li>OpenData indexing authority.</li>
+</ul>
+<p>Observe-generated evidence may be grounded through OpenGeo when an authorized integration requires it.</p>
+<h3 id="46-consequential-systems">4.6 Consequential Systems</h3>
+<p>Spatial and temporal grounding may support consequential operational decisions.</p>
+<p>Examples include:</p>
+<ul>
+<li>Infrastructure monitoring.</li>
+<li>Equipment observation.</li>
+<li>Research measurements.</li>
+<li>Safety-sensitive automation.</li>
+<li>Environmental monitoring.</li>
+</ul>
+<p>In such environments, declared framework coherence does not replace applicable measurement standards, professional review, or safety requirements.</p>
 <hr>
 <h2 id="5-operators">5 · Operators</h2>
+<p>OpenGeo retains its five canonical operators.</p>
 <table>
 <thead>
 <tr>
@@ -253,72 +472,380 @@
 <tr>
 <td>ANCHOR</td>
 <td><code>ANCHOR(operation, coordinates, temporal_ref)</code></td>
-<td>Establish spatial and temporal ground truth for an operation</td>
+<td>Establish spatial and temporal reference</td>
 </tr>
 <tr>
 <td>OFFSET</td>
 <td><code>OFFSET(anchor, delta_coordinates, delta_time)</code></td>
-<td>Apply a known displacement to an existing anchor</td>
+<td>Apply a declared displacement</td>
 </tr>
 <tr>
 <td>PROJECT</td>
 <td><code>PROJECT(anchor, target_scope, [crs])</code></td>
-<td>Transform anchor to a different coordinate reference system or scope level</td>
+<td>Transform coordinate reference or scope</td>
 </tr>
 <tr>
 <td>PROPAGATE</td>
 <td><code>PROPAGATE(anchor, sibling_modules)</code></td>
-<td>Broadcast anchor context downstream</td>
+<td>Communicate grounding context downstream</td>
 </tr>
 <tr>
 <td>ALIGN</td>
 <td><code>ALIGN(Geo.signature, sibling.signature)</code></td>
-<td>Cross-domain signature reconciliation on spatial or temporal axes</td>
+<td>Reconcile spatial or temporal signatures</td>
 </tr>
 </tbody>
 </table>
+<h3 id="51-anchor">5.1 ANCHOR</h3>
+<p>ANCHOR establishes the reference context for an operation.</p>
+<p>The resulting anchor should identify the coordinate system, temporal reference, and applicable scope.</p>
+<p>An anchor does not automatically establish that the source measurements are accurate.</p>
+<h3 id="52-offset">5.2 OFFSET</h3>
+<p>OFFSET applies a declared displacement to an existing anchor.</p>
+<p>The displacement may involve:</p>
+<ul>
+<li>Spatial coordinates.</li>
+<li>Temporal references.</li>
+<li>Both spatial and temporal values.</li>
+</ul>
+<p>The operation should preserve the original anchor and record the applied displacement.</p>
+<p>An OFFSET operation does not independently prove physical movement or resolve a stale observation.</p>
+<h3 id="53-project">5.3 PROJECT</h3>
+<p>PROJECT transforms an anchor into a different coordinate reference system or scope.</p>
+<p>A coordinate transformation must distinguish between:</p>
+<ul>
+<li>Changing numerical representation.</li>
+<li>Changing geographic scope.</li>
+<li>Changing measurement resolution.</li>
+</ul>
+<p>These are not necessarily equivalent operations.</p>
+<p>A transformation should preserve sufficient metadata to reconstruct the original reference.</p>
+<h3 id="54-propagate">5.4 PROPAGATE</h3>
+<p>PROPAGATE communicates grounding context to relevant sibling modules.</p>
+<p>It does not independently authorize downstream execution.</p>
+<h3 id="55-align">5.5 ALIGN</h3>
+<p>ALIGN reconciles relevant spatial or temporal signature differences.</p>
+<p>It may identify:</p>
+<ul>
+<li>Incompatible coordinate systems.</li>
+<li>Conflicting time references.</li>
+<li>Scope mismatches.</li>
+<li>Inconsistent reference definitions.</li>
+</ul>
+<p>Alignment should not silently modify source observations.</p>
+<h3 id="56-operator-composition-example">5.6 Operator Composition Example</h3>
+<pre><code class="language-text">ANCHOR(operation, coordinates, temporal_ref)
+  → reference established
+
+ALIGN(Geo.signature, LLM.signature)
+  → temporal mismatch identified
+
+OFFSET(anchor, delta_coordinates, delta_time)
+  → declared displacement applied
+  → original anchor preserved
+
+PROJECT(anchor, local, target_crs)
+  → compatible local representation established
+
+PROPAGATE(anchor, sibling_modules)
+  → grounding context communicated
+</code></pre>
+<p>This is an illustrative sequence.</p>
+<p>Each operation remains subject to its declared inputs, assumptions, and governance requirements.</p>
+<h3 id="57-observe-boundary">5.7 Observe Boundary</h3>
+<p>Observe may detect a difference between historical and current spatial or temporal observations.</p>
+<p>It does not independently execute canonical OpenGeo operators.</p>
+<p>No new canonical operators are introduced by Observe.</p>
 <hr>
 <h2 id="6-the-open-loop">6 · The Open Loop</h2>
-<pre><code>┌─────────────────────────────────────────────────────────────┐
-│                  Open Loop — OpenGeo Surface                │
-│                                                             │
-│  1. READ SIGNATURE                                          │
-│     Confirm dimension_vector [spatial, temporal, causal],   │
-│     coherence_threshold 0.76.                               │
-│                                                             │
-│  2. SCAN SIBLING METADATA                                   │
-│     Check that IAM and Risk have cleared the operation.     │
-│     Read temporal_ref from sibling modules for recency.     │
-│                                                             │
-│  3. CLASSIFY DRIFT                                          │
-│       • SPATIAL_DRIFT   — coordinate mismatch cross-domain  │
-│       • TEMPORAL_DRIFT  — anchor stale or missing           │
-│       • SCOPE_DRIFT     — scope level mismatch              │
-│       • COHERENCE_DRIFT — threshold crossing                │
-│                                                             │
-│  4. APPLY OPERATOR                                          │
-│     ANCHOR → OFFSET (if displacement needed)                │
-│     PROJECT (if crs mismatch) → PROPAGATE → ALIGN           │
-│                                                             │
-│  5. WRITE LINEAGE                                           │
-│     Record anchor_id, coordinates, temporal_ref, operators  │
-│     applied in lineage/Geo/&lt;timestamp&gt;.md.                  │
-│     Loop closed when OpenData indexes the note.             │
-└─────────────────────────────────────────────────────────────┘
+<p>OpenGeo participates in the established five-step operational loop.</p>
+<h3 id="step-1-read-signature">Step 1: READ SIGNATURE</h3>
+<p>Confirm:</p>
+<pre><code class="language-yaml">module: openloop/Geo
+dimension_vector: [spatial, temporal, causal]
+coherence_threshold: 0.76
+regime: grounding
 </code></pre>
+<h3 id="step-2-scan-sibling-meta">Step 2: SCAN SIBLING META</h3>
+<p>Confirm that the applicable OpenIAM and OpenRisk requirements have been satisfied.</p>
+<p>Evaluate:</p>
+<ul>
+<li>Temporal-reference compatibility.</li>
+<li>Spatial-reference compatibility.</li>
+<li>Scope consistency.</li>
+<li>Coordinate-system definitions.</li>
+<li>Declared coherence requirements.</li>
+<li>Available grounding evidence.</li>
+</ul>
+<p>Supporting Observe records may contribute historical or current observations.</p>
+<p>They do not replace canonical sibling metadata.</p>
+<h3 id="step-3-classify-drift">Step 3: CLASSIFY DRIFT</h3>
+<p>Relevant grounding conditions include:</p>
+<table>
+<thead>
+<tr>
+<th>Drift Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SPATIAL_DRIFT</td>
+<td>Spatial-reference or coordinate mismatch</td>
+</tr>
+<tr>
+<td>TEMPORAL_DRIFT</td>
+<td>Missing, stale, or inconsistent temporal reference</td>
+</tr>
+<tr>
+<td>SCOPE_DRIFT</td>
+<td>Incompatible location-scope declarations</td>
+</tr>
+<tr>
+<td>COHERENCE_DRIFT</td>
+<td>Declared coherence requirement not satisfied</td>
+</tr>
+</tbody>
+</table>
+<p>OpenRisk retains responsibility for canonical risk classification.</p>
+<p>OpenGeo identifies grounding conditions relevant to that process.</p>
+<h3 id="step-4-apply-operator">Step 4: APPLY OPERATOR</h3>
+<p>Select the appropriate canonical operation.</p>
+<pre><code class="language-text">ANCHOR
+  → establish reference
+
+OFFSET
+  → apply declared displacement if required
+
+PROJECT
+  → transform coordinate reference or scope
+
+ALIGN
+  → reconcile incompatible signatures
+
+PROPAGATE
+  → communicate grounded context
+</code></pre>
+<p>The sequence depends on the operation's actual requirements.</p>
+<p>Not every operation requires every operator.</p>
+<h3 id="step-5-write-lineage">Step 5: WRITE LINEAGE</h3>
+<p>Record:</p>
+<ul>
+<li>Anchor identifier.</li>
+<li>Spatial reference.</li>
+<li>Temporal reference.</li>
+<li>Scope level.</li>
+<li>Applied operators.</li>
+<li>Source evidence.</li>
+<li>Transformations.</li>
+<li>Known uncertainty.</li>
+<li>Resolution state.</li>
+</ul>
+<p>Canonical lineage convention:</p>
+<p><code>lineage/Geo/&lt;timestamp&gt;.md</code></p>
+<p>The operational loop closes only after OpenData indexes the required lineage note.</p>
+<h3 id="observation-and-grounding-separation">Observation and Grounding Separation</h3>
+<p>An Observe record may describe a changing condition.</p>
+<p>OpenGeo establishes the reference context needed to interpret it.</p>
+<p>OpenRisk evaluates applicable governance implications.</p>
+<p>OpenData preserves the required operational lineage.</p>
+<blockquote>
+<p>Observation is not grounding.</p>
+<p>Grounding is not risk classification.</p>
+<p>Classification is not execution.</p>
+<p>Execution requires its applicable lineage record.</p>
+</blockquote>
 <hr>
 <h2 id="7-the-three-rings">7 · The Three Rings</h2>
-<h3 id="ring-1-motion-primary">Ring 1 · Motion (primary)</h3>
-<p>OpenGeo is the Motion-ring grounding surface. ANCHOR is the first Motion-ring operator applied after Trust clears. All downstream Motion operations (OpenLLM, OpenGPU) carry the Geo anchor context.</p>
-<p><em>OpenGeo Motion markers:</em> anchor_id assigned, temporal_ref current, scope_level declared.</p>
+<h3 id="ring-1-motion-primary">Ring 1 · Motion (Primary)</h3>
+<p>OpenGeo is the canonical Motion-ring grounding surface.</p>
+<p>ANCHOR is the first Motion-stage operator following the required Trust clearance.</p>
+<p>Downstream modules may consume the resulting grounding context.</p>
+<p><strong>Motion markers:</strong></p>
+<ul>
+<li>Anchor identifier assigned.</li>
+<li>Spatial reference declared.</li>
+<li>Temporal reference established.</li>
+<li>Scope level identified.</li>
+<li>Applicable transformations recorded.</li>
+</ul>
 <h3 id="ring-2-trust">Ring 2 · Trust</h3>
-<p>OpenGeo participates in Trust by providing the temporal axis that OpenIAM uses for credential recency validation.</p>
-<p><em>OpenGeo Trust markers:</em> temporal_ref consistent with IAM credential timestamps.</p>
+<p>OpenGeo supports Trust through temporal and spatial context relevant to identity and authorization decisions.</p>
+<p>For example, a temporal reference may help establish whether an observation falls within an authorized operating period.</p>
+<p><strong>Trust markers:</strong></p>
+<ul>
+<li>Temporal references compatible.</li>
+<li>Relevant timestamps available.</li>
+<li>Reference uncertainty documented.</li>
+<li>Authorized grounding context preserved.</li>
+</ul>
+<p>OpenGeo does not independently validate credentials or grant access.</p>
 <h3 id="ring-3-meaning">Ring 3 · Meaning</h3>
-<p>Grounded anchors produce Meaning artifacts: scope-labeled, temporally bounded contexts that sibling modules use to interpret spatial references in outputs.</p>
-<p><em>OpenGeo Meaning markers:</em> PROPAGATE dispatched, sibling modules carry anchor context, lineage note closed.</p>
+<p>Grounded anchors provide context for interpreting spatial and temporal information.</p>
+<p>These references may support:</p>
+<ul>
+<li>Semantic interpretation.</li>
+<li>Cross-domain alignment.</li>
+<li>Evidence reconstruction.</li>
+<li>Longitudinal comparison.</li>
+<li>Operational lineage.</li>
+</ul>
+<p><strong>Meaning markers:</strong></p>
+<ul>
+<li>Grounding context propagated.</li>
+<li>Reference definitions preserved.</li>
+<li>Relevant transformations inspectable.</li>
+<li>Required lineage indexed.</li>
+</ul>
+<h3 id="71-observe-integration-spatial-and-temporal-evidence">7.1 Observe Integration: Spatial and Temporal Evidence</h3>
+<p>Observe is a cross-cutting supporting capability within the OpenLoop Suite.</p>
+<p>Its purpose is to make changing system conditions visible.</p>
+<p>OpenGeo may provide the spatial and temporal context required to interpret those observations.</p>
+<h4 id="observational-scope">Observational Scope</h4>
+<p>Potential observations include:</p>
+<ul>
+<li>Changes in event timing.</li>
+<li>Changes in activity frequency.</li>
+<li>Changes in geographic distribution.</li>
+<li>Changes in location scope.</li>
+<li>Changes in temporal coordination.</li>
+<li>Changes in spatial relationships.</li>
+<li>Changes in observation latency.</li>
+<li>Changes in measurement consistency.</li>
+</ul>
+<p>These are proposed observation categories.</p>
+<p>They do not imply that live geospatial monitoring has been implemented.</p>
+<h4 id="aaccc-relationship">AACCC Relationship</h4>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>OpenGeo Observation Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>Identify measurable spatial or temporal changes</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Compare observations against established reference context</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Evaluate consistency across coordinate systems and time references</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Produce reproducible, grounded observation evidence</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Preserve anchors and revisit interpretations over time</td>
+</tr>
+</tbody>
+</table>
+<h4 id="graduated-observation-depth">Graduated Observation Depth</h4>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Grounding Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Recognize and contextualize change</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Evaluate reference consistency</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Produce inspectable grounding evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Preserve and revisit longitudinal observations</td>
+</tr>
+</tbody>
+</table>
+<p>The required depth should reflect the consequences and evidence requirements of the operation.</p>
+<h4 id="responsibility-boundaries">Responsibility Boundaries</h4>
+<p><strong>Observe may:</strong></p>
+<ul>
+<li>Establish historical observation baselines.</li>
+<li>Identify measurable drift.</li>
+<li>Compare observation windows.</li>
+<li>Document apparent functional continuity.</li>
+<li>Produce statistical evidence.</li>
+<li>Preserve observation traces.</li>
+</ul>
+<p><strong>OpenGeo retains responsibility for:</strong></p>
+<ul>
+<li>Spatial anchoring.</li>
+<li>Temporal grounding.</li>
+<li>Coordinate-reference interpretation.</li>
+<li>Declared displacement.</li>
+<li>Coordinate projection.</li>
+<li>Grounding-context propagation.</li>
+<li>Spatial and temporal signature alignment.</li>
+</ul>
+<h4 id="proposed-evidence-flow">Proposed Evidence Flow</h4>
+<ol>
+<li>Observe identifies a changing condition.</li>
+<li>OpenGeo establishes compatible spatial and temporal references.</li>
+<li>The grounded evidence is made available for authorized review.</li>
+<li>OpenRisk evaluates applicable governance implications.</li>
+<li>Authorized canonical operators are applied where required.</li>
+<li>OpenData indexes the operational lineage.</li>
+<li>Subsequent observations may trigger reassessment.</li>
+</ol>
+<p>These relationships describe proposed integration behavior.</p>
+<p>They do not claim completed production integration.</p>
+<h3 id="72-baseline-drift-and-temporal-grounding">7.2 Baseline Drift and Temporal Grounding</h3>
+<p>Consider an account whose posting intervals change over time.</p>
+<p>Observe may detect that its median interval increased relative to its historical baseline.</p>
+<p>OpenGeo may contribute:</p>
+<ul>
+<li>Timestamp normalization.</li>
+<li>Observation-window definitions.</li>
+<li>Temporal-reference consistency.</li>
+<li>Relevant time-zone context.</li>
+<li>Measurement precision.</li>
+<li>Source timestamp provenance.</li>
+</ul>
+<p>The resulting evidence may support a more reliable comparison.</p>
+<p>However, a change in posting cadence does not establish the reason for the change.</p>
+<h3 id="73-spatial-drift-and-reference-changes">7.3 Spatial Drift and Reference Changes</h3>
+<p>A system may appear to move spatially because its coordinate representation changed.</p>
+<p>Before interpreting a spatial difference as movement, reviewers should determine whether:</p>
+<ul>
+<li>The coordinate reference changed.</li>
+<li>The measurement origin changed.</li>
+<li>The scope changed.</li>
+<li>The observation precision changed.</li>
+<li>A transformation was applied.</li>
+<li>The underlying physical condition actually changed.</li>
+</ul>
+<p>This distinction is especially important when comparing observations collected by different systems.</p>
+<h3 id="foundational-principle">Foundational Principle</h3>
+<blockquote>
+<p>Observe identifies measurable differences.</p>
+<p>OpenGeo establishes where and when those differences occurred.</p>
+<p>Neither independently establishes why they occurred.</p>
+</blockquote>
 <hr>
 <h2 id="8-drift-event-json-example">8 · Drift-Event JSON Example</h2>
+<p>The following example preserves the original OpenGeo teaching scenario while clarifying the relationship between temporal lag, scope mismatch, and operator application.</p>
 <pre><code class="language-json">{
   &quot;drift_event&quot;: {
     &quot;id&quot;: &quot;drift/Geo/2026-09-26-001&quot;,
@@ -327,21 +854,80 @@
     &quot;target_module&quot;: &quot;openloop/Geo&quot;,
     &quot;drift_type&quot;: &quot;TEMPORAL_DRIFT&quot;,
     &quot;severity&quot;: &quot;moderate&quot;,
-    &quot;description&quot;: &quot;LLM temporal reference lagged anchor by 48h. Scope level mismatch: LLM used 'regional', anchor requires 'local'. OFFSET applied.&quot;,
+    &quot;description&quot;: &quot;LLM temporal reference lagged the declared anchor by 48 hours. A separate scope mismatch was identified: LLM used regional scope while the operation required local scope.&quot;,
     &quot;anchor_id&quot;: &quot;anchor/Geo/2026-09-26-001&quot;,
     &quot;temporal_lag_hours&quot;: 48,
     &quot;scope_presented&quot;: &quot;regional&quot;,
     &quot;scope_required&quot;: &quot;local&quot;,
     &quot;coherence_before&quot;: 0.79,
     &quot;coherence_after&quot;: 0.83,
-    &quot;operator_applied&quot;: &quot;OFFSET(anchor, delta_time=48h) → PROJECT(anchor, local) → PROPAGATE&quot;,
+    &quot;operator_applied&quot;: &quot;OFFSET(anchor, delta_coordinates=0, delta_time=48h) → PROJECT(anchor, local) → PROPAGATE&quot;,
     &quot;resolution_status&quot;: &quot;resolved&quot;,
     &quot;lineage_ref&quot;: &quot;lineage/Geo/2026-09-26-001.md&quot;
   }
 }
 </code></pre>
+<h3 id="temporal-interpretation">Temporal Interpretation</h3>
+<p>The example reports a temporal lag of:</p>
+<p><code>48 hours</code></p>
+<p>This establishes a difference between the supplied temporal references.</p>
+<p>It does not independently establish whether the lag resulted from:</p>
+<ul>
+<li>Delayed data collection.</li>
+<li>A stale source.</li>
+<li>A scheduling difference.</li>
+<li>Clock inconsistency.</li>
+<li>An intentional temporal offset.</li>
+</ul>
+<p>Additional evidence would be required to distinguish these explanations.</p>
+<h3 id="scope-interpretation">Scope Interpretation</h3>
+<p>The example also contains a scope mismatch.</p>
+<p><strong>Presented scope:</strong> Regional</p>
+<p><strong>Required scope:</strong> Local</p>
+<p>The PROJECT operation represents the declared transformation toward the required scope.</p>
+<p>A change in scope should not be confused with a change in physical location.</p>
+<h3 id="coherence-interpretation">Coherence Interpretation</h3>
+<p>The example reports:</p>
+<ul>
+<li>Coherence before: <code>0.79</code></li>
+<li>Coherence after: <code>0.83</code></li>
+<li>OpenGeo declared floor: <code>0.76</code></li>
+</ul>
+<p>Both reported coherence values exceed OpenGeo's declared floor.</p>
+<p>The improvement does not independently establish that every grounding condition has been resolved.</p>
+<p>The original source references and applied transformations remain relevant.</p>
+<h3 id="resolution-boundary">Resolution Boundary</h3>
+<p>The example reports a resolved condition.</p>
+<p>For a real operation, that status would require verification that:</p>
+<ol>
+<li>The temporal-reference issue was addressed.</li>
+<li>The scope mismatch was resolved.</li>
+<li>The transformed anchor remained valid.</li>
+<li>The applicable governance requirements were satisfied.</li>
+<li>The required lineage was indexed.</li>
+</ol>
+<p>The example is illustrative and does not constitute a live grounding operation.</p>
+<h3 id="observe-extension">Observe Extension</h3>
+<p>If Observe were integrated into this scenario, it could provide historical temporal-reference measurements.</p>
+<p>Those measurements might reveal whether the 48-hour lag was:</p>
+<ul>
+<li>An isolated occurrence.</li>
+<li>A recurring condition.</li>
+<li>A gradual increase.</li>
+<li>A temporary disruption.</li>
+<li>A measurement inconsistency.</li>
+</ul>
+<p>Observe would not independently determine the appropriate coordinate transformation.</p>
+<p>That responsibility remains with OpenGeo.</p>
+<h3 id="lineage-boundary">Lineage Boundary</h3>
+<p>The <code>lineage_ref</code> identifies the intended operational record.</p>
+<p>The presence of the reference does not independently prove that indexing occurred.</p>
+<p>Canonical loop closure requires OpenData indexing.</p>
 <hr>
 <h2 id="9-cross-references">9 · Cross-References</h2>
+<p>OpenGeo retains its relationships with the other five canonical operational modules.</p>
+<p>Observe is registered separately as a supporting capability.</p>
+<h3 id="canonical-modules">Canonical Modules</h3>
 <table>
 <thead>
 <tr>
@@ -352,28 +938,90 @@
 <tbody>
 <tr>
 <td><code>openloop/IAM</code></td>
-<td>Temporal axis feeds credential recency check</td>
+<td>Provides identity and authorization context; may consume temporal grounding evidence</td>
 </tr>
 <tr>
 <td><code>openloop/Risk</code></td>
-<td>CLASSIFY uses Geo temporal confidence for severity scoring</td>
+<td>Evaluates governance implications of grounding inconsistencies</td>
 </tr>
 <tr>
 <td><code>openloop/LLM</code></td>
-<td>ANCHOR context propagated before NORMALIZE runs</td>
+<td>Receives spatial and temporal context before semantic normalization</td>
 </tr>
 <tr>
 <td><code>openloop/GPU</code></td>
-<td>Execution jobs carry anchor_id in job manifest</td>
+<td>May carry anchor references in execution-job metadata</td>
 </tr>
 <tr>
 <td><code>openloop/Data</code></td>
-<td>Lineage store; indexes every ANCHOR and PROPAGATE event</td>
+<td>Preserves grounding evidence and indexes operational lineage</td>
 </tr>
 </tbody>
 </table>
+<h3 id="supporting-capabilities">Supporting Capabilities</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop-observe</code></td>
+<td>May supply baseline-relative spatial and temporal observations for grounding and longitudinal AACCC review</td>
+</tr>
+</tbody>
+</table>
+<p>Observe does not receive a canonical pipeline position.</p>
+<p>It does not inherit OpenGeo's coherence floor or operator authority.</p>
+<h3 id="observe-references">Observe References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/README.md">Observe Overview</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Module Manifest</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/examples/minimal-account-review.md">Minimal Account Review</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/01-baseline-and-drift.md">Exercise 01: Baseline and Drift</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/02-statistical-detection.md">Exercise 02: Statistical Detection</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/03-aaccc-review-trace.md">Exercise 03: AACCC Review Trace</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/templates/observation-log.md">Observation Log Template</a></li>
+</ul>
+<h3 id="openloop-references">OpenLoop References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/README.md">OpenLoop README</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/modules.json">Modules Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/nav.json">Navigation Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/quad.json">Quadrant Map</a></li>
+</ul>
+<h3 id="framework-references">Framework References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
 <hr>
-<p><em>TriadicFrameworks · Open Loop Suite · OpenGeo · v1.0.0 · Nawder Loswin · 2026</em></p>
+<h2 id="closing-principle">Closing Principle</h2>
+<p>OpenGeo establishes the spatial and temporal grounding required for cross-domain operations.</p>
+<p>Its responsibility is not merely to attach coordinates or timestamps.</p>
+<p>It must preserve the relationship between observations, reference systems, transformations, uncertainty, and operational context.</p>
+<p>Observe strengthens this process by making changing conditions visible.</p>
+<p>However, an observed difference is not automatically evidence of movement.</p>
+<p>A temporal lag is not automatically evidence of deliberate delay.</p>
+<p>A scope mismatch is not automatically a risk classification.</p>
+<p>And a resolved grounding condition does not close the operational loop without its required lineage record.</p>
+<blockquote>
+<p><strong>Observe the condition.</strong></p>
+<p><strong>Establish the reference.</strong></p>
+<p><strong>Verify spatial and temporal compatibility.</strong></p>
+<p><strong>Preserve uncertainty.</strong></p>
+<p><strong>Apply authorized transformations.</strong></p>
+<p><strong>Maintain the lineage.</strong></p>
+<p><strong>Revisit conclusions when evidence changes.</strong></p>
+</blockquote>
+<p><strong>OpenGeo remains the canonical grounding authority.</strong></p>
+<p><strong>Observe strengthens the evidence available to that authority without replacing it.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · OpenGeo · v1.1.0</em><br>
+<em>Author: Nawder Loswin · Last reviewed: 2026-12-11</em><br>
+<em>Status: Active</em></p>
   </main>
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/openloop/GPU.md">
-  <title>OpenGPU — TriadicFrameworks Open Loop Surface</title>
+  <title>OpenGPU — TriadicFrameworks OpenLoop Surface</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -93,9 +93,9 @@
 
   <main>
 <p><img width="1194" height="672" alt="openloop_GPU_" src="https://github.com/user-attachments/assets/9075a4ef-e5b9-49fd-aea0-702387185785" /></p>
-<h1 id="opengpu-triadicframeworks-open-loop-surface">OpenGPU — TriadicFrameworks Open Loop Surface</h1>
+<h1 id="opengpu-triadicframeworks-openloop-surface">OpenGPU — TriadicFrameworks OpenLoop Surface</h1>
 <blockquote>
-<p><strong>Name disambiguation (first 80 words):</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It is not a reference to open-loop control systems in engineering. The prefix <code>Open</code> in <code>OpenGPU</code> signals aperture — the module exposes its signature, operators, drift surface, and lineage hooks to cross-domain inspection. OpenGPU is the Motion-ring execution substrate: it schedules and partitions parallel workloads only after Trust and Risk clearance is confirmed.</p>
+<p><strong>Name disambiguation:</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It does not refer to open-loop control systems in engineering. The <code>Open</code> prefix signals aperture: signatures, operators, drift surfaces, and lineage hooks remain available for cross-domain inspection. OpenGPU is the canonical Motion-ring execution substrate. Observe is a supporting capability that may provide execution-condition evidence without independently scheduling, modifying, or terminating workloads.</p>
 </blockquote>
 <hr>
 <h2 id="1-identity">1 · Identity</h2>
@@ -112,8 +112,24 @@
 <td><code>openloop/GPU</code></td>
 </tr>
 <tr>
+<td>Module name</td>
+<td>OpenGPU</td>
+</tr>
+<tr>
+<td>Suite</td>
+<td>TriadicFrameworks OpenLoop</td>
+</tr>
+<tr>
 <td>Domain</td>
 <td>Parallel Execution Substrate</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Canonical operational module</td>
+</tr>
+<tr>
+<td>Pipeline step</td>
+<td>5</td>
 </tr>
 <tr>
 <td>Ring layer</td>
@@ -121,19 +137,31 @@
 </tr>
 <tr>
 <td>Canonical version</td>
-<td>1.0.0</td>
+<td>1.1.0</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Active</td>
 </tr>
 <tr>
 <td>Coherence floor</td>
-<td>0.72 — declared operational floor; the module will not accept a cross-domain payload without a GATE or ESCALATE from OpenRisk if coherence falls below this value. Lowest floor in the suite — execution tolerates higher dimensional variance, but Trust clearance from OpenIAM is still required before any job is scheduled</td>
+<td>0.72</td>
 </tr>
 <tr>
 <td>Primary verb</td>
 <td>SCHEDULE</td>
 </tr>
 <tr>
+<td>Regime</td>
+<td>Execution</td>
+</tr>
+<tr>
 <td>Author</td>
 <td>Nawder Loswin</td>
+</tr>
+<tr>
+<td>Last reviewed</td>
+<td>2026-12-11</td>
 </tr>
 <tr>
 <td>Audience</td>
@@ -141,31 +169,79 @@
 </tr>
 </tbody>
 </table>
+<h3 id="operational-identity">Operational Identity</h3>
+<p>OpenGPU provides the execution substrate for cross-domain operations.</p>
+<p>Its responsibilities include:</p>
+<ul>
+<li>Workload scheduling.</li>
+<li>Execution-mode selection.</li>
+<li>Parallel partitioning.</li>
+<li>Pipeline execution.</li>
+<li>Distributed workload coordination.</li>
+<li>Execution-context alignment.</li>
+<li>Resource release and failure handling.</li>
+<li>Execution evidence and lineage support.</li>
+</ul>
+<p>OpenGPU is the fifth canonical module in the six-stage OpenLoop pipeline.</p>
+<p>It operates after the applicable identity, risk, grounding, and semantic-processing requirements have been satisfied.</p>
+<h3 id="declared-coherence-floor">Declared Coherence Floor</h3>
+<p>OpenGPU retains its declared operational coherence floor of <code>0.72</code>.</p>
+<p>This is the lowest numerical coherence floor among the six canonical modules.</p>
+<p>The value represents a declared framework threshold, not an empirically benchmarked measure of computational reliability.</p>
+<p>An operation below the applicable floor requires the established governance response.</p>
+<h3 id="supporting-observation">Supporting Observation</h3>
+<p>Observe may identify changes in execution behavior relative to historical baselines.</p>
+<p>OpenGPU retains responsibility for workload scheduling, execution, and termination.</p>
+<p><strong>Observation identifies changing execution conditions. OpenGPU determines how authorized execution proceeds.</strong></p>
 <hr>
 <h2 id="2-architecture">2 · Architecture</h2>
-<p>OpenGPU is the parallel execution substrate. It sits fifth in the pipeline, after OpenLLM has normalized the payload. Its job is to schedule, partition, and execute workloads — and to FLUSH on failure.</p>
+<p>OpenGPU provides the parallel execution substrate of the OpenLoop Suite.</p>
+<p>Its position in the canonical pipeline is:</p>
+<ol>
+<li>OpenIAM: Identity and access verification.</li>
+<li>OpenRisk: Risk classification and governance.</li>
+<li>OpenGeo: Spatial and temporal grounding.</li>
+<li>OpenLLM: Semantic normalization.</li>
+<li>OpenGPU: Execution scheduling and processing.</li>
+<li>OpenData: Evidence indexing and lineage closure.</li>
+</ol>
+<p>OpenGPU does not independently replace upstream authorization, classification, grounding, or semantic responsibilities.</p>
 <h3 id="21-signature-plane">2.1 Signature Plane</h3>
 <pre><code class="language-yaml">signature:
   module: openloop/GPU
-  dimension_vector: [compute, throughput, temporal]
+  dimension_vector:
+    - compute
+    - throughput
+    - temporal
   regime: execution
   coherence_threshold: 0.72
-  operator_affinity: [SCHEDULE, PARTITION, PIPELINE, FLUSH, ALIGN]
-  rings: [Motion, Trust]
+  operator_affinity:
+    - SCHEDULE
+    - PARTITION
+    - PIPELINE
+    - FLUSH
+    - ALIGN
+  rings:
+    - Motion
+    - Trust
 </code></pre>
+<p>The signature preserves the existing canonical dimensional relationships and operator affinities.</p>
 <h3 id="22-metadata-plane">2.2 Metadata Plane</h3>
 <pre><code class="language-yaml">metadata:
   title: &quot;OpenGPU — Parallel Execution Substrate Surface&quot;
   category: openloop
   domain: GPU
-  version: 1.0.0
+  version: 1.1.0
   status: active
+  classification: canonical-pipeline
+  pipeline_step: 5
   drift_surface: true
   lineage_hooks: true
-  last_reviewed: &quot;2026-09-27&quot;
-  canonical_url: &quot;https://docs.triadicframeworks.org/docs/openloop/GPU&quot;
+  last_reviewed: &quot;2026-12-11&quot;
+  canonical_url: &quot;https://docs.triadicframeworks.org/openloop/GPU&quot;
 </code></pre>
 <h3 id="23-execution-modes">2.3 Execution Modes</h3>
+<p>OpenGPU retains four declared execution modes.</p>
 <table>
 <thead>
 <tr>
@@ -180,7 +256,7 @@
 <td>M0</td>
 <td>serial</td>
 <td>Single-thread sequential execution</td>
-<td>None — lowest overhead</td>
+<td>No additional mode-specific gate</td>
 </tr>
 <tr>
 <td>M1</td>
@@ -202,13 +278,19 @@
 </tr>
 </tbody>
 </table>
+<h3 id="execution-mode-interpretation">Execution-Mode Interpretation</h3>
+<p>These requirements describe mode-specific conditions.</p>
+<p>They do not override the suite's general identity, risk, or governance requirements.</p>
+<p>In particular, M0 does not represent unrestricted execution.</p>
+<p>A serial workload must still satisfy the applicable authorization and operational constraints.</p>
 <h3 id="24-throughput-regimes">2.4 Throughput Regimes</h3>
+<p>The original throughput-regime declarations remain unchanged.</p>
 <table>
 <thead>
 <tr>
 <th>Regime</th>
 <th>Coherence Range</th>
-<th>Throughput Capacity</th>
+<th>Declared Throughput Capacity</th>
 <th>Notes</th>
 </tr>
 </thead>
@@ -216,60 +298,265 @@
 <tr>
 <td>burst</td>
 <td>≥ 0.90</td>
-<td>Full — no throttle</td>
-<td>All constraints met</td>
+<td>100%</td>
+<td>Full declared capacity</td>
 </tr>
 <tr>
 <td>sustained</td>
 <td>0.80–0.89</td>
-<td>80% capacity</td>
+<td>80%</td>
 <td>Minor coherence variance</td>
 </tr>
 <tr>
 <td>throttled</td>
 <td>0.72–0.79</td>
-<td>50% capacity</td>
-<td>Near floor — monitor</td>
+<td>50%</td>
+<td>Near declared floor</td>
 </tr>
 <tr>
 <td>halted</td>
 <td>&lt; 0.72</td>
-<td>0% — FLUSH issued</td>
-<td>Below declared floor</td>
+<td>0%</td>
+<td>FLUSH required</td>
 </tr>
 </tbody>
 </table>
+<p>These capacities are proposed operating policies.</p>
+<p>They are not empirical GPU performance benchmarks.</p>
+<h3 id="25-coherence-versus-computational-capacity">2.5 Coherence Versus Computational Capacity</h3>
+<p>OpenGPU distinguishes three concepts.</p>
+<p><strong>Execution coherence</strong></p>
+<p>The declared consistency of the workload's operating context.</p>
+<p><strong>Computational capacity</strong></p>
+<p>The resources available to perform the workload.</p>
+<p><strong>Observed throughput</strong></p>
+<p>The amount of processing completed over a defined period.</p>
+<p>These concepts may be related, but they are not interchangeable.</p>
+<p>A workload can exhibit low throughput because of resource contention while remaining coherent.</p>
+<p>Conversely, a workload can achieve high throughput while operating under an invalid configuration.</p>
+<h3 id="foundational-distinction">Foundational Distinction</h3>
+<blockquote>
+<p>Computational performance does not independently establish operational correctness.</p>
+<p>Operational coherence does not independently establish computational efficiency.</p>
+</blockquote>
+<p>Both conditions may require observation and review.</p>
+<h3 id="26-execution-context">2.6 Execution Context</h3>
+<p>An execution record should identify sufficient context to reconstruct the operation.</p>
+<p>Potential fields include:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Job ID</td>
+<td>Unique workload identifier</td>
+</tr>
+<tr>
+<td>Execution mode</td>
+<td>Selected processing mode</td>
+</tr>
+<tr>
+<td>Input reference</td>
+<td>Source workload or payload</td>
+</tr>
+<tr>
+<td>Authorization reference</td>
+<td>Applicable IAM clearance</td>
+</tr>
+<tr>
+<td>Risk reference</td>
+<td>OpenRisk classification</td>
+</tr>
+<tr>
+<td>Anchor reference</td>
+<td>Spatial and temporal grounding</td>
+</tr>
+<tr>
+<td>Compute allocation</td>
+<td>Assigned processing resources</td>
+</tr>
+<tr>
+<td>Throughput regime</td>
+<td>Declared operating condition</td>
+</tr>
+<tr>
+<td>Start timestamp</td>
+<td>Execution start</td>
+</tr>
+<tr>
+<td>Completion timestamp</td>
+<td>Execution completion</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>Completed, failed, halted, or other state</td>
+</tr>
+<tr>
+<td>Lineage reference</td>
+<td>Operational evidence record</td>
+</tr>
+</tbody>
+</table>
+<p>These fields describe a proposed execution-evidence contract.</p>
+<p>They do not imply that a particular GPU scheduler has been implemented.</p>
+<h3 id="27-execution-baselines">2.7 Execution Baselines</h3>
+<p>Baseline-relative observation may compare:</p>
+<ul>
+<li>Job completion times.</li>
+<li>Queue waiting times.</li>
+<li>Resource utilization.</li>
+<li>Throughput distributions.</li>
+<li>Execution failure rates.</li>
+<li>Retry frequency.</li>
+<li>Workload partition behavior.</li>
+<li>Processing latency.</li>
+<li>Resource-release behavior.</li>
+</ul>
+<p>Comparisons should account for workload type, hardware configuration, resource allocation, and operating conditions.</p>
+<p>A change in throughput should not automatically be attributed to a change in the execution substrate.</p>
 <hr>
 <h2 id="3-canonical-metadata">3 · Canonical Metadata</h2>
+<p>The following metadata describes the OpenGPU canonical surface.</p>
 <pre><code class="language-html">&lt;!-- OpenGPU canonical head block --&gt;
-&lt;meta name=&quot;ai.module&quot;           content=&quot;openloop/GPU&quot; /&gt;
-&lt;meta name=&quot;ai.version&quot;          content=&quot;1.0.0&quot; /&gt;
-&lt;meta name=&quot;ai.purpose&quot;          content=&quot;Parallel execution substrate open-aperture surface&quot; /&gt;
-&lt;meta name=&quot;ai.module.name&quot;      content=&quot;OpenGPU&quot; /&gt;
-&lt;meta name=&quot;ai.module.summary&quot;   content=&quot;Schedules and partitions parallel workloads after Trust and Risk clearance. Lowest coherence floor in suite (0.72). Issues FLUSH on threshold breach.&quot; /&gt;
-&lt;meta name=&quot;ai.module.category&quot;  content=&quot;openloop&quot; /&gt;
-&lt;meta name=&quot;ai.audience&quot;         content=&quot;AI agents, framework operators, execution architects&quot; /&gt;
-&lt;meta name=&quot;ai.canonical_url&quot;    content=&quot;https://docs.triadicframeworks.org/docs/openloop/GPU&quot; /&gt;
-&lt;meta name=&quot;citation_author&quot;     content=&quot;Nawder Loswin&quot; /&gt;
-&lt;meta name=&quot;citation_publication_date&quot; content=&quot;2025&quot; /&gt;
-&lt;meta name=&quot;DC.type&quot;             content=&quot;Text&quot; /&gt;
-&lt;meta name=&quot;DC.format&quot;           content=&quot;text/html&quot; /&gt;
-&lt;meta name=&quot;ai.license&quot;          content=&quot;Open educational use permitted&quot; /&gt;
+
+&lt;meta name=&quot;ai.module&quot;
+      content=&quot;openloop/GPU&quot; /&gt;
+
+&lt;meta name=&quot;ai.version&quot;
+      content=&quot;1.1.0&quot; /&gt;
+
+&lt;meta name=&quot;ai.purpose&quot;
+      content=&quot;Parallel execution and workload scheduling within the OpenLoop canonical pipeline.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.name&quot;
+      content=&quot;OpenGPU&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.summary&quot;
+      content=&quot;Provides workload scheduling, parallel partitioning, pipeline execution, resource-release governance, and execution lineage. Declared coherence floor: 0.72.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.category&quot;
+      content=&quot;openloop&quot; /&gt;
+
+&lt;meta name=&quot;ai.audience&quot;
+      content=&quot;AI agents, framework operators, execution architects, compute stewards&quot; /&gt;
+
+&lt;meta name=&quot;ai.canonical_url&quot;
+      content=&quot;https://docs.triadicframeworks.org/openloop/GPU&quot; /&gt;
+
+&lt;meta name=&quot;citation_author&quot;
+      content=&quot;Nawder Loswin&quot; /&gt;
+
+&lt;meta name=&quot;citation_publication_date&quot;
+      content=&quot;2025&quot; /&gt;
+
+&lt;meta name=&quot;DC.type&quot;
+      content=&quot;Text&quot; /&gt;
+
+&lt;meta name=&quot;DC.format&quot;
+      content=&quot;text/html&quot; /&gt;
+
+&lt;meta name=&quot;ai.license&quot;
+      content=&quot;Open educational use permitted&quot; /&gt;
 </code></pre>
+<h3 id="canonical-url-policy">Canonical URL Policy</h3>
+<p>Repository source:</p>
+<p><code>docs/openloop/GPU.md</code></p>
+<p>Declared public route:</p>
+<p><code>/openloop/GPU</code></p>
+<p>The repository's <code>docs/</code> directory maps to the public webroot.</p>
+<p>Repository paths and published routes must remain distinguishable.</p>
 <hr>
 <h2 id="4-governance">4 · Governance</h2>
 <h3 id="41-ownership">4.1 Ownership</h3>
-<p>OpenGPU is governed by the TriadicFrameworks canon steward. Throughput regime thresholds are declared floors, not empirically benchmarked values.</p>
+<p>OpenGPU is governed by the TriadicFrameworks canon steward.</p>
+<p>Execution modes, throughput regimes, and operator responsibilities are declared framework configurations.</p>
+<p>They are not externally certified computational safety standards.</p>
 <h3 id="42-change-protocol">4.2 Change Protocol</h3>
+<p>Changes affecting execution behavior require the applicable governance process.</p>
+<p>The established sequence is:</p>
 <ol>
-<li>Any change to execution mode gate requirements is a MAJOR event.</li>
-<li>Throughput regime boundary changes are MINOR.</li>
-<li>All changes require a lineage note indexed by OpenData before taking effect.</li>
+<li>Identify the proposed change.</li>
+<li>Document its effect on execution behavior.</li>
+<li>Evaluate affected sibling modules.</li>
+<li>Identify relevant coherence or throughput implications.</li>
+<li>Review applicable risk and authorization requirements.</li>
+<li>Update affected manifests and registry declarations.</li>
+<li>Preserve the required lineage evidence.</li>
+<li>Complete OpenData indexing.</li>
 </ol>
+<h3 id="execution-mode-changes">Execution-Mode Changes</h3>
+<p>Changes to execution-mode gate requirements are MAJOR governance events.</p>
+<p>They may affect authorization, risk clearance, and operational behavior.</p>
+<h3 id="throughput-regime-changes">Throughput-Regime Changes</h3>
+<p>Changes to throughput-regime boundaries are MINOR governance events under the existing module policy.</p>
+<p>Changes that also alter authorization or canonical operator contracts may require MAJOR review.</p>
 <h3 id="43-versioning">4.3 Versioning</h3>
-<p><code>MAJOR.MINOR.PATCH</code>. Execution mode gate requirement changes are MAJOR.</p>
+<p>OpenGPU follows:</p>
+<p><code>MAJOR.MINOR.PATCH</code></p>
+<ul>
+<li><strong>MAJOR:</strong> Breaking execution contracts or gate requirements.</li>
+<li><strong>MINOR:</strong> Backward-compatible extensions and documentation improvements.</li>
+<li><strong>PATCH:</strong> Corrections without operational contract changes.</li>
+</ul>
+<p>Version <code>1.1.0</code> introduces supporting-observation documentation and clarifies execution governance.</p>
+<p>The original numerical thresholds remain unchanged.</p>
+<h3 id="44-execution-evidence">4.4 Execution Evidence</h3>
+<p>Execution records should preserve:</p>
+<ul>
+<li>Workload identity.</li>
+<li>Applicable authorization.</li>
+<li>Risk classification.</li>
+<li>Execution mode.</li>
+<li>Resource allocation.</li>
+<li>Observed performance.</li>
+<li>Operator application.</li>
+<li>Failure or termination conditions.</li>
+<li>Resolution state.</li>
+<li>Relevant uncertainty.</li>
+<li>Lineage references.</li>
+</ul>
+<h3 id="45-supporting-capability-governance">4.5 Supporting Capability Governance</h3>
+<p>Observe does not receive:</p>
+<ul>
+<li>Canonical SCHEDULE authority.</li>
+<li>Independent PARTITION authority.</li>
+<li>PIPELINE execution authority.</li>
+<li>FLUSH authority.</li>
+<li>Risk-classification authority.</li>
+<li>A canonical pipeline position.</li>
+<li>An inherited numerical coherence floor.</li>
+</ul>
+<p>Observe-generated evidence may inform authorized execution review.</p>
+<h3 id="46-consequential-workloads">4.6 Consequential Workloads</h3>
+<p>Some computational workloads may support consequential systems.</p>
+<p>Examples include:</p>
+<ul>
+<li>Infrastructure analysis.</li>
+<li>Research computation.</li>
+<li>Safety-sensitive simulation.</li>
+<li>Healthcare-related processing.</li>
+<li>Automated operational decision support.</li>
+</ul>
+<p>For such workloads, declared coherence and throughput policies do not replace applicable safety, security, engineering, or professional requirements.</p>
+<h3 id="47-restart-and-rescheduling-governance">4.7 Restart and Rescheduling Governance</h3>
+<p>A halted workload must not automatically resume merely because another execution mode is available.</p>
+<p>Before rescheduling, the applicable process should confirm:</p>
+<ol>
+<li>The original failure condition has been addressed.</li>
+<li>The revised execution mode is permitted.</li>
+<li>Required IAM clearance remains valid.</li>
+<li>OpenRisk requirements are satisfied.</li>
+<li>Input and execution context remain appropriate.</li>
+<li>The restart or rescheduling decision is recorded.</li>
+</ol>
+<p>This clarification preserves the original execution-mode definitions while preventing a mode change from being treated as an automatic bypass of governance.</p>
 <hr>
 <h2 id="5-operators">5 · Operators</h2>
+<p>OpenGPU retains its five canonical operators.</p>
 <table>
 <thead>
 <tr>
@@ -282,73 +569,398 @@
 <tr>
 <td>SCHEDULE</td>
 <td><code>SCHEDULE(job, execution_mode, [priority])</code></td>
-<td>Queue a job for execution in the specified mode</td>
+<td>Queue an authorized workload</td>
 </tr>
 <tr>
 <td>PARTITION</td>
 <td><code>PARTITION(job, n_workers, [strategy])</code></td>
-<td>Split job into parallel partitions across workers</td>
+<td>Divide a workload into processing partitions</td>
 </tr>
 <tr>
 <td>PIPELINE</td>
 <td><code>PIPELINE(stages, [handoff_protocol])</code></td>
-<td>Chain execution stages with defined inter-stage handoff</td>
+<td>Chain execution stages</td>
 </tr>
 <tr>
 <td>FLUSH</td>
 <td><code>FLUSH(job, reason)</code></td>
-<td>Terminate job, release resources, write failure lineage note</td>
+<td>Terminate a workload and release resources</td>
 </tr>
 <tr>
 <td>ALIGN</td>
 <td><code>ALIGN(GPU.signature, sibling.signature)</code></td>
-<td>Reconcile execution context with sibling module expectations</td>
+<td>Reconcile execution-context requirements</td>
 </tr>
 </tbody>
 </table>
+<h3 id="51-schedule">5.1 SCHEDULE</h3>
+<p>SCHEDULE places a workload into the declared execution mode.</p>
+<p>The operation should preserve:</p>
+<ul>
+<li>Job identity.</li>
+<li>Requested execution mode.</li>
+<li>Applicable authorization.</li>
+<li>Risk classification.</li>
+<li>Relevant resource requirements.</li>
+</ul>
+<p>Scheduling does not independently guarantee successful execution.</p>
+<h3 id="52-partition">5.2 PARTITION</h3>
+<p>PARTITION divides a workload into processing units.</p>
+<p>Partitioning may affect:</p>
+<ul>
+<li>Resource utilization.</li>
+<li>Workload distribution.</li>
+<li>Processing latency.</li>
+<li>Inter-worker coordination.</li>
+<li>Execution consistency.</li>
+</ul>
+<p>A partitioned workload should preserve enough context to reconstruct its processing relationships.</p>
+<h3 id="53-pipeline">5.3 PIPELINE</h3>
+<p>PIPELINE chains execution stages using a declared handoff protocol.</p>
+<p>The operation should distinguish:</p>
+<ul>
+<li>Stage inputs.</li>
+<li>Stage outputs.</li>
+<li>Handoff conditions.</li>
+<li>Dependency relationships.</li>
+<li>Failure handling.</li>
+</ul>
+<h3 id="54-flush">5.4 FLUSH</h3>
+<p>FLUSH terminates an affected workload and releases its allocated resources according to the applicable execution contract.</p>
+<p>A FLUSH event should preserve:</p>
+<ul>
+<li>Job identifier.</li>
+<li>Termination reason.</li>
+<li>Execution state.</li>
+<li>Relevant measurements.</li>
+<li>Resource-release outcome.</li>
+<li>Required lineage reference.</li>
+</ul>
+<p>FLUSH does not independently authorize a replacement workload.</p>
+<h3 id="55-align">5.5 ALIGN</h3>
+<p>ALIGN reconciles execution-context requirements with sibling-module expectations.</p>
+<p>Potential alignment conditions include:</p>
+<ul>
+<li>Input-format compatibility.</li>
+<li>Execution-mode compatibility.</li>
+<li>Temporal requirements.</li>
+<li>Resource constraints.</li>
+<li>Authorization context.</li>
+</ul>
+<h3 id="56-operator-composition-example">5.6 Operator Composition Example</h3>
+<pre><code class="language-text">SCHEDULE(job, parallel)
+  → authorized workload queued
+
+PARTITION(job, n_workers, strategy)
+  → processing units assigned
+
+ALIGN(GPU.signature, LLM.signature)
+  → execution context verified
+
+PIPELINE(stages, handoff_protocol)
+  → processing stages connected
+
+FLUSH(job, reason)
+  → invoked only if termination required
+  → resources released
+  → failure evidence preserved
+</code></pre>
+<p>This sequence is illustrative.</p>
+<p>Not every workload requires every operator.</p>
+<h3 id="57-observe-boundary">5.7 Observe Boundary</h3>
+<p>Observe may identify changes in workload behavior.</p>
+<p>It does not independently invoke canonical OpenGPU operators.</p>
+<p>No new canonical operators are introduced by Observe.</p>
 <hr>
 <h2 id="6-the-open-loop">6 · The Open Loop</h2>
-<pre><code>┌─────────────────────────────────────────────────────────────┐
-│                  Open Loop — OpenGPU Surface                │
-│                                                             │
-│  1. READ SIGNATURE                                          │
-│     Confirm dimension_vector [compute, throughput, temporal]│
-│     coherence_threshold 0.72.                               │
-│                                                             │
-│  2. SCAN SIBLING METADATA                                   │
-│     Confirm IAM VERIFY PASS and Risk tier T0–T1.            │
-│     Read Geo anchor_id for job manifest.                    │
-│     Read LLM normalized payload.                            │
-│                                                             │
-│  3. CLASSIFY DRIFT                                          │
-│       • COMPUTE_DRIFT   — job spec mismatch cross-domain    │
-│       • THROUGHPUT_DRIFT — capacity below regime floor      │
-│       • TEMPORAL_DRIFT  — job queue stale                   │
-│       • COHERENCE_DRIFT — threshold breach → FLUSH          │
-│                                                             │
-│  4. APPLY OPERATOR                                          │
-│     SCHEDULE → PARTITION (if parallel/distributed)          │
-│     PIPELINE (if staged) → FLUSH (if below 0.72)            │
-│                                                             │
-│  5. WRITE LINEAGE                                           │
-│     Record job_id, execution_mode, throughput_regime,       │
-│     operators applied in lineage/GPU/&lt;timestamp&gt;.md.        │
-│     Loop closed when OpenData indexes the note.             │
-└─────────────────────────────────────────────────────────────┘
+<p>OpenGPU participates in the established five-step operational loop.</p>
+<h3 id="step-1-read-signature">Step 1: READ SIGNATURE</h3>
+<p>Confirm:</p>
+<pre><code class="language-yaml">module: openloop/GPU
+dimension_vector: [compute, throughput, temporal]
+coherence_threshold: 0.72
+regime: execution
 </code></pre>
+<h3 id="step-2-scan-sibling-meta">Step 2: SCAN SIBLING META</h3>
+<p>Evaluate relevant upstream context.</p>
+<p>Required information may include:</p>
+<ul>
+<li>OpenIAM verification.</li>
+<li>OpenRisk classification.</li>
+<li>OpenGeo anchor.</li>
+<li>OpenLLM normalized payload.</li>
+<li>Declared execution mode.</li>
+<li>Applicable resource constraints.</li>
+</ul>
+<p>Supporting Observe records may contribute execution-condition evidence.</p>
+<p>They do not replace canonical metadata.</p>
+<h3 id="step-3-classify-drift">Step 3: CLASSIFY DRIFT</h3>
+<p>Relevant execution conditions include:</p>
+<table>
+<thead>
+<tr>
+<th>Drift Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COMPUTE_DRIFT</td>
+<td>Workload specification or resource-context mismatch</td>
+</tr>
+<tr>
+<td>THROUGHPUT_DRIFT</td>
+<td>Measured throughput differs from declared operating expectations</td>
+</tr>
+<tr>
+<td>TEMPORAL_DRIFT</td>
+<td>Queue or execution timing becomes inconsistent</td>
+</tr>
+<tr>
+<td>COHERENCE_DRIFT</td>
+<td>Declared coherence requirement not satisfied</td>
+</tr>
+</tbody>
+</table>
+<p>OpenRisk retains canonical risk-classification responsibility.</p>
+<p>OpenGPU identifies execution conditions relevant to that process.</p>
+<h3 id="step-4-apply-operator">Step 4: APPLY OPERATOR</h3>
+<p>Select the appropriate canonical operation.</p>
+<pre><code class="language-text">SCHEDULE
+  → queue authorized workload
+
+PARTITION
+  → divide workload where required
+
+PIPELINE
+  → establish stage execution
+
+ALIGN
+  → reconcile execution context
+
+FLUSH
+  → terminate affected workload when required
+</code></pre>
+<p>An execution-mode change must satisfy applicable governance requirements.</p>
+<h3 id="step-5-write-lineage">Step 5: WRITE LINEAGE</h3>
+<p>Record:</p>
+<ul>
+<li>Job identifier.</li>
+<li>Execution mode.</li>
+<li>Throughput regime.</li>
+<li>Applied operators.</li>
+<li>Relevant measurements.</li>
+<li>Failure conditions.</li>
+<li>Resource-release outcome.</li>
+<li>Resolution state.</li>
+<li>Supporting evidence.</li>
+</ul>
+<p>Canonical lineage convention:</p>
+<p><code>lineage/GPU/&lt;timestamp&gt;.md</code></p>
+<p>The operational loop closes only after OpenData indexes the required lineage note.</p>
+<h3 id="observation-and-execution-separation">Observation and Execution Separation</h3>
+<p>Observe may detect changing execution conditions.</p>
+<p>OpenGPU applies authorized execution operators.</p>
+<p>OpenRisk evaluates applicable governance implications.</p>
+<p>OpenData preserves the required operational lineage.</p>
+<blockquote>
+<p>Observation is not execution.</p>
+<p>Execution is not authorization.</p>
+<p>Termination is not automatic permission to restart.</p>
+<p>Operational completion requires its applicable lineage record.</p>
+</blockquote>
 <hr>
 <h2 id="7-the-three-rings">7 · The Three Rings</h2>
-<h3 id="ring-1-motion-primary">Ring 1 · Motion (primary)</h3>
-<p>OpenGPU is the Motion-ring execution substrate. SCHEDULE is the terminal Motion operator — the point where abstract operations become compute jobs.</p>
-<p><em>OpenGPU Motion markers:</em> job_id assigned, execution_mode set, throughput_regime declared.</p>
+<h3 id="ring-1-motion-primary">Ring 1 · Motion (Primary)</h3>
+<p>OpenGPU is the canonical Motion-ring execution substrate.</p>
+<p>Its responsibilities include scheduling, partitioning, pipeline processing, and workload termination.</p>
+<p><strong>Motion markers:</strong></p>
+<ul>
+<li>Job identifier assigned.</li>
+<li>Execution mode selected.</li>
+<li>Throughput regime declared.</li>
+<li>Processing context established.</li>
+<li>Execution outcome recorded.</li>
+</ul>
 <h3 id="ring-2-trust">Ring 2 · Trust</h3>
-<p>OpenGPU requires Trust clearance before any job is scheduled. A VERIFY PASS from OpenIAM is a hard prerequisite for M1, M2, and M3 execution modes.</p>
-<p><em>OpenGPU Trust markers:</em> IAM VERIFY PASS in job manifest, Risk tier ≤ T1 for parallel modes.</p>
+<p>OpenGPU depends on applicable Trust clearance before executing workloads.</p>
+<p><strong>Trust markers:</strong></p>
+<ul>
+<li>OpenIAM verification satisfied.</li>
+<li>OpenRisk requirements satisfied.</li>
+<li>Execution mode permitted.</li>
+<li>Relevant authorization references preserved.</li>
+</ul>
+<p>Trust clearance remains necessary even when the selected execution mode has minimal computational overhead.</p>
 <h3 id="ring-3-meaning">Ring 3 · Meaning</h3>
-<p>Execution lineage notes carry Meaning: they record what ran, in what context, with what outcome — and that record feeds OpenData's lineage registry.</p>
-<p><em>OpenGPU Meaning markers:</em> lineage note written, FLUSH reason documented when applicable, OpenData indexed.</p>
+<p>Although OpenGPU's declared primary ring relationships are Motion and Trust, its execution records contribute evidence to the suite's Meaning responsibilities through OpenData.</p>
+<p>These records describe:</p>
+<ul>
+<li>What was scheduled.</li>
+<li>What was executed.</li>
+<li>Which resources were used.</li>
+<li>What changed.</li>
+<li>Whether a failure occurred.</li>
+<li>How the operation concluded.</li>
+</ul>
+<p>This contribution does not assign OpenGPU a new canonical Meaning-ring membership.</p>
+<h3 id="71-observe-integration-execution-condition-evidence">7.1 Observe Integration: Execution-Condition Evidence</h3>
+<p>Observe is a cross-cutting supporting capability within the OpenLoop Suite.</p>
+<p>Its purpose is to identify and document changing system conditions.</p>
+<p>OpenGPU may provide execution measurements that support such observation.</p>
+<h4 id="observational-scope">Observational Scope</h4>
+<p>Potential measurements include:</p>
+<ul>
+<li>Queue latency.</li>
+<li>Execution duration.</li>
+<li>Throughput changes.</li>
+<li>Resource utilization.</li>
+<li>Worker distribution.</li>
+<li>Partition efficiency.</li>
+<li>Failure frequency.</li>
+<li>Retry behavior.</li>
+<li>Execution-mode changes.</li>
+<li>Resource-release consistency.</li>
+</ul>
+<p>These are proposed observation categories.</p>
+<p>They do not imply that live GPU monitoring has been implemented.</p>
+<h4 id="aaccc-relationship">AACCC Relationship</h4>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>OpenGPU Observation Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>Identify measurable execution changes</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Compare current behavior with declared workload expectations</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Evaluate consistency across execution measurements</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Produce reproducible execution evidence</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Preserve and revisit execution interpretations</td>
+</tr>
+</tbody>
+</table>
+<h4 id="graduated-operating-levels">Graduated Operating Levels</h4>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Execution Observation Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Recognize and contextualize execution change</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Evaluate measurement consistency</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Produce inspectable execution evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Preserve and revisit longitudinal findings</td>
+</tr>
+</tbody>
+</table>
+<p>The selected depth should reflect the consequences and evidence requirements of the workload.</p>
+<h4 id="responsibility-boundaries">Responsibility Boundaries</h4>
+<p><strong>Observe may:</strong></p>
+<ul>
+<li>Establish historical execution baselines.</li>
+<li>Identify measurable performance drift.</li>
+<li>Compare workload behavior.</li>
+<li>Document changing conditions.</li>
+<li>Evaluate apparent functional continuity.</li>
+<li>Produce inspectable evidence.</li>
+<li>Identify uncertainty and falsification conditions.</li>
+</ul>
+<p><strong>OpenGPU retains responsibility for:</strong></p>
+<ul>
+<li>Workload scheduling.</li>
+<li>Execution-mode selection.</li>
+<li>Partitioning.</li>
+<li>Pipeline execution.</li>
+<li>Resource release.</li>
+<li>Execution-context alignment.</li>
+<li>Authorized termination.</li>
+</ul>
+<h4 id="proposed-evidence-flow">Proposed Evidence Flow</h4>
+<ol>
+<li>Observe identifies a changing execution condition.</li>
+<li>The evidence is made available for authorized review.</li>
+<li>OpenGPU evaluates the relevant execution context.</li>
+<li>OpenRisk evaluates applicable governance implications.</li>
+<li>Authorized execution operators are applied where required.</li>
+<li>OpenData indexes the operational lineage.</li>
+<li>Subsequent observations may trigger reassessment.</li>
+</ol>
+<p>These relationships describe proposed integration behavior.</p>
+<p>They do not establish completed production integrations.</p>
+<h3 id="72-throughput-drift-versus-workload-change">7.2 Throughput Drift Versus Workload Change</h3>
+<p>A throughput difference may result from:</p>
+<ul>
+<li>Increased workload complexity.</li>
+<li>Changed input size.</li>
+<li>Resource contention.</li>
+<li>Different hardware.</li>
+<li>Changed partition strategy.</li>
+<li>Different execution mode.</li>
+<li>Environmental or operational conditions.</li>
+<li>Measurement error.</li>
+</ul>
+<p>Before interpreting throughput drift as a substrate problem, reviewers should determine whether the compared workloads are sufficiently similar.</p>
+<h3 id="73-execution-baseline-compatibility">7.3 Execution Baseline Compatibility</h3>
+<p>Baseline-relative comparisons should consider:</p>
+<ul>
+<li>Workload identity.</li>
+<li>Input size.</li>
+<li>Execution mode.</li>
+<li>Hardware configuration.</li>
+<li>Resource allocation.</li>
+<li>Measurement units.</li>
+<li>Observation period.</li>
+<li>Relevant software versions.</li>
+</ul>
+<p>A change in hardware or workload configuration may explain an observed performance difference.</p>
+<h3 id="74-observation-and-operational-response">7.4 Observation and Operational Response</h3>
+<p>Observe may identify a condition that deserves attention.</p>
+<p>However, a statistical change alone does not establish that FLUSH, rescheduling, or another execution action is required.</p>
+<p>Operational responses remain subject to OpenGPU and OpenRisk governance.</p>
+<h3 id="foundational-principle">Foundational Principle</h3>
+<blockquote>
+<p>Observe identifies changing execution conditions.</p>
+<p>OpenGPU evaluates and applies authorized execution behavior.</p>
+<p>OpenRisk governs applicable operational risk.</p>
+<p>OpenData preserves the operational record.</p>
+</blockquote>
 <hr>
 <h2 id="8-drift-event-json-example">8 · Drift-Event JSON Example</h2>
+<p>The following example preserves the original OpenGPU teaching scenario while clarifying the relationship between workload termination and rescheduling.</p>
 <pre><code class="language-json">{
   &quot;drift_event&quot;: {
     &quot;id&quot;: &quot;drift/GPU/2026-09-26-001&quot;,
@@ -357,21 +969,83 @@
     &quot;target_module&quot;: &quot;openloop/GPU&quot;,
     &quot;drift_type&quot;: &quot;THROUGHPUT_DRIFT&quot;,
     &quot;severity&quot;: &quot;high&quot;,
-    &quot;description&quot;: &quot;Normalized LLM payload exceeded GPU throughput capacity. Coherence dropped to 0.69, crossing the 0.72 floor. FLUSH issued. Job rescheduled in serial mode.&quot;,
+    &quot;description&quot;: &quot;Normalized LLM payload exceeded the declared GPU throughput capacity. Coherence declined to 0.69, below the OpenGPU floor of 0.72. FLUSH terminated the affected workload. Serial rescheduling requires renewed governance clearance.&quot;,
     &quot;job_id&quot;: &quot;job/GPU/2026-09-26-001&quot;,
     &quot;execution_mode_requested&quot;: &quot;parallel&quot;,
     &quot;execution_mode_applied&quot;: &quot;serial&quot;,
     &quot;coherence_before&quot;: 0.79,
     &quot;coherence_after&quot;: 0.69,
+    &quot;coherence_floor&quot;: 0.72,
     &quot;throughput_regime&quot;: &quot;halted&quot;,
-    &quot;operator_applied&quot;: &quot;FLUSH(job/GPU/2026-09-26-001, reason=coherence_below_floor) → SCHEDULE(job, serial)&quot;,
-    &quot;resolution_status&quot;: &quot;rescheduled&quot;,
+    &quot;operator_applied&quot;: &quot;FLUSH(job/GPU/2026-09-26-001, reason=coherence_below_floor)&quot;,
+    &quot;rescheduling&quot;: {
+      &quot;requested_mode&quot;: &quot;serial&quot;,
+      &quot;status&quot;: &quot;pending-governance-clearance&quot;,
+      &quot;required_action&quot;: &quot;Reevaluate execution context and applicable OpenRisk requirements before SCHEDULE&quot;
+    },
+    &quot;resolution_status&quot;: &quot;halted-pending-review&quot;,
     &quot;lineage_ref&quot;: &quot;lineage/GPU/2026-09-26-001.md&quot;
   }
 }
 </code></pre>
+<h3 id="coherence-interpretation">Coherence Interpretation</h3>
+<p>The example reports:</p>
+<ul>
+<li>Coherence before: <code>0.79</code></li>
+<li>Coherence after: <code>0.69</code></li>
+<li>OpenGPU declared floor: <code>0.72</code></li>
+</ul>
+<p>The current value is below the declared floor.</p>
+<p>Under the existing throughput-regime policy, the workload enters the halted condition.</p>
+<h3 id="throughput-interpretation">Throughput Interpretation</h3>
+<p>The example describes a normalized LLM payload exceeding declared processing capacity.</p>
+<p>However, the coherence values alone do not establish the physical cause of the capacity problem.</p>
+<p>Additional execution measurements would be required to distinguish:</p>
+<ul>
+<li>Input-size growth.</li>
+<li>Resource contention.</li>
+<li>Insufficient allocation.</li>
+<li>Scheduling inefficiency.</li>
+<li>Hardware limitations.</li>
+<li>Measurement inconsistency.</li>
+</ul>
+<h3 id="flush-interpretation">FLUSH Interpretation</h3>
+<p>The FLUSH operation terminates the affected workload and releases resources according to the declared execution contract.</p>
+<p>The termination should preserve its reason and relevant evidence.</p>
+<h3 id="rescheduling-boundary">Rescheduling Boundary</h3>
+<p>The original scenario proposed serial rescheduling after the parallel workload was halted.</p>
+<p>This remains a possible recovery path.</p>
+<p>However, a change from parallel to serial execution does not automatically resolve the underlying condition.</p>
+<p>Before rescheduling, the applicable process must verify that:</p>
+<ol>
+<li>The original failure condition has been addressed.</li>
+<li>The revised execution mode is permitted.</li>
+<li>Required IAM clearance remains valid.</li>
+<li>OpenRisk requirements are satisfied.</li>
+<li>The workload remains suitable for execution.</li>
+</ol>
+<p>The example therefore records serial rescheduling as pending rather than automatically completed.</p>
+<h3 id="observe-extension">Observe Extension</h3>
+<p>If Observe were integrated into this scenario, it could provide historical execution measurements showing whether the throughput change was:</p>
+<ul>
+<li>Sudden.</li>
+<li>Gradual.</li>
+<li>Recurrent.</li>
+<li>Workload-specific.</li>
+<li>Associated with changing resource allocation.</li>
+<li>Associated with a configuration change.</li>
+</ul>
+<p>These observations could strengthen the evidence available for review.</p>
+<p>They would not independently authorize FLUSH or SCHEDULE.</p>
+<h3 id="lineage-boundary">Lineage Boundary</h3>
+<p>The <code>lineage_ref</code> identifies the intended operational record.</p>
+<p>The presence of the reference does not independently prove that indexing occurred.</p>
+<p>Canonical loop closure requires OpenData indexing.</p>
 <hr>
 <h2 id="9-cross-references">9 · Cross-References</h2>
+<p>OpenGPU retains its relationships with the other five canonical operational modules.</p>
+<p>Observe is registered separately as a supporting capability.</p>
+<h3 id="canonical-modules">Canonical Modules</h3>
 <table>
 <thead>
 <tr>
@@ -382,28 +1056,90 @@
 <tbody>
 <tr>
 <td><code>openloop/IAM</code></td>
-<td>VERIFY PASS required before M1–M3 scheduling</td>
+<td>Provides identity and authorization context before scheduling</td>
 </tr>
 <tr>
 <td><code>openloop/Risk</code></td>
-<td>Tier T0–T1 required for parallel/distributed modes</td>
+<td>Evaluates execution governance, risk tiers, and gate requirements</td>
 </tr>
 <tr>
 <td><code>openloop/Geo</code></td>
-<td>anchor_id carried in job manifest for spatial context</td>
+<td>Provides spatial and temporal grounding for execution context</td>
 </tr>
 <tr>
 <td><code>openloop/LLM</code></td>
-<td>Normalized payload is primary GPU input</td>
+<td>Supplies normalized semantic payloads for authorized processing</td>
 </tr>
 <tr>
 <td><code>openloop/Data</code></td>
-<td>Lineage store; indexes every SCHEDULE, FLUSH, and resolution note</td>
+<td>Preserves execution evidence and indexes operational lineage</td>
 </tr>
 </tbody>
 </table>
+<h3 id="supporting-capability">Supporting Capability</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop-observe</code></td>
+<td>May supply execution baselines, throughput-drift measurements, functional-continuity evidence, and AACCC observation traces</td>
+</tr>
+</tbody>
+</table>
+<p>Observe does not receive a canonical pipeline position.</p>
+<p>It does not inherit OpenGPU's coherence floor or execution authority.</p>
+<h3 id="observe-references">Observe References</h3>
+<ul>
+<li>https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/README.md</li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Module Manifest</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Minimal Account Review</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Exercise 01: Baseline and Drift</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Exercise 02: Statistical Detection</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Exercise 03: AACCC Review Trace</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observation Log Template</a></li>
+</ul>
+<h3 id="openloop-references">OpenLoop References</h3>
+<ul>
+<li>https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/README.md</li>
+<li>https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/modules.json</li>
+<li>https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/nav.json</li>
+<li>https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/quad.json</li>
+</ul>
+<h3 id="framework-references">Framework References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
 <hr>
-<p><em>TriadicFrameworks · Open Loop Suite · OpenGPU · v1.0.0 · Nawder Loswin · 2026</em></p>
+<h2 id="closing-principle">Closing Principle</h2>
+<p>OpenGPU provides the execution substrate of the OpenLoop Suite.</p>
+<p>Its responsibility is not merely to process workloads quickly.</p>
+<p>It must preserve the relationship between authorized operations, execution context, resource allocation, observed performance, failure conditions, and operational outcomes.</p>
+<p>Observe strengthens this process by making execution changes visible over time.</p>
+<p>However, reduced throughput is not automatically evidence of failure.</p>
+<p>A coherent workload is not automatically efficient.</p>
+<p>A halted workload is not automatically safe to restart.</p>
+<p>And a completed execution does not close the operational loop without its required lineage record.</p>
+<blockquote>
+<p><strong>Observe execution conditions.</strong></p>
+<p><strong>Preserve workload context.</strong></p>
+<p><strong>Verify authorization.</strong></p>
+<p><strong>Apply appropriate execution governance.</strong></p>
+<p><strong>Measure operational outcomes.</strong></p>
+<p><strong>Maintain evidence lineage.</strong></p>
+<p><strong>Revisit conclusions when conditions change.</strong></p>
+</blockquote>
+<p><strong>OpenGPU remains the canonical execution authority.</strong></p>
+<p><strong>Observe strengthens the evidence available to that authority without replacing it.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · OpenGPU · v1.1.0</em><br>
+<em>Author: Nawder Loswin · Last reviewed: 2026-12-11</em><br>
+<em>Status: Active</em></p>
   </main>
 </body>
 </html>

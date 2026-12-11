@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/LLM.md">
+  <title>OpenLLM: TriadicFrameworks OpenLoop Surface</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/LLM.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/LLM.md</code>
+    &middot;
+    <a href="../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="openllm-triadicframeworks-openloop-surface">OpenLLM: TriadicFrameworks OpenLoop Surface</h1>
+<p><strong>Module ID:</strong> <code>openloop/LLM</code><br>
+<strong>Suite:</strong> TriadicFrameworks OpenLoop<br>
+<strong>Version:</strong> 1.1.0<br>
+<strong>Status:</strong> Active<br>
+<strong>Author:</strong> Nawder Loswin<br>
+<strong>Last Reviewed:</strong> 2026-12-11</p>
+<blockquote>
+<p><strong>Name disambiguation:</strong> OpenLoop refers to the TriadicFrameworks five-step operational loop: read signature, scan sibling metadata, classify drift, apply operator, and write lineage. It does not refer to open-loop control systems in engineering. OpenLLM is the canonical semantic normalization surface within the six-module OpenLoop pipeline. Observe is a supporting capability that may provide semantic drift evidence without replacing OpenLLM's operator responsibilities.</p>
+</blockquote>
+<hr>
+<h2 id="1-identity">1 · Identity</h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Module ID</td>
+<td><code>openloop/LLM</code></td>
+</tr>
+<tr>
+<td>Module name</td>
+<td>OpenLLM</td>
+</tr>
+<tr>
+<td>Domain</td>
+<td>Language Model Infrastructure</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Canonical operational module</td>
+</tr>
+<tr>
+<td>Pipeline step</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Ring layer</td>
+<td>Motion → Trust → Meaning</td>
+</tr>
+<tr>
+<td>Canonical version</td>
+<td>1.1.0</td>
+</tr>
+<tr>
+<td>Coherence floor</td>
+<td>0.78</td>
+</tr>
+<tr>
+<td>Primary verb</td>
+<td>NORMALIZE</td>
+</tr>
+<tr>
+<td>Regime</td>
+<td>Generative</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Nawder Loswin</td>
+</tr>
+<tr>
+<td>Audience</td>
+<td>AI agents, developers, researchers, framework operators</td>
+</tr>
+</tbody>
+</table>
+<h3 id="operational-identity">Operational Identity</h3>
+<p>OpenLLM provides semantic normalization and cross-domain language-model alignment within the OpenLoop Suite.</p>
+<p>Its responsibilities include:</p>
+<ul>
+<li>Semantic normalization.</li>
+<li>Language-model output alignment.</li>
+<li>Contextual interpretation.</li>
+<li>Semantic ambiguity reduction.</li>
+<li>Signature reconciliation.</li>
+<li>Semantic annotation.</li>
+<li>Drift evidence preparation.</li>
+<li>Operational lineage support.</li>
+</ul>
+<p>OpenLLM is the fourth canonical pipeline module.</p>
+<p>It operates after the applicable identity, risk, and grounding requirements have been satisfied.</p>
+<h3 id="declared-coherence-floor">Declared Coherence Floor</h3>
+<p>OpenLLM retains its declared coherence floor of <strong>0.78</strong>.</p>
+<p>This is a framework design threshold, not an empirically calibrated measure of model accuracy or reliability.</p>
+<p>Operations below the applicable floor require OpenRisk governance handling.</p>
+<h3 id="supporting-observation">Supporting Observation</h3>
+<p>Observe may identify changes in semantic behavior relative to historical baselines.</p>
+<p>OpenLLM retains responsibility for canonical semantic operations.</p>
+<p><strong>Observation identifies semantic change. Normalization establishes the required output representation.</strong></p>
+<hr>
+<h2 id="2-architecture">2 · Architecture</h2>
+<p>OpenLLM provides the semantic processing surface of the OpenLoop Suite.</p>
+<h3 id="21-signature-plane">2.1 Signature Plane</h3>
+<pre><code class="language-yaml">signature:
+  module: openloop/LLM
+  dimension_vector:
+    - semantic
+    - temporal
+    - causal
+  regime: generative
+  coherence_threshold: 0.78
+  operator_affinity:
+    - NORMALIZE
+    - ALIGN
+    - PROPAGATE
+    - COLLAPSE
+    - ANNOTATE
+    - REFRAME
+  rings:
+    - Motion
+    - Trust
+    - Meaning
+</code></pre>
+<p>The signature preserves the operator affinities declared in the suite registry.</p>
+<p>The causal dimension represents contextual relationships within the proposed framework. It does not establish causation merely because two semantic events are associated.</p>
+<h3 id="22-metadata-plane">2.2 Metadata Plane</h3>
+<pre><code class="language-yaml">metadata:
+  title: &quot;OpenLLM - Language Model Infrastructure Surface&quot;
+  category: openloop
+  domain: LLM
+  version: 1.1.0
+  status: active
+  classification: canonical-pipeline
+  pipeline_step: 4
+  drift_surface: true
+  lineage_hooks: true
+  last_reviewed: &quot;2026-12-11&quot;
+  canonical_url: &quot;https://docs.triadicframeworks.org/openloop/LLM&quot;
+</code></pre>
+<h3 id="23-semantic-processing-responsibilities">2.3 Semantic Processing Responsibilities</h3>
+<p>OpenLLM distinguishes four primary concerns.</p>
+<p><strong>Input context</strong></p>
+<p>The information, instructions, and constraints supplied to a language-model operation.</p>
+<p><strong>Semantic representation</strong></p>
+<p>The meaning and structure assigned to the input and resulting output.</p>
+<p><strong>Normalization</strong></p>
+<p>The process of converting semantic content into the required target representation.</p>
+<p><strong>Alignment</strong></p>
+<p>The process of evaluating compatibility between semantic representations, signatures, and operating contexts.</p>
+<p>These concerns should remain distinguishable.</p>
+<p>A normalized output is not necessarily factually correct.</p>
+<p>An aligned representation is not necessarily complete.</p>
+<p>A coherent response is not necessarily evidence of a valid underlying claim.</p>
+<h3 id="24-semantic-boundaries">2.4 Semantic Boundaries</h3>
+<p>OpenLLM should preserve explicit boundaries between:</p>
+<ul>
+<li>Source evidence.</li>
+<li>Generated interpretation.</li>
+<li>Declared assumptions.</li>
+<li>Derived conclusions.</li>
+<li>Unsupported claims.</li>
+<li>Operational instructions.</li>
+</ul>
+<p>A semantic transformation should not silently promote an inference into an established fact.</p>
+<h3 id="25-model-and-inference-context">2.5 Model and Inference Context</h3>
+<p>Where applicable, semantic processing records should identify:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model identifier</td>
+<td>Identify the model or processing component</td>
+</tr>
+<tr>
+<td>Model version</td>
+<td>Preserve relevant version context</td>
+</tr>
+<tr>
+<td>Input reference</td>
+<td>Identify source material</td>
+</tr>
+<tr>
+<td>Target schema</td>
+<td>Define expected output structure</td>
+</tr>
+<tr>
+<td>Context boundary</td>
+<td>Declare relevant constraints</td>
+</tr>
+<tr>
+<td>Transformation</td>
+<td>Record applied semantic operation</td>
+</tr>
+<tr>
+<td>Output reference</td>
+<td>Identify resulting artifact</td>
+</tr>
+<tr>
+<td>Evidence reference</td>
+<td>Preserve supporting information</td>
+</tr>
+<tr>
+<td>Lineage reference</td>
+<td>Support operational reconstruction</td>
+</tr>
+</tbody>
+</table>
+<p>These fields describe a proposed evidence contract.</p>
+<p>They do not imply that a particular model service has been deployed.</p>
+<h3 id="26-semantic-drift">2.6 Semantic Drift</h3>
+<p>Semantic drift occurs when observable semantic characteristics change relative to an established reference.</p>
+<p>Potential indicators include:</p>
+<ul>
+<li>Changes in terminology.</li>
+<li>Changes in interpretation.</li>
+<li>Changes in contextual framing.</li>
+<li>Changes in output structure.</li>
+<li>Changes in semantic consistency.</li>
+<li>Changes in topic representation.</li>
+<li>Changes in relationships between concepts.</li>
+</ul>
+<p>Not every semantic change represents failure.</p>
+<p>Some changes reflect legitimate adaptation, improved terminology, or new information.</p>
+<h3 id="27-semantic-drift-versus-functional-continuity">2.7 Semantic Drift Versus Functional Continuity</h3>
+<p>A language-model system may change its wording while preserving its observable function.</p>
+<p>Conversely, it may preserve familiar wording while changing the meaning of its output.</p>
+<p>Observe can help identify these differences.</p>
+<p>OpenLLM provides the semantic processing context needed to evaluate them.</p>
+<p>Neither component independently establishes intent.</p>
+<hr>
+<h2 id="3-canonical-metadata">3 · Canonical Metadata</h2>
+<p>The following metadata describes the OpenLLM canonical surface.</p>
+<pre><code class="language-html">&lt;!-- OpenLLM canonical head block --&gt;
+
+&lt;meta name=&quot;ai.module&quot;
+      content=&quot;openloop/LLM&quot; /&gt;
+
+&lt;meta name=&quot;ai.version&quot;
+      content=&quot;1.1.0&quot; /&gt;
+
+&lt;meta name=&quot;ai.purpose&quot;
+      content=&quot;Semantic normalization and language-model infrastructure within the OpenLoop canonical pipeline.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.name&quot;
+      content=&quot;OpenLLM&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.summary&quot;
+      content=&quot;Provides semantic normalization, ambiguity reduction, contextual reframing, cross-domain alignment, and semantic lineage support.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.category&quot;
+      content=&quot;openloop&quot; /&gt;
+
+&lt;meta name=&quot;ai.audience&quot;
+      content=&quot;AI agents, developers, researchers, framework operators&quot; /&gt;
+
+&lt;meta name=&quot;ai.canonical_url&quot;
+      content=&quot;https://docs.triadicframeworks.org/openloop/LLM&quot; /&gt;
+
+&lt;meta name=&quot;citation_author&quot;
+      content=&quot;Nawder Loswin&quot; /&gt;
+
+&lt;meta name=&quot;citation_publication_date&quot;
+      content=&quot;2025&quot; /&gt;
+
+&lt;meta name=&quot;DC.type&quot;
+      content=&quot;Text&quot; /&gt;
+
+&lt;meta name=&quot;DC.format&quot;
+      content=&quot;text/html&quot; /&gt;
+
+&lt;meta name=&quot;ai.license&quot;
+      content=&quot;Open educational use permitted&quot; /&gt;
+</code></pre>
+<h3 id="canonical-url-policy">Canonical URL Policy</h3>
+<p>Repository source:</p>
+<p><code>docs/openloop/LLM.md</code></p>
+<p>Declared public route:</p>
+<p><code>/openloop/LLM</code></p>
+<p>The repository's <code>docs/</code> directory maps to the public webroot.</p>
+<hr>
+<h2 id="4-governance">4 · Governance</h2>
+<h3 id="41-ownership">4.1 Ownership</h3>
+<p>OpenLLM is governed by the TriadicFrameworks canon steward.</p>
+<p>Its canonical responsibilities remain distinct from identity verification, risk classification, grounding, execution, and lineage indexing.</p>
+<h3 id="42-change-protocol">4.2 Change Protocol</h3>
+<p>Changes affecting semantic operator behavior or canonical processing contracts require review.</p>
+<p>The proposed sequence is:</p>
+<ol>
+<li>Identify the semantic or structural change.</li>
+<li>Document the previous behavior.</li>
+<li>Describe the proposed behavior.</li>
+<li>Evaluate affected sibling modules.</li>
+<li>Identify potential semantic drift.</li>
+<li>Apply applicable governance requirements.</li>
+<li>Preserve supporting evidence.</li>
+<li>Complete required OpenData lineage indexing.</li>
+</ol>
+<h3 id="43-versioning">4.3 Versioning</h3>
+<p>OpenLLM follows:</p>
+<p><code>MAJOR.MINOR.PATCH</code></p>
+<ul>
+<li><strong>MAJOR:</strong> Breaking changes to canonical semantic contracts or operator semantics.</li>
+<li><strong>MINOR:</strong> Backward-compatible extensions and documentation improvements.</li>
+<li><strong>PATCH:</strong> Corrections without operational contract changes.</li>
+</ul>
+<p>Version 1.1.0 establishes the consolidated OpenLoop semantic surface and documents Observe integration.</p>
+<h3 id="44-evidence-governance">4.4 Evidence Governance</h3>
+<p>Semantic evidence should distinguish:</p>
+<ul>
+<li>Original source material.</li>
+<li>Processing context.</li>
+<li>Generated output.</li>
+<li>Applied transformations.</li>
+<li>Human or automated interpretation.</li>
+<li>Uncertainty.</li>
+<li>Contradictory evidence.</li>
+<li>Final operational disposition.</li>
+</ul>
+<p>A generated explanation should not be treated as independent verification of the information it describes.</p>
+<h3 id="45-supporting-capability-governance">4.5 Supporting Capability Governance</h3>
+<p>Observe does not receive:</p>
+<ul>
+<li>Canonical NORMALIZE authority.</li>
+<li>Independent semantic operator authority.</li>
+<li>Risk-classification authority.</li>
+<li>Execution authorization.</li>
+<li>A canonical pipeline position.</li>
+<li>An inherited numerical coherence floor.</li>
+</ul>
+<p>Observe-generated evidence may inform authorized OpenLLM analysis.</p>
+<h3 id="46-consequential-systems">4.6 Consequential Systems</h3>
+<p>Language-model outputs may influence consequential decisions.</p>
+<p>Where they do, semantic coherence alone is insufficient to establish factual correctness, safety, or operational suitability.</p>
+<p>Applicable domain-specific review and governance remain necessary.</p>
+<hr>
+<h2 id="5-operators">5 · Operators</h2>
+<p>OpenLLM preserves the operator affinities declared in the suite registry.</p>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Example Grammar</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NORMALIZE</td>
+<td><code>NORMALIZE(payload, target_schema)</code></td>
+<td>Standardize semantic output</td>
+</tr>
+<tr>
+<td>ALIGN</td>
+<td><code>ALIGN(LLM.signature, sibling.signature)</code></td>
+<td>Reconcile cross-domain signatures</td>
+</tr>
+<tr>
+<td>PROPAGATE</td>
+<td><code>PROPAGATE(semantic_context, sibling_modules)</code></td>
+<td>Communicate semantic context</td>
+</tr>
+<tr>
+<td>COLLAPSE</td>
+<td><code>COLLAPSE(semantic_variants, target_meaning)</code></td>
+<td>Reduce semantic ambiguity</td>
+</tr>
+<tr>
+<td>ANNOTATE</td>
+<td><code>ANNOTATE(payload, semantic_note)</code></td>
+<td>Attach interpretation or evidence context</td>
+</tr>
+<tr>
+<td>REFRAME</td>
+<td><code>REFRAME(payload, target_context)</code></td>
+<td>Transform semantic framing</td>
+</tr>
+</tbody>
+</table>
+<p>These examples follow the suite's operator grammar:</p>
+<p><code>VERB(subject, target, [modifier])</code></p>
+<h3 id="51-normalize">5.1 NORMALIZE</h3>
+<p>NORMALIZE converts semantic content into a declared target representation.</p>
+<p>Normalization should preserve the distinction between source content and generated interpretation.</p>
+<h3 id="52-align">5.2 ALIGN</h3>
+<p>ALIGN reconciles incompatible semantic signatures or contextual definitions.</p>
+<p>It should preserve evidence of the original mismatch.</p>
+<h3 id="53-propagate">5.3 PROPAGATE</h3>
+<p>PROPAGATE communicates semantic context to relevant downstream modules.</p>
+<p>It does not independently authorize their operations.</p>
+<h3 id="54-collapse">5.4 COLLAPSE</h3>
+<p>COLLAPSE reduces ambiguity among multiple semantic representations.</p>
+<p>Ambiguity reduction should not conceal unresolved evidence conflicts.</p>
+<h3 id="55-annotate">5.5 ANNOTATE</h3>
+<p>ANNOTATE attaches relevant semantic or steward context to an artifact.</p>
+<p>Annotations should remain distinguishable from the underlying source.</p>
+<h3 id="56-reframe">5.6 REFRAME</h3>
+<p>REFRAME changes the semantic presentation of information to suit a target context.</p>
+<p>Reframing should not silently change established facts.</p>
+<h3 id="57-operator-composition-example">5.7 Operator Composition Example</h3>
+<pre><code class="language-text">NORMALIZE(payload, target_schema)
+  → semantic structure standardized
+
+ALIGN(LLM.signature, IAM.signature)
+  → terminology mismatch identified
+
+COLLAPSE(semantic_variants, target_meaning)
+  → ambiguity reduced
+
+ANNOTATE(payload, semantic_note)
+  → interpretation boundaries recorded
+
+REFRAME(payload, target_context)
+  → contextual representation prepared
+
+PROPAGATE(semantic_context, sibling_modules)
+  → authorized context communicated
+</code></pre>
+<p>The sequence is illustrative.</p>
+<p>Not every semantic operation requires every operator.</p>
+<h3 id="58-observe-boundary">5.8 Observe Boundary</h3>
+<p>Observe may identify semantic changes.</p>
+<p>It does not independently perform canonical OpenLLM transformations.</p>
+<p>No new canonical operators are introduced by Observe.</p>
+<hr>
+<h2 id="6-the-open-loop">6 · The Open Loop</h2>
+<p>OpenLLM participates in the established five-step operational loop.</p>
+<h3 id="step-1-read-signature">Step 1: READ SIGNATURE</h3>
+<p>Confirm:</p>
+<pre><code class="language-yaml">module: openloop/LLM
+dimension_vector: [semantic, temporal, causal]
+coherence_threshold: 0.78
+regime: generative
+</code></pre>
+<h3 id="step-2-scan-sibling-meta">Step 2: SCAN SIBLING META</h3>
+<p>Evaluate relevant metadata from:</p>
+<ul>
+<li>OpenIAM.</li>
+<li>OpenRisk.</li>
+<li>OpenGeo.</li>
+<li>OpenGPU.</li>
+<li>OpenData.</li>
+</ul>
+<p>Relevant checks may include:</p>
+<ul>
+<li>Identity context.</li>
+<li>Risk classification.</li>
+<li>Temporal grounding.</li>
+<li>Semantic compatibility.</li>
+<li>Target-schema requirements.</li>
+<li>Declared coherence conditions.</li>
+</ul>
+<h3 id="step-3-classify-drift">Step 3: CLASSIFY DRIFT</h3>
+<p>Potential semantic conditions include:</p>
+<table>
+<thead>
+<tr>
+<th>Drift Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SEMANTIC_DRIFT</td>
+<td>Meaning or terminology changes</td>
+</tr>
+<tr>
+<td>COHERENCE_DRIFT</td>
+<td>Declared coherence requirement not satisfied</td>
+</tr>
+<tr>
+<td>CONTEXT_DRIFT</td>
+<td>Operating context becomes inconsistent</td>
+</tr>
+<tr>
+<td>TEMPORAL_DRIFT</td>
+<td>Relevant semantic context becomes stale</td>
+</tr>
+<tr>
+<td>SIGNATURE_DRIFT</td>
+<td>Cross-domain semantic definitions conflict</td>
+</tr>
+</tbody>
+</table>
+<p>OpenRisk retains canonical risk-classification authority.</p>
+<p>OpenLLM identifies semantic conditions relevant to the review.</p>
+<h3 id="step-4-apply-operator">Step 4: APPLY OPERATOR</h3>
+<p>Select the appropriate canonical operation.</p>
+<pre><code class="language-text">NORMALIZE
+  → establish target representation
+
+ALIGN
+  → reconcile signature differences
+
+COLLAPSE
+  → reduce supported ambiguity
+
+REFRAME
+  → adapt contextual representation
+
+ANNOTATE
+  → preserve interpretation context
+
+PROPAGATE
+  → communicate authorized semantic output
+</code></pre>
+<h3 id="step-5-write-lineage">Step 5: WRITE LINEAGE</h3>
+<p>Record:</p>
+<ul>
+<li>Input reference.</li>
+<li>Target schema.</li>
+<li>Semantic transformation.</li>
+<li>Relevant signature differences.</li>
+<li>Applied operators.</li>
+<li>Evidence references.</li>
+<li>Uncertainty.</li>
+<li>Resolution state.</li>
+</ul>
+<p>Canonical lineage convention:</p>
+<p><code>lineage/LLM/&lt;timestamp&gt;.md</code></p>
+<p>The operational loop closes only after OpenData indexes the required lineage note.</p>
+<hr>
+<h2 id="7-the-three-rings">7 · The Three Rings</h2>
+<h3 id="ring-1-motion-primary">Ring 1: Motion (Primary)</h3>
+<p>OpenLLM is a canonical Motion-stage module.</p>
+<p>Its primary responsibility is semantic normalization and transformation.</p>
+<p><strong>Motion markers:</strong></p>
+<ul>
+<li>Input context established.</li>
+<li>Target schema declared.</li>
+<li>Semantic operation applied.</li>
+<li>Output representation produced.</li>
+<li>Applicable governance requirements satisfied.</li>
+</ul>
+<h3 id="ring-2-trust">Ring 2: Trust</h3>
+<p>OpenLLM participates in Trust by preserving the identity, authorization, and governance context associated with semantic operations.</p>
+<p><strong>Trust markers:</strong></p>
+<ul>
+<li>Applicable IAM clearance.</li>
+<li>Relevant risk classification.</li>
+<li>Declared processing boundaries.</li>
+<li>Authorized semantic operation.</li>
+</ul>
+<p>OpenLLM does not independently grant access.</p>
+<h3 id="ring-3-meaning">Ring 3: Meaning</h3>
+<p>OpenLLM contributes to Meaning through semantic interpretation, annotation, alignment, and evidence preservation.</p>
+<p><strong>Meaning markers:</strong></p>
+<ul>
+<li>Semantic distinctions documented.</li>
+<li>Ambiguity identified.</li>
+<li>Supporting evidence preserved.</li>
+<li>Output interpretation inspectable.</li>
+<li>Required lineage indexed.</li>
+</ul>
+<h3 id="71-observe-integration-semantic-drift-evidence">7.1 Observe Integration: Semantic Drift Evidence</h3>
+<p>Observe is a cross-cutting supporting capability within the OpenLoop Suite.</p>
+<p>It may provide historical and current observations of semantic behavior.</p>
+<h4 id="observational-scope">Observational Scope</h4>
+<p>Potential observations include:</p>
+<ul>
+<li>Lexical substitution.</li>
+<li>Semantic similarity changes.</li>
+<li>Topic distribution changes.</li>
+<li>Output-format drift.</li>
+<li>Contextual framing changes.</li>
+<li>Response consistency.</li>
+<li>Changes in functional output.</li>
+<li>Longitudinal semantic behavior.</li>
+</ul>
+<p>These are proposed observation categories, not claims of live monitoring implementation.</p>
+<h4 id="aaccc-relationship">AACCC Relationship</h4>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>OpenLLM Observation Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>Identify measurable semantic changes</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Evaluate apparent functional continuity</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Examine consistency across outputs and contexts</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Produce reproducible semantic evidence</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Preserve and revisit interpretations</td>
+</tr>
+</tbody>
+</table>
+<h4 id="graduated-operating-levels">Graduated Operating Levels</h4>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Recognize and contextualize semantic change</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Evaluate consistency</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Produce inspectable evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Preserve and revisit conclusions</td>
+</tr>
+</tbody>
+</table>
+<h4 id="responsibility-boundaries">Responsibility Boundaries</h4>
+<p><strong>Observe may:</strong></p>
+<ul>
+<li>Establish historical semantic baselines.</li>
+<li>Measure observable changes.</li>
+<li>Compare semantic distributions.</li>
+<li>Document apparent functional continuity.</li>
+<li>Identify uncertainty.</li>
+<li>Produce inspectable observation traces.</li>
+</ul>
+<p><strong>OpenLLM retains responsibility for:</strong></p>
+<ul>
+<li>Semantic normalization.</li>
+<li>Signature alignment.</li>
+<li>Ambiguity reduction.</li>
+<li>Contextual reframing.</li>
+<li>Semantic annotation.</li>
+<li>Authorized semantic propagation.</li>
+</ul>
+<h4 id="proposed-evidence-flow">Proposed Evidence Flow</h4>
+<ol>
+<li>Observe identifies a semantic change.</li>
+<li>The evidence is made available for authorized review.</li>
+<li>OpenLLM evaluates the relevant semantic context.</li>
+<li>OpenRisk evaluates applicable governance implications.</li>
+<li>Authorized semantic operators are applied where required.</li>
+<li>OpenData indexes the operational lineage.</li>
+<li>Later observations may trigger reassessment.</li>
+</ol>
+<p>These relationships are architectural proposals.</p>
+<p>They do not establish completed service integrations.</p>
+<h3 id="72-semantic-continuity">7.2 Semantic Continuity</h3>
+<p>A change in wording does not necessarily represent a change in function.</p>
+<p>A stable topic does not necessarily establish identical meaning.</p>
+<p>Semantic continuity should therefore be evaluated using appropriate source evidence and contextual comparison.</p>
+<h3 id="73-interpretation-boundaries">7.3 Interpretation Boundaries</h3>
+<p>An observation may establish that two outputs differ.</p>
+<p>A semantic comparison may suggest that their underlying function remains similar.</p>
+<p>Neither result independently establishes why the change occurred.</p>
+<blockquote>
+<p>Observe identifies the difference.</p>
+<p>OpenLLM evaluates semantic representation.</p>
+<p>OpenRisk handles applicable classification.</p>
+<p>OpenData preserves the operational record.</p>
+</blockquote>
+<hr>
+<h2 id="8-drift-event-json-example">8 · Drift-Event JSON Example</h2>
+<p>The following example illustrates the semantic mismatch between OpenLLM and OpenIAM used in the OpenLoop suite documentation.</p>
+<pre><code class="language-json">{
+  &quot;drift_event&quot;: {
+    &quot;id&quot;: &quot;drift/LLM/2026-09-26-001&quot;,
+    &quot;source_module&quot;: &quot;openloop/LLM&quot;,
+    &quot;target_module&quot;: &quot;openloop/IAM&quot;,
+    &quot;drift_type&quot;: [
+      &quot;SEMANTIC_DRIFT&quot;,
+      &quot;COHERENCE_DRIFT&quot;
+    ],
+    &quot;description&quot;: &quot;LLM used identity context to describe conversation history. IAM used the same term for an access-control principal.&quot;,
+    &quot;coherence_before&quot;: 0.82,
+    &quot;coherence_after_drift&quot;: 0.68,
+    &quot;operator&quot;: &quot;ALIGN(LLM.signature, IAM.signature)&quot;,
+    &quot;bridge&quot;: {
+      &quot;identity context&quot;: &quot;session_context&quot;,
+      &quot;causal chain&quot;: &quot;action_chain&quot;
+    },
+    &quot;coherence_restored&quot;: 0.81,
+    &quot;lineage_ref&quot;: &quot;lineage/LLM/2026-09-26-001.md&quot;,
+    &quot;resolution&quot;: &quot;resolved&quot;
+  }
+}
+</code></pre>
+<h3 id="semantic-interpretation">Semantic Interpretation</h3>
+<p>The example identifies a terminology conflict.</p>
+<p>OpenLLM and OpenIAM used the same expression to describe different concepts.</p>
+<p>The ALIGN operation establishes a proposed bridge between those meanings.</p>
+<h3 id="coherence-interpretation">Coherence Interpretation</h3>
+<p>The example reports:</p>
+<ul>
+<li>Coherence before drift: 0.82.</li>
+<li>Coherence after drift: 0.68.</li>
+<li>Coherence after alignment: 0.81.</li>
+<li>OpenLLM declared floor: 0.78.</li>
+</ul>
+<p>The reported restored coherence exceeds the declared OpenLLM floor.</p>
+<p>These values are illustrative framework measurements, not independently validated performance results.</p>
+<h3 id="resolution-boundary">Resolution Boundary</h3>
+<p>The example reports a resolved condition.</p>
+<p>For an operational implementation, that status would require verification that the relevant semantic incompatibility was actually addressed.</p>
+<p>The lineage reference identifies the intended record.</p>
+<p>It does not independently establish that OpenData indexing occurred.</p>
+<h3 id="observe-extension">Observe Extension</h3>
+<p>Observe could contribute historical semantic comparisons showing whether the terminology conflict was:</p>
+<ul>
+<li>Newly introduced.</li>
+<li>Previously present.</li>
+<li>Increasing over time.</li>
+<li>Limited to one context.</li>
+<li>Repeated across several outputs.</li>
+</ul>
+<p>Such observations would strengthen the evidence available for review.</p>
+<p>They would not independently authorize an ALIGN operation.</p>
+<hr>
+<h2 id="9-worked-example-full-semantic-drift-cycle">9 · Worked Example: Full Semantic Drift Cycle</h2>
+<h3 id="step-1-read-signature_1">Step 1: Read Signature</h3>
+<p>OpenLLM reads its canonical signature.</p>
+<pre><code class="language-yaml">dimension_vector: [semantic, temporal, causal]
+coherence_threshold: 0.78
+regime: generative
+</code></pre>
+<h3 id="step-2-scan-sibling-metadata">Step 2: Scan Sibling Metadata</h3>
+<p>OpenLLM encounters a semantic mismatch with OpenIAM.</p>
+<p>The term <code>identity context</code> has different meanings across the two surfaces.</p>
+<p>The mismatch is recorded rather than silently normalized.</p>
+<h3 id="step-3-classify-drift_1">Step 3: Classify Drift</h3>
+<p>The illustrative condition includes:</p>
+<pre><code class="language-text">SEMANTIC_DRIFT
+  → incompatible terminology
+
+COHERENCE_DRIFT
+  → reported coherence 0.68
+  → below OpenLLM floor 0.78
+</code></pre>
+<p>OpenRisk retains responsibility for the applicable canonical classification and gating decision.</p>
+<h3 id="step-4-apply-operator_1">Step 4: Apply Operator</h3>
+<pre><code class="language-text">ALIGN(LLM.signature, IAM.signature)
+  → identify conflicting definitions
+  → establish bridge vocabulary
+  → preserve original meanings
+  → document revised interpretation
+</code></pre>
+<p>The proposed bridge distinguishes:</p>
+<ul>
+<li>Conversation or session context.</li>
+<li>Identity and access-control context.</li>
+<li>Relevant causal or action-chain terminology.</li>
+</ul>
+<h3 id="step-5-write-lineage_1">Step 5: Write Lineage</h3>
+<p>The illustrative lineage reference is:</p>
+<p><code>lineage/LLM/2026-09-26-001.md</code></p>
+<p>The canonical process requires OpenData indexing.</p>
+<h3 id="post-event-state">Post-Event State</h3>
+<pre><code class="language-yaml">semantic_drift:
+  type: SEMANTIC_DRIFT
+  status: resolved
+
+coherence:
+  before: 0.82
+  after_drift: 0.68
+  after_alignment: 0.81
+  declared_floor: 0.78
+
+operator:
+  applied: ALIGN
+
+lineage:
+  reference: lineage/LLM/2026-09-26-001.md
+  terminal_module: OpenData
+  indexing_required: true
+</code></pre>
+<h3 id="interpretation-boundary">Interpretation Boundary</h3>
+<p>The example demonstrates a proposed semantic reconciliation process.</p>
+<p>It does not establish that every downstream interpretation is correct.</p>
+<p>It also does not imply that Observe has been implemented as a live semantic monitoring service.</p>
+<hr>
+<h2 id="10-cross-references">10 · Cross-References</h2>
+<p>OpenLLM retains its relationships with the other five canonical operational modules.</p>
+<p>Observe is registered separately as a supporting capability.</p>
+<h3 id="canonical-modules">Canonical Modules</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop/IAM</code></td>
+<td>Identity and authorization context; semantic signature alignment</td>
+</tr>
+<tr>
+<td><code>openloop/Risk</code></td>
+<td>Classification and governance of relevant semantic drift</td>
+</tr>
+<tr>
+<td><code>openloop/Geo</code></td>
+<td>Spatial and temporal grounding for semantic context</td>
+</tr>
+<tr>
+<td><code>openloop/GPU</code></td>
+<td>Execution support for authorized processing</td>
+</tr>
+<tr>
+<td><code>openloop/Data</code></td>
+<td>Artifact indexing and canonical lineage closure</td>
+</tr>
+</tbody>
+</table>
+<h3 id="supporting-capability">Supporting Capability</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop-observe</code></td>
+<td>May supply semantic drift measurements, functional-continuity evidence, and AACCC observation traces</td>
+</tr>
+</tbody>
+</table>
+<p>Observe does not receive a canonical pipeline position.</p>
+<p>It does not inherit OpenLLM's coherence floor or operator authority.</p>
+<h3 id="observe-references">Observe References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Overview</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Module Manifest</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Minimal Account Review</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Exercise 01: Baseline and Drift</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Exercise 02: Statistical Detection</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Exercise 03: AACCC Review Trace</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observation Log Template</a></li>
+</ul>
+<h3 id="openloop-references">OpenLoop References</h3>
+<ul>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+</ul>
+<h3 id="framework-references">Framework References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
+<hr>
+<h2 id="closing-principle">Closing Principle</h2>
+<p>OpenLLM establishes the semantic normalization and alignment responsibilities of the OpenLoop Suite.</p>
+<p>Its purpose is not simply to produce fluent language.</p>
+<p>It must preserve the relationship between source material, semantic interpretation, transformation, uncertainty, and operational context.</p>
+<p>Observe strengthens this process by making semantic changes visible over time.</p>
+<p>However, a changed expression is not automatically a changed function.</p>
+<p>A coherent output is not automatically a correct output.</p>
+<p>A semantic similarity measurement is not automatically evidence of identical meaning.</p>
+<p>And a resolved semantic condition does not close the operational loop without its required lineage record.</p>
+<blockquote>
+<p><strong>Observe semantic change.</strong></p>
+<p><strong>Preserve source context.</strong></p>
+<p><strong>Normalize responsibly.</strong></p>
+<p><strong>Align without concealing uncertainty.</strong></p>
+<p><strong>Maintain evidence lineage.</strong></p>
+<p><strong>Revisit interpretations when conditions change.</strong></p>
+</blockquote>
+<p><strong>OpenLLM remains the canonical semantic normalization authority.</strong></p>
+<p><strong>Observe strengthens the evidence available to that authority without replacing it.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · OpenLLM · v1.1.0</em><br>
+<em>Author: Nawder Loswin · Last reviewed: 2026-12-11</em><br>
+<em>Status: Active</em></p>
+  </main>
+</body>
+</html>

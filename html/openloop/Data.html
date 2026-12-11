@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/openloop/Data.md">
-  <title>OpenData — TriadicFrameworks Open Loop Surface</title>
+  <title>OpenData — TriadicFrameworks OpenLoop Surface</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -93,9 +93,9 @@
 
   <main>
 <p><img width="1194" height="672" alt="openloop_Data_" src="https://github.com/user-attachments/assets/d19818b0-e14e-43e1-b738-fe19a16cbbd6" /></p>
-<h1 id="opendata-triadicframeworks-open-loop-surface">OpenData — TriadicFrameworks Open Loop Surface</h1>
+<h1 id="opendata-triadicframeworks-openloop-surface">OpenData — TriadicFrameworks OpenLoop Surface</h1>
 <blockquote>
-<p><strong>Name disambiguation (first 80 words):</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It is not a reference to open-loop control systems in engineering. The prefix <code>Open</code> in <code>OpenData</code> signals aperture — the module exposes its signature, operators, drift surface, and lineage hooks to cross-domain inspection. OpenData is the Meaning-ring terminal: every open loop closes here, when the lineage note is indexed and the record is sealed.</p>
+<p><strong>Name disambiguation:</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It does not refer to open-loop control systems in engineering. The <code>Open</code> prefix signals aperture: signatures, operators, drift surfaces, and lineage hooks remain available for cross-domain inspection. OpenData is the canonical Meaning-ring terminal. Observe is a supporting capability that may produce evidence and AACCC observation traces without independently indexing canonical lineage.</p>
 </blockquote>
 <hr>
 <h2 id="1-identity">1 · Identity</h2>
@@ -112,8 +112,24 @@
 <td><code>openloop/Data</code></td>
 </tr>
 <tr>
+<td>Module name</td>
+<td>OpenData</td>
+</tr>
+<tr>
+<td>Suite</td>
+<td>TriadicFrameworks OpenLoop</td>
+</tr>
+<tr>
 <td>Domain</td>
 <td>Data Surface &amp; Lineage Registry</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Canonical operational module</td>
+</tr>
+<tr>
+<td>Pipeline step</td>
+<td>6</td>
 </tr>
 <tr>
 <td>Ring layer</td>
@@ -121,19 +137,39 @@
 </tr>
 <tr>
 <td>Canonical version</td>
-<td>1.0.0</td>
+<td>1.1.0</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Active</td>
 </tr>
 <tr>
 <td>Coherence floor</td>
-<td>0.82 — declared operational floor; the module will not accept a cross-domain payload without a GATE or ESCALATE from OpenRisk if coherence falls below this value. Second-highest floor in the suite — the lineage record must be coherent or the loop is not closed</td>
+<td>0.82</td>
 </tr>
 <tr>
 <td>Primary verb</td>
 <td>INDEX</td>
 </tr>
 <tr>
+<td>Regime</td>
+<td>Registry</td>
+</tr>
+<tr>
+<td>Terminal</td>
+<td>true</td>
+</tr>
+<tr>
+<td>Append-only</td>
+<td>true</td>
+</tr>
+<tr>
 <td>Author</td>
 <td>Nawder Loswin</td>
+</tr>
+<tr>
+<td>Last reviewed</td>
+<td>2026-12-11</td>
 </tr>
 <tr>
 <td>Audience</td>
@@ -141,114 +177,335 @@
 </tr>
 </tbody>
 </table>
+<h3 id="operational-identity">Operational Identity</h3>
+<p>OpenData provides the canonical data and lineage registry for the OpenLoop Suite.</p>
+<p>Its responsibilities include:</p>
+<ul>
+<li>Artifact ingestion.</li>
+<li>Schema validation.</li>
+<li>Evidence indexing.</li>
+<li>Provenance preservation.</li>
+<li>Operational lineage.</li>
+<li>Steward annotations.</li>
+<li>Schema-change propagation.</li>
+<li>Historical record integrity.</li>
+<li>Canonical loop closure.</li>
+</ul>
+<p>OpenData is the sixth and terminal module in the operational pipeline.</p>
+<p>An operation is not considered closed until its required lineage note has been successfully indexed.</p>
+<h3 id="declared-coherence-floor">Declared Coherence Floor</h3>
+<p>OpenData retains its declared operational coherence floor of <code>0.82</code>.</p>
+<p>This is the second-highest declared floor among the six canonical modules.</p>
+<p>The value is a framework design threshold, not an empirically calibrated measure of data integrity.</p>
+<p>Operations below the applicable floor require OpenRisk governance handling.</p>
+<h3 id="supporting-observation">Supporting Observation</h3>
+<p>Observe may produce historical baselines, drift measurements, functional-continuity assessments, and AACCC observation traces.</p>
+<p>OpenData provides the canonical process for validating, indexing, and preserving eligible evidence.</p>
+<p><strong>Observation continuity and canonical lineage closure are complementary responsibilities.</strong></p>
 <hr>
 <h2 id="2-architecture">2 · Architecture</h2>
-<p>OpenData is the data surface and lineage registry. It is the terminal step of every open loop: the loop is not closed until OpenData indexes the lineage note. It also maintains the schema registry and validates all data artifacts before indexing.</p>
+<p>OpenData provides the evidence and lineage plane of the OpenLoop Suite.</p>
+<p>Its canonical pipeline position is:</p>
+<ol>
+<li>OpenIAM: Identity and access verification.</li>
+<li>OpenRisk: Risk classification and governance.</li>
+<li>OpenGeo: Spatial and temporal grounding.</li>
+<li>OpenLLM: Semantic normalization.</li>
+<li>OpenGPU: Execution.</li>
+<li>OpenData: Evidence indexing and lineage closure.</li>
+</ol>
+<p>OpenData preserves operational evidence without assuming the responsibilities of the preceding modules.</p>
 <h3 id="21-signature-plane">2.1 Signature Plane</h3>
 <pre><code class="language-yaml">signature:
   module: openloop/Data
-  dimension_vector: [semantic, provenance, temporal]
+  dimension_vector:
+    - semantic
+    - provenance
+    - temporal
   regime: registry
   coherence_threshold: 0.82
-  operator_affinity: [INGEST, VALIDATE, INDEX, PROPAGATE, ANNOTATE]
-  rings: [Meaning, Trust, Motion]
+  operator_affinity:
+    - INGEST
+    - VALIDATE
+    - INDEX
+    - PROPAGATE
+    - ANNOTATE
+  rings:
+    - Meaning
+    - Trust
+    - Motion
   terminal: true
+  append_only: true
 </code></pre>
+<p>The signature preserves OpenData's canonical identity, operator affinities, and ring relationships.</p>
 <h3 id="22-metadata-plane">2.2 Metadata Plane</h3>
 <pre><code class="language-yaml">metadata:
-  title: &quot;OpenData — Data Surface &amp; Lineage Registry Surface&quot;
+  title: &quot;OpenData — Data Surface &amp; Lineage Registry&quot;
   category: openloop
   domain: Data
-  version: 1.0.0
+  version: 1.1.0
   status: active
+  classification: canonical-pipeline
+  pipeline_step: 6
   drift_surface: true
   lineage_hooks: true
-  last_reviewed: &quot;2026-09-27&quot;
-  canonical_url: &quot;https://docs.triadicframeworks.org/docs/openloop/Data&quot;
+  last_reviewed: &quot;2026-12-11&quot;
+  canonical_url: &quot;https://docs.triadicframeworks.org/openloop/Data&quot;
 </code></pre>
 <h3 id="23-lineage-note-schema">2.3 Lineage Note Schema</h3>
-<p>Every loop closure produces a lineage note conforming to this schema:</p>
+<p>Every canonical loop closure requires a lineage note conforming to the applicable registered schema.</p>
+<p>The original lineage-note contract remains at version <code>1.0.0</code>.</p>
 <pre><code class="language-yaml">lineage_note:
   schema_version: 1.0.0
+
   fields:
-    - note_id:          &quot;string  — unique note identifier, e.g. lineage/LLM/2026-09-26-001&quot;
-    - module:           &quot;string  — source module ID&quot;
-    - event_type:       &quot;enum    — [drift_event, operator_application, loop_closure, legacy_stamp]&quot;
-    - timestamp:        &quot;ISO 8601 — when the event occurred&quot;
-    - operator_applied: &quot;string  — canonical operator grammar executed&quot;
-    - coherence_before: &quot;float   — coherence score prior to operator&quot;
-    - coherence_after:  &quot;float   — coherence score after operator&quot;
-    - resolution:       &quot;enum    — [resolved, gated, escalated, pending, failed]&quot;
-    - indexed_by:       &quot;string  — always openloop/Data&quot;
-    - indexed_at:       &quot;ISO 8601 — when OpenData indexed the note&quot;
-    - notes:            &quot;string  — freeform steward annotation&quot;
+    - note_id: &quot;string — unique lineage identifier&quot;
+    - module: &quot;string — source module ID&quot;
+    - event_type: &quot;enum — [drift_event, operator_application, loop_closure, legacy_stamp]&quot;
+    - timestamp: &quot;ISO 8601 — event timestamp&quot;
+    - operator_applied: &quot;string — canonical operator expression&quot;
+    - coherence_before: &quot;float — prior coherence measurement&quot;
+    - coherence_after: &quot;float — subsequent coherence measurement&quot;
+    - resolution: &quot;enum — [resolved, gated, escalated, pending, failed]&quot;
+    - indexed_by: &quot;string — openloop/Data&quot;
+    - indexed_at: &quot;ISO 8601 — indexing timestamp&quot;
+    - notes: &quot;string — steward annotation&quot;
 </code></pre>
+<p>The schema version is unchanged.</p>
+<p>The following sections describe additional evidence and governance relationships without silently introducing new required fields into the existing schema.</p>
 <h3 id="24-schema-registry">2.4 Schema Registry</h3>
-<p>The schema registry tracks all declared data schemas across the suite. Each entry is versioned and validated before any payload is accepted.</p>
+<p>OpenData maintains the declared schema registry.</p>
 <pre><code class="language-yaml">schema_registry:
   schema_version: 1.0.0
+
   entries:
     - schema_id: &quot;lineage_note/1.0.0&quot;
       path: &quot;schemas/lineage_note.schema.yaml&quot;
       status: active
+
     - schema_id: &quot;coordinate_anchor/1.0.0&quot;
       path: &quot;schemas/coordinate_anchor.schema.yaml&quot;
       status: active
+
     - schema_id: &quot;principal_registry/1.0.0&quot;
       path: &quot;schemas/principal_registry.schema.yaml&quot;
       status: active
+
     - schema_id: &quot;drift_event/1.0.0&quot;
       path: &quot;schemas/drift_event.schema.json&quot;
       status: active
 </code></pre>
+<p>These are declared schema references.</p>
+<p>Their operational availability and implementation conformance must be verified separately.</p>
 <h3 id="25-lineage-store-structure">2.5 Lineage Store Structure</h3>
-<pre><code>lineage/
+<p>The canonical lineage convention remains organized by operational module.</p>
+<pre><code class="language-text">lineage/
 ├── LLM/
-│   └── 2026-09-26-001.md    ← LLM→IAM ALIGN drift event (see §9 in LLM.md)
+│   └── 2026-09-26-001.md
 ├── IAM/
-│   └── 2026-09-26-001.md    ← IDENTITY_DRIFT ESCALATE resolution
+│   └── 2026-09-26-001.md
 ├── Risk/
-│   └── 2026-09-26-001.md    ← REGIME_DRIFT GATE event
+│   └── 2026-09-26-001.md
 ├── Geo/
-│   └── 2026-09-26-001.md    ← TEMPORAL_DRIFT OFFSET resolution
+│   └── 2026-09-26-001.md
 ├── GPU/
-│   └── 2026-09-26-001.md    ← THROUGHPUT_DRIFT FLUSH event
+│   └── 2026-09-26-001.md
 └── Data/
-    └── 2026-09-26-001.md    ← Legacy stamp — openloop v1.0.0 suite indexed
+    └── 2026-09-26-001.md
 </code></pre>
+<p>This represents the declared lineage organization and historical example references.</p>
+<p>A referenced path does not independently establish that a record has been indexed.</p>
+<h3 id="26-evidence-versus-lineage">2.6 Evidence Versus Lineage</h3>
+<p>OpenData distinguishes three related concepts.</p>
+<p><strong>Evidence</strong></p>
+<p>Information supporting an observation, interpretation, or operational decision.</p>
+<p><strong>Observation record</strong></p>
+<p>A structured description of a condition, its measurements, uncertainty, and interpretation.</p>
+<p><strong>Canonical lineage record</strong></p>
+<p>An indexed record documenting the relevant operational event and its relationship to preceding operations.</p>
+<p>These concepts are related but not interchangeable.</p>
+<p>An observation may exist before canonical indexing.</p>
+<p>A lineage note may reference evidence without reproducing every source artifact.</p>
+<p>A successful indexing operation must preserve enough information to reconstruct the applicable operational relationship.</p>
+<h3 id="27-lineage-closure">2.7 Lineage Closure</h3>
+<p>The canonical closure requirement is:</p>
+<p><code>INDEX(lineage_note, module)</code></p>
+<p>Successful closure requires:</p>
+<ol>
+<li>A valid lineage note.</li>
+<li>Applicable schema conformance.</li>
+<li>Required provenance information.</li>
+<li>Authorized indexing.</li>
+<li>A successful indexing result.</li>
+<li>A persistent record reference.</li>
+</ol>
+<p>Writing a local Markdown file does not independently establish canonical loop closure.</p>
+<h3 id="28-observation-continuity">2.8 Observation Continuity</h3>
+<p>Observe may maintain relationships between successive observations.</p>
+<p>For example:</p>
+<ul>
+<li>Initial baseline.</li>
+<li>First detected drift.</li>
+<li>Continued observation.</li>
+<li>Revised interpretation.</li>
+<li>Resolved condition.</li>
+</ul>
+<p>OpenData may preserve those records and their relationships through its canonical indexing process.</p>
+<p>The original observation should remain distinguishable from later interpretations.</p>
+<h3 id="foundational-distinction">Foundational Distinction</h3>
+<blockquote>
+<p>An observation may change its interpretation.</p>
+<p>Its historical evidence should remain inspectable.</p>
+<p>Canonical lineage preserves the relationship between what was known, what was concluded, and what happened next.</p>
+</blockquote>
 <hr>
 <h2 id="3-canonical-metadata">3 · Canonical Metadata</h2>
+<p>The following metadata describes the OpenData canonical surface.</p>
 <pre><code class="language-html">&lt;!-- OpenData canonical head block --&gt;
-&lt;meta name=&quot;ai.module&quot;           content=&quot;openloop/Data&quot; /&gt;
-&lt;meta name=&quot;ai.version&quot;          content=&quot;1.0.0&quot; /&gt;
-&lt;meta name=&quot;ai.purpose&quot;          content=&quot;Data surface and lineage registry open-aperture surface. Terminal step of every open loop.&quot; /&gt;
-&lt;meta name=&quot;ai.module.name&quot;      content=&quot;OpenData&quot; /&gt;
-&lt;meta name=&quot;ai.module.summary&quot;   content=&quot;Ingests, validates, and indexes all lineage notes. Maintains schema registry. Every open loop closes here. Coherence floor 0.82.&quot; /&gt;
-&lt;meta name=&quot;ai.module.category&quot;  content=&quot;openloop&quot; /&gt;
-&lt;meta name=&quot;ai.audience&quot;         content=&quot;AI agents, framework operators, data stewards, lineage auditors&quot; /&gt;
-&lt;meta name=&quot;ai.canonical_url&quot;    content=&quot;https://docs.triadicframeworks.org/docs/openloop/Data&quot; /&gt;
-&lt;meta name=&quot;citation_author&quot;     content=&quot;Nawder Loswin&quot; /&gt;
-&lt;meta name=&quot;citation_publication_date&quot; content=&quot;2025&quot; /&gt;
-&lt;meta name=&quot;DC.type&quot;             content=&quot;Text&quot; /&gt;
-&lt;meta name=&quot;DC.format&quot;           content=&quot;text/html&quot; /&gt;
-&lt;meta name=&quot;ai.license&quot;          content=&quot;Open educational use permitted&quot; /&gt;
+
+&lt;meta name=&quot;ai.module&quot;
+      content=&quot;openloop/Data&quot; /&gt;
+
+&lt;meta name=&quot;ai.version&quot;
+      content=&quot;1.1.0&quot; /&gt;
+
+&lt;meta name=&quot;ai.purpose&quot;
+      content=&quot;Canonical data validation, evidence indexing, and operational lineage closure within the OpenLoop Suite.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.name&quot;
+      content=&quot;OpenData&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.summary&quot;
+      content=&quot;Provides artifact ingestion, schema validation, append-only lineage indexing, steward annotations, and canonical loop closure. Declared coherence floor: 0.82.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.category&quot;
+      content=&quot;openloop&quot; /&gt;
+
+&lt;meta name=&quot;ai.audience&quot;
+      content=&quot;AI agents, framework operators, data stewards, lineage auditors&quot; /&gt;
+
+&lt;meta name=&quot;ai.canonical_url&quot;
+      content=&quot;https://docs.triadicframeworks.org/openloop/Data&quot; /&gt;
+
+&lt;meta name=&quot;citation_author&quot;
+      content=&quot;Nawder Loswin&quot; /&gt;
+
+&lt;meta name=&quot;citation_publication_date&quot;
+      content=&quot;2025&quot; /&gt;
+
+&lt;meta name=&quot;DC.type&quot;
+      content=&quot;Text&quot; /&gt;
+
+&lt;meta name=&quot;DC.format&quot;
+      content=&quot;text/html&quot; /&gt;
+
+&lt;meta name=&quot;ai.license&quot;
+      content=&quot;Open educational use permitted&quot; /&gt;
 </code></pre>
+<h3 id="canonical-url-policy">Canonical URL Policy</h3>
+<p>Repository source:</p>
+<p><code>docs/openloop/Data.md</code></p>
+<p>Declared public route:</p>
+<p><code>/openloop/Data</code></p>
+<p>The repository's <code>docs/</code> directory maps to the public webroot.</p>
+<p>Repository paths and public routes must remain distinguishable.</p>
 <hr>
 <h2 id="4-governance">4 · Governance</h2>
 <h3 id="41-ownership">4.1 Ownership</h3>
-<p>OpenData is governed by the TriadicFrameworks canon steward. The lineage store is append-only: notes are never deleted, only superseded by new notes with <code>supersedes</code> references.</p>
+<p>OpenData is governed by the TriadicFrameworks canon steward.</p>
+<p>Its responsibilities include preserving the integrity, provenance, and inspectability of canonical operational records.</p>
 <h3 id="42-change-protocol">4.2 Change Protocol</h3>
+<p>Changes affecting lineage or schema contracts require governance review.</p>
+<p>The established process is:</p>
 <ol>
-<li>Schema changes require a MAJOR version increment.</li>
-<li>A new schema version is announced via a lineage note before the old version is deprecated.</li>
-<li>All existing notes remain valid under the schema version they were written against.</li>
+<li>Identify the proposed change.</li>
+<li>Document the existing schema or lineage behavior.</li>
+<li>Describe the proposed modification.</li>
+<li>Evaluate compatibility with existing records.</li>
+<li>Identify affected sibling modules.</li>
+<li>Record the change rationale.</li>
+<li>Update applicable schema and registry declarations.</li>
+<li>Complete the required lineage indexing process.</li>
 </ol>
+<p>Existing indexed records remain associated with the schema versions under which they were created.</p>
 <h3 id="43-append-only-guarantee">4.3 Append-Only Guarantee</h3>
-<p>The lineage store is the canonical record of all suite operations. Notes are never mutated after indexing. Corrections are new notes with a <code>corrects</code> field referencing the prior note ID.</p>
-<h3 id="44-versioning">4.4 Versioning</h3>
-<p><code>MAJOR.MINOR.PATCH</code>. Schema field additions are MINOR; field removals or type changes are MAJOR.</p>
+<p>The declared lineage policy is append-only.</p>
+<p>Once indexed, a record must not be silently overwritten or deleted.</p>
+<p>Corrections should be represented by subsequent records referencing the original.</p>
+<p>Possible relationships include:</p>
+<ul>
+<li><code>corrects</code></li>
+<li><code>supersedes</code></li>
+<li><code>references</code></li>
+<li><code>derived_from</code></li>
+</ul>
+<p>These relationship labels describe the proposed lineage model.</p>
+<p>They are not automatically new required fields in lineage-note schema version <code>1.0.0</code>.</p>
+<p>Formal adoption requires schema compatibility review.</p>
+<h3 id="44-annotation-integrity">4.4 Annotation Integrity</h3>
+<p>The ANNOTATE operator must preserve append-only behavior.</p>
+<p>An annotation should be stored as a new associated record or another explicitly supported append-only representation.</p>
+<p>It must not silently modify an already indexed note.</p>
+<p>The annotation should identify:</p>
+<ul>
+<li>Original note.</li>
+<li>Reviewing role.</li>
+<li>Annotation content.</li>
+<li>Annotation timestamp.</li>
+<li>Relevant evidence.</li>
+<li>Relationship to the original record.</li>
+</ul>
+<h3 id="45-versioning">4.5 Versioning</h3>
+<p>OpenData follows:</p>
+<p><code>MAJOR.MINOR.PATCH</code></p>
+<ul>
+<li><strong>MAJOR:</strong> Breaking schema or lineage-contract changes.</li>
+<li><strong>MINOR:</strong> Backward-compatible extensions.</li>
+<li><strong>PATCH:</strong> Corrections without operational contract changes.</li>
+</ul>
+<p>Version <code>1.1.0</code> introduces supporting-observation documentation and clarifies lineage governance.</p>
+<p>The existing lineage-note schema remains at version <code>1.0.0</code>.</p>
+<h3 id="46-schema-compatibility">4.6 Schema Compatibility</h3>
+<p>Schema changes must distinguish:</p>
+<ul>
+<li>Optional additive fields.</li>
+<li>New required fields.</li>
+<li>Field removals.</li>
+<li>Type changes.</li>
+<li>Semantic changes.</li>
+<li>Migration requirements.</li>
+</ul>
+<p>Backward-compatible additions may qualify as MINOR changes.</p>
+<p>Breaking changes require MAJOR review.</p>
+<h3 id="47-evidence-access-and-retention">4.7 Evidence Access and Retention</h3>
+<p>Append-only lineage does not imply unrestricted access or unlimited retention.</p>
+<p>Evidence governance must account for:</p>
+<ul>
+<li>Access authorization.</li>
+<li>Sensitive information.</li>
+<li>Privacy requirements.</li>
+<li>Applicable retention obligations.</li>
+<li>Correction procedures.</li>
+<li>Audit requirements.</li>
+<li>Authorized disposition processes.</li>
+</ul>
+<p>Where legal or security obligations require restricted access, removal, or other handling, the implementation must reconcile those requirements with its declared lineage policy.</p>
+<h3 id="48-supporting-capability-governance">4.8 Supporting Capability Governance</h3>
+<p>Observe does not receive:</p>
+<ul>
+<li>Canonical INDEX authority.</li>
+<li>Independent schema-validation authority.</li>
+<li>Canonical lineage-closure authority.</li>
+<li>A pipeline position.</li>
+<li>An inherited numerical coherence floor.</li>
+</ul>
+<p>Observe-generated evidence may be submitted to OpenData through an authorized process.</p>
+<h3 id="49-consequential-systems">4.9 Consequential Systems</h3>
+<p>Evidence preservation may support consequential systems, including research, healthcare, and infrastructure operations.</p>
+<p>In these environments, the OpenData framework does not replace applicable professional, safety, security, or regulatory requirements.</p>
 <hr>
 <h2 id="5-operators">5 · Operators</h2>
+<p>OpenData retains its five canonical operators.</p>
 <table>
 <thead>
 <tr>
@@ -261,73 +518,381 @@
 <tr>
 <td>INGEST</td>
 <td><code>INGEST(artifact, schema_id)</code></td>
-<td>Accept an artifact and validate it against a registered schema</td>
+<td>Accept an artifact for schema-governed processing</td>
 </tr>
 <tr>
 <td>VALIDATE</td>
 <td><code>VALIDATE(artifact, schema_id)</code></td>
-<td>Check artifact conformance without committing to the registry</td>
+<td>Evaluate conformance without committing</td>
 </tr>
 <tr>
 <td>INDEX</td>
 <td><code>INDEX(lineage_note, module)</code></td>
-<td>Write a validated lineage note to the lineage store — closes the loop</td>
+<td>Index a validated lineage record and close the loop</td>
 </tr>
 <tr>
 <td>PROPAGATE</td>
 <td><code>PROPAGATE(schema_update, sibling_modules)</code></td>
-<td>Broadcast schema change notifications downstream</td>
+<td>Communicate schema changes</td>
 </tr>
 <tr>
 <td>ANNOTATE</td>
 <td><code>ANNOTATE(note_id, steward_text)</code></td>
-<td>Append a steward annotation to an existing indexed note</td>
+<td>Associate a steward annotation with an indexed note</td>
 </tr>
 </tbody>
 </table>
+<h3 id="51-ingest">5.1 INGEST</h3>
+<p>INGEST accepts an artifact for processing under the applicable schema requirements.</p>
+<p>The artifact should retain its source and provenance context.</p>
+<p>Ingestion alone does not establish successful validation or indexing.</p>
+<h3 id="52-validate">5.2 VALIDATE</h3>
+<p>VALIDATE evaluates whether an artifact conforms to the applicable registered schema.</p>
+<p>Possible outcomes include:</p>
+<ul>
+<li>Valid.</li>
+<li>Invalid.</li>
+<li>Missing required information.</li>
+<li>Unsupported schema version.</li>
+<li>Insufficient evidence for validation.</li>
+</ul>
+<p>Validation should identify the specific requirement that failed.</p>
+<h3 id="53-index">5.3 INDEX</h3>
+<p>INDEX commits an eligible lineage note to the canonical record.</p>
+<p>Successful indexing should preserve:</p>
+<ul>
+<li>Unique note identity.</li>
+<li>Source module.</li>
+<li>Relevant event.</li>
+<li>Applied operator.</li>
+<li>Resolution state.</li>
+<li>Indexing timestamp.</li>
+<li>Provenance context.</li>
+</ul>
+<p>INDEX is the terminal canonical operation.</p>
+<h3 id="54-propagate">5.4 PROPAGATE</h3>
+<p>PROPAGATE communicates schema changes to relevant sibling modules.</p>
+<p>Schema propagation does not independently establish that every consumer has adopted the new version.</p>
+<p>Compatibility and acknowledgment should be verified separately.</p>
+<h3 id="55-annotate">5.5 ANNOTATE</h3>
+<p>ANNOTATE associates additional steward information with an existing indexed note.</p>
+<p>The original note must remain unchanged.</p>
+<p>A new annotation record should preserve the relationship to the original.</p>
+<h3 id="56-operator-composition-example">5.6 Operator Composition Example</h3>
+<pre><code class="language-text">INGEST(artifact, schema_id)
+  → artifact accepted for processing
+
+VALIDATE(artifact, schema_id)
+  → schema requirements evaluated
+
+INDEX(lineage_note, module)
+  → validated note indexed
+  → canonical loop closed
+
+ANNOTATE(note_id, steward_text)
+  → new associated annotation record
+  → original note preserved
+
+PROPAGATE(schema_update, sibling_modules)
+  → schema change communicated when applicable
+</code></pre>
+<p>This sequence is illustrative.</p>
+<p>Not every operation requires annotation or schema propagation.</p>
+<h3 id="57-observe-boundary">5.7 Observe Boundary</h3>
+<p>Observe may produce evidence records suitable for submission to OpenData.</p>
+<p>It does not independently execute canonical indexing.</p>
+<p>No new OpenData operators are introduced by Observe.</p>
 <hr>
 <h2 id="6-the-open-loop">6 · The Open Loop</h2>
-<pre><code>┌─────────────────────────────────────────────────────────────┐
-│                 Open Loop — OpenData Surface                │
-│                                                             │
-│  1. READ SIGNATURE                                          │
-│     Confirm dimension_vector [semantic, provenance,         │
-│     temporal], coherence_threshold 0.82, terminal: true.   │
-│                                                             │
-│  2. SCAN SIBLING METADATA                                   │
-│     Collect pending lineage notes from all Open* modules.   │
-│     Validate each against schema registry.                  │
-│                                                             │
-│  3. CLASSIFY DRIFT                                          │
-│       • SCHEMA_DRIFT    — artifact fails schema validation  │
-│       • PROVENANCE_DRIFT — lineage chain has gaps           │
-│       • TEMPORAL_DRIFT  — note timestamp out of sequence    │
-│       • COHERENCE_DRIFT — threshold crossing                │
-│                                                             │
-│  4. APPLY OPERATOR                                          │
-│     INGEST → VALIDATE → INDEX (closes the loop)            │
-│     ANNOTATE (if steward note needed)                       │
-│     PROPAGATE (if schema update)                            │
-│                                                             │
-│  5. WRITE LINEAGE                                           │
-│     INDEX is itself the lineage write.                      │
-│     The Data module's own loop closure is the               │
-│     suite-level confirmation that a cycle is complete.      │
-└─────────────────────────────────────────────────────────────┘
+<p>OpenData participates in the established five-step operational loop.</p>
+<h3 id="step-1-read-signature">Step 1: READ SIGNATURE</h3>
+<p>Confirm:</p>
+<pre><code class="language-yaml">module: openloop/Data
+dimension_vector: [semantic, provenance, temporal]
+coherence_threshold: 0.82
+regime: registry
+terminal: true
 </code></pre>
+<h3 id="step-2-scan-sibling-meta">Step 2: SCAN SIBLING META</h3>
+<p>Collect relevant operational metadata and pending lineage records.</p>
+<p>Evaluate:</p>
+<ul>
+<li>Source-module identity.</li>
+<li>Applicable schema version.</li>
+<li>Event references.</li>
+<li>Operator records.</li>
+<li>Provenance.</li>
+<li>Temporal consistency.</li>
+<li>Declared coherence requirements.</li>
+<li>Resolution status.</li>
+</ul>
+<p>Supporting observation records may contribute evidence.</p>
+<p>They do not replace canonical lineage requirements.</p>
+<h3 id="step-3-classify-drift">Step 3: CLASSIFY DRIFT</h3>
+<p>Relevant data and lineage conditions include:</p>
+<table>
+<thead>
+<tr>
+<th>Drift Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCHEMA_DRIFT</td>
+<td>Artifact does not conform to the applicable schema</td>
+</tr>
+<tr>
+<td>PROVENANCE_DRIFT</td>
+<td>Required source or lineage relationships are missing</td>
+</tr>
+<tr>
+<td>TEMPORAL_DRIFT</td>
+<td>Event or indexing timestamps are inconsistent</td>
+</tr>
+<tr>
+<td>COHERENCE_DRIFT</td>
+<td>Declared coherence requirement not satisfied</td>
+</tr>
+</tbody>
+</table>
+<p>OpenRisk retains canonical risk-classification authority.</p>
+<p>OpenData identifies data-integrity conditions relevant to that process.</p>
+<h3 id="step-4-apply-operator">Step 4: APPLY OPERATOR</h3>
+<p>Select the appropriate canonical operation.</p>
+<pre><code class="language-text">INGEST
+  → accept artifact
+
+VALIDATE
+  → evaluate schema conformance
+
+INDEX
+  → commit eligible lineage note
+
+ANNOTATE
+  → associate steward context when required
+
+PROPAGATE
+  → communicate schema changes when required
+</code></pre>
+<p>Invalid artifacts must not be treated as successfully indexed lineage records.</p>
+<h3 id="step-5-write-lineage">Step 5: WRITE LINEAGE</h3>
+<p>For OpenData, the INDEX operation is the canonical lineage write.</p>
+<p>The resulting indexed record provides the terminal confirmation of the operational cycle.</p>
+<p>The process should avoid recursively requiring an additional independent INDEX operation for every indexing event.</p>
+<h3 id="loop-closure-condition">Loop Closure Condition</h3>
+<p>A canonical operation is closed when:</p>
+<ol>
+<li>Required evidence is available.</li>
+<li>The applicable lineage note is valid.</li>
+<li>Indexing is authorized.</li>
+<li>INDEX succeeds.</li>
+<li>The resulting record can be referenced.</li>
+</ol>
+<h3 id="observation-and-lineage-separation">Observation and Lineage Separation</h3>
+<p>Observe may create an observation record.</p>
+<p>OpenData validates and indexes eligible operational evidence.</p>
+<p>A local observation file is not automatically a canonical lineage note.</p>
+<blockquote>
+<p>Observation preserves what was seen.</p>
+<p>Validation evaluates the record.</p>
+<p>Indexing establishes canonical lineage.</p>
+<p>Continuity keeps later interpretations connected to the original evidence.</p>
+</blockquote>
 <hr>
 <h2 id="7-the-three-rings">7 · The Three Rings</h2>
-<h3 id="ring-1-meaning-primary">Ring 1 · Meaning (primary)</h3>
-<p>OpenData is the Meaning-ring terminal. Indexing a lineage note is the act of making a suite operation semantically permanent — it exists in the record and can be audited, cited, or superseded.</p>
-<p><em>OpenData Meaning markers:</em> note indexed, schema_id confirmed, coherence ≥ 0.82.</p>
+<h3 id="ring-1-meaning-primary">Ring 1 · Meaning (Primary)</h3>
+<p>OpenData is the canonical Meaning-ring terminal.</p>
+<p>It preserves the evidence needed to interpret and reconstruct operational events.</p>
+<p><strong>Meaning markers:</strong></p>
+<ul>
+<li>Note indexed.</li>
+<li>Applicable schema identified.</li>
+<li>Provenance recorded.</li>
+<li>Resolution state documented.</li>
+<li>Declared coherence requirements evaluated.</li>
+</ul>
 <h3 id="ring-2-trust">Ring 2 · Trust</h3>
-<p>The append-only lineage store is a Trust artifact. Its integrity guarantees that the record of all operations is unmodified.</p>
-<p><em>OpenData Trust markers:</em> note_id immutable after INDEX, no deletions in store.</p>
+<p>OpenData supports Trust through record integrity and provenance.</p>
+<p>Its append-only policy is intended to prevent silent alteration of indexed history.</p>
+<p><strong>Trust markers:</strong></p>
+<ul>
+<li>Unique note identity.</li>
+<li>Immutable indexed content.</li>
+<li>Authorized access.</li>
+<li>Traceable corrections.</li>
+<li>Preserved source relationships.</li>
+</ul>
+<p>A declared append-only policy is not by itself proof that a deployed storage system enforces immutability.</p>
 <h3 id="ring-3-motion">Ring 3 · Motion</h3>
-<p>PROPAGATE carries schema updates back through the Motion ring, ensuring sibling modules remain schema-compatible.</p>
-<p><em>OpenData Motion markers:</em> PROPAGATE dispatched on schema change, sibling modules acknowledge.</p>
+<p>OpenData contributes to Motion through schema propagation and operational record exchange.</p>
+<p><strong>Motion markers:</strong></p>
+<ul>
+<li>Schema updates communicated.</li>
+<li>Relevant consumers identified.</li>
+<li>Compatibility requirements documented.</li>
+<li>Required acknowledgments preserved.</li>
+</ul>
+<p>OpenData does not replace the execution responsibilities of OpenGPU.</p>
+<h3 id="71-observe-integration-evidence-and-continuity">7.1 Observe Integration: Evidence and Continuity</h3>
+<p>Observe is a cross-cutting supporting capability within the OpenLoop Suite.</p>
+<p>Its purpose is to identify changing conditions and preserve inspectable observations.</p>
+<p>OpenData provides the canonical evidence and lineage process.</p>
+<h4 id="observational-evidence">Observational Evidence</h4>
+<p>Potential Observe inputs include:</p>
+<ul>
+<li>Historical baselines.</li>
+<li>Current measurements.</li>
+<li>Behavioral drift metrics.</li>
+<li>Functional-continuity assessments.</li>
+<li>Statistical comparisons.</li>
+<li>Evidence-quality statements.</li>
+<li>Alternative explanations.</li>
+<li>Falsification conditions.</li>
+<li>Longitudinal review records.</li>
+</ul>
+<p>These are proposed evidence inputs.</p>
+<p>They do not imply that live Observe-to-Data integration has been implemented.</p>
+<h4 id="aaccc-relationship">AACCC Relationship</h4>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>OpenData Evidence Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>Preserve source observations and measurement context</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Retain evidence supporting functional comparisons</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Validate consistency and applicable data contracts</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Index reproducible evidence and interpretation references</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Preserve relationships between historical and revised conclusions</td>
+</tr>
+</tbody>
+</table>
+<h4 id="graduated-operating-levels">Graduated Operating Levels</h4>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Evidence Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Preserve basic observation context</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Support consistency evaluation</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Preserve inspectable evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Maintain longitudinal evidence relationships</td>
+</tr>
+</tbody>
+</table>
+<p>The required depth should reflect the consequences and evidence requirements of the operation.</p>
+<h3 id="72-observation-continuity-versus-lineage-closure">7.2 Observation Continuity Versus Lineage Closure</h3>
+<p>This distinction is central to the Observe integration.</p>
+<p><strong>Observe Continuity</strong></p>
+<p>Evaluates whether an observation or interpretation remains supported as conditions change.</p>
+<p><strong>OpenData Lineage</strong></p>
+<p>Preserves the indexed evidence and operational relationships required to reconstruct that history.</p>
+<p>An observation may be revised without invalidating the historical fact that it was originally recorded.</p>
+<p>A canonical lineage record should preserve both the original observation and the later revision.</p>
+<h3 id="73-proposed-observation-lineage">7.3 Proposed Observation Lineage</h3>
+<p>Consider the synthetic Account-X example.</p>
+<pre><code class="language-text">OBS-X-001
+  Historical baseline
+
+OBS-X-002
+  Initial cadence drift
+  References OBS-X-001
+
+OBS-X-003
+  Continued observation
+  References OBS-X-002
+
+OBS-X-004
+  Return toward baseline
+  References OBS-X-003
+
+OBS-X-005
+  Final review
+  References OBS-X-001 through OBS-X-004
+</code></pre>
+<p>These identifiers are educational examples.</p>
+<p>They do not represent confirmed OpenData records.</p>
+<h3 id="74-revision-accountability">7.4 Revision Accountability</h3>
+<p>When new evidence changes an interpretation, the record should preserve:</p>
+<ul>
+<li>Previous interpretation.</li>
+<li>New evidence.</li>
+<li>Revised interpretation.</li>
+<li>Reason for revision.</li>
+<li>Reviewing role.</li>
+<li>Review timestamp.</li>
+<li>Related record identifiers.</li>
+</ul>
+<p>The original evidence should not be silently overwritten.</p>
+<h3 id="75-falsification-evidence">7.5 Falsification Evidence</h3>
+<p>An observation record may identify evidence that would challenge its interpretation.</p>
+<p>OpenData may preserve that information as part of an eligible evidence artifact.</p>
+<p>Examples include:</p>
+<ul>
+<li>Baseline instability.</li>
+<li>Measurement correction.</li>
+<li>Contradictory observations.</li>
+<li>Functional discontinuity.</li>
+<li>Changed operating conditions.</li>
+</ul>
+<p>Falsification evidence should remain distinguishable from the original observation.</p>
+<h3 id="76-proposed-evidence-flow">7.6 Proposed Evidence Flow</h3>
+<ol>
+<li>Observe records a changing condition.</li>
+<li>Observe produces an inspectable AACCC trace.</li>
+<li>Authorized review determines whether the evidence requires downstream action.</li>
+<li>Applicable canonical modules perform their responsibilities.</li>
+<li>OpenData validates eligible lineage records.</li>
+<li>OpenData indexes the required operational evidence.</li>
+<li>Subsequent observations reference the preserved history.</li>
+</ol>
+<p>These relationships are proposed integration behavior.</p>
+<p>They do not establish completed production integration.</p>
+<h3 id="foundational-principle">Foundational Principle</h3>
+<blockquote>
+<p>Observe preserves the continuity of interpretation.</p>
+<p>OpenData preserves the continuity of evidence and operational lineage.</p>
+<p>Together, they support the ability to reconsider conclusions without erasing history.</p>
+</blockquote>
 <hr>
 <h2 id="8-drift-event-json-example">8 · Drift-Event JSON Example</h2>
+<p>The following example preserves the original OpenData teaching scenario while clarifying schema-validation and annotation behavior.</p>
 <pre><code class="language-json">{
   &quot;drift_event&quot;: {
     &quot;id&quot;: &quot;drift/Data/2026-09-26-001&quot;,
@@ -336,20 +901,85 @@
     &quot;target_module&quot;: &quot;openloop/Data&quot;,
     &quot;drift_type&quot;: &quot;SCHEMA_DRIFT&quot;,
     &quot;severity&quot;: &quot;moderate&quot;,
-    &quot;description&quot;: &quot;GPU lineage note submitted without required 'execution_mode' field. Schema validation failed. VALIDATE returned error. Note corrected by steward and re-submitted.&quot;,
+    &quot;description&quot;: &quot;A GPU lineage submission omitted execution_mode, a required field under the illustrative GPU-specific submission contract. Validation failed. The steward corrected the submission before indexing.&quot;,
     &quot;note_id_attempted&quot;: &quot;lineage/GPU/2026-09-26-001&quot;,
     &quot;schema_id&quot;: &quot;lineage_note/1.0.0&quot;,
-    &quot;missing_fields&quot;: [&quot;execution_mode&quot;],
+    &quot;validation_context&quot;: {
+      &quot;core_schema&quot;: &quot;lineage_note/1.0.0&quot;,
+      &quot;additional_contract&quot;: &quot;illustrative-GPU-execution-requirements&quot;,
+      &quot;missing_fields&quot;: [
+        &quot;execution_mode&quot;
+      ]
+    },
     &quot;coherence_before&quot;: 0.80,
     &quot;coherence_after&quot;: 0.85,
-    &quot;operator_applied&quot;: &quot;VALIDATE(lineage/GPU/2026-09-26-001, lineage_note/1.0.0) → FAIL → ANNOTATE → INGEST → INDEX&quot;,
+    &quot;operator_applied&quot;: &quot;VALIDATE(lineage/GPU/2026-09-26-001, lineage_note/1.0.0) → FAIL → INGEST → VALIDATE → INDEX&quot;,
     &quot;resolution_status&quot;: &quot;resolved&quot;,
     &quot;lineage_ref&quot;: &quot;lineage/Data/2026-09-26-001.md&quot;
   }
 }
 </code></pre>
+<h3 id="schema-interpretation">Schema Interpretation</h3>
+<p>The original example identifies <code>execution_mode</code> as a missing field.</p>
+<p>However, the generic lineage-note schema shown in Section 2.3 does not declare that field.</p>
+<p>The refreshed example therefore distinguishes:</p>
+<p><strong>Core lineage schema</strong></p>
+<p><code>lineage_note/1.0.0</code></p>
+<p><strong>Additional illustrative GPU submission requirement</strong></p>
+<p><code>execution_mode</code></p>
+<p>The additional requirement is not claimed to be part of the existing registered core schema.</p>
+<p>A production implementation would need an explicit, registered validation contract before enforcing it.</p>
+<h3 id="validation-interpretation">Validation Interpretation</h3>
+<p>The initial submission fails its illustrative GPU-specific validation requirement.</p>
+<p>The corrected artifact must be validated again before indexing.</p>
+<p>The failure itself does not create a successfully indexed lineage record.</p>
+<h3 id="annotation-interpretation">Annotation Interpretation</h3>
+<p>The original example included ANNOTATE during correction.</p>
+<p>That could imply modifying a note before it had been indexed.</p>
+<p>The refreshed example separates correction of the uncommitted submission from annotation of an already indexed record.</p>
+<p>If an indexed note later requires correction, the change should be represented by a new associated record.</p>
+<h3 id="coherence-interpretation">Coherence Interpretation</h3>
+<p>The example reports:</p>
+<ul>
+<li>Coherence before: <code>0.80</code></li>
+<li>Coherence after: <code>0.85</code></li>
+<li>OpenData declared floor: <code>0.82</code></li>
+</ul>
+<p>The initial value is below the declared floor.</p>
+<p>The subsequent value exceeds it.</p>
+<p>These are illustrative framework measurements.</p>
+<p>They do not independently establish storage integrity or schema correctness.</p>
+<h3 id="resolution-boundary">Resolution Boundary</h3>
+<p>The example reports a resolved condition.</p>
+<p>For an operational implementation, that status would require:</p>
+<ol>
+<li>Corrected submission.</li>
+<li>Applicable schema validation.</li>
+<li>Required authorization.</li>
+<li>Successful INDEX operation.</li>
+<li>Persistent lineage reference.</li>
+</ol>
+<h3 id="observe-extension">Observe Extension</h3>
+<p>If Observe were integrated into this scenario, it could preserve a longitudinal record of schema-validation failures.</p>
+<p>For example, it might identify:</p>
+<ul>
+<li>Increasing missing-field frequency.</li>
+<li>Recurring provenance gaps.</li>
+<li>Changes in submission quality.</li>
+<li>Repeated timestamp inconsistencies.</li>
+<li>Improvement after a documented correction.</li>
+</ul>
+<p>These observations could support governance review.</p>
+<p>They would not independently authorize INDEX.</p>
+<h3 id="lineage-boundary">Lineage Boundary</h3>
+<p>The example's lineage reference identifies the intended record.</p>
+<p>Its presence does not independently prove that indexing occurred.</p>
+<p>Canonical closure requires successful OpenData indexing.</p>
 <hr>
 <h2 id="9-cross-references">9 · Cross-References</h2>
+<p>OpenData retains its relationships with the other five canonical operational modules.</p>
+<p>Observe is registered separately as a supporting capability.</p>
+<h3 id="canonical-modules">Canonical Modules</h3>
 <table>
 <thead>
 <tr>
@@ -360,28 +990,87 @@
 <tbody>
 <tr>
 <td><code>openloop/IAM</code></td>
-<td>Trust anchor; IAM lineage notes are highest-priority INDEX operations</td>
+<td>Supplies identity and authorization lineage</td>
 </tr>
 <tr>
 <td><code>openloop/Risk</code></td>
-<td>CLASSIFY events produce lineage notes that Data must index</td>
+<td>Supplies classification and governance evidence</td>
 </tr>
 <tr>
 <td><code>openloop/Geo</code></td>
-<td>ANCHOR events produce lineage notes; temporal axis shared</td>
+<td>Supplies spatial and temporal grounding records</td>
 </tr>
 <tr>
 <td><code>openloop/LLM</code></td>
-<td>Primary source of drift-event lineage notes in current suite</td>
+<td>Supplies semantic transformation and alignment evidence</td>
 </tr>
 <tr>
 <td><code>openloop/GPU</code></td>
-<td>Execution lineage is indexed here; FLUSH events produce mandatory notes</td>
+<td>Supplies execution, failure, and workload-resolution records</td>
 </tr>
 </tbody>
 </table>
+<h3 id="supporting-capability">Supporting Capability</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop-observe</code></td>
+<td>May supply AACCC observation traces, baseline comparisons, longitudinal evidence, and interpretation revisions</td>
+</tr>
+</tbody>
+</table>
+<p>Observe does not receive a canonical pipeline position.</p>
+<p>It does not inherit OpenData's coherence floor or indexing authority.</p>
+<h3 id="observe-references">Observe References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/README.md">Observe Overview</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Module Manifest</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/examples/minimal-account-review.md">Minimal Account Review</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/01-baseline-and-drift.md">Exercise 01: Baseline and Drift</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/02-statistical-detection.md">Exercise 02: Statistical Detection</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/03-aaccc-review-trace.md">Exercise 03: AACCC Review Trace</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/templates/observation-log.md">Observation Log Template</a></li>
+</ul>
+<h3 id="openloop-references">OpenLoop References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/README.md">OpenLoop README</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/modules.json">Modules Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/nav.json">Navigation Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/quad.json">Quadrant Map</a></li>
+</ul>
+<h3 id="framework-references">Framework References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
 <hr>
-<p><em>TriadicFrameworks · Open Loop Suite · OpenData · v1.0.0 · Nawder Loswin · 2026</em></p>
+<h2 id="closing-principle">Closing Principle</h2>
+<p>OpenData provides the canonical evidence and lineage registry of the OpenLoop Suite.</p>
+<p>Its responsibility is not merely to store files.</p>
+<p>It must preserve the relationships between operational events, supporting evidence, applied operators, interpretations, corrections, and historical context.</p>
+<p>Observe strengthens this process by making changing conditions visible over time.</p>
+<p>However, an observation record is not automatically a canonical lineage record.</p>
+<p>A valid schema does not automatically establish factual correctness.</p>
+<p>An indexed record does not automatically establish that the original interpretation was correct.</p>
+<p>And an append-only history should not prevent legitimate conclusions from being revised.</p>
+<blockquote>
+<p><strong>Observe the condition.</strong></p>
+<p><strong>Preserve the source evidence.</strong></p>
+<p><strong>Validate the record.</strong></p>
+<p><strong>Index authorized lineage.</strong></p>
+<p><strong>Document corrections without erasing history.</strong></p>
+<p><strong>Revisit interpretations asing responsibilities.</strong></p>
+</blockquote>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · OpenData · v1.1.0</em><br>
+<em>Author: Nawder Loswin · Last reviewed: 2026-12-11</em><br>
+<em>Status: Active</em></p>
   </main>
 </body>
 </html>

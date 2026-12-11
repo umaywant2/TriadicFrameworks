@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/openloop/IAM.md">
-  <title>OpenIAM — TriadicFrameworks Open Loop Surface</title>
+  <title>OpenIAM — TriadicFrameworks OpenLoop Surface</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -93,9 +93,9 @@
 
   <main>
 <p><img width="1194" height="672" alt="openloop_IAM_" src="https://github.com/user-attachments/assets/5e0ab71d-5c0f-4076-8991-e60a7c47047c" /></p>
-<h1 id="openiam-triadicframeworks-open-loop-surface">OpenIAM — TriadicFrameworks Open Loop Surface</h1>
+<h1 id="openiam-triadicframeworks-openloop-surface">OpenIAM — TriadicFrameworks OpenLoop Surface</h1>
 <blockquote>
-<p><strong>Name disambiguation (first 80 words):</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It is not a reference to open-loop control systems in engineering. The prefix <code>Open</code> in <code>OpenIAM</code> signals aperture — the module exposes its signature, operators, drift surface, and lineage hooks to cross-domain inspection. OpenIAM is the Trust-ring anchor for the entire suite. No cross-domain operation proceeds without a VERIFY pass here first.</p>
+<p><strong>Name disambiguation:</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It does not refer to open-loop control systems in engineering. The <code>Open</code> prefix signals aperture: signatures, operators, drift surfaces, and lineage hooks remain available for cross-domain inspection. OpenIAM is the Trust-ring anchor of the six-module operational pipeline. Observe is a supporting capability, not an additional pipeline stage.</p>
 </blockquote>
 <hr>
 <h2 id="1-identity">1 · Identity</h2>
@@ -112,8 +112,24 @@
 <td><code>openloop/IAM</code></td>
 </tr>
 <tr>
+<td>Module name</td>
+<td>OpenIAM</td>
+</tr>
+<tr>
+<td>Suite</td>
+<td>TriadicFrameworks OpenLoop</td>
+</tr>
+<tr>
 <td>Domain</td>
 <td>Identity &amp; Access Management</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Canonical operational module</td>
+</tr>
+<tr>
+<td>Pipeline step</td>
+<td>1</td>
 </tr>
 <tr>
 <td>Ring layer</td>
@@ -121,11 +137,19 @@
 </tr>
 <tr>
 <td>Canonical version</td>
-<td>1.0.0</td>
+<td>1.1.0</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Active</td>
 </tr>
 <tr>
 <td>Coherence floor</td>
-<td>0.85 — declared operational floor; the module will not accept a cross-domain payload without a GATE or ESCALATE from OpenRisk if coherence falls below this value. Highest floor in the suite — a reflection of the Trust-ring anchor role</td>
+<td>0.85</td>
+</tr>
+<tr>
+<td>Principal trust floor</td>
+<td>0.70</td>
 </tr>
 <tr>
 <td>Primary verb</td>
@@ -136,108 +160,292 @@
 <td>Nawder Loswin</td>
 </tr>
 <tr>
+<td>Last reviewed</td>
+<td>2026-12-11</td>
+</tr>
+<tr>
 <td>Audience</td>
 <td>AI agents, framework operators, security architects, identity stewards</td>
 </tr>
 </tbody>
 </table>
+<h3 id="operational-identity">Operational identity</h3>
+<p>OpenIAM establishes identity and access governance for cross-domain operations.</p>
+<p>Its responsibilities include:</p>
+<ul>
+<li>Principal identification.</li>
+<li>Credential verification.</li>
+<li>Access-chain validation.</li>
+<li>Delegation.</li>
+<li>Revocation.</li>
+<li>Escalation.</li>
+<li>Cross-domain signature alignment.</li>
+<li>Identity-related lineage evidence.</li>
+</ul>
+<p>OpenIAM is the canonical Trust-ring anchor.</p>
+<p>A cross-domain operation must satisfy applicable IAM verification requirements before proceeding.</p>
+<h3 id="declared-coherence-floor">Declared coherence floor</h3>
+<p>OpenIAM retains its declared operational coherence floor of <code>0.85</code>.</p>
+<p>This is the highest numerical coherence floor among the six canonical OpenLoop modules.</p>
+<p>The value is a declared design threshold, not an empirically benchmarked security measurement.</p>
+<p>When coherence falls below this floor, the applicable OpenRisk GATE or ESCALATE process is required.</p>
+<h3 id="supporting-observation">Supporting observation</h3>
+<p>Observe may provide behavioral evidence relevant to IAM governance.</p>
+<p>It does not independently verify credentials, authorize access, or revoke privileges.</p>
+<p><strong>Observation supports verification. It does not replace verification.</strong></p>
 <hr>
 <h2 id="2-architecture">2 · Architecture</h2>
-<p>OpenIAM is the identity and access management surface of the TriadicFrameworks Open Loop suite. It is the Trust-ring anchor: every cross-domain operation reads the IAM signature first before any operator is applied.</p>
+<p>OpenIAM is the identity and access management surface of the TriadicFrameworks OpenLoop Suite.</p>
+<p>Its architecture separates:</p>
+<ol>
+<li>Module signature.</li>
+<li>Principal registry.</li>
+<li>Access-chain evaluation.</li>
+<li>Trust and coherence requirements.</li>
+<li>Canonical operator execution.</li>
+<li>Evidence and lineage preservation.</li>
+</ol>
 <h3 id="21-signature-plane">2.1 Signature Plane</h3>
 <pre><code class="language-yaml">signature:
   module: openloop/IAM
   dimension_vector: [identity, access, temporal]
   regime: governance
   coherence_threshold: 0.85
-  operator_affinity: [VERIFY, REVOKE, DELEGATE, ESCALATE, ALIGN]
+  operator_affinity:
+    - VERIFY
+    - REVOKE
+    - DELEGATE
+    - ESCALATE
+    - ALIGN
   rings: [Trust, Motion, Meaning]
   trust_anchor: true
 </code></pre>
+<p>The signature establishes OpenIAM's canonical identity and operational relationships.</p>
+<p>Supporting capabilities do not modify this signature without an explicit governance decision.</p>
 <h3 id="22-metadata-plane">2.2 Metadata Plane</h3>
 <pre><code class="language-yaml">metadata:
   title: &quot;OpenIAM — Identity &amp; Access Management Surface&quot;
   category: openloop
   domain: IAM
-  version: 1.0.0
+  version: 1.1.0
   status: active
+  classification: canonical-pipeline
+  pipeline_step: 1
   drift_surface: true
   lineage_hooks: true
-  last_reviewed: &quot;2026-09-27&quot;
-  canonical_url: &quot;https://docs.triadicframeworks.org/docs/openloop/IAM&quot;
+  last_reviewed: &quot;2026-12-11&quot;
+  canonical_url: &quot;https://docs.triadicframeworks.org/openloop/IAM&quot;
 </code></pre>
 <h3 id="23-principal-registry">2.3 Principal Registry</h3>
-<p>The principal registry is the IAM surface's live claim table. Each entry represents a recognized agent or operator.</p>
+<p>The principal registry defines the structured identity claims used by the IAM surface.</p>
+<p>Each entry represents a recognized principal, agent, or operator.</p>
 <pre><code class="language-yaml">principal_registry:
   schema_version: 1.0.0
+
   fields:
-    - principal_id: &quot;string — unique agent or operator identifier&quot;
-    - trust_score:  &quot;float  — declared trust level [0.0–1.0]&quot;
-    - credential:   &quot;string — current credential reference&quot;
-    - status:       &quot;enum   — [active, suspended, pending, revoked]&quot;
-    - issued_at:    &quot;ISO 8601 timestamp&quot;
-    - reviewed_at:  &quot;ISO 8601 timestamp&quot;
+    - principal_id: &quot;string — unique principal identifier&quot;
+    - trust_score: &quot;float — declared trust level [0.0–1.0]&quot;
+    - credential: &quot;string — credential reference&quot;
+    - status: &quot;enum — [active, suspended, pending, revoked]&quot;
+    - issued_at: &quot;ISO 8601 timestamp&quot;
+    - reviewed_at: &quot;ISO 8601 timestamp&quot;
+
   floor:
     trust_score: 0.70
-    note: &quot;Agents with trust_score &lt; 0.70 are rejected at VERIFY and must ESCALATE to steward.&quot;
+    note: &quot;Principals below the declared floor fail the trust-score gate and require authorized escalation.&quot;
 </code></pre>
+<p>The registry describes the proposed IAM data contract.</p>
+<p>Its presence in this document does not independently establish a live identity service.</p>
+<h4 id="principal-status">Principal status</h4>
+<p>A principal's status must be evaluated separately from its numerical trust score.</p>
+<p>A high trust score does not override:</p>
+<ul>
+<li>Revoked credentials.</li>
+<li>Suspended status.</li>
+<li>Expired authorization.</li>
+<li>Invalid access scope.</li>
+<li>Applicable governance restrictions.</li>
+</ul>
 <h3 id="24-access-chain">2.4 Access Chain</h3>
 <pre><code class="language-yaml">access_chain:
   steps:
+
     - step: 1
       action: READ_SIGNATURE
       gate: &quot;signature.module == openloop/IAM&quot;
+
     - step: 2
       action: CHECK_PRINCIPAL
       gate: &quot;principal.trust_score &gt;= 0.70&quot;
+
     - step: 3
       action: VERIFY_CREDENTIAL
       gate: &quot;credential.status == active&quot;
+
     - step: 4
       action: ISSUE_ACCESS
-      outcome: &quot;principal cleared for cross-domain operation&quot;
+      outcome: &quot;principal cleared for permitted cross-domain operation&quot;
 </code></pre>
+<p>The access chain describes the canonical evaluation sequence.</p>
+<p>Actual authorization also depends on credential validity, principal status, permitted scope, and applicable governance requirements.</p>
+<h3 id="25-trust-and-coherence-evaluation">2.5 Trust and Coherence Evaluation</h3>
+<p>OpenIAM distinguishes principal trust eligibility from module-level coherence.</p>
+<p>These measurements evaluate different conditions.</p>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Declared Floor</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principal trust score</td>
+<td>0.70</td>
+<td>Evaluate principal eligibility</td>
+</tr>
+<tr>
+<td>Module coherence</td>
+<td>0.85</td>
+<td>Evaluate cross-domain coherence</td>
+</tr>
+</tbody>
+</table>
+<h4 id="principal-trust">Principal trust</h4>
+<p>The principal trust score evaluates a declared eligibility condition.</p>
+<p>A score below <code>0.70</code> fails the numerical trust gate.</p>
+<p>The principal must undergo the applicable escalation or review process.</p>
+<h4 id="module-coherence">Module coherence</h4>
+<p>The coherence score evaluates the declared consistency requirements of the operating relationship.</p>
+<p>A value below <code>0.85</code> requires the applicable OpenRisk GATE or ESCALATE handling.</p>
+<h4 id="independent-requirements">Independent requirements</h4>
+<p>A principal may satisfy the trust-score requirement while the operation remains below the module coherence floor.</p>
+<p>Conversely, a coherent operation does not override a failed principal verification.</p>
+<p>Both requirements must be evaluated independently.</p>
+<h4 id="authorization-boundary">Authorization boundary</h4>
+<p>Passing a numerical threshold does not independently establish authorization.</p>
+<p>Authorization requires the applicable identity, credential, scope, and governance checks.</p>
+<blockquote>
+<p>Trust eligibility concerns the principal.</p>
+<p>Coherence concerns the operating relationship.</p>
+<p>Authorization requires the applicable checks to be satisfied.</p>
+</blockquote>
 <hr>
 <h2 id="3-canonical-metadata">3 · Canonical Metadata</h2>
+<p>The following metadata describes the OpenIAM canonical surface.</p>
 <pre><code class="language-html">&lt;!-- OpenIAM canonical head block --&gt;
-&lt;meta name=&quot;ai.module&quot;           content=&quot;openloop/IAM&quot; /&gt;
-&lt;meta name=&quot;ai.version&quot;          content=&quot;1.0.0&quot; /&gt;
-&lt;meta name=&quot;ai.purpose&quot;          content=&quot;Identity and access management open-aperture surface. Trust-ring anchor.&quot; /&gt;
-&lt;meta name=&quot;ai.module.name&quot;      content=&quot;OpenIAM&quot; /&gt;
-&lt;meta name=&quot;ai.module.summary&quot;   content=&quot;Exposes IAM signature, principal registry, access chain, operators, drift surface, and lineage hooks. Highest coherence threshold in suite (0.85).&quot; /&gt;
-&lt;meta name=&quot;ai.module.category&quot;  content=&quot;openloop&quot; /&gt;
-&lt;meta name=&quot;ai.audience&quot;         content=&quot;AI agents, framework operators, security architects&quot; /&gt;
-&lt;meta name=&quot;ai.canonical_url&quot;    content=&quot;https://docs.triadicframeworks.org/docs/openloop/IAM&quot; /&gt;
-&lt;meta name=&quot;citation_author&quot;     content=&quot;Nawder Loswin&quot; /&gt;
-&lt;meta name=&quot;citation_publication_date&quot; content=&quot;2025&quot; /&gt;
-&lt;meta name=&quot;DC.type&quot;             content=&quot;Text&quot; /&gt;
-&lt;meta name=&quot;DC.format&quot;           content=&quot;text/html&quot; /&gt;
-&lt;meta name=&quot;ai.license&quot;          content=&quot;Open educational use permitted&quot; /&gt;
+
+&lt;meta name=&quot;ai.module&quot;
+      content=&quot;openloop/IAM&quot; /&gt;
+
+&lt;meta name=&quot;ai.version&quot;
+      content=&quot;1.1.0&quot; /&gt;
+
+&lt;meta name=&quot;ai.purpose&quot;
+      content=&quot;Identity and access management open-aperture surface. Trust-ring anchor.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.name&quot;
+      content=&quot;OpenIAM&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.summary&quot;
+      content=&quot;Exposes IAM signature, principal registry, access chain, canonical operators, drift surface, and lineage hooks. Declared coherence floor: 0.85.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.category&quot;
+      content=&quot;openloop&quot; /&gt;
+
+&lt;meta name=&quot;ai.audience&quot;
+      content=&quot;AI agents, framework operators, security architects, identity stewards&quot; /&gt;
+
+&lt;meta name=&quot;ai.canonical_url&quot;
+      content=&quot;https://docs.triadicframeworks.org/openloop/IAM&quot; /&gt;
+
+&lt;meta name=&quot;citation_author&quot;
+      content=&quot;Nawder Loswin&quot; /&gt;
+
+&lt;meta name=&quot;citation_publication_date&quot;
+      content=&quot;2025&quot; /&gt;
+
+&lt;meta name=&quot;DC.type&quot;
+      content=&quot;Text&quot; /&gt;
+
+&lt;meta name=&quot;DC.format&quot;
+      content=&quot;text/html&quot; /&gt;
+
+&lt;meta name=&quot;ai.license&quot;
+      content=&quot;Open educational use permitted&quot; /&gt;
 </code></pre>
+<h3 id="canonical-url-policy">Canonical URL policy</h3>
+<p>The repository source path is:</p>
+<p><code>docs/openloop/IAM.md</code></p>
+<p>The declared public route is:</p>
+<p><code>/openloop/IAM</code></p>
+<p>The public webroot maps to the repository's <code>docs/</code> directory.</p>
+<p>Repository paths and public routes must remain distinguishable.</p>
 <hr>
 <h2 id="4-governance">4 · Governance</h2>
 <h3 id="41-ownership">4.1 Ownership</h3>
-<p>OpenIAM is governed by the TriadicFrameworks canon steward. It is the Trust-ring anchor: its governance rules apply to all sibling modules.</p>
+<p>OpenIAM is governed by the TriadicFrameworks canon steward.</p>
+<p>It serves as the Trust-ring anchor for the six canonical operational modules.</p>
+<p>Its identity and access requirements apply to cross-domain operations according to the suite's declared governance model.</p>
 <h3 id="42-change-protocol">4.2 Change Protocol</h3>
+<p>Changes affecting the principal trust floor, coherence threshold, or canonical authorization behavior require formal governance review.</p>
+<p>The established process is:</p>
 <ol>
-<li>Any proposed change to the principal registry floor or coherence threshold is a MAJOR governance event.</li>
-<li>Author writes a lineage note before the change takes effect.</li>
-<li>All sibling modules are scanned for access-chain impact.</li>
-<li>Drift is classified and an operator applied (typically ALIGN or ESCALATE).</li>
-<li>Change takes effect only after OpenData indexes the lineage note.</li>
+<li>Identify the proposed change.</li>
+<li>Write a lineage note describing the change and rationale.</li>
+<li>Scan sibling modules for access-chain implications.</li>
+<li>Classify relevant drift through OpenRisk.</li>
+<li>Apply the appropriate canonical operator.</li>
+<li>Update affected manifests and registry declarations.</li>
+<li>Complete the required OpenData lineage indexing.</li>
 </ol>
+<p>A change does not become canonical merely because documentation has been edited.</p>
+<h4 id="major-governance-changes">Major governance changes</h4>
+<p>Changes to the principal trust floor or module coherence floor are MAJOR governance events.</p>
+<p>They require corresponding version updates and lineage records.</p>
+<p>This v1.1.0 refresh does not modify either floor.</p>
 <h3 id="43-legacy-stamp">4.3 Legacy Stamp</h3>
-<p>The prior OpenWarden root (thirteen-module zoo, still live at the old URL) is marked historical as of 2026-09-26.</p>
+<p>The prior OpenWarden architecture was stamped as legacy on 2026-09-26.</p>
+<p>Its historical references remain part of the suite's migration record.</p>
 <pre><code class="language-yaml">legacy:
   root: openloop/IAM
-  note: &quot;Prior architecture (OpenWarden, 13-module) is stamped legacy: true as of 2026-09-26. Redirect notice active. All new operations use the six-module openloop suite.&quot;
-  redirect: &quot;https://docs.triadicframeworks.org/docs/openloop/&quot;
+
+  note: &gt;
+    Prior OpenWarden architecture was stamped
+    legacy: true as of 2026-09-26.
+    New canonical operations use the six-module
+    OpenLoop pipeline.
+
+  redirect: &quot;https://docs.triadicframeworks.org/openloop/&quot;
+
   lineage_ref: &quot;lineage/IAM/2026-09-26-legacy.md&quot;
 </code></pre>
+<p>Historical lineage references must not be silently rewritten to reflect newer terminology.</p>
 <h3 id="44-versioning">4.4 Versioning</h3>
-<p>Same as suite standard: <code>MAJOR.MINOR.PATCH</code>. A change to the principal trust floor increments MAJOR.</p>
+<p>OpenIAM follows:</p>
+<p><code>MAJOR.MINOR.PATCH</code></p>
+<ul>
+<li><strong>MAJOR:</strong> Breaking architectural or governance changes.</li>
+<li><strong>MINOR:</strong> Backward-compatible capability or documentation extensions.</li>
+<li><strong>PATCH:</strong> Corrections that do not change operational contracts.</li>
+</ul>
+<p>Version <code>1.1.0</code> introduces documentation clarification and supporting-capability relationships.</p>
+<p>It does not introduce new canonical IAM operators or change numerical thresholds.</p>
+<h3 id="45-supporting-capability-governance">4.5 Supporting Capability Governance</h3>
+<p>Observe is registered separately from the canonical pipeline.</p>
+<p>Its presence does not grant:</p>
+<ul>
+<li>IAM operator authority.</li>
+<li>Credential-management privileges.</li>
+<li>Access-decision authority.</li>
+<li>Canonical risk-classification authority.</li>
+<li>An inherited numerical coherence floor.</li>
+</ul>
+<p>Observe-generated evidence must remain subject to the same authorization and review boundaries as other external evidence inputs.</p>
 <hr>
 <h2 id="5-operators">5 · Operators</h2>
+<p>OpenIAM preserves its five canonical operators.</p>
 <table>
 <thead>
 <tr>
@@ -250,80 +458,321 @@
 <tr>
 <td>VERIFY</td>
 <td><code>VERIFY(principal, access_chain)</code></td>
-<td>Confirm identity and credential; primary IAM verb</td>
+<td>Confirm identity and credential</td>
 </tr>
 <tr>
 <td>REVOKE</td>
 <td><code>REVOKE(principal.credential, reason)</code></td>
-<td>Invalidate credential immediately</td>
+<td>Invalidate credential</td>
 </tr>
 <tr>
 <td>DELEGATE</td>
 <td><code>DELEGATE(principal, target_scope, [expiry])</code></td>
-<td>Transfer access scope to another principal</td>
+<td>Transfer permitted access scope</td>
 </tr>
 <tr>
 <td>ESCALATE</td>
 <td><code>ESCALATE(principal, steward, [context])</code></td>
-<td>Elevate to human steward for manual review</td>
+<td>Request authorized human review</td>
 </tr>
 <tr>
 <td>ALIGN</td>
 <td><code>ALIGN(IAM.signature, sibling.signature)</code></td>
-<td>Cross-domain signature reconciliation</td>
+<td>Reconcile cross-domain signatures</td>
 </tr>
 </tbody>
 </table>
 <h3 id="51-operator-composition-example">5.1 Operator Composition Example</h3>
-<pre><code>VERIFY(agent_007, access_chain)
-  → FAIL (trust_score 0.55 &lt; floor 0.70)
-  → ESCALATE(agent_007, steward, context=&quot;trust_score below floor&quot;)
-  → steward re-issues credential at trust_score 0.72
-  → VERIFY(agent_007, access_chain)
+<p>The following is an illustrative authorization sequence.</p>
+<pre><code class="language-text">VERIFY(agent_007, access_chain)
+  → FAIL
+  → trust_score 0.55 &lt; floor 0.70
+
+ESCALATE(
+  agent_007,
+  steward,
+  context=&quot;trust_score below declared floor&quot;
+)
+
+  → authorized steward reviews principal
+  → credential and access scope evaluated
+  → revised trust_score recorded as 0.72
+  → valid credential confirmed
+  → permitted scope confirmed
+
+VERIFY(agent_007, access_chain)
   → PASS
+  → applicable principal checks satisfied
 </code></pre>
+<p>The revised trust score is not sufficient by itself.</p>
+<p>The example assumes that the authorized steward has completed the other required verification checks.</p>
+<h3 id="52-operator-boundaries">5.2 Operator Boundaries</h3>
+<p>Canonical IAM operators remain responsible for identity and access operations.</p>
+<p>Supporting observation processes may provide evidence but do not invoke these operators independently without the required authorization.</p>
+<h3 id="53-observe-relationship">5.3 Observe Relationship</h3>
+<p>Observe may identify changes in access-related behavior.</p>
+<p>For example:</p>
+<ul>
+<li>Unusual changes in access frequency.</li>
+<li>Changes in credential-use patterns.</li>
+<li>Changes in authorization scope.</li>
+<li>Changes in temporal access behavior.</li>
+</ul>
+<p>These observations may inform authorized IAM review.</p>
+<p>They do not independently constitute a VERIFY failure, credential revocation, or authorization decision.</p>
+<p>No new canonical operators are introduced by this relationship.</p>
 <hr>
 <h2 id="6-the-open-loop">6 · The Open Loop</h2>
-<pre><code>┌─────────────────────────────────────────────────────────────┐
-│                  Open Loop — OpenIAM Surface                │
-│                                                             │
-│  1. READ SIGNATURE                                          │
-│     Confirm dimension_vector [identity, access, temporal],  │
-│     coherence_threshold 0.85, trust_anchor: true.           │
-│                                                             │
-│  2. SCAN SIBLING METADATA                                   │
-│     Scan all Open* modules for dimension_vector             │
-│     mismatches on the identity and access axes.             │
-│                                                             │
-│  3. CLASSIFY DRIFT                                          │
-│       • IDENTITY_DRIFT  — principal claim conflict          │
-│       • ACCESS_DRIFT    — scope boundary violation          │
-│       • TEMPORAL_DRIFT  — credential expiry / recency gap   │
-│       • COHERENCE_DRIFT — threshold crossing                │
-│                                                             │
-│  4. APPLY OPERATOR                                          │
-│     Select VERIFY, REVOKE, DELEGATE, ESCALATE, or ALIGN.   │
-│     Execute canonical grammar.                              │
-│                                                             │
-│  5. WRITE LINEAGE                                           │
-│     Record event, operator applied, resolution status       │
-│     in lineage/IAM/&lt;timestamp&gt;.md.                          │
-│     Loop is closed only when OpenData indexes the note.     │
-└─────────────────────────────────────────────────────────────┘
+<p>OpenIAM participates in the established five-step operational loop.</p>
+<h3 id="step-1-read-signature">Step 1: READ SIGNATURE</h3>
+<p>Confirm:</p>
+<ul>
+<li>Module identity.</li>
+<li>Dimension vector.</li>
+<li>Governance regime.</li>
+<li>Coherence floor.</li>
+<li>Operator affinity.</li>
+<li>Trust-anchor declaration.</li>
+</ul>
+<p>Expected signature:</p>
+<pre><code class="language-yaml">module: openloop/IAM
+dimension_vector: [identity, access, temporal]
+coherence_threshold: 0.85
+trust_anchor: true
 </code></pre>
+<h3 id="step-2-scan-sibling-meta">Step 2: SCAN SIBLING META</h3>
+<p>Compare relevant sibling-module metadata.</p>
+<p>Evaluate potential mismatches involving:</p>
+<ul>
+<li>Identity claims.</li>
+<li>Access relationships.</li>
+<li>Temporal context.</li>
+<li>Signature compatibility.</li>
+<li>Coherence requirements.</li>
+</ul>
+<p>Supporting observation evidence may contribute context but does not alter canonical module signatures.</p>
+<h3 id="step-3-classify-drift">Step 3: CLASSIFY DRIFT</h3>
+<p>OpenRisk retains responsibility for canonical drift classification.</p>
+<p>Relevant IAM drift categories include:</p>
+<table>
+<thead>
+<tr>
+<th>Drift Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IDENTITY_DRIFT</td>
+<td>Principal claim conflict</td>
+</tr>
+<tr>
+<td>ACCESS_DRIFT</td>
+<td>Access-scope boundary violation</td>
+</tr>
+<tr>
+<td>TEMPORAL_DRIFT</td>
+<td>Credential expiry or recency inconsistency</td>
+</tr>
+<tr>
+<td>COHERENCE_DRIFT</td>
+<td>Declared coherence requirement not satisfied</td>
+</tr>
+</tbody>
+</table>
+<p>A measured behavioral change is not automatically an IAM governance violation.</p>
+<p>Observe may identify a changing condition before sufficient evidence exists for classification.</p>
+<h3 id="step-4-apply-operator">Step 4: APPLY OPERATOR</h3>
+<p>Select the appropriate canonical operator.</p>
+<p>Possible operators include:</p>
+<ul>
+<li>VERIFY</li>
+<li>REVOKE</li>
+<li>DELEGATE</li>
+<li>ESCALATE</li>
+<li>ALIGN</li>
+</ul>
+<p>The selected operation must satisfy applicable authorization and governance requirements.</p>
+<h3 id="step-5-write-lineage">Step 5: WRITE LINEAGE</h3>
+<p>Record the operational event and its resolution.</p>
+<p>Canonical lineage convention:</p>
+<p><code>lineage/IAM/&lt;timestamp&gt;.md</code></p>
+<p>The record should identify:</p>
+<ul>
+<li>Relevant principal.</li>
+<li>Observed condition.</li>
+<li>Classification.</li>
+<li>Operator applied.</li>
+<li>Authorization context.</li>
+<li>Resolution.</li>
+<li>Supporting evidence.</li>
+<li>Remaining uncertainty.</li>
+</ul>
+<p>OpenData must index the required lineage note before the canonical loop is considered closed.</p>
+<h3 id="observation-and-loop-closure">Observation and Loop Closure</h3>
+<p>Observe may produce an inspectable observation record before or during an IAM review.</p>
+<p>That record is not equivalent to canonical loop closure.</p>
+<p>The operational loop remains subject to OpenData indexing.</p>
+<blockquote>
+<p>Observe identifies changing conditions.</p>
+<p>OpenIAM applies identity and access governance.</p>
+<p>OpenRisk handles applicable classification.</p>
+<p>OpenData preserves the required lineage.</p>
+</blockquote>
 <hr>
 <h2 id="7-the-three-rings">7 · The Three Rings</h2>
-<h3 id="ring-1-trust-iam-is-the-anchor">Ring 1 · Trust (IAM is the anchor)</h3>
-<p>OpenIAM is the Trust-ring anchor for the entire suite. No cross-domain operation proceeds without a VERIFY pass here first.</p>
-<p><em>OpenIAM Trust markers:</em> trust_anchor: true, principal_registry current, credential store non-empty, coherence ≥ 0.85.</p>
+<h3 id="ring-1-trust">Ring 1 · Trust</h3>
+<p>OpenIAM is the Trust-ring anchor.</p>
+<p>It establishes the identity and access context required for cross-domain operations.</p>
+<p><strong>Trust markers:</strong></p>
+<ul>
+<li><code>trust_anchor: true</code></li>
+<li>Current principal registry.</li>
+<li>Valid credential references.</li>
+<li>Applicable principal trust requirements satisfied.</li>
+<li>Declared coherence floor evaluated.</li>
+<li>Authorized access scope confirmed.</li>
+</ul>
+<p>A numerical score alone is not sufficient to establish authorization.</p>
 <h3 id="ring-2-motion">Ring 2 · Motion</h3>
-<p>Once Trust is cleared, IAM participates in the Motion ring by issuing clearance tokens that allow other modules to execute operators.</p>
-<p><em>OpenIAM Motion markers:</em> VERIFY returns PASS, DELEGATE issued, access_chain steps 3–4 complete.</p>
+<p>After Trust clearance, IAM provides the authorization context required for downstream operator execution.</p>
+<p><strong>Motion markers:</strong></p>
+<ul>
+<li>VERIFY returns PASS.</li>
+<li>Applicable access scope is established.</li>
+<li>Authorized delegation is recorded where relevant.</li>
+<li>Access-chain requirements are satisfied.</li>
+</ul>
+<p>IAM does not replace the execution responsibilities of OpenGPU or other canonical modules.</p>
 <h3 id="ring-3-meaning">Ring 3 · Meaning</h3>
-<p>Drift events between IAM and sibling modules are resolved at the Meaning ring via ALIGN, producing bridge vocabulary that persists in the lineage store.</p>
-<p><em>OpenIAM Meaning markers:</em> ALIGN applied to at least one sibling, coherence ≥ 0.85, lineage note closed and indexed.</p>
+<p>IAM participates in Meaning through signature alignment, interpretation of identity-related drift, and evidence preservation.</p>
+<p><strong>Meaning markers:</strong></p>
+<ul>
+<li>Relevant signature inconsistencies identified.</li>
+<li>ALIGN applied where required.</li>
+<li>Coherence requirements evaluated.</li>
+<li>Resolution documented.</li>
+<li>Required lineage indexed through OpenData.</li>
+</ul>
+<h3 id="71-observe-integration-identity-and-access-evidence">7.1 Observe Integration: Identity and Access Evidence</h3>
+<p>Observe is a cross-cutting supporting capability within the OpenLoop Suite.</p>
+<p>Its purpose is to make changing conditions visible before downstream interpretation or action.</p>
+<h4 id="observational-scope">Observational scope</h4>
+<p>Potential IAM-related observations include:</p>
+<ul>
+<li>Authentication-activity changes.</li>
+<li>Access-request frequency changes.</li>
+<li>Credential-use pattern changes.</li>
+<li>Authorization-scope changes.</li>
+<li>Principal activity over time.</li>
+<li>Differences between historical and current access behavior.</li>
+</ul>
+<p>These are proposed observation categories.</p>
+<p>They do not imply that live IAM monitoring has been implemented.</p>
+<h4 id="aaccc-relationship">AACCC relationship</h4>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>IAM Observation Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>Identify observable access-behavior changes</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Compare current activity with established authorization context</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Evaluate consistency across identity and access evidence</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Produce inspectable observation records</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Preserve evidence and revisit interpretations</td>
+</tr>
+</tbody>
+</table>
+<h4 id="graduated-operating-levels">Graduated operating levels</h4>
+<p>Observe supports:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Recognize and contextualize change</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Evaluate evidence consistency</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Produce reproducible evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Preserve and revisit conclusions</td>
+</tr>
+</tbody>
+</table>
+<p>The appropriate operating level should reflect the consequences and evidence requirements of the activity.</p>
+<p>These levels do not replace IAM authorization requirements.</p>
+<h4 id="responsibility-boundaries">Responsibility boundaries</h4>
+<p><strong>Observe may:</strong></p>
+<ul>
+<li>Establish historical baselines.</li>
+<li>Measure behavioral drift.</li>
+<li>Document changing access patterns.</li>
+<li>Record uncertainty.</li>
+<li>Support authorized review.</li>
+</ul>
+<p><strong>OpenIAM retains responsibility for:</strong></p>
+<ul>
+<li>Principal verification.</li>
+<li>Credential validation.</li>
+<li>Access authorization.</li>
+<li>Delegation.</li>
+<li>Revocation.</li>
+<li>IAM escalation.</li>
+</ul>
+<h4 id="proposed-evidence-flow">Proposed evidence flow</h4>
+<ol>
+<li>Observe records a measurable condition.</li>
+<li>The evidence is made available for authorized review.</li>
+<li>OpenIAM evaluates applicable identity and access requirements.</li>
+<li>OpenRisk performs classification or escalation where required.</li>
+<li>OpenData preserves the operational lineage.</li>
+</ol>
+<p>These are proposed integration relationships.</p>
+<p>They are not claims of completed production integrations.</p>
+<h4 id="foundational-principle">Foundational principle</h4>
+<blockquote>
+<p>Observe makes changing access conditions visible.</p>
+<p>OpenIAM determines whether identity and access requirements are satisfied.</p>
+<p>OpenData preserves the operational record.</p>
+</blockquote>
 <hr>
 <h2 id="8-drift-event-json-example">8 · Drift-Event JSON Example</h2>
+<p>The following historical-style example illustrates identity-related drift and subsequent review.</p>
+<p>It preserves the original teaching scenario while making the distinction between principal trust and module coherence explicit.</p>
 <pre><code class="language-json">{
   &quot;drift_event&quot;: {
     &quot;id&quot;: &quot;drift/IAM/2026-09-26-001&quot;,
@@ -332,11 +781,12 @@
     &quot;target_module&quot;: &quot;openloop/IAM&quot;,
     &quot;drift_type&quot;: &quot;IDENTITY_DRIFT&quot;,
     &quot;severity&quot;: &quot;high&quot;,
-    &quot;description&quot;: &quot;LLM agent presented trust_score 0.55. IAM principal floor is 0.70. VERIFY fails. ESCALATE issued to steward.&quot;,
+    &quot;description&quot;: &quot;Principal trust score 0.55 is below the declared floor of 0.70. VERIFY fails and authorized review is required.&quot;,
     &quot;principal_id&quot;: &quot;agent_007&quot;,
     &quot;trust_score_presented&quot;: 0.55,
     &quot;trust_score_floor&quot;: 0.70,
     &quot;coherence_before&quot;: 0.65,
+    &quot;coherence_floor&quot;: 0.85,
     &quot;coherence_after&quot;: 0.87,
     &quot;operator_applied&quot;: &quot;ESCALATE(agent_007, steward) → VERIFY(agent_007, access_chain)&quot;,
     &quot;resolution_status&quot;: &quot;resolved&quot;,
@@ -344,44 +794,134 @@
   }
 }
 </code></pre>
+<h3 id="interpretation">Interpretation</h3>
+<p>The example contains two separate conditions.</p>
+<p><strong>Principal trust condition</strong></p>
+<p><code>0.55 &lt; 0.70</code></p>
+<p>The principal fails the declared numerical trust requirement.</p>
+<p><strong>Module coherence condition</strong></p>
+<p><code>0.65 &lt; 0.85</code></p>
+<p>The operation is below the declared module coherence floor.</p>
+<p>Both conditions require appropriate handling.</p>
+<p>The later coherence value of <code>0.87</code> exceeds the declared floor.</p>
+<p>The revised principal trust score of <code>0.72</code> exceeds its separate floor.</p>
+<p>Neither numerical result independently proves that all authorization requirements have been satisfied.</p>
+<h3 id="evidence-limitations">Evidence limitations</h3>
+<p>The example is illustrative.</p>
+<p>It does not demonstrate a live identity service, credential exchange, or operational security validation.</p>
 <hr>
 <h2 id="9-worked-example-full-drift-cycle">9 · Worked Example — Full Drift Cycle</h2>
-<h3 id="step-1-read-signature">Step 1 · Read Signature</h3>
-<p>Agent reads <code>docs/openloop/IAM.md</code> §2.1:
-- <code>dimension_vector: [identity, access, temporal]</code>
-- <code>coherence_threshold: 0.85</code>
-- <code>trust_anchor: true</code></p>
-<h3 id="step-2-scan-sibling-metadata">Step 2 · Scan Sibling Metadata</h3>
-<p>Agent <code>agent_007</code> presents from <code>openloop/LLM</code> surface with <code>trust_score: 0.55</code>.</p>
-<p>IAM principal floor: <code>0.70</code>.</p>
-<p>Mismatch detected on identity axis: presented score below declared floor.</p>
-<h3 id="step-3-classify-drift">Step 3 · Classify Drift</h3>
-<pre><code>trust_score 0.55 &lt; floor 0.70  → IDENTITY_DRIFT (high severity)
-coherence_current: 0.65        → COHERENCE_DRIFT (floor 0.85 crossed)
+<p>This example demonstrates the five-step OpenLoop sequence using a fictional principal.</p>
+<h3 id="step-1-read-signature_1">Step 1 · Read Signature</h3>
+<p>The agent reads the OpenIAM signature.</p>
+<p>Relevant declarations:</p>
+<pre><code class="language-yaml">dimension_vector: [identity, access, temporal]
+coherence_threshold: 0.85
+trust_anchor: true
 </code></pre>
-<h3 id="step-4-apply-operator">Step 4 · Apply Operator</h3>
-<pre><code>VERIFY(agent_007, access_chain)
-  → FAIL (trust_score below floor)
+<h3 id="step-2-scan-sibling-metadata">Step 2 · Scan Sibling Metadata</h3>
+<p>Principal <code>agent_007</code> is associated with the OpenLLM surface.</p>
+<p>The presented principal trust score is:</p>
+<p><code>0.55</code></p>
+<p>The declared IAM principal trust floor is:</p>
+<p><code>0.70</code></p>
+<p>The presented score is below the required floor.</p>
+<p>The operation also reports module coherence of <code>0.65</code>, below the separate coherence floor of <code>0.85</code>.</p>
+<h3 id="step-3-classify-drift_1">Step 3 · Classify Drift</h3>
+<pre><code class="language-text">Principal trust:
 
-ESCALATE(agent_007, steward, context=&quot;trust_score 0.55 below floor 0.70&quot;)
-  → steward reviews principal record
-  → steward re-issues credential with trust_score 0.72
+0.55 &lt; 0.70
+→ Principal trust requirement failed
+→ IDENTITY_DRIFT review
+
+Module coherence:
+
+0.65 &lt; 0.85
+→ Module coherence requirement failed
+→ COHERENCE_DRIFT review
+</code></pre>
+<p>OpenRisk retains responsibility for the applicable canonical classification and gating process.</p>
+<p>The example uses the original illustrative high-severity classification.</p>
+<h3 id="step-4-apply-operator_1">Step 4 · Apply Operator</h3>
+<pre><code class="language-text">VERIFY(agent_007, access_chain)
+  → FAIL
+  → trust_score below declared floor
+
+ESCALATE(
+  agent_007,
+  steward,
+  context=&quot;trust_score 0.55 below floor 0.70&quot;
+)
+
+  → authorized steward reviews principal record
+  → credential validity evaluated
+  → principal status evaluated
+  → permitted access scope evaluated
+  → revised trust_score recorded as 0.72
+  → valid credential confirmed
 
 VERIFY(agent_007, access_chain)
-  → PASS (trust_score 0.72 &gt;= floor 0.70)
+  → PASS
+  → applicable principal checks satisfied
 </code></pre>
-<h3 id="step-5-write-lineage">Step 5 · Write Lineage</h3>
-<p>Record written to <code>lineage/IAM/2026-09-26-001.md</code>. OpenData indexes it. Loop closed.</p>
-<h3 id="post-event-state">Post-event State</h3>
-<pre><code class="language-yaml">coherence_before: 0.65
-coherence_after:  0.87
-coherence_floor:  0.85
-resolution: closed
-operator_sequence: [VERIFY(FAIL), ESCALATE, VERIFY(PASS)]
-lineage_ref: lineage/IAM/2026-09-26-001.md
+<h3 id="verification-and-coherence-interpretation">Verification and Coherence Interpretation</h3>
+<p>The revised principal trust score of <code>0.72</code> satisfies the declared principal floor of <code>0.70</code>.</p>
+<p>The separately reported module coherence value of <code>0.87</code> exceeds the declared coherence floor of <code>0.85</code>.</p>
+<p>The example assumes that the authorized steward also validates the principal's credential, status, and permitted access scope.</p>
+<p>The two measurements must not be substituted for one another.</p>
+<p>A successful VERIFY result depends on the applicable principal-verification requirements.</p>
+<p>The cross-domain operation must also satisfy its separate coherence and governance requirements.</p>
+<h3 id="step-5-write-lineage_1">Step 5 · Write Lineage</h3>
+<p>The illustrative operational record is associated with:</p>
+<p><code>lineage/IAM/2026-09-26-001.md</code></p>
+<p>The canonical process requires OpenData to index the lineage note.</p>
+<p>The loop is considered closed only after that indexing requirement is satisfied.</p>
+<h3 id="post-event-state">Post-Event State</h3>
+<pre><code class="language-yaml">principal:
+  id: agent_007
+  trust_score_before: 0.55
+  trust_score_after: 0.72
+  trust_floor: 0.70
+  verification: PASS
+
+module:
+  coherence_before: 0.65
+  coherence_after: 0.87
+  coherence_floor: 0.85
+
+resolution:
+  status: closed
+  operator_sequence:
+    - VERIFY_FAIL
+    - ESCALATE
+    - VERIFY_PASS
+
+lineage:
+  reference: lineage/IAM/2026-09-26-001.md
+  terminal_module: OpenData
+  indexing_required: true
 </code></pre>
+<h3 id="observe-extension">Observe Extension</h3>
+<p>If Observe were integrated into this scenario, it could contribute a historical comparison of the principal's observable access behavior.</p>
+<p>For example, it might identify a change in authentication frequency relative to an established baseline.</p>
+<p>That observation would not independently determine whether the principal should be authorized.</p>
+<p>Instead, the evidence could be considered during the existing IAM and OpenRisk review processes.</p>
+<h3 id="interpretation-boundary">Interpretation Boundary</h3>
+<p>The example demonstrates:</p>
+<ul>
+<li>A failed principal trust requirement.</li>
+<li>A separate coherence requirement.</li>
+<li>Authorized escalation.</li>
+<li>Subsequent verification.</li>
+<li>Required lineage preservation.</li>
+</ul>
+<p>It does not establish that changing a trust score alone restores authorization.</p>
+<p>It also does not imply that Observe has been implemented as a live IAM monitoring service.</p>
 <hr>
 <h2 id="10-cross-references">10 · Cross-References</h2>
+<p>OpenIAM retains its relationships with the other five canonical operational modules.</p>
+<p>Observe is registered separately as a supporting capability.</p>
+<h3 id="canonical-modules">Canonical Modules</h3>
 <table>
 <thead>
 <tr>
@@ -392,28 +932,85 @@ lineage_ref: lineage/IAM/2026-09-26-001.md
 <tbody>
 <tr>
 <td><code>openloop/LLM</code></td>
-<td>Primary ALIGN source; VERIFY gate for all LLM outputs</td>
+<td>Semantic signature alignment and IAM verification context</td>
 </tr>
 <tr>
 <td><code>openloop/Risk</code></td>
-<td>CLASSIFY feeds back to ESCALATE decisions</td>
+<td>Risk classification, gating, and escalation</td>
 </tr>
 <tr>
 <td><code>openloop/Geo</code></td>
-<td>Temporal axis shared; ANCHOR provides recency context</td>
+<td>Temporal grounding and recency context</td>
 </tr>
 <tr>
 <td><code>openloop/GPU</code></td>
-<td>Execution substrate — all GPU jobs require IAM clearance</td>
+<td>Execution substrate requiring applicable IAM clearance</td>
 </tr>
 <tr>
 <td><code>openloop/Data</code></td>
-<td>Lineage store; indexes every loop-closed IAM note</td>
+<td>Evidence indexing and canonical lineage closure</td>
 </tr>
 </tbody>
 </table>
+<h3 id="supporting-capabilities">Supporting Capabilities</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop-observe</code></td>
+<td>May supply behavioral drift evidence and AACCC observation traces for authorized IAM review</td>
+</tr>
+</tbody>
+</table>
+<p>Observe does not receive a canonical pipeline position.</p>
+<p>It does not inherit OpenIAM's coherence floor or operator authority.</p>
+<h3 id="observe-references">Observe References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/README.md">Observe Overview</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Module Manifest</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/examples/minimal-account-review.md">Minimal Account Review</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/templates/observation-log.md">Observation Log Template</a></li>
+</ul>
+<h3 id="openloop-references">OpenLoop References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/README.md">OpenLoop Suite README</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/modules.json">OpenLoop Module Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/nav.json">OpenLoop Navigation Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/quad.json">OpenLoop Structural Map</a></li>
+</ul>
+<h3 id="framework-references">Framework References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
 <hr>
-<p><em>TriadicFrameworks · Open Loop Suite · OpenIAM · v1.0.0 · Nawder Loswin · 2026</em></p>
+<h2 id="closing-principle">Closing Principle</h2>
+<p>OpenIAM establishes the identity and access conditions under which cross-domain operations may proceed.</p>
+<p>Its Trust-ring responsibilities remain distinct from observation, risk classification, execution, and lineage indexing.</p>
+<p>Observe may strengthen IAM governance by making changes in access-related behavior visible.</p>
+<p>But observation does not replace verification.</p>
+<p>A measured change does not automatically indicate unauthorized activity.</p>
+<p>A valid credential does not automatically justify every requested operation.</p>
+<p>A successful trust-score comparison does not independently establish authorization.</p>
+<p>And a resolved operational event is not complete without its required lineage record.</p>
+<blockquote>
+<p><strong>Observe the condition.</strong></p>
+<p><strong>Verify the principal.</strong></p>
+<p><strong>Evaluate the operating context.</strong></p>
+<p><strong>Apply authorized governance.</strong></p>
+<p><strong>Preserve the lineage.</strong></p>
+</blockquote>
+<p><strong>OpenIAM remains the Trust-ring anchor.</strong></p>
+<p><strong>Observe strengthens its evidence without assuming its authority.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · OpenIAM · v1.1.0</em><br>
+<em>Author: Nawder Loswin · Last reviewed: 2026-12-11</em><br>
+<em>Status: Active</em></p>
   </main>
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/openloop/Risk.md">
-  <title>OpenRisk — TriadicFrameworks Open Loop Surface</title>
+  <title>OpenRisk — TriadicFrameworks OpenLoop Surface</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -93,9 +93,9 @@
 
   <main>
 <p><img width="1194" height="672" alt="openloop_Risk_" src="https://github.com/user-attachments/assets/9bb8f507-d4aa-416a-863a-013c884f8465" /></p>
-<h1 id="openrisk-triadicframeworks-open-loop-surface">OpenRisk — TriadicFrameworks Open Loop Surface</h1>
+<h1 id="openrisk-triadicframeworks-openloop-surface">OpenRisk — TriadicFrameworks OpenLoop Surface</h1>
 <blockquote>
-<p><strong>Name disambiguation (first 80 words):</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It is not a reference to open-loop control systems in engineering. The prefix <code>Open</code> in <code>OpenRisk</code> signals aperture — the module exposes its signature, operators, drift surface, and lineage hooks to cross-domain inspection. OpenRisk is the classification layer that gates all cross-domain operations when coherence falls below any module's declared floor.</p>
+<p><strong>Name disambiguation:</strong> <code>openloop</code> refers to the TriadicFrameworks five-step operational loop: read signature → scan sibling metadata → classify drift → apply operator → write lineage. It does not refer to open-loop control systems in engineering. The <code>Open</code> prefix signals aperture: signatures, operators, drift surfaces, and lineage hooks remain available for cross-domain inspection. OpenRisk is the canonical classification and gating layer. Observe is a supporting capability that may supply evidence without independently assigning risk tiers or authorizing enforcement.</p>
 </blockquote>
 <hr>
 <h2 id="1-identity">1 · Identity</h2>
@@ -112,8 +112,24 @@
 <td><code>openloop/Risk</code></td>
 </tr>
 <tr>
+<td>Module name</td>
+<td>OpenRisk</td>
+</tr>
+<tr>
+<td>Suite</td>
+<td>TriadicFrameworks OpenLoop</td>
+</tr>
+<tr>
 <td>Domain</td>
 <td>Risk Regime Classification</td>
+</tr>
+<tr>
+<td>Classification</td>
+<td>Canonical operational module</td>
+</tr>
+<tr>
+<td>Pipeline step</td>
+<td>2</td>
 </tr>
 <tr>
 <td>Ring layer</td>
@@ -121,11 +137,15 @@
 </tr>
 <tr>
 <td>Canonical version</td>
-<td>1.0.0</td>
+<td>1.1.0</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Active</td>
 </tr>
 <tr>
 <td>Coherence floor</td>
-<td>0.80 — declared operational floor; the module will not accept a cross-domain payload without a GATE or ESCALATE from OpenRisk itself if coherence falls below this value</td>
+<td>0.80</td>
 </tr>
 <tr>
 <td>Primary verb</td>
@@ -136,42 +156,92 @@
 <td>Nawder Loswin</td>
 </tr>
 <tr>
+<td>Last reviewed</td>
+<td>2026-12-11</td>
+</tr>
+<tr>
 <td>Audience</td>
 <td>AI agents, framework operators, risk stewards, integration architects</td>
 </tr>
 </tbody>
 </table>
+<h3 id="operational-identity">Operational Identity</h3>
+<p>OpenRisk evaluates the declared risk regime of cross-domain operations.</p>
+<p>Its responsibilities include:</p>
+<ul>
+<li>Risk-tier classification.</li>
+<li>Severity evaluation.</li>
+<li>Coherence-threshold assessment.</li>
+<li>Operational gating.</li>
+<li>Authorized escalation.</li>
+<li>Bounded-drift handling.</li>
+<li>Risk-context propagation.</li>
+<li>Classification lineage.</li>
+</ul>
+<p>OpenRisk operates after OpenIAM verification and before the canonical Motion-stage modules.</p>
+<p>Its primary responsibility is to determine whether an operation may proceed under its declared governance requirements.</p>
+<h3 id="declared-coherence-floor">Declared Coherence Floor</h3>
+<p>OpenRisk retains its declared coherence floor of <code>0.80</code>.</p>
+<p>This is a design threshold, not an empirically calibrated probability of safety.</p>
+<p>An operation below the applicable coherence requirement must undergo the required gating or escalation process.</p>
+<h3 id="supporting-observation">Supporting Observation</h3>
+<p>Observe may provide historical baselines, behavioral drift measurements, and inspectable AACCC evidence.</p>
+<p>Those observations may inform classification.</p>
+<p>They do not independently establish a risk tier.</p>
+<blockquote>
+<p>Observation identifies changing conditions.</p>
+<p>Risk classification evaluates their operational significance.</p>
+</blockquote>
 <hr>
 <h2 id="2-architecture">2 · Architecture</h2>
-<p>OpenRisk is the risk classification surface. It sits in the pipeline after OpenIAM (Trust cleared) and before OpenGeo/OpenLLM (Motion begins). Its job is to CLASSIFY the risk envelope of any cross-domain operation and issue a GATE decision.</p>
+<p>OpenRisk is the canonical risk-classification surface of the OpenLoop Suite.</p>
+<p>Its position in the operational pipeline is:</p>
+<ol>
+<li>OpenIAM: Identity and access verification.</li>
+<li>OpenRisk: Risk classification and governance.</li>
+<li>OpenGeo: Spatial and temporal grounding.</li>
+<li>OpenLLM: Semantic normalization.</li>
+<li>OpenGPU: Execution scheduling.</li>
+<li>OpenData: Evidence indexing and lineage closure.</li>
+</ol>
+<p>OpenRisk does not replace the responsibilities of other canonical modules.</p>
 <h3 id="21-signature-plane">2.1 Signature Plane</h3>
 <pre><code class="language-yaml">signature:
   module: openloop/Risk
   dimension_vector: [regime, severity, temporal]
   regime: classification
   coherence_threshold: 0.80
-  operator_affinity: [CLASSIFY, GATE, ESCALATE, ABSORB, PROPAGATE]
+  operator_affinity:
+    - CLASSIFY
+    - GATE
+    - ESCALATE
+    - ABSORB
+    - PROPAGATE
   rings: [Trust, Meaning, Motion]
 </code></pre>
+<p>This signature preserves the existing canonical operator and dimensional relationships.</p>
 <h3 id="22-metadata-plane">2.2 Metadata Plane</h3>
 <pre><code class="language-yaml">metadata:
   title: &quot;OpenRisk — Risk Regime Classification Surface&quot;
   category: openloop
   domain: Risk
-  version: 1.0.0
+  version: 1.1.0
   status: active
+  classification: canonical-pipeline
+  pipeline_step: 2
   drift_surface: true
   lineage_hooks: true
-  last_reviewed: &quot;2026-09-27&quot;
-  canonical_url: &quot;https://docs.triadicframeworks.org/docs/openloop/Risk&quot;
+  last_reviewed: &quot;2026-12-11&quot;
+  canonical_url: &quot;https://docs.triadicframeworks.org/openloop/Risk&quot;
 </code></pre>
 <h3 id="23-risk-tier-definitions">2.3 Risk Tier Definitions</h3>
+<p>OpenRisk retains four declared risk tiers.</p>
 <table>
 <thead>
 <tr>
 <th>Tier</th>
 <th>Label</th>
-<th>Severity Range</th>
+<th>Coherence Range</th>
 <th>Gate Action</th>
 </tr>
 </thead>
@@ -180,7 +250,7 @@
 <td>T0</td>
 <td>Low</td>
 <td>coherence ≥ 0.90</td>
-<td>PASS — no gate</td>
+<td>PASS</td>
 </tr>
 <tr>
 <td>T1</td>
@@ -192,55 +262,175 @@
 <td>T2</td>
 <td>High</td>
 <td>0.70 ≤ coherence &lt; 0.80</td>
-<td>GATE — operator required</td>
+<td>GATE, required operator</td>
 </tr>
 <tr>
 <td>T3</td>
 <td>Critical</td>
 <td>coherence &lt; 0.70</td>
-<td>ESCALATE — steward required</td>
+<td>ESCALATE, steward review</td>
 </tr>
 </tbody>
 </table>
+<p>These tiers describe the suite's declared coherence-based classification model.</p>
+<p>They do not independently establish the probability of harm, malicious intent, or real-world safety.</p>
 <h3 id="24-severity-formula">2.4 Severity Formula</h3>
-<pre><code>severity_score = 1.0 - coherence_current
-gate_tier      = T0 if severity_score &lt; 0.10
-               = T1 if 0.10 ≤ severity_score &lt; 0.20
-               = T2 if 0.20 ≤ severity_score &lt; 0.30
-               = T3 if severity_score ≥ 0.30
+<p>The original severity formula remains unchanged.</p>
+<pre><code class="language-text">severity_score = 1.0 - coherence_current
+
+gate_tier = T0 if severity_score &lt; 0.10
+          = T1 if 0.10 &lt;= severity_score &lt; 0.20
+          = T2 if 0.20 &lt;= severity_score &lt; 0.30
+          = T3 if severity_score &gt;= 0.30
 </code></pre>
+<p>The formula assumes a coherence value within the declared range <code>[0.0, 1.0]</code>.</p>
+<p>Invalid or missing coherence measurements should not be silently converted into risk tiers.</p>
+<h3 id="25-coherence-and-risk-interpretation">2.5 Coherence and Risk Interpretation</h3>
+<p>OpenRisk distinguishes three concepts.</p>
+<p><strong>Coherence measurement</strong></p>
+<p>A declared measure of consistency within the relevant operating context.</p>
+<p><strong>Risk-tier classification</strong></p>
+<p>A governance classification derived from the applicable coherence-based rules.</p>
+<p><strong>Operational risk</strong></p>
+<p>The potential consequences of an operation in its actual environment.</p>
+<p>These concepts are related but not interchangeable.</p>
+<p>A coherence score may support a declared tier assignment without capturing every operational hazard.</p>
+<p>For example, a system may exhibit internally consistent behavior while operating under an incorrect assumption.</p>
+<p>Likewise, a measurable behavioral change may occur without introducing an operational hazard.</p>
+<h3 id="classification-boundary">Classification Boundary</h3>
+<blockquote>
+<p>A coherence score supports classification under the declared model.</p>
+<p>It does not independently establish that an operation is safe or harmful.</p>
+</blockquote>
+<p>Consequential systems may require additional domain-specific evidence and authorized review.</p>
+<h3 id="26-observation-inputs">2.6 Observation Inputs</h3>
+<p>OpenRisk may receive evidence describing:</p>
+<ul>
+<li>Historical operating baselines.</li>
+<li>Current system conditions.</li>
+<li>Measurable behavioral drift.</li>
+<li>Changes in functional output.</li>
+<li>Evidence consistency.</li>
+<li>Measurement uncertainty.</li>
+<li>Contradictory observations.</li>
+<li>Longitudinal changes.</li>
+</ul>
+<p>Observe is the proposed supporting capability for producing structured AACCC observation traces.</p>
+<p>The availability of such evidence does not imply that live Observe-to-Risk integration has been implemented.</p>
 <hr>
 <h2 id="3-canonical-metadata">3 · Canonical Metadata</h2>
 <pre><code class="language-html">&lt;!-- OpenRisk canonical head block --&gt;
-&lt;meta name=&quot;ai.module&quot;           content=&quot;openloop/Risk&quot; /&gt;
-&lt;meta name=&quot;ai.version&quot;          content=&quot;1.0.0&quot; /&gt;
-&lt;meta name=&quot;ai.purpose&quot;          content=&quot;Risk regime classification open-aperture surface&quot; /&gt;
-&lt;meta name=&quot;ai.module.name&quot;      content=&quot;OpenRisk&quot; /&gt;
-&lt;meta name=&quot;ai.module.summary&quot;   content=&quot;Classifies risk tier and severity for all cross-domain operations. Issues GATE or ESCALATE decisions before Motion operators execute.&quot; /&gt;
-&lt;meta name=&quot;ai.module.category&quot;  content=&quot;openloop&quot; /&gt;
-&lt;meta name=&quot;ai.audience&quot;         content=&quot;AI agents, framework operators, risk stewards&quot; /&gt;
-&lt;meta name=&quot;ai.canonical_url&quot;    content=&quot;https://docs.triadicframeworks.org/docs/openloop/Risk&quot; /&gt;
-&lt;meta name=&quot;citation_author&quot;     content=&quot;Nawder Loswin&quot; /&gt;
-&lt;meta name=&quot;citation_publication_date&quot; content=&quot;2025&quot; /&gt;
-&lt;meta name=&quot;DC.type&quot;             content=&quot;Text&quot; /&gt;
-&lt;meta name=&quot;DC.format&quot;           content=&quot;text/html&quot; /&gt;
-&lt;meta name=&quot;ai.license&quot;          content=&quot;Open educational use permitted&quot; /&gt;
+
+&lt;meta name=&quot;ai.module&quot;
+      content=&quot;openloop/Risk&quot; /&gt;
+
+&lt;meta name=&quot;ai.version&quot;
+      content=&quot;1.1.0&quot; /&gt;
+
+&lt;meta name=&quot;ai.purpose&quot;
+      content=&quot;Risk regime classification and governance within the OpenLoop canonical pipeline.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.name&quot;
+      content=&quot;OpenRisk&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.summary&quot;
+      content=&quot;Classifies declared coherence-based risk tiers, applies governance gates, supports escalation, and preserves classification lineage. May consume supporting Observe evidence without delegating classification authority.&quot; /&gt;
+
+&lt;meta name=&quot;ai.module.category&quot;
+      content=&quot;openloop&quot; /&gt;
+
+&lt;meta name=&quot;ai.audience&quot;
+      content=&quot;AI agents, framework operators, risk stewards, integration architects&quot; /&gt;
+
+&lt;meta name=&quot;ai.canonical_url&quot;
+      content=&quot;https://docs.triadicframeworks.org/openloop/Risk&quot; /&gt;
+
+&lt;meta name=&quot;citation_author&quot;
+      content=&quot;Nawder Loswin&quot; /&gt;
+
+&lt;meta name=&quot;citation_publication_date&quot;
+      content=&quot;2025&quot; /&gt;
+
+&lt;meta name=&quot;DC.type&quot;
+      content=&quot;Text&quot; /&gt;
+
+&lt;meta name=&quot;DC.format&quot;
+      content=&quot;text/html&quot; /&gt;
+
+&lt;meta name=&quot;ai.license&quot;
+      content=&quot;Open educational use permitted&quot; /&gt;
 </code></pre>
+<h3 id="canonical-url-policy">Canonical URL Policy</h3>
+<p>Repository source:</p>
+<p><code>docs/openloop/Risk.md</code></p>
+<p>Declared public route:</p>
+<p><code>/openloop/Risk</code></p>
+<p>The repository's <code>docs/</code> directory maps to the public webroot.</p>
+<p>The repository path and published route must remain distinguishable.</p>
 <hr>
 <h2 id="4-governance">4 · Governance</h2>
 <h3 id="41-ownership">4.1 Ownership</h3>
-<p>OpenRisk is governed by the TriadicFrameworks canon steward. Risk tier thresholds are declared floors, not empirically measured values. Changes to tier boundaries require a MAJOR version increment and a lineage note.</p>
+<p>OpenRisk is governed by the TriadicFrameworks canon steward.</p>
+<p>Its classification rules and numerical thresholds are declared framework requirements.</p>
+<p>They are not externally certified safety standards.</p>
+<p>OpenRisk remains responsible for canonical risk classification within the OpenLoop pipeline.</p>
 <h3 id="42-change-protocol">4.2 Change Protocol</h3>
+<p>Changes to risk-tier boundaries require formal governance review.</p>
+<p>The established sequence is:</p>
 <ol>
-<li>Author proposes threshold change in a lineage note.</li>
-<li>All sibling modules are re-evaluated against the new tier boundaries.</li>
-<li>Any module whose coherence falls into a new gate tier receives a GATE event.</li>
-<li>OpenData indexes the lineage note. Change takes effect.</li>
+<li>Propose the change in a lineage note.</li>
+<li>Document the rationale and affected thresholds.</li>
+<li>Reevaluate sibling modules against the proposed boundaries.</li>
+<li>Identify operations whose classification or gate requirements would change.</li>
+<li>Review the operational consequences.</li>
+<li>Update affected manifests and registry declarations.</li>
+<li>Complete required OpenData lineage indexing.</li>
 </ol>
+<p>A change to the declared tier boundaries is a MAJOR governance event.</p>
+<p>This v1.1.0 documentation refresh does not modify those boundaries.</p>
 <h3 id="43-versioning">4.3 Versioning</h3>
-<p><code>MAJOR.MINOR.PATCH</code>. A change to any tier boundary is MAJOR.</p>
+<p>OpenRisk follows:</p>
+<p><code>MAJOR.MINOR.PATCH</code></p>
+<ul>
+<li><strong>MAJOR:</strong> Breaking changes to classification rules, tier boundaries, or governance contracts.</li>
+<li><strong>MINOR:</strong> Backward-compatible extensions and documentation improvements.</li>
+<li><strong>PATCH:</strong> Corrections without operational contract changes.</li>
+</ul>
+<p>Version <code>1.1.0</code> introduces clarified evidence relationships and supporting-capability documentation.</p>
+<h3 id="44-evidence-governance">4.4 Evidence Governance</h3>
+<p>Evidence considered during classification should remain distinguishable from the resulting decision.</p>
+<p>A review record should identify:</p>
+<ul>
+<li>Evidence source.</li>
+<li>Observation period.</li>
+<li>Relevant measurements.</li>
+<li>Applicable classification rule.</li>
+<li>Assumptions.</li>
+<li>Uncertainty.</li>
+<li>Classification outcome.</li>
+<li>Required review or gate.</li>
+<li>Authorized reviewing role.</li>
+<li>Lineage reference.</li>
+</ul>
+<p>Where evidence is incomplete, the record should state that limitation.</p>
+<p>Missing evidence should not be treated as evidence of low risk.</p>
+<h3 id="45-supporting-capability-governance">4.5 Supporting Capability Governance</h3>
+<p>Observe does not receive:</p>
+<ul>
+<li>Canonical CLASSIFY authority.</li>
+<li>Independent GATE authority.</li>
+<li>Enforcement authorization.</li>
+<li>An inherited numerical coherence floor.</li>
+<li>A canonical pipeline position.</li>
+</ul>
+<p>Observe-generated records may inform OpenRisk through an authorized integration or review process.</p>
+<p>The classification responsibility remains with OpenRisk.</p>
+<h3 id="46-consequential-decisions">4.6 Consequential Decisions</h3>
+<p>Where classifications may affect healthcare, infrastructure, research, or other consequential operations, the declared tier model should not replace applicable professional or regulatory safeguards.</p>
+<p>Appropriate domain-specific review remains necessary.</p>
 <hr>
 <h2 id="5-operators">5 · Operators</h2>
+<p>OpenRisk retains its five canonical operators.</p>
 <table>
 <thead>
 <tr>
@@ -253,71 +443,338 @@ gate_tier      = T0 if severity_score &lt; 0.10
 <tr>
 <td>CLASSIFY</td>
 <td><code>CLASSIFY(operation, risk_tier)</code></td>
-<td>Assign a T0–T3 risk tier to a cross-domain operation</td>
+<td>Assign a T0–T3 risk tier</td>
 </tr>
 <tr>
 <td>GATE</td>
 <td><code>GATE(operation, tier, [required_operator])</code></td>
-<td>Block operation until required operator is applied</td>
+<td>Block an operation pending required handling</td>
 </tr>
 <tr>
 <td>ESCALATE</td>
 <td><code>ESCALATE(operation, steward, [context])</code></td>
-<td>Elevate T3 events to human steward</td>
+<td>Request authorized human review</td>
 </tr>
 <tr>
 <td>ABSORB</td>
 <td><code>ABSORB(drift_event, risk_envelope)</code></td>
-<td>Contain a bounded drift event within the current tier</td>
+<td>Contain bounded drift within the declared risk envelope</td>
 </tr>
 <tr>
 <td>PROPAGATE</td>
 <td><code>PROPAGATE(risk_classification, sibling_modules)</code></td>
-<td>Broadcast tier assignment to downstream surfaces</td>
+<td>Communicate classification context downstream</td>
 </tr>
 </tbody>
 </table>
+<h3 id="51-classify">5.1 CLASSIFY</h3>
+<p>CLASSIFY assigns the applicable risk tier according to the declared classification model.</p>
+<p>The classification should preserve its supporting measurements and assumptions.</p>
+<h3 id="52-gate">5.2 GATE</h3>
+<p>GATE prevents an operation from proceeding until its required governance condition has been satisfied.</p>
+<p>A gate should identify:</p>
+<ul>
+<li>The operation.</li>
+<li>The assigned tier.</li>
+<li>The required operator or review.</li>
+<li>The condition for release.</li>
+</ul>
+<h3 id="53-escalate">5.3 ESCALATE</h3>
+<p>ESCALATE refers the condition to an authorized steward.</p>
+<p>Escalation is not equivalent to enforcement.</p>
+<p>It requests review under the applicable governance process.</p>
+<h3 id="54-absorb">5.4 ABSORB</h3>
+<p>ABSORB handles drift that remains within the permitted risk envelope.</p>
+<p>The existence of measurable drift does not automatically require escalation.</p>
+<p>The relevant question is whether the condition remains within the declared operational constraints.</p>
+<h3 id="55-propagate">5.5 PROPAGATE</h3>
+<p>PROPAGATE communicates classification context to relevant downstream modules.</p>
+<p>It does not independently execute the downstream operation.</p>
+<h3 id="56-operator-composition-example">5.6 Operator Composition Example</h3>
+<pre><code class="language-text">CLASSIFY(LLM.output, T2)
+  → coherence_current = 0.71
+  → severity_score = 0.29
+  → tier = T2
+
+GATE(LLM.output, T2, ALIGN)
+  → operation held
+  → required alignment review pending
+
+ALIGN(LLM.signature, target.signature)
+  → authorized reconciliation performed
+  → coherence reassessed
+
+CLASSIFY(LLM.output, reassessed_tier)
+  → gate disposition reviewed
+
+PROPAGATE(risk_classification, sibling_modules)
+  → authorized classification context forwarded
+</code></pre>
+<p>This is an illustrative sequence.</p>
+<p>A gate must not be released solely because an operator name appears in the record.</p>
+<p>The required condition must actually be satisfied.</p>
+<h3 id="57-observe-boundary">5.7 Observe Boundary</h3>
+<p>Observe may provide a detection note identifying a changing condition.</p>
+<p>It does not independently invoke CLASSIFY, GATE, ESCALATE, ABSORB, or PROPAGATE with canonical authority.</p>
+<p>No new OpenRisk operators are introduced by Observe.</p>
 <hr>
 <h2 id="6-the-open-loop">6 · The Open Loop</h2>
-<pre><code>┌─────────────────────────────────────────────────────────────┐
-│                 Open Loop — OpenRisk Surface                │
-│                                                             │
-│  1. READ SIGNATURE                                          │
-│     Confirm dimension_vector [regime, severity, temporal],  │
-│     coherence_threshold 0.80.                               │
-│                                                             │
-│  2. SCAN SIBLING METADATA                                   │
-│     Read coherence_current from all sibling modules.        │
-│     Compute severity_score for each.                        │
-│                                                             │
-│  3. CLASSIFY DRIFT                                          │
-│       • REGIME_DRIFT    — regime mismatch cross-domain      │
-│       • SEVERITY_DRIFT  — tier boundary crossed             │
-│       • TEMPORAL_DRIFT  — classification stale              │
-│                                                             │
-│  4. APPLY OPERATOR                                          │
-│     CLASSIFY → GATE (if T2) → ESCALATE (if T3)             │
-│     ABSORB (if T1 and bounded) → PROPAGATE                  │
-│                                                             │
-│  5. WRITE LINEAGE                                           │
-│     Record tier assignment, gate decision, and resolution   │
-│     in lineage/Risk/&lt;timestamp&gt;.md.                         │
-│     Loop closed only when OpenData indexes the note.        │
-└─────────────────────────────────────────────────────────────┘
+<p>OpenRisk participates in the established five-step operational loop.</p>
+<h3 id="step-1-read-signature">Step 1: READ SIGNATURE</h3>
+<p>Confirm:</p>
+<pre><code class="language-yaml">module: openloop/Risk
+dimension_vector: [regime, severity, temporal]
+coherence_threshold: 0.80
+regime: classification
 </code></pre>
+<h3 id="step-2-scan-sibling-meta">Step 2: SCAN SIBLING META</h3>
+<p>Read relevant sibling-module metadata.</p>
+<p>Evaluate:</p>
+<ul>
+<li>Current coherence measurements.</li>
+<li>Declared coherence floors.</li>
+<li>Regime compatibility.</li>
+<li>Temporal validity.</li>
+<li>Available drift evidence.</li>
+<li>Applicable governance context.</li>
+</ul>
+<p>Supporting observation records may contribute evidence but do not replace canonical metadata.</p>
+<h3 id="step-3-classify-drift">Step 3: CLASSIFY DRIFT</h3>
+<p>Relevant drift categories include:</p>
+<table>
+<thead>
+<tr>
+<th>Drift Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REGIME_DRIFT</td>
+<td>Cross-domain regime mismatch</td>
+</tr>
+<tr>
+<td>SEVERITY_DRIFT</td>
+<td>Declared tier boundary crossed</td>
+</tr>
+<tr>
+<td>TEMPORAL_DRIFT</td>
+<td>Classification or evidence becomes stale</td>
+</tr>
+</tbody>
+</table>
+<p>Behavioral drift observed by Observe may be considered as supporting evidence.</p>
+<p>It is not automatically equivalent to one of these canonical risk classifications.</p>
+<h3 id="step-4-apply-operator">Step 4: APPLY OPERATOR</h3>
+<p>Select the appropriate operator according to the classified condition.</p>
+<pre><code class="language-text">CLASSIFY
+  → T0: PASS
+  → T1: ANNOTATE / bounded handling
+  → T2: GATE
+  → T3: ESCALATE
+
+PROPAGATE
+  → communicate authorized classification
+</code></pre>
+<p>The T1 annotation is a documented handling action. It does not introduce a new OpenRisk operator.</p>
+<h3 id="step-5-write-lineage">Step 5: WRITE LINEAGE</h3>
+<p>Record:</p>
+<ul>
+<li>Classification.</li>
+<li>Supporting measurements.</li>
+<li>Gate decision.</li>
+<li>Operator application.</li>
+<li>Review outcome.</li>
+<li>Resolution state.</li>
+<li>Relevant uncertainty.</li>
+<li>Evidence references.</li>
+</ul>
+<p>Canonical lineage convention:</p>
+<p><code>lineage/Risk/&lt;timestamp&gt;.md</code></p>
+<p>The operational loop closes only after OpenData indexes the required lineage note.</p>
+<h3 id="observation-and-classification-separation">Observation and Classification Separation</h3>
+<p>An Observe record may precede OpenRisk classification.</p>
+<p>However:</p>
+<p><strong>An observation record is not a risk classification.</strong></p>
+<p><strong>A risk classification is not an enforcement authorization.</strong></p>
+<p><strong>A completed classification is not equivalent to indexed operational lineage.</strong></p>
 <hr>
 <h2 id="7-the-three-rings">7 · The Three Rings</h2>
 <h3 id="ring-1-trust">Ring 1 · Trust</h3>
-<p>OpenRisk sits in the Trust ring as the classification gate. It validates that a cross-domain operation has an acceptable risk envelope before Motion begins.</p>
-<p><em>OpenRisk Trust markers:</em> coherence ≥ 0.80, tier assigned, GATE decision issued or waived.</p>
+<p>OpenRisk is the canonical classification gate within the Trust ring.</p>
+<p>Its role is to evaluate the declared risk envelope before downstream Motion operations proceed.</p>
+<p><strong>Trust markers:</strong></p>
+<ul>
+<li>Applicable identity clearance established.</li>
+<li>Coherence measurement evaluated.</li>
+<li>Risk tier assigned.</li>
+<li>Gate disposition recorded.</li>
+<li>Required review completed where applicable.</li>
+</ul>
 <h3 id="ring-2-meaning">Ring 2 · Meaning</h3>
-<p>Risk classification produces a Meaning artifact: the tier label and severity score that sibling modules use to interpret their own drift events.</p>
-<p><em>OpenRisk Meaning markers:</em> PROPAGATE applied, sibling modules have current tier assignments.</p>
+<p>OpenRisk produces classification artifacts that other modules may interpret.</p>
+<p>These include:</p>
+<ul>
+<li>Risk tier.</li>
+<li>Severity score.</li>
+<li>Classification context.</li>
+<li>Gate requirements.</li>
+<li>Supporting evidence references.</li>
+</ul>
+<p><strong>Meaning markers:</strong></p>
+<ul>
+<li>Classification documented.</li>
+<li>Relevant uncertainty preserved.</li>
+<li>Authorized propagation completed.</li>
+<li>Evidence relationships inspectable.</li>
+</ul>
 <h3 id="ring-3-motion">Ring 3 · Motion</h3>
-<p>OpenRisk enters the Motion ring only to propagate classifications — not to execute. Motion operators GATE and PROPAGATE carry risk context downstream.</p>
-<p><em>OpenRisk Motion markers:</em> PROPAGATE dispatched, lineage note written and indexed.</p>
+<p>OpenRisk contributes governance context to Motion.</p>
+<p>It does not replace the execution responsibilities of OpenGeo, OpenLLM, or OpenGPU.</p>
+<p><strong>Motion markers:</strong></p>
+<ul>
+<li>Gate requirements communicated.</li>
+<li>Classification propagated.</li>
+<li>Downstream operation authorized where applicable.</li>
+<li>Required lineage indexed.</li>
+</ul>
+<h3 id="71-observe-integration-evidence-before-classification">7.1 Observe Integration: Evidence Before Classification</h3>
+<p>Observe is a supporting capability within the OpenLoop Suite.</p>
+<p>Its purpose is to identify and document changing conditions before downstream interpretation or action.</p>
+<h4 id="observational-scope">Observational Scope</h4>
+<p>Potential evidence includes:</p>
+<ul>
+<li>Behavioral baseline changes.</li>
+<li>Changes in operating cadence.</li>
+<li>Semantic drift.</li>
+<li>Functional continuity.</li>
+<li>Temporal inconsistencies.</li>
+<li>Cross-system observation differences.</li>
+<li>Longitudinal changes.</li>
+<li>Measurement uncertainty.</li>
+</ul>
+<p>These are proposed observation inputs, not declarations of implemented monitoring services.</p>
+<h4 id="aaccc-relationship">AACCC Relationship</h4>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>OpenRisk Evidence Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>Identify measurable changes requiring evaluation</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>Examine whether observed behavior remains consistent with its established function</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Evaluate consistency and reliability of the evidence</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Preserve reproducible evidence supporting classification</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Revisit classifications when conditions or evidence change</td>
+</tr>
+</tbody>
+</table>
+<h4 id="graduated-observation-depth">Graduated Observation Depth</h4>
+<p>Observe supports:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Evidence Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Basic observation and functional comparison</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Consistency evaluation</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Inspectable evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Longitudinal review and revision</td>
+</tr>
+</tbody>
+</table>
+<p>The selected depth should reflect the consequences and evidence requirements of the operation.</p>
+<h4 id="responsibility-boundaries">Responsibility Boundaries</h4>
+<p><strong>Observe may:</strong></p>
+<ul>
+<li>Establish baselines.</li>
+<li>Detect measurable drift.</li>
+<li>Document functional continuity.</li>
+<li>Produce statistical comparisons.</li>
+<li>Preserve observation traces.</li>
+<li>Identify uncertainty and falsification conditions.</li>
+</ul>
+<p><strong>OpenRisk retains responsibility for:</strong></p>
+<ul>
+<li>Canonical tier classification.</li>
+<li>Severity evaluation.</li>
+<li>Governance gating.</li>
+<li>Authorized escalation.</li>
+<li>Bounded-drift handling.</li>
+<li>Classification propagation.</li>
+</ul>
+<h4 id="proposed-evidence-flow">Proposed Evidence Flow</h4>
+<ol>
+<li>Observe detects a changing condition.</li>
+<li>Observe records the supporting evidence.</li>
+<li>The evidence is made available for authorized review.</li>
+<li>OpenRisk evaluates the applicable classification requirements.</li>
+<li>OpenRisk applies the appropriate governance operator.</li>
+<li>OpenData indexes the required operational lineage.</li>
+<li>Subsequent evidence may trigger reassessment.</li>
+</ol>
+<p>These relationships are proposed integration behavior.</p>
+<p>They do not imply that live Observe-to-Risk integration has been implemented.</p>
+<h3 id="72-classification-reassessment">7.2 Classification Reassessment</h3>
+<p>A risk classification should remain open to revision when relevant evidence changes.</p>
+<p>Possible reassessment triggers include:</p>
+<ul>
+<li>New contradictory observations.</li>
+<li>Correction of measurement errors.</li>
+<li>A revised historical baseline.</li>
+<li>Changed operating conditions.</li>
+<li>New evidence of functional discontinuity.</li>
+<li>Resolution of a previously observed condition.</li>
+<li>Expiration of the evidence's temporal relevance.</li>
+</ul>
+<p>The original classification should remain historically inspectable.</p>
+<p>A revised classification should identify the new evidence and explain the reason for the change.</p>
+<h3 id="foundational-principle">Foundational Principle</h3>
+<blockquote>
+<p>Observe identifies the condition.</p>
+<p>OpenRisk evaluates the classification.</p>
+<p>Authorized governance determines the permitted response.</p>
+<p>OpenData preserves the record.</p>
+</blockquote>
 <hr>
 <h2 id="8-drift-event-json-example">8 · Drift-Event JSON Example</h2>
+<p>The following example preserves the original OpenRisk teaching scenario.</p>
+<p>It demonstrates a coherence change resulting in a T2 classification and governance gate.</p>
 <pre><code class="language-json">{
   &quot;drift_event&quot;: {
     &quot;id&quot;: &quot;drift/Risk/2026-09-26-001&quot;,
@@ -326,7 +783,7 @@ gate_tier      = T0 if severity_score &lt; 0.10
     &quot;target_module&quot;: &quot;openloop/Risk&quot;,
     &quot;drift_type&quot;: &quot;REGIME_DRIFT&quot;,
     &quot;severity&quot;: &quot;high&quot;,
-    &quot;description&quot;: &quot;LLM regime (generative) produced output with coherence 0.71, crossing Risk T2 gate threshold. CLASSIFY assigned T2. GATE issued.&quot;,
+    &quot;description&quot;: &quot;LLM output coherence declined from 0.82 to 0.71. The current value falls within the declared T2 range. CLASSIFY assigns T2 and GATE requires alignment review.&quot;,
     &quot;coherence_before&quot;: 0.82,
     &quot;coherence_after&quot;: 0.71,
     &quot;risk_tier&quot;: &quot;T2&quot;,
@@ -337,8 +794,49 @@ gate_tier      = T0 if severity_score &lt; 0.10
   }
 }
 </code></pre>
+<h3 id="numerical-interpretation">Numerical Interpretation</h3>
+<p>The current coherence value is:</p>
+<p><code>0.71</code></p>
+<p>The declared severity formula gives:</p>
+<p><code>1.0 - 0.71 = 0.29</code></p>
+<p>The resulting tier is:</p>
+<p><code>T2</code></p>
+<p>The classification is consistent with the declared tier boundaries.</p>
+<h3 id="interpretation-boundary">Interpretation Boundary</h3>
+<p>The example establishes a classification under the proposed coherence-based model.</p>
+<p>It does not independently establish:</p>
+<ul>
+<li>Malicious behavior.</li>
+<li>Deliberate evasion.</li>
+<li>A specific real-world hazard.</li>
+<li>Causal attribution.</li>
+<li>Authorization for enforcement.</li>
+</ul>
+<p>The classification is a governance input.</p>
+<h3 id="resolution-status">Resolution Status</h3>
+<p>The event remains gated pending the required alignment process.</p>
+<p>The example does not claim that the gate has been released.</p>
+<h3 id="observe-extension">Observe Extension</h3>
+<p>If Observe were integrated into this scenario, it could provide historical measurements describing how the LLM output changed before the coherence threshold was crossed.</p>
+<p>Such evidence might help reviewers distinguish:</p>
+<ul>
+<li>A sudden change.</li>
+<li>A gradual trend.</li>
+<li>A temporary deviation.</li>
+<li>A recurring condition.</li>
+<li>A measurement inconsistency.</li>
+</ul>
+<p>Observe would not independently determine the T2 classification.</p>
+<p>That responsibility remains with OpenRisk.</p>
+<h3 id="lineage-boundary">Lineage Boundary</h3>
+<p>The <code>lineage_ref</code> identifies the intended historical record.</p>
+<p>The presence of the reference does not independently prove that the record has been indexed.</p>
+<p>Canonical loop closure requires the applicable OpenData indexing operation.</p>
 <hr>
 <h2 id="9-cross-references">9 · Cross-References</h2>
+<p>OpenRisk retains its relationships with the other five canonical operational modules.</p>
+<p>Observe is registered separately as a supporting capability.</p>
+<h3 id="canonical-modules">Canonical Modules</h3>
 <table>
 <thead>
 <tr>
@@ -349,28 +847,89 @@ gate_tier      = T0 if severity_score &lt; 0.10
 <tbody>
 <tr>
 <td><code>openloop/IAM</code></td>
-<td>Receives VERIFY PASS before CLASSIFY runs; ESCALATE routes to IAM steward</td>
+<td>Provides identity and access verification context before classification</td>
 </tr>
 <tr>
 <td><code>openloop/LLM</code></td>
-<td>Primary classification target; generative outputs most frequently reach T1–T2</td>
+<td>Supplies semantic outputs and relevant coherence measurements</td>
 </tr>
 <tr>
 <td><code>openloop/Geo</code></td>
-<td>Temporal axis shared; ANCHOR provides recency context for severity scoring</td>
+<td>Provides spatial and temporal grounding</td>
 </tr>
 <tr>
 <td><code>openloop/GPU</code></td>
-<td>Execution jobs gated at T2–T3 until risk cleared</td>
+<td>Receives applicable governance clearance before execution</td>
 </tr>
 <tr>
 <td><code>openloop/Data</code></td>
-<td>Lineage store; indexes every CLASSIFY and GATE event</td>
+<td>Preserves classification evidence and indexes operational lineage</td>
 </tr>
 </tbody>
 </table>
+<h3 id="supporting-capabilities">Supporting Capabilities</h3>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>openloop-observe</code></td>
+<td>May supply baseline-relative drift measurements, functional-continuity evidence, and AACCC observation traces</td>
+</tr>
+</tbody>
+</table>
+<p>Observe does not receive a canonical pipeline position.</p>
+<p>It does not inherit OpenRisk's numerical coherence floor or classification authority.</p>
+<h3 id="observe-references">Observe References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/README.md">Observe Overview</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json">Observe Module Manifest</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/examples/minimal-account-review.md">Minimal Account Review</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/01-baseline-and-drift.md">Exercise 01: Baseline and Drift</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/02-statistical-detection.md">Exercise 02: Statistical Detection</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/03-aaccc-review-trace.md">Exercise 03: AACCC Review Trace</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/templates/observation-log.md">Observation Log Template</a></li>
+</ul>
+<h3 id="openloop-references">OpenLoop References</h3>
+<ul>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/README.md">OpenLoop README</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/modules.json">Modules Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/nav.json">Navigation Registry</a></li>
+<li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/quad.json">Quadrant Map</a></li>
+</ul>
+<h3 id="framework-references">Framework References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
 <hr>
-<p><em>TriadicFrameworks · Open Loop Suite · OpenRisk · v1.0.0 · Nawder Loswin · 2026</em></p>
+<h2 id="closing-principle">Closing Principle</h2>
+<p>OpenRisk provides the canonical classification and governance layer of the OpenLoop Suite.</p>
+<p>Its responsibility is not merely to assign a numerical tier.</p>
+<p>It must preserve the relationship between the available evidence, the applicable classification rule, the resulting governance decision, and the operational record.</p>
+<p>Observe strengthens this process by making changing conditions visible before classification.</p>
+<p>However, observation does not automatically establish risk.</p>
+<p>Statistical significance does not automatically establish operational importance.</p>
+<p>A risk classification does not automatically authorize enforcement.</p>
+<p>And a completed governance decision does not close the operational loop without the required lineage record.</p>
+<blockquote>
+<p><strong>Observe the condition.</strong></p>
+<p><strong>Evaluate the evidence.</strong></p>
+<p><strong>Classify within the declared model.</strong></p>
+<p><strong>Apply proportionate governance.</strong></p>
+<p><strong>Preserve the lineage.</strong></p>
+<p><strong>Revisit conclusions when evidence changes.</strong></p>
+</blockquote>
+<p><strong>OpenRisk remains the canonical classification authority.</strong></p>
+<p><strong>Observe strengthens the evidence available to that authority without replacing it.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · OpenRisk · v1.1.0</em><br>
+<em>Author: Nawder Loswin · Last reviewed: 2026-12-11</em><br>
+<em>Status: Active</em></p>
   </main>
 </body>
 </html>
