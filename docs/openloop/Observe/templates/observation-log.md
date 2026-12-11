@@ -1083,17 +1083,17 @@ They are not empirical validation of Resonance-Time Theory.
 
 **Observe**
 
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
+- [Observe README](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/README.md)
+- [Observe Module Manifest](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/module.json)
+- [Minimal Account Review](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/examples/minimal-account-review.md)
+- [Exercise 01: Baseline and Drift](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/01-baseline-and-drift.md)
+- [Exercise 02: Statistical Detection](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/02-statistical-detection.md)
+- [Exercise 03: AACCC Review Trace](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/openloop/Observe/exercises/03-aaccc-review-trace.md)
 
 **Framework**
 
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
+- [Resonance-Time Theory (RTT)](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html)
+- [TriadicFrameworks Spine](https://www.triadicframeworks.org/spine/)
 
 ---
 
