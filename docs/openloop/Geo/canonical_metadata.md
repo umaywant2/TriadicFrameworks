@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Geo_canonical_metadata_" src="https://github.com/user-attachments/assets/a8199421-f275-4617-b3b4-58d049f25473" />
+<img width="1024" height="682" alt="openloop_Geo_canonical_metadata_" src="https://github.com/user-attachments/assets/1cc56dd4-7b38-462e-b2c1-7b9b36b04213" />
 
 # 🌍 **OpenGeo — canonical_metadata.md**  
 **OpenWarden Suite — Geospatial Metadata Substrate**  
