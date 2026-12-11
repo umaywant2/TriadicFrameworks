@@ -91,19 +91,19 @@ Here's my proposed initial manifest.
 ```
 
 ### Design decisions
-Observe belongs to OpenLoop, not a separate suite.
-AACCC is graduated, allowing AA through AACCC operating depths.
-Observation precedes action, keeping enforcement outside Observe.
-Statistical tests provide evidence, not conclusions about intent.
-Existing suite components remain reusable, particularly Risk, Data, IAM, and LLM.
-The minimal example comes first. Exercises follow once the reference example is established.
+- Observe belongs to OpenLoop, not a separate suite.
+- AACCC is graduated, allowing AA through AACCC operating depths.
+- Observation precedes action, keeping enforcement outside Observe.
+- Statistical tests provide evidence, not conclusions about intent.
+- Existing suite components remain reusable, particularly Risk, Data, IAM, and LLM.
+- The minimal example comes first. Exercises follow once the reference example is established.
 
 The file references describe our planned structure, not completed implementations.
 
 One important distinction: this is a proposed extension of the existing manifest conventions, not yet a schema-validated replacement.
 
-Observe's foundational principle:
-
-Observe identifies changing conditions, preserves their evidence, and makes them available for responsible downstream decisions.
-
+**Observe's foundational principle:**
+> 
+> Observe identifies changing conditions, preserves their evidence, and makes them available for responsible downstream decisions.
+> 
 That's our starting foundation, my friend. 😊
