@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Feed_architecture_" src="https://github.com/user-attachments/assets/890cdf79-944e-442f-a0de-1bf82e4435a2" />
+<img width="1024" height="682" alt="openloop_Feed_architecture_" src="https://github.com/user-attachments/assets/6ed36197-665a-41d4-8df8-af63631ce254" />
 
 # 📡 **OpenFeed — architecture.md**  
 **OpenWarden Suite — Social Feed Substrate**  
