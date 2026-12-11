@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Feed_operators_" src="https://github.com/user-attachments/assets/53248b23-8bdf-4bf5-abd1-2febc4ee0743" />
+<img width="1024" height="682" alt="openloop_Feed_operators_" src="https://github.com/user-attachments/assets/3848d63d-0b7b-4b19-9211-5ab12159bfdc" />
 
 # 📡 **OpenFeed — operators.md**  
 **OpenWarden Suite — Social Feed Substrate**  
