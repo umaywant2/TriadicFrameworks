@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="OpenFeed_" src="https://github.com/user-attachments/assets/90f34b10-57c4-4737-8501-b87ad8afc6fa" />
+<img width="1024" height="682" alt="openloop_Feed_README_" src="https://github.com/user-attachments/assets/9227f7d1-922d-405c-b70f-e1c6abcbe5a4" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenFeed/module.json) — Agentic module schema role assignments
 
