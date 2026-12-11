@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/Observe/README.md">
+  <title>Observe</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/Observe/README.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/Observe/README.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="observe">Observe</h1>
+<h2 id="observation-behavioral-drift-aaccc-evidence">Observation, Behavioral Drift &amp; AACCC Evidence</h2>
+<p><strong>Suite:</strong> TriadicFrameworks · OpenLoop<br>
+<strong>Module ID:</strong> <code>openloop-observe</code><br>
+<strong>Path:</strong> <code>docs/openloop/Observe/</code><br>
+<strong>Version:</strong> 0.1.0<br>
+<strong>Status:</strong> Development<br>
+<strong>Author:</strong> Nawder Loswin<br>
+<strong>Analyzer Layer:</strong> Observation<br>
+<strong>Regime:</strong> Bounded Observation  </p>
+<hr>
+<h2 id="1-overview">1. Overview</h2>
+<p>Observe is an observation and behavioral drift analysis module within
+the TriadicFrameworks OpenLoop Suite.</p>
+<p>Its purpose is to make changing system conditions visible before
+downstream interpretation, risk evaluation, or operational action.</p>
+<p>Observe establishes historical baselines, identifies measurable
+changes, evaluates functional continuity, and produces inspectable
+observation records using the AACCC framework.</p>
+<p>The module does not independently determine intent, wrongdoing,
+or enforcement outcomes.</p>
+<p>Its foundational principle is:</p>
+<blockquote>
+<p>Observation precedes responsible action.</p>
+</blockquote>
+<p>Without an observation layer, systems may respond to conditions
+without adequately recognizing how those conditions developed,
+changed, or persisted.</p>
+<p>Observe provides a structural foundation for making those changes
+visible and reproducible.</p>
+<hr>
+<h2 id="2-design-philosophy">2. Design Philosophy</h2>
+<p>Systems operate within changing environments.</p>
+<p>Human behavior naturally varies. Organizational processes evolve.
+Automated systems adapt. Infrastructure conditions fluctuate.</p>
+<p>Not every change represents failure.</p>
+<p>Not every statistical deviation represents risk.</p>
+<p>Not every stable function indicates malicious intent.</p>
+<p>Observe distinguishes between:</p>
+<ul>
+<li>Normal behavioral variation</li>
+<li>Measurable surface drift</li>
+<li>Functional continuity</li>
+<li>Structural inconsistency</li>
+<li>Conditions requiring additional review</li>
+</ul>
+<p>The objective is not to eliminate drift.</p>
+<p>The objective is to make drift observable, bounded, and interpretable.</p>
+<h3 id="core-distinction">Core distinction</h3>
+<p><strong>Behavioral drift is evidence of change, not proof of intent.</strong></p>
+<p>Observe records what changed, how the change was measured,
+and what conclusions the available evidence supports.</p>
+<p>Interpretation and consequential decisions remain subject to
+appropriate downstream review.</p>
+<hr>
+<h2 id="3-aaccc-observation-framework">3. AACCC Observation Framework</h2>
+<p>Observe applies the five AACCC dimensions:</p>
+<ol>
+<li>Awareness</li>
+<li>Alignment</li>
+<li>Coherence</li>
+<li>Clarity</li>
+<li>Continuity</li>
+</ol>
+<p>These dimensions provide progressively deeper levels of
+system observation and responsibility.</p>
+<h3 id="awareness">Awareness</h3>
+<p>Identify observable conditions without prematurely classifying them.</p>
+<p>Typical inputs include:</p>
+<ul>
+<li>Historical activity</li>
+<li>Current activity</li>
+<li>Temporal patterns</li>
+<li>Interaction patterns</li>
+<li>Behavioral signatures</li>
+<li>System-state changes</li>
+</ul>
+<p>Awareness establishes the observational record.</p>
+<h3 id="alignment">Alignment</h3>
+<p>Evaluate whether observed behavior remains aligned with its
+previously established function or operating context.</p>
+<p>Questions include:</p>
+<ul>
+<li>Has the observable function changed?</li>
+<li>Has only the surface behavior changed?</li>
+<li>Does the current behavior remain consistent with the baseline?</li>
+<li>Are alternative explanations available?</li>
+</ul>
+<p>Alignment evaluates functional continuity without presuming intent.</p>
+<h3 id="coherence">Coherence</h3>
+<p>Examine whether observations remain internally consistent.</p>
+<p>Coherence may involve:</p>
+<ul>
+<li>Cross-event consistency</li>
+<li>Temporal consistency</li>
+<li>Related-system behavior</li>
+<li>Contradictory observations</li>
+<li>Measurement compatibility</li>
+</ul>
+<p>Coherence does not require perfect stability.</p>
+<p>It requires that inconsistencies be identified and examined.</p>
+<h3 id="clarity">Clarity</h3>
+<p>Reduce observations into inspectable evidence.</p>
+<p>A clarity record should identify:</p>
+<ul>
+<li>The baseline</li>
+<li>The observed change</li>
+<li>The measurement method</li>
+<li>The available evidence</li>
+<li>Relevant uncertainty</li>
+<li>Alternative explanations</li>
+<li>The resulting interpretation</li>
+</ul>
+<p>Another observer should be able to reproduce the analysis
+from the documented evidence.</p>
+<h3 id="continuity">Continuity</h3>
+<p>Preserve observation history and support subsequent review.</p>
+<p>Continuity records:</p>
+<ul>
+<li>Whether a condition persisted</li>
+<li>Whether the interpretation changed</li>
+<li>Whether additional evidence emerged</li>
+<li>Whether downstream review was requested</li>
+<li>What would falsify the current interpretation</li>
+</ul>
+<p>Continuity supports sustained accountability without requiring
+Observe itself to perform enforcement.</p>
+<hr>
+<h2 id="4-graduated-operating-levels">4. Graduated Operating Levels</h2>
+<p>Observe supports graduated AACCC operating depths.</p>
+<p>Not every system requires the same observational complexity.</p>
+<p>The appropriate depth should reflect the consequences,
+uncertainty, and evidence requirements of the operation.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Primary Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Basic observation and contextual comparison</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Internal consistency evaluation</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Inspectable evidence and reproducibility</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Sustained observation and evidence lineage</td>
+</tr>
+</tbody>
+</table>
+<h3 id="general-application">General application</h3>
+<p><strong>AA</strong></p>
+<p>Suitable for routine observations where contextual awareness
+and alignment are sufficient.</p>
+<p><strong>AAC</strong></p>
+<p>Suitable for systems requiring stronger consistency checks.</p>
+<p><strong>AACC</strong></p>
+<p>Suitable for systems where decisions require inspectable
+evidence and reproducible explanations.</p>
+<p><strong>AACCC</strong></p>
+<p>Appropriate for consequential systems requiring sustained
+traceability, accountability, and longitudinal review.</p>
+<p>Potential application domains include:</p>
+<ul>
+<li>Healthcare systems</li>
+<li>Research laboratories</li>
+<li>Critical infrastructure</li>
+<li>AI agent governance</li>
+<li>Safety-sensitive automation</li>
+<li>High-consequence operational systems</li>
+</ul>
+<p>Operating depth should be selected according to the
+consequences of the specific activity, not merely the
+category of institution.</p>
+<p>These levels are proposed design classifications,
+not externally certified safety standards.</p>
+<hr>
+<h2 id="5-behavioral-drift-analysis">5. Behavioral Drift Analysis</h2>
+<p>Observe compares current behavior against an established
+historical baseline.</p>
+<p>The baseline represents the system's previous observable
+operating characteristics.</p>
+<p>A recent observation window is then evaluated for changes.</p>
+<h3 id="baseline-construction">Baseline construction</h3>
+<p>A baseline may include:</p>
+<ul>
+<li>Event frequency</li>
+<li>Event timing</li>
+<li>Activity distributions</li>
+<li>Interaction patterns</li>
+<li>Semantic characteristics</li>
+<li>Media characteristics</li>
+<li>Functional outputs</li>
+</ul>
+<p>Baseline windows should be documented explicitly.</p>
+<p>The baseline should represent sufficient historical activity
+to support meaningful comparison.</p>
+<h3 id="drift-measurements">Drift measurements</h3>
+<p>Observe supports several categories of behavioral drift.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Observational Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cadence drift</td>
+<td>Changes in event timing</td>
+</tr>
+<tr>
+<td>Lexical drift</td>
+<td>Changes in language or terminology</td>
+</tr>
+<tr>
+<td>Engagement drift</td>
+<td>Changes in interaction behavior</td>
+</tr>
+<tr>
+<td>Media drift</td>
+<td>Changes in visual or content signatures</td>
+</tr>
+<tr>
+<td>Neighborhood drift</td>
+<td>Changes in interaction relationships</td>
+</tr>
+<tr>
+<td>Cross-surface drift</td>
+<td>Changes across related system surfaces</td>
+</tr>
+</tbody>
+</table>
+<p>These metrics are examples rather than mandatory inputs.</p>
+<p>Different system domains may require different measurements.</p>
+<h3 id="functional-continuity">Functional continuity</h3>
+<p>A central Observe question is:</p>
+<blockquote>
+<p>Has the observable surface changed while the underlying
+function remains substantially continuous?</p>
+</blockquote>
+<p>Functional continuity must be evaluated separately from
+statistical drift.</p>
+<p>A significant statistical result alone does not establish
+adaptation, evasion, coordination, or malicious intent.</p>
+<hr>
+<h2 id="6-statistical-methods">6. Statistical Methods</h2>
+<p>Observe identifies several statistical methods suitable for
+evaluating behavioral changes.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Primary Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kolmogorov–Smirnov</td>
+<td>Distributional differences</td>
+</tr>
+<tr>
+<td>Mann–Whitney U</td>
+<td>Relative magnitude and stochastic ordering</td>
+</tr>
+<tr>
+<td>Wilcoxon signed-rank</td>
+<td>Matched observations</td>
+</tr>
+<tr>
+<td>Sign test</td>
+<td>Directional changes in paired observations</td>
+</tr>
+<tr>
+<td>Paired bootstrap</td>
+<td>Effect estimation and confidence intervals</td>
+</tr>
+<tr>
+<td>Paired permutation</td>
+<td>Paired hypothesis testing under exchangeability</td>
+</tr>
+</tbody>
+</table>
+<h3 id="method-selection">Method selection</h3>
+<p>Statistical methods should be selected according to:</p>
+<ul>
+<li>Data type</li>
+<li>Sample size</li>
+<li>Independence assumptions</li>
+<li>Pairing requirements</li>
+<li>Expected change characteristics</li>
+<li>Measurement uncertainty</li>
+</ul>
+<p>Statistical significance is not equivalent to operational
+significance.</p>
+<p>Methods must be interpreted within their assumptions.</p>
+<p>Temporal dependence, repeated testing, sparse observations,
+and baseline instability may affect reliability.</p>
+<p>Where appropriate, report effect sizes, uncertainty intervals,
+and sensitivity to baseline selection.</p>
+<p>The initial module does not require every statistical method
+to be implemented.</p>
+<p>The minimal example will establish a small reproducible
+reference before broader statistical exercises are introduced.</p>
+<hr>
+<h2 id="7-openloop-suite-integration">7. OpenLoop Suite Integration</h2>
+<p>Observe operates within the existing OpenLoop architecture.</p>
+<p>It does not replace the established suite modules or
+independently redefine their operator responsibilities.</p>
+<h3 id="proposed-integration-relationships">Proposed integration relationships</h3>
+<table>
+<thead>
+<tr>
+<th>Suite Component</th>
+<th>Observe Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenIAM</td>
+<td>Identity and access context</td>
+</tr>
+<tr>
+<td>OpenRisk</td>
+<td>Downstream risk classification</td>
+</tr>
+<tr>
+<td>OpenGeo</td>
+<td>Spatial and temporal grounding</td>
+</tr>
+<tr>
+<td>OpenLLM</td>
+<td>Optional semantic interpretation</td>
+</tr>
+<tr>
+<td>OpenGPU</td>
+<td>Optional parallel computation</td>
+</tr>
+<tr>
+<td>OpenData</td>
+<td>Evidence storage and lineage indexing</td>
+</tr>
+</tbody>
+</table>
+<p>Observe supplies observational evidence to the existing suite.</p>
+<p>It does not independently execute enforcement decisions.</p>
+<h3 id="operational-relationship">Operational relationship</h3>
+<p>The proposed observation sequence is:</p>
+<ol>
+<li>Establish observation context.</li>
+<li>Read the historical baseline.</li>
+<li>Collect current observations.</li>
+<li>Measure behavioral differences.</li>
+<li>Evaluate functional continuity.</li>
+<li>Produce an AACCC trace at the selected operating depth.</li>
+<li>Submit evidence for appropriate downstream review.</li>
+<li>Preserve the observation record through OpenData.</li>
+</ol>
+<p>The existing OpenLoop pipeline retains responsibility for
+its established identity, risk, grounding, execution,
+and lineage operations.</p>
+<h3 id="operator-compatibility">Operator compatibility</h3>
+<p>Observe should reuse the canonical OpenLoop operator grammar:</p>
+<p><code>VERB(subject, target, [modifier])</code></p>
+<p>Any future Observe-specific operators must be defined and
+registered through the suite's established governance process.</p>
+<p>No new canonical operators are declared in this initial module.</p>
+<hr>
+<h2 id="8-minimal-reference-example">8. Minimal Reference Example</h2>
+<p>The first implementation target is:</p>
+<p><strong>Detecting Adaptive Accounts: Applying AACCC to Platform Account Review</strong></p>
+<p>File:</p>
+<p><code>examples/minimal-account-review.md</code></p>
+<h3 id="purpose">Purpose</h3>
+<p>Demonstrate how an observation-based review can detect
+measurable changes that static rules may overlook.</p>
+<p>The example will use fictional accounts and synthetic
+activity records.</p>
+<h3 id="example-workflow">Example workflow</h3>
+<ol>
+<li>Establish a historical account baseline.</li>
+<li>Introduce a recent observation window.</li>
+<li>Identify changes in observable behavior.</li>
+<li>Apply a minimal statistical comparison.</li>
+<li>Evaluate whether the observable function persists.</li>
+<li>Produce an AACCC observation trace.</li>
+<li>Recommend continued observation or downstream review.</li>
+<li>Document evidence that could falsify the interpretation.</li>
+</ol>
+<h3 id="expected-result">Expected result</h3>
+<p>The example should produce an inspectable detection note
+describing the observed condition.</p>
+<p>Example statement:</p>
+<blockquote>
+<p>Account X demonstrates a measurable change in posting
+cadence relative to its historical baseline. Its observed
+content function remains substantially consistent.
+The evidence supports behavioral drift but does not
+independently establish adaptive evasion.</p>
+</blockquote>
+<p>The example is educational.</p>
+<p>It is not a production moderation system or an automated
+account-enforcement mechanism.</p>
+<hr>
+<h2 id="9-student-exercises">9. Student Exercises</h2>
+<p>Three progressive student exercises are planned.</p>
+<p>They will be developed after the minimal reference example
+has been established and reviewed.</p>
+<h3 id="exercise-01-baseline-and-drift">Exercise 01: Baseline and Drift</h3>
+<p>File:</p>
+<p><code>exercises/01-baseline-and-drift.md</code></p>
+<p>Students will:</p>
+<ul>
+<li>Construct historical baselines</li>
+<li>Identify observable behavioral variables</li>
+<li>Compare baseline and recent activity</li>
+<li>Distinguish ordinary variation from measurable drift</li>
+</ul>
+<p><strong>Primary AACCC emphasis:</strong> Awareness and Alignment</p>
+<h3 id="exercise-02-statistical-detection">Exercise 02: Statistical Detection</h3>
+<p>File:</p>
+<p><code>exercises/02-statistical-detection.md</code></p>
+<p>Students will:</p>
+<ul>
+<li>Select appropriate statistical tests</li>
+<li>Evaluate behavioral differences</li>
+<li>Interpret statistical uncertainty</li>
+<li>Compare complementary methods</li>
+<li>Document methodological limitations</li>
+</ul>
+<p><strong>Primary AACCC emphasis:</strong> Awareness, Alignment,
+Coherence, and Clarity</p>
+<h3 id="exercise-03-aaccc-review-trace">Exercise 03: AACCC Review Trace</h3>
+<p>File:</p>
+<p><code>exercises/03-aaccc-review-trace.md</code></p>
+<p>Students will:</p>
+<ul>
+<li>Assemble observation evidence</li>
+<li>Evaluate functional continuity</li>
+<li>Examine consistency</li>
+<li>Produce a reproducible detection note</li>
+<li>Identify alternative explanations</li>
+<li>Recommend an appropriate next review step</li>
+<li>State what evidence would falsify their conclusion</li>
+</ul>
+<p><strong>Primary AACCC emphasis:</strong> Full AACCC</p>
+<h3 id="educational-objective">Educational objective</h3>
+<p>Students should learn the distinction between:</p>
+<ul>
+<li>A rule being satisfied</li>
+<li>A measurable condition changing</li>
+<li>A function remaining continuous</li>
+<li>An interpretation being supported by evidence</li>
+<li>An action being justified by that evidence</li>
+</ul>
+<p>The exercises emphasize structural reasoning rather
+than ideological classification or intent attribution.</p>
+<hr>
+<h2 id="10-observation-records-and-lineage">10. Observation Records and Lineage</h2>
+<p>Observe is designed to produce inspectable records.</p>
+<p>A minimal observation record should contain:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observation ID</td>
+<td>Unique record identifier</td>
+</tr>
+<tr>
+<td>Subject</td>
+<td>Observed system or account</td>
+</tr>
+<tr>
+<td>Baseline window</td>
+<td>Historical comparison period</td>
+</tr>
+<tr>
+<td>Recent window</td>
+<td>Current observation period</td>
+</tr>
+<tr>
+<td>Observed features</td>
+<td>Measured behavioral characteristics</td>
+</tr>
+<tr>
+<td>Drift measurements</td>
+<td>Quantified differences</td>
+</tr>
+<tr>
+<td>Functional continuity</td>
+<td>Supported interpretation</td>
+</tr>
+<tr>
+<td>AACCC level</td>
+<td>Applied operating depth</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>Reproducible supporting observations</td>
+</tr>
+<tr>
+<td>Uncertainty</td>
+<td>Limitations and alternative explanations</td>
+</tr>
+<tr>
+<td>Recommendation</td>
+<td>Proposed downstream review</td>
+</tr>
+<tr>
+<td>Falsification condition</td>
+<td>Evidence that would challenge the interpretation</td>
+</tr>
+<tr>
+<td>Lineage reference</td>
+<td>Persistent observation record</td>
+</tr>
+</tbody>
+</table>
+<h3 id="evidence-principles">Evidence principles</h3>
+<p>Observation records should be:</p>
+<ul>
+<li>Inspectable</li>
+<li>Reproducible</li>
+<li>Contextualized</li>
+<li>Minimally sufficient</li>
+<li>Explicit about uncertainty</li>
+<li>Preserved according to applicable governance requirements</li>
+</ul>
+<p>Publicly accessible data should not automatically be treated
+as unrestricted data.</p>
+<p>Privacy, retention, access control, and applicable platform
+requirements remain relevant.</p>
+<h3 id="lineage-integration">Lineage integration</h3>
+<p>Observe should use OpenData for lineage preservation.</p>
+<p>A complete OpenLoop operation retains the suite's
+existing lineage-indexing requirements.</p>
+<p>Observe does not introduce an independent lineage store.</p>
+<hr>
+<h2 id="11-governance-and-boundaries">11. Governance and Boundaries</h2>
+<p>Observe follows the governance declarations in <code>module.json</code>.</p>
+<h3 id="declared-policies">Declared policies</h3>
+<table>
+<thead>
+<tr>
+<th>Policy</th>
+<th>Declaration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drift</td>
+<td>Bounded</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Suite-inherited</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>Inspectable</td>
+</tr>
+<tr>
+<td>Lineage</td>
+<td>Preserve observation history</td>
+</tr>
+<tr>
+<td>Enforcement</td>
+<td>Downstream only</td>
+</tr>
+<tr>
+<td>Intent attribution</td>
+<td>No unsupported attribution</td>
+</tr>
+</tbody>
+</table>
+<h3 id="observe-does">Observe does</h3>
+<ul>
+<li>Establish observation baselines</li>
+<li>Identify measurable behavioral changes</li>
+<li>Support statistical comparison</li>
+<li>Evaluate observable functional continuity</li>
+<li>Produce inspectable evidence</li>
+<li>Preserve observation lineage</li>
+<li>Support downstream review</li>
+</ul>
+<h3 id="observe-does-not">Observe does not</h3>
+<ul>
+<li>Automatically determine wrongdoing</li>
+<li>Infer malicious intent from drift alone</li>
+<li>Independently suspend or close accounts</li>
+<li>Replace human review</li>
+<li>Override OpenLoop risk governance</li>
+<li>Treat statistical significance as proof of causation</li>
+<li>Require ideological classification</li>
+</ul>
+<h3 id="consequential-decisions">Consequential decisions</h3>
+<p>Where observations may influence consequential decisions,
+the evidence should receive review appropriate to the
+system's operating level and potential impact.</p>
+<p>Observation must remain distinguishable from judgment.</p>
+<p>Judgment must remain distinguishable from enforcement.</p>
+<hr>
+<h2 id="12-module-structure">12. Module Structure</h2>
+<p>Planned directory structure:</p>
+<pre><code>docs/openloop/Observe/
+├── README.md
+├── module.json
+├── examples/
+│   └── minimal-account-review.md
+├── exercises/
+│   ├── 01-baseline-and-drift.md
+│   ├── 02-statistical-detection.md
+│   └── 03-aaccc-review-trace.md
+└── templates/
+    └── observation-log.md
+</code></pre>
+<p>The manifest declares these paths as the intended
+module structure.</p>
+<p>Their inclusion does not imply that all implementations
+or educational materials are complete.</p>
+<hr>
+<h2 id="13-development-roadmap">13. Development Roadmap</h2>
+<h3 id="phase-1-foundation">Phase 1: Foundation</h3>
+<ul>
+<li>Establish module identity</li>
+<li>Define AACCC operating levels</li>
+<li>Document governance boundaries</li>
+<li>Identify OpenLoop integration relationships</li>
+<li>Establish the observation record structure</li>
+</ul>
+<h3 id="phase-2-minimal-example">Phase 2: Minimal Example</h3>
+<ul>
+<li>Create synthetic account activity data</li>
+<li>Establish historical and recent windows</li>
+<li>Demonstrate behavioral drift</li>
+<li>Apply an initial statistical comparison</li>
+<li>Produce an inspectable AACCC trace</li>
+<li>Validate reproducibility</li>
+</ul>
+<h3 id="phase-3-student-exercises">Phase 3: Student Exercises</h3>
+<ul>
+<li>Develop baseline and drift exercise</li>
+<li>Develop statistical detection exercise</li>
+<li>Develop AACCC review-trace exercise</li>
+<li>Include reproducibility and falsification checks</li>
+</ul>
+<h3 id="phase-4-future-evaluation">Phase 4: Future Evaluation</h3>
+<p>Potential future applications include:</p>
+<ul>
+<li>AI agent behavioral monitoring</li>
+<li>Infrastructure state changes</li>
+<li>Research process consistency</li>
+<li>Organizational workflow drift</li>
+<li>Safety-sensitive system observation</li>
+</ul>
+<p>These are possible applications, not declared
+production capabilities.</p>
+<p>Expansion should follow evidence of usefulness,
+not assumptions about future requirements.</p>
+<hr>
+<h2 id="14-framework-context">14. Framework Context</h2>
+<p>Observe is developed within the TriadicFrameworks
+structural framework ecosystem.</p>
+<p>Its conceptual context includes:</p>
+<ul>
+<li>Resonance-Time Theory (RTT)</li>
+<li>AACCC</li>
+<li>Bounded drift</li>
+<li>Declared coherence</li>
+<li>Structural paradox</li>
+<li>OpenLoop lineage governance</li>
+</ul>
+<p>Declared context:</p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<p>These declarations describe the proposed framework
+context and design orientation.</p>
+<p>They are not empirical validation of the framework.</p>
+<h3 id="references">References</h3>
+<ul>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="../README.html">OpenLoop Suite</a></li>
+<li><a href="module.json">Observe Manifest</a></li>
+</ul>
+<hr>
+<h2 id="15-foundational-principle">15. Foundational Principle</h2>
+<p>Observe exists because responsible action requires
+an adequate understanding of changing conditions.</p>
+<p>Systems should not assume that stability is permanent.</p>
+<p>They should not assume that change is failure.</p>
+<p>They should not confuse measurement with interpretation
+or interpretation with justification for action.</p>
+<p>The purpose of Observe is to preserve these distinctions.</p>
+<blockquote>
+<p>Observe what changes.</p>
+<p>Measure what can be measured.</p>
+<p>Distinguish evidence from inference.</p>
+<p>Preserve what was learned.</p>
+<p>Allow responsible action to follow.</p>
+</blockquote>
+<p><strong>Observation is not enforcement.</strong></p>
+<p><strong>Observation is the foundation that makes
+responsible enforcement possible.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · Observe · v0.1.0</em><br>
+<em>Author: Nawder Loswin</em><br>
+<em>Status: Development</em></p>
+  </main>
+</body>
+</html>

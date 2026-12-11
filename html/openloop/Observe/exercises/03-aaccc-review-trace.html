@@ -1,0 +1,1420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/Observe/exercises/03-aaccc-review-trace.md">
+  <title>Exercise 03: AACCC Review Trace</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/Observe/exercises/03-aaccc-review-trace.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/Observe/exercises/03-aaccc-review-trace.md</code>
+    &middot;
+    <a href="../../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="exercise-03-aaccc-review-trace">Exercise 03: AACCC Review Trace</h1>
+<h2 id="from-behavioral-evidence-to-responsible-system-continuity">From Behavioral Evidence to Responsible System Continuity</h2>
+<p><strong>Suite:</strong> TriadicFrameworks · OpenLoop<br>
+<strong>Module:</strong> Observe<br>
+<strong>Module ID:</strong> <code>openloop-observe</code><br>
+<strong>Exercise:</strong> 03 · AACCC Review Trace<br>
+<strong>Version:</strong> 0.1.0<br>
+<strong>Status:</strong> Educational Exercise<br>
+<strong>Author:</strong> Nawder Loswin<br>
+<strong>Operating Level:</strong> AACCC<br>
+<strong>AACCC Emphasis:</strong> Awareness + Alignment + Coherence + Clarity + Continuity<br>
+<strong>Data:</strong> Synthetic<br>
+<strong>Difficulty:</strong> Intermediate–Advanced<br>
+<strong>Estimated Time:</strong> 75–120 minutes  </p>
+<hr>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>The first two Observe exercises established a progression.</p>
+<p><strong>Exercise 01: Awareness and Alignment</strong></p>
+<p>Students learned to identify measurable behavioral drift relative to historical baselines.</p>
+<p><strong>Exercise 02: Coherence and Clarity</strong></p>
+<p>Students learned to evaluate statistical evidence, examine assumptions, and produce reproducible observation records.</p>
+<p>Exercise 03 introduces the final AACCC dimension:</p>
+<p><strong>Continuity.</strong></p>
+<p>An observation does not become permanently correct simply because it was measured accurately.</p>
+<p>New evidence may emerge.</p>
+<p>Conditions may change.</p>
+<p>Previously reasonable interpretations may become unsupported.</p>
+<p>An observation may persist, disappear, reverse, or reveal a different underlying condition.</p>
+<p>Consequential systems must be capable of recognizing these developments.</p>
+<p>This exercise teaches students to preserve observations, revisit conclusions, document changes, and recommend proportionate downstream review.</p>
+<blockquote>
+<p>Observation establishes what was seen.</p>
+<p>Evidence establishes what can be supported.</p>
+<p>Continuity establishes whether that understanding remains defensible over time.</p>
+</blockquote>
+<p>The objective is not automated enforcement.</p>
+<p>The objective is responsible, inspectable system review.</p>
+<hr>
+<h2 id="2-learning-objectives">2. Learning Objectives</h2>
+<p>By completing this exercise, students should be able to:</p>
+<ol>
+<li>Assemble a complete AACCC observation trace.</li>
+<li>Reuse evidence from previous exercises.</li>
+<li>Distinguish behavioral drift from functional change.</li>
+<li>Evaluate evidence across successive observation windows.</li>
+<li>Identify persistence, reversal, and uncertainty.</li>
+<li>Document competing explanations.</li>
+<li>Establish falsification conditions.</li>
+<li>Recommend proportionate downstream actions.</li>
+<li>Preserve observation lineage.</li>
+<li>Revise interpretations when new evidence appears.</li>
+<li>Explain the relationship between observation and accountability.</li>
+<li>Apply AACCC reasoning to consequential systems.</li>
+</ol>
+<p>The central learning objective is:</p>
+<p><strong>An evidence-based conclusion must remain open to correction.</strong></p>
+<hr>
+<h2 id="3-prerequisites">3. Prerequisites</h2>
+<p>Complete:</p>
+<ul>
+<li><a href="01-baseline-and-drift.html">Exercise 01: Baseline and Drift</a></li>
+<li><a href="02-statistical-detection.html">Exercise 02: Statistical Detection</a></li>
+</ul>
+<p>Review:</p>
+<ul>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+</ul>
+<p>Students should understand:</p>
+<ul>
+<li>Historical baselines.</li>
+<li>Behavioral drift.</li>
+<li>Functional continuity.</li>
+<li>Statistical comparisons.</li>
+<li>Statistical uncertainty.</li>
+<li>Reproducibility.</li>
+<li>Alternative explanations.</li>
+<li>Observation records.</li>
+</ul>
+<h3 id="required-materials">Required materials</h3>
+<ul>
+<li>Completed Exercise 01 observations.</li>
+<li>Completed Exercise 02 statistical findings.</li>
+<li>This exercise.</li>
+<li>A Markdown editor or spreadsheet.</li>
+<li>Optional Python environment.</li>
+</ul>
+<p>No live platform access is required.</p>
+<p>All account observations remain fictional.</p>
+<hr>
+<h2 id="4-aaccc-operating-context">4. AACCC Operating Context</h2>
+<p>This exercise operates at the full AACCC level.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Primary Question</th>
+<th>Expected Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td>What changed?</td>
+<td>Observation record</td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td>What function remains?</td>
+<td>Functional comparison</td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td>Is the evidence consistent?</td>
+<td>Evidence evaluation</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td>Can the finding be reproduced?</td>
+<td>Inspectable detection note</td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td>Does the interpretation remain valid?</td>
+<td>Review and lineage record</td>
+</tr>
+</tbody>
+</table>
+<h3 id="the-significance-of-continuity">The significance of Continuity</h3>
+<p>Continuity is not merely storing historical observations.</p>
+<p>It requires maintaining the relationship between:</p>
+<ul>
+<li>Previous evidence.</li>
+<li>Current evidence.</li>
+<li>Previous interpretations.</li>
+<li>Current interpretations.</li>
+<li>Decisions made.</li>
+<li>New uncertainties.</li>
+<li>Conditions requiring reassessment.</li>
+</ul>
+<p>A system may preserve every observation and still fail Continuity if it never revisits its conclusions.</p>
+<h3 id="foundational-distinction">Foundational distinction</h3>
+<p><strong>Evidence preservation is necessary for Continuity, but preservation alone is not sufficient.</strong></p>
+<p>Continuity requires the ability to recognize when the meaning of preserved evidence has changed.</p>
+<hr>
+<h2 id="5-scenario-account-x-under-continued-observation">5. Scenario: Account-X Under Continued Observation</h2>
+<p>Account-X is the fictional educational-resource account introduced in the previous exercises.</p>
+<p>The original baseline demonstrated approximately four-hour posting intervals.</p>
+<p>A subsequent observation window demonstrated approximately eight-hour intervals.</p>
+<p>Exercise 02 introduced variable posting intervals and statistical comparisons.</p>
+<p>Students established that the synthetic observations supported measurable cadence drift.</p>
+<p>The account's apparent resource-sharing function remained continuous.</p>
+<p>However, the available evidence did not establish why its posting behavior changed.</p>
+<p>The initial recommendation was:</p>
+<p><strong>Continue observation.</strong></p>
+<p>Now additional evidence becomes available.</p>
+<p>Students must determine whether the original interpretation should be preserved, revised, or withdrawn.</p>
+<h3 id="important-dataset-distinction">Important dataset distinction</h3>
+<p>The simplified timestamp data from Exercise 01 and the variable interval data from Exercise 02 are separate educational representations.</p>
+<p>They must not be combined as though they were one uninterrupted empirical history.</p>
+<p>For Exercise 03, the following synthetic windows form a new, explicitly defined longitudinal teaching dataset.</p>
+<hr>
+<h2 id="6-longitudinal-observation-dataset">6. Longitudinal Observation Dataset</h2>
+<p>The following observations represent four successive account-review windows.</p>
+<p>Each window contains eight inter-post intervals measured in hours.</p>
+<p>The windows are synthetic and are presented in chronological order.</p>
+<h3 id="window-b-historical-baseline">Window B: Historical Baseline</h3>
+<p><code>[3.5, 4.0, 4.2, 3.8, 4.1, 3.9, 4.3, 4.0]</code></p>
+<h3 id="window-r1-initial-drift">Window R1: Initial Drift</h3>
+<p><code>[7.2, 8.0, 7.5, 8.3, 7.8, 8.1, 7.6, 8.2]</code></p>
+<h3 id="window-r2-continued-observation">Window R2: Continued Observation</h3>
+<p><code>[7.6, 7.9, 8.1, 7.8, 8.0, 8.2, 7.7, 8.1]</code></p>
+<h3 id="window-r3-subsequent-change">Window R3: Subsequent Change</h3>
+<p><code>[4.2, 4.5, 4.0, 4.3, 4.1, 4.4, 4.2, 4.0]</code></p>
+<p>All four windows represent separate observation periods.</p>
+<p>The intervals are supplied directly rather than derived from a continuous timestamp record.</p>
+<h3 id="descriptive-summary">Descriptive summary</h3>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th style="text-align: right;">Median Interval</th>
+<th>Observed Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B</td>
+<td style="text-align: right;">4.0 hours</td>
+<td>Historical baseline</td>
+</tr>
+<tr>
+<td>R1</td>
+<td style="text-align: right;">7.8 hours</td>
+<td>Initial cadence increase</td>
+</tr>
+<tr>
+<td>R2</td>
+<td style="text-align: right;">7.95 hours</td>
+<td>Continued longer intervals</td>
+</tr>
+<tr>
+<td>R3</td>
+<td style="text-align: right;">4.2 hours</td>
+<td>Return toward baseline</td>
+</tr>
+</tbody>
+</table>
+<p>These values describe the synthetic dataset.</p>
+<p>They do not establish intent or causation.</p>
+<h3 id="student-task">Student task</h3>
+<p>Recalculate the median for each window.</p>
+<p>Verify the supplied summary before proceeding.</p>
+<hr>
+<h2 id="7-part-a-awareness-across-time">7. Part A: Awareness Across Time</h2>
+<h3 id="awareness-task-1">Awareness Task 1</h3>
+<p>In previous exercises, students compared two observation windows.</p>
+<p>Now they must examine a sequence.</p>
+<h3 id="questions">Questions</h3>
+<ol>
+<li>What changed between B and R1?</li>
+<li>Did the changed cadence persist into R2?</li>
+<li>What happened during R3?</li>
+<li>Does R3 resemble the original baseline?</li>
+<li>Is the account's behavior stable across all four windows?</li>
+<li>Would examining only R2 and R3 produce a different interpretation from examining B through R3?</li>
+</ol>
+<h3 id="observation-worksheet">Observation worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Comparison</th>
+<th>Observed Change</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B → R1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R1 → R2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R2 → R3</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>B → R3</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="required-awareness-statement">Required Awareness statement</h3>
+<p>Write a paragraph describing the account's cadence history.</p>
+<p>Include:</p>
+<ul>
+<li>Initial baseline.</li>
+<li>First detected change.</li>
+<li>Persistence or variation.</li>
+<li>Subsequent return toward baseline.</li>
+<li>Remaining uncertainty.</li>
+</ul>
+<h3 id="key-principle">Key principle</h3>
+<blockquote>
+<p>A current observation should not erase the history of how the condition developed.</p>
+</blockquote>
+<hr>
+<h2 id="8-part-b-alignment-and-functional-continuity">8. Part B: Alignment and Functional Continuity</h2>
+<h3 id="alignment-task-1">Alignment Task 1</h3>
+<p>Posting cadence is a surface characteristic.</p>
+<p>Functional alignment requires separate evidence.</p>
+<p>The following synthetic content classifications accompany the four observation windows.</p>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Primary Activity</th>
+<th>Content Category</th>
+<th>Apparent Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B</td>
+<td>Publishing resource links</td>
+<td>Educational</td>
+<td>Resource sharing</td>
+</tr>
+<tr>
+<td>R1</td>
+<td>Publishing resource links</td>
+<td>Educational</td>
+<td>Resource sharing</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>Publishing resource links</td>
+<td>Educational</td>
+<td>Resource sharing</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>Publishing resource links</td>
+<td>Educational</td>
+<td>Resource sharing</td>
+</tr>
+</tbody>
+</table>
+<h3 id="student-tasks">Student tasks</h3>
+<ol>
+<li>Identify the observable surface characteristic that changed.</li>
+<li>Identify the function that appears continuous.</li>
+<li>Explain whether the return toward baseline changes the functional interpretation.</li>
+<li>Identify evidence that would challenge the resource-sharing classification.</li>
+<li>Explain why unchanged content categories do not prove unchanged intent.</li>
+</ol>
+<h3 id="alignment-worksheet">Alignment worksheet</h3>
+<p><strong>Historical function:</strong></p>
+<p><strong>Current apparent function:</strong></p>
+<p><strong>Evidence of continuity:</strong></p>
+<p><strong>Evidence of discontinuity:</strong></p>
+<p><strong>Missing evidence:</strong></p>
+<p><strong>Alternative explanations:</strong></p>
+<h3 id="required-alignment-statement">Required Alignment statement</h3>
+<p>Describe whether the account's observable function appears continuous across the supplied windows.</p>
+<p>Explicitly distinguish:</p>
+<ul>
+<li>Observed behavior.</li>
+<li>Inferred function.</li>
+<li>Unknown motivation.</li>
+</ul>
+<h3 id="important-limitation">Important limitation</h3>
+<p>The content classifications are simplified teaching inputs.</p>
+<p>They do not substitute for a full review of actual content.</p>
+<p>Functional continuity remains provisional.</p>
+<hr>
+<h2 id="9-part-c-coherence-across-observation-windows">9. Part C: Coherence Across Observation Windows</h2>
+<h3 id="coherence-task-1">Coherence Task 1</h3>
+<p>Students must evaluate whether the observations support a consistent interpretation.</p>
+<p>Consider three proposed statements.</p>
+<p><strong>Statement A</strong></p>
+<p>Account-X experienced measurable cadence drift.</p>
+<p><strong>Statement B</strong></p>
+<p>Account-X maintained the longer posting intervals indefinitely.</p>
+<p><strong>Statement C</strong></p>
+<p>Account-X apparently continued its resource-sharing function.</p>
+<h3 id="student-tasks_1">Student tasks</h3>
+<p>For each statement:</p>
+<ol>
+<li>Identify supporting evidence.</li>
+<li>Identify contradicting evidence.</li>
+<li>Determine whether the statement remains supported.</li>
+<li>Revise the statement if necessary.</li>
+</ol>
+<h3 id="coherence-worksheet">Coherence worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Supporting Evidence</th>
+<th>Contradicting Evidence</th>
+<th>Current Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>B</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="interpretation-challenge">Interpretation challenge</h3>
+<p>Can a historical observation remain correct even when its associated current-condition statement becomes false?</p>
+<p>Explain.</p>
+<h3 id="coherence-principle">Coherence principle</h3>
+<p>An observation may be historically valid without describing the present condition.</p>
+<p>The observation record must preserve that distinction.</p>
+<hr>
+<h2 id="10-part-d-clarity-and-reproducibility">10. Part D: Clarity and Reproducibility</h2>
+<h3 id="clarity-task-1">Clarity Task 1</h3>
+<p>Students must produce a concise statement that another observer can verify.</p>
+<h3 id="required-evidence">Required evidence</h3>
+<p>Include:</p>
+<ul>
+<li>Observation-window identifiers.</li>
+<li>Raw interval values or a reference to them.</li>
+<li>Median calculations.</li>
+<li>Comparison method.</li>
+<li>Functional classifications.</li>
+<li>Relevant uncertainty.</li>
+<li>Current interpretation.</li>
+</ul>
+<h3 id="detection-note-template">Detection note template</h3>
+<p><strong>Observation ID:</strong> EX03-ACCOUNT-X-001</p>
+<p><strong>Subject:</strong> Account-X</p>
+<p><strong>Operating Level:</strong> AACCC</p>
+<p><strong>Data Source:</strong> Synthetic longitudinal observations</p>
+<p><strong>Initial baseline:</strong> Window B</p>
+<p><strong>Initial drift:</strong> Window R1</p>
+<p><strong>Continued observation:</strong> Window R2</p>
+<p><strong>Latest observation:</strong> Window R3</p>
+<p><strong>Primary metric:</strong> Inter-post interval</p>
+<p><strong>Functional continuity:</strong> Provisionally supported</p>
+<p><strong>Intent attribution:</strong> Not established</p>
+<h3 id="student-task_1">Student task</h3>
+<p>Write a detection note of approximately 150–250 words.</p>
+<p>The note must explain:</p>
+<ol>
+<li>What originally changed.</li>
+<li>Whether the change persisted.</li>
+<li>What the latest evidence shows.</li>
+<li>Which conclusions remain supported.</li>
+<li>Which conclusions require revision.</li>
+</ol>
+<h3 id="clarity-principle">Clarity principle</h3>
+<blockquote>
+<p>A clear observation record allows another reviewer to distinguish historical truth from current interpretation.</p>
+</blockquote>
+<hr>
+<h2 id="11-part-e-introducing-continuity">11. Part E: Introducing Continuity</h2>
+<h3 id="continuity-task-1">Continuity Task 1</h3>
+<p>The initial observation recommended continued monitoring.</p>
+<p>The additional windows now show that the longer cadence persisted during R2 but returned toward the original baseline during R3.</p>
+<p>Students must determine what should happen to the original observation record.</p>
+<h3 id="possible-record-states">Possible record states</h3>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open</td>
+<td>Observation remains under review</td>
+</tr>
+<tr>
+<td>Persisting</td>
+<td>Previously observed condition continues</td>
+</tr>
+<tr>
+<td>Changed</td>
+<td>New evidence indicates a different condition</td>
+</tr>
+<tr>
+<td>Resolved</td>
+<td>Defined review condition no longer applies</td>
+</tr>
+<tr>
+<td>Inconclusive</td>
+<td>Evidence is insufficient</td>
+</tr>
+<tr>
+<td>Superseded</td>
+<td>A newer interpretation replaces an earlier one</td>
+</tr>
+</tbody>
+</table>
+<p>These states are proposed educational labels, not canonical OpenLoop operator declarations.</p>
+<h3 id="student-tasks_2">Student tasks</h3>
+<p><strong>Task E1</strong></p>
+<p>Assign a record state after R1.</p>
+<p><strong>Task E2</strong></p>
+<p>Reevaluate the state after R2.</p>
+<p><strong>Task E3</strong></p>
+<p>Reevaluate the state after R3.</p>
+<p><strong>Task E4</strong></p>
+<p>Explain whether the original observation should be deleted.</p>
+<p><strong>Task E5</strong></p>
+<p>Explain why the current interpretation should retain a reference to the historical observation.</p>
+<h3 id="continuity-worksheet">Continuity worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Record State</th>
+<th>Evidence</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R2</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R3</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="required-continuity-statement">Required Continuity statement</h3>
+<p>Describe how the observation record should evolve as new evidence becomes available.</p>
+<h3 id="foundational-principle">Foundational principle</h3>
+<p><strong>Continuity does not require conclusions to remain unchanged.</strong></p>
+<p>It requires the history of their changes to remain inspectable.</p>
+<hr>
+<h2 id="12-part-f-review-recommendations">12. Part F: Review Recommendations</h2>
+<h3 id="continuity-task-2">Continuity Task 2</h3>
+<p>An observation record may support several possible next steps.</p>
+<p>For this exercise, consider:</p>
+<ol>
+<li>Continue routine observation.</li>
+<li>Request additional evidence.</li>
+<li>Refer the evidence for authorized downstream review.</li>
+<li>Close the active observation while preserving its history.</li>
+</ol>
+<p>These are proposed review outcomes.</p>
+<p>They are not automated enforcement actions.</p>
+<h3 id="student-tasks_3">Student tasks</h3>
+<p>For each observation window, recommend an appropriate next step.</p>
+<p>Explain:</p>
+<ul>
+<li>What evidence supports the recommendation.</li>
+<li>What uncertainty remains.</li>
+<li>Whether the recommendation is proportionate.</li>
+<li>What additional observation could change it.</li>
+</ul>
+<h3 id="review-worksheet">Review worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Recommended Action</th>
+<th>Supporting Evidence</th>
+<th>Reassessment Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R2</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>R3</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="review-principle">Review principle</h3>
+<p>A recommendation should be proportionate to the evidence and consequences.</p>
+<p>Measurable drift alone does not justify account suspension, identity attribution, or other punitive action.</p>
+<h3 id="consequential-decision-boundary">Consequential decision boundary</h3>
+<p>Observe may document a condition requiring attention.</p>
+<p>It does not independently authorize enforcement.</p>
+<p>Any consequential action must follow the applicable downstream governance process.</p>
+<hr>
+<h2 id="13-part-g-falsification-conditions">13. Part G: Falsification Conditions</h2>
+<h3 id="continuity-task-3">Continuity Task 3</h3>
+<p>Students must identify evidence that could invalidate or substantially revise their conclusions.</p>
+<p>Consider the following scenarios.</p>
+<h3 id="scenario-1-incomplete-baseline">Scenario 1: Incomplete Baseline</h3>
+<p>Additional historical records show that Account-X regularly used eight-hour intervals before Window B.</p>
+<p><strong>Question:</strong> Does this weaken the interpretation that R1 represented unusual drift?</p>
+<h3 id="scenario-2-missing-posts">Scenario 2: Missing Posts</h3>
+<p>A data-quality review identifies omitted timestamps.</p>
+<p><strong>Question:</strong> Which measurements must be recalculated?</p>
+<h3 id="scenario-3-functional-discontinuity">Scenario 3: Functional Discontinuity</h3>
+<p>A content review reveals that the account's apparent purpose changed during R2.</p>
+<p><strong>Question:</strong> Which AACCC conclusions require revision?</p>
+<h3 id="scenario-4-temporary-scheduling-change">Scenario 4: Temporary Scheduling Change</h3>
+<p>A documented scheduling change explains the longer posting intervals.</p>
+<p><strong>Question:</strong> Does the cadence drift disappear as a historical observation?</p>
+<h3 id="scenario-5-conflicting-evidence">Scenario 5: Conflicting Evidence</h3>
+<p>Two independent reviewers disagree about functional continuity.</p>
+<p><strong>Question:</strong> Should the observation record preserve both interpretations?</p>
+<h3 id="student-tasks_4">Student tasks</h3>
+<p>Choose three scenarios.</p>
+<p>For each:</p>
+<ol>
+<li>Identify the original conclusion.</li>
+<li>Identify the new evidence.</li>
+<li>Explain what the evidence changes.</li>
+<li>State which conclusions remain valid.</li>
+<li>Recommend a revised review state.</li>
+</ol>
+<h3 id="falsification-worksheet">Falsification worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Challenged Conclusion</th>
+<th>New Evidence</th>
+<th>Revised Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="falsification-principle">Falsification principle</h3>
+<blockquote>
+<p>A conclusion that cannot be revised in response to contradictory evidence is not functioning as an accountable observation.</p>
+</blockquote>
+<hr>
+<h2 id="14-part-h-observation-lineage">14. Part H: Observation Lineage</h2>
+<h3 id="continuity-task-4">Continuity Task 4</h3>
+<p>Observation records should preserve relationships between successive findings.</p>
+<p>For this exercise, students will construct a simple lineage ledger.</p>
+<h3 id="proposed-lineage-identifiers">Proposed lineage identifiers</h3>
+<table>
+<thead>
+<tr>
+<th>Record ID</th>
+<th>Observation</th>
+<th>Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OBS-X-001</td>
+<td>Initial baseline</td>
+<td>Root observation</td>
+</tr>
+<tr>
+<td>OBS-X-002</td>
+<td>Initial drift</td>
+<td>References OBS-X-001</td>
+</tr>
+<tr>
+<td>OBS-X-003</td>
+<td>Continued drift</td>
+<td>References OBS-X-002</td>
+</tr>
+<tr>
+<td>OBS-X-004</td>
+<td>Return toward baseline</td>
+<td>References OBS-X-003</td>
+</tr>
+<tr>
+<td>OBS-X-005</td>
+<td>Final review</td>
+<td>References OBS-X-001 through OBS-X-004</td>
+</tr>
+</tbody>
+</table>
+<h3 id="student-tasks_5">Student tasks</h3>
+<ol>
+<li>Explain why each observation needs a unique identifier.</li>
+<li>Identify the evidence associated with each record.</li>
+<li>Describe how a later reviewer could reconstruct the history.</li>
+<li>Explain why previous interpretations should not be silently overwritten.</li>
+<li>Identify which record contains the current review conclusion.</li>
+</ol>
+<h3 id="minimal-lineage-fields">Minimal lineage fields</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Record ID</td>
+<td>Unique observation reference</td>
+</tr>
+<tr>
+<td>Subject</td>
+<td>Observed system</td>
+</tr>
+<tr>
+<td>Observation window</td>
+<td>Relevant period</td>
+</tr>
+<tr>
+<td>Evidence reference</td>
+<td>Supporting data</td>
+</tr>
+<tr>
+<td>Prior record</td>
+<td>Historical relationship</td>
+</tr>
+<tr>
+<td>Interpretation</td>
+<td>Current conclusion</td>
+</tr>
+<tr>
+<td>Review state</td>
+<td>Current record status</td>
+</tr>
+<tr>
+<td>Revision reason</td>
+<td>Explanation of changes</td>
+</tr>
+<tr>
+<td>Reviewer</td>
+<td>Authorized reviewing role</td>
+</tr>
+<tr>
+<td>Review timestamp</td>
+<td>Time of review</td>
+</tr>
+<tr>
+<td>Next review condition</td>
+<td>Trigger for reassessment</td>
+</tr>
+</tbody>
+</table>
+<h3 id="lineage-principle">Lineage principle</h3>
+<p>The record should allow another observer to reconstruct:</p>
+<ul>
+<li>What was known.</li>
+<li>When it was known.</li>
+<li>What was concluded.</li>
+<li>What subsequently changed.</li>
+<li>Why the conclusion was revised.</li>
+</ul>
+<h3 id="openloop-relationship">OpenLoop relationship</h3>
+<p>OpenData is the intended suite component for evidence and lineage preservation.</p>
+<p>This exercise uses a local educational ledger.</p>
+<p>It does not implement or invoke a live OpenData service.</p>
+<hr>
+<h2 id="15-part-i-complete-the-aaccc-review-trace">15. Part I: Complete the AACCC Review Trace</h2>
+<p>Students will now assemble all five dimensions.</p>
+<h3 id="observation-identity">Observation identity</h3>
+<p><strong>Observation ID:</strong> EX03-ACCOUNT-X-001</p>
+<p><strong>Module:</strong> Observe</p>
+<p><strong>Suite:</strong> OpenLoop</p>
+<p><strong>Operating Level:</strong> AACCC</p>
+<p><strong>Data Classification:</strong> Synthetic educational data</p>
+<h3 id="awareness">Awareness</h3>
+<p><strong>Question:</strong> What changed?</p>
+<p>Record:</p>
+<ul>
+<li>Historical baseline.</li>
+<li>Subsequent observation windows.</li>
+<li>Measured cadence changes.</li>
+<li>Current observable condition.</li>
+</ul>
+<p><strong>Awareness conclusion:</strong></p>
+<h3 id="alignment">Alignment</h3>
+<p><strong>Question:</strong> What function remained continuous?</p>
+<p>Record:</p>
+<ul>
+<li>Historical apparent function.</li>
+<li>Current apparent function.</li>
+<li>Supporting evidence.</li>
+<li>Alternative explanations.</li>
+<li>Uncertainty.</li>
+</ul>
+<p><strong>Alignment conclusion:</strong></p>
+<h3 id="coherence">Coherence</h3>
+<p><strong>Question:</strong> Are the observations and interpretations consistent?</p>
+<p>Record:</p>
+<ul>
+<li>Agreement between observation windows.</li>
+<li>Contradictory evidence.</li>
+<li>Statistical limitations.</li>
+<li>Revised interpretations.</li>
+</ul>
+<p><strong>Coherence conclusion:</strong></p>
+<h3 id="clarity">Clarity</h3>
+<p><strong>Question:</strong> Can another observer reproduce the finding?</p>
+<p>Record:</p>
+<ul>
+<li>Dataset references.</li>
+<li>Calculation methods.</li>
+<li>Numerical findings.</li>
+<li>Assumptions.</li>
+<li>Interpretation boundaries.</li>
+</ul>
+<p><strong>Clarity conclusion:</strong></p>
+<h3 id="continuity">Continuity</h3>
+<p><strong>Question:</strong> Does the interpretation remain valid over time?</p>
+<p>Record:</p>
+<ul>
+<li>Historical observation states.</li>
+<li>Current review state.</li>
+<li>Changes in interpretation.</li>
+<li>Falsification conditions.</li>
+<li>Recommended next action.</li>
+<li>Lineage references.</li>
+</ul>
+<p><strong>Continuity conclusion:</strong></p>
+<h3 id="final-aaccc-statement">Final AACCC statement</h3>
+<p>Write a paragraph combining all five dimensions.</p>
+<p>The statement should distinguish:</p>
+<ol>
+<li>Historical observations.</li>
+<li>Current conditions.</li>
+<li>Supported interpretations.</li>
+<li>Unsupported claims.</li>
+<li>Recommended next steps.</li>
+</ol>
+<hr>
+<h2 id="16-part-j-independent-review">16. Part J: Independent Review</h2>
+<h3 id="clarity-and-continuity-task">Clarity and Continuity Task</h3>
+<p>Exchange your AACCC trace with another student.</p>
+<p>The reviewer should attempt to reconstruct the analysis without receiving an explanation from the original author.</p>
+<h3 id="reviewer-checklist">Reviewer checklist</h3>
+<ul>
+<li>[ ] Observation windows are identified.</li>
+<li>[ ] Source values are available.</li>
+<li>[ ] Calculations are reproducible.</li>
+<li>[ ] Functional interpretations are qualified.</li>
+<li>[ ] Statistical assumptions are documented.</li>
+<li>[ ] Contradictory evidence is preserved.</li>
+<li>[ ] Review states are understandable.</li>
+<li>[ ] Recommendations follow the evidence.</li>
+<li>[ ] Falsification conditions are explicit.</li>
+<li>[ ] Lineage relationships can be reconstructed.</li>
+<li>[ ] No unsupported intent attribution appears.</li>
+</ul>
+<h3 id="reviewer-findings">Reviewer findings</h3>
+<p><strong>Reproducible:</strong> Yes / No / Partially</p>
+<p><strong>Missing evidence:</strong></p>
+<p><strong>Unclear interpretation:</strong></p>
+<p><strong>Potential contradiction:</strong></p>
+<p><strong>Recommended correction:</strong></p>
+<h3 id="student-response">Student response</h3>
+<p>The original author must either:</p>
+<ul>
+<li>Accept the correction.</li>
+<li>Provide supporting evidence.</li>
+<li>Explain why the existing interpretation remains justified.</li>
+<li>Mark the issue unresolved.</li>
+</ul>
+<p>Unresolved disagreements should remain visible.</p>
+<h3 id="independent-review-principle">Independent-review principle</h3>
+<p>A clear record should not depend on the original observer being present to explain it.</p>
+<hr>
+<h2 id="17-part-k-consequential-systems-extension">17. Part K: Consequential Systems Extension</h2>
+<p>The account-review example provides a manageable educational environment.</p>
+<p>However, AACCC is intended to support broader system observation.</p>
+<p>Consider three hypothetical applications.</p>
+<h3 id="example-a-hospital-equipment-monitoring">Example A: Hospital Equipment Monitoring</h3>
+<p>A hospital monitoring system detects a change in equipment operating patterns.</p>
+<p>Students should consider:</p>
+<ul>
+<li>What baseline is required?</li>
+<li>What observations indicate drift?</li>
+<li>What functional expectations apply?</li>
+<li>What evidence should be preserved?</li>
+<li>When should qualified personnel review the condition?</li>
+</ul>
+<p>Observe does not independently diagnose equipment faults or authorize clinical decisions.</p>
+<h3 id="example-b-research-laboratory">Example B: Research Laboratory</h3>
+<p>A laboratory instrument begins producing measurements that differ from its historical baseline.</p>
+<p>Students should consider:</p>
+<ul>
+<li>Measurement consistency.</li>
+<li>Calibration evidence.</li>
+<li>Experimental conditions.</li>
+<li>Reproducibility.</li>
+<li>Historical result integrity.</li>
+<li>Requirements for authorized scientific review.</li>
+</ul>
+<p>A detected difference does not independently establish instrument failure or scientific misconduct.</p>
+<h3 id="example-c-critical-infrastructure">Example C: Critical Infrastructure</h3>
+<p>An infrastructure monitoring system identifies changing operating conditions.</p>
+<p>Students should consider:</p>
+<ul>
+<li>Baseline operating ranges.</li>
+<li>Environmental influences.</li>
+<li>Sensor reliability.</li>
+<li>Persistence of the condition.</li>
+<li>Evidence lineage.</li>
+<li>Authorized operational escalation.</li>
+</ul>
+<p>Observe does not independently authorize infrastructure control actions.</p>
+<h3 id="student-task_2">Student task</h3>
+<p>Choose one application.</p>
+<p>Describe how the five AACCC dimensions would support responsible observation.</p>
+<h3 id="required-comparison">Required comparison</h3>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Account Review</th>
+<th>Selected Consequential System</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Awareness</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Alignment</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Coherence</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Continuity</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reflection">Reflection</h3>
+<p>Why might a consequential system require stronger evidence preservation and review continuity than a routine informational system?</p>
+<h3 id="important-distinction">Important distinction</h3>
+<p>AACCC is a proposed structural design framework.</p>
+<p>It does not replace established professional, regulatory, engineering, clinical, or safety requirements.</p>
+<hr>
+<h2 id="18-part-l-graduated-responsibility">18. Part L: Graduated Responsibility</h2>
+<p>Observe supports multiple operating depths.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Dimensions</th>
+<th>Typical Educational Expectation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AA</td>
+<td>Awareness + Alignment</td>
+<td>Recognize and contextualize change</td>
+</tr>
+<tr>
+<td>AAC</td>
+<td>AA + Coherence</td>
+<td>Evaluate consistency</td>
+</tr>
+<tr>
+<td>AACC</td>
+<td>AAC + Clarity</td>
+<td>Produce inspectable evidence</td>
+</tr>
+<tr>
+<td>AACCC</td>
+<td>AACC + Continuity</td>
+<td>Preserve and revisit conclusions</td>
+</tr>
+</tbody>
+</table>
+<h3 id="student-questions">Student questions</h3>
+<ol>
+<li>Why might AA be sufficient for a low-consequence observation?</li>
+<li>When does Coherence become especially important?</li>
+<li>Why does evidence reproducibility matter?</li>
+<li>What additional responsibility does Continuity introduce?</li>
+<li>Should every workflow within a consequential institution necessarily operate at AACCC?</li>
+<li>How should the consequences of a specific decision influence the required operating depth?</li>
+</ol>
+<h3 id="required-statement">Required statement</h3>
+<p>Explain why graduated AACCC levels should follow the consequences and evidence requirements of an operation rather than simply the identity of the organization.</p>
+<h3 id="structural-principle">Structural principle</h3>
+<p><strong>The greater the consequences of a system's decisions, the stronger the case for inspectable evidence and sustained review.</strong></p>
+<hr>
+<h2 id="19-student-deliverables">19. Student Deliverables</h2>
+<p>Submit the following.</p>
+<h3 id="deliverable-1-longitudinal-observation-worksheet">Deliverable 1: Longitudinal Observation Worksheet</h3>
+<p>Completed comparisons across all four observation windows.</p>
+<h3 id="deliverable-2-functional-alignment-review">Deliverable 2: Functional Alignment Review</h3>
+<p>A documented evaluation of apparent functional continuity.</p>
+<h3 id="deliverable-3-coherence-assessment">Deliverable 3: Coherence Assessment</h3>
+<p>An examination of supported, contradicted, and revised interpretations.</p>
+<h3 id="deliverable-4-detection-note">Deliverable 4: Detection Note</h3>
+<p>A reproducible summary of the observed condition.</p>
+<h3 id="deliverable-5-continuity-ledger">Deliverable 5: Continuity Ledger</h3>
+<p>A record of observation states and their changes.</p>
+<h3 id="deliverable-6-falsification-review">Deliverable 6: Falsification Review</h3>
+<p>Three scenarios demonstrating how new evidence could alter conclusions.</p>
+<h3 id="deliverable-7-complete-aaccc-trace">Deliverable 7: Complete AACCC Trace</h3>
+<p>A record containing all five dimensions.</p>
+<h3 id="deliverable-8-independent-review">Deliverable 8: Independent Review</h3>
+<p>A peer-review checklist and documented response.</p>
+<h3 id="deliverable-9-consequential-systems-extension">Deliverable 9: Consequential Systems Extension</h3>
+<p>A comparison applying AACCC to another system domain.</p>
+<h3 id="submission-format">Submission format</h3>
+<p>Students may submit:</p>
+<ul>
+<li>A Markdown report.</li>
+<li>A structured spreadsheet.</li>
+<li>A notebook with accompanying explanations.</li>
+<li>A combination of these formats.</li>
+</ul>
+<p>All numerical findings must be reproducible from the supplied data.</p>
+<hr>
+<h2 id="20-evaluation-rubric">20. Evaluation Rubric</h2>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Longitudinal Awareness analysis</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Functional Alignment reasoning</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Coherence evaluation</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Clarity and reproducibility</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Continuity-state decisions</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Falsification analysis</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Observation lineage</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Complete AACCC trace</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Independent review</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Consequential systems extension</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>100</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="evaluation-principles">Evaluation principles</h3>
+<p>High-quality submissions demonstrate:</p>
+<ul>
+<li>Accurate observations.</li>
+<li>Appropriate statistical interpretation.</li>
+<li>Clear distinctions between evidence and inference.</li>
+<li>Recognition of changing conditions.</li>
+<li>Willingness to revise conclusions.</li>
+<li>Proportionate recommendations.</li>
+<li>Reproducible evidence.</li>
+<li>Preserved historical lineage.</li>
+<li>Appropriate governance boundaries.</li>
+</ul>
+<p>Students should not receive additional credit for recommending stronger interventions.</p>
+<p>A decision to continue observing may be more defensible than an unsupported escalation.</p>
+<hr>
+<h2 id="21-instructor-reference">21. Instructor Reference</h2>
+<h3 id="expected-cadence-interpretation">Expected cadence interpretation</h3>
+<p>The historical baseline has a median interval of four hours.</p>
+<p>R1 shows a substantial increase in posting intervals.</p>
+<p>R2 indicates that the longer cadence persisted.</p>
+<p>R3 shows a return toward the original baseline.</p>
+<p>The synthetic data therefore supports:</p>
+<ol>
+<li>Initial cadence drift.</li>
+<li>Persistence across an additional window.</li>
+<li>Subsequent movement toward the historical cadence.</li>
+</ol>
+<p>It does not establish the reason for these changes.</p>
+<h3 id="expected-functional-interpretation">Expected functional interpretation</h3>
+<p>The supplied classifications indicate continued educational-resource sharing.</p>
+<p>Functional continuity is therefore provisionally supported.</p>
+<p>The evidence remains insufficient to establish intent.</p>
+<h3 id="expected-record-evolution">Expected record evolution</h3>
+<p>A reasonable student interpretation might be:</p>
+<table>
+<thead>
+<tr>
+<th>Window</th>
+<th>Suggested State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>Persisting</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>Changed</td>
+</tr>
+<tr>
+<td>Final review</td>
+<td>Resolved or continued observation, depending on stated criteria</td>
+</tr>
+</tbody>
+</table>
+<p>Alternative states may be acceptable when justified.</p>
+<p>For example, students may retain the record as Open if their proposed review criteria require additional confirmation.</p>
+<h3 id="expected-recommendation">Expected recommendation</h3>
+<p>A defensible recommendation is:</p>
+<p><strong>Preserve the observation history and continue routine observation until the return toward baseline is sufficiently established.</strong></p>
+<p>The record may subsequently be closed according to documented review criteria.</p>
+<p>No enforcement action is supported by the synthetic evidence.</p>
+<h3 id="expected-falsification-reasoning">Expected falsification reasoning</h3>
+<p>An expanded historical baseline could change the interpretation of unusual drift.</p>
+<p>Missing observations could invalidate interval measurements.</p>
+<p>New content evidence could revise the functional-continuity conclusion.</p>
+<p>A documented scheduling change could explain the cadence shift without erasing the historical observation.</p>
+<h3 id="expected-lineage-conclusion">Expected lineage conclusion</h3>
+<p>Earlier observations should remain available even when later evidence changes their interpretation.</p>
+<p>The current review record should reference the historical evidence and explain any revisions.</p>
+<h3 id="expected-aaccc-conclusion">Expected AACCC conclusion</h3>
+<blockquote>
+<p>Account-X demonstrated measurable cadence drift relative to its historical baseline.</p>
+<p>The longer posting intervals persisted across two observation windows before returning toward the original baseline.</p>
+<p>The supplied classifications provisionally support continued resource-sharing activity.</p>
+<p>The evidence does not establish deliberate evasion, malicious intent, or a policy violation.</p>
+<p>The historical observations should be preserved, the current condition documented, and any further review guided by explicit reassessment criteria.</p>
+</blockquote>
+<hr>
+<h2 id="22-openloop-integration">22. OpenLoop Integration</h2>
+<p>Exercise 03 completes the Observe educational sequence within the OpenLoop Suite.</p>
+<h3 id="suite-relationships">Suite relationships</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Proposed Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observe</td>
+<td>Observation and AACCC trace construction</td>
+</tr>
+<tr>
+<td>OpenIAM</td>
+<td>Authorized identity and access context</td>
+</tr>
+<tr>
+<td>OpenGeo</td>
+<td>Relevant temporal or spatial grounding</td>
+</tr>
+<tr>
+<td>OpenLLM</td>
+<td>Optional interpretation assistance</td>
+</tr>
+<tr>
+<td>OpenRisk</td>
+<td>Downstream risk evaluation</td>
+</tr>
+<tr>
+<td>OpenGPU</td>
+<td>Optional computational scaling</td>
+</tr>
+<tr>
+<td>OpenData</td>
+<td>Evidence and lineage preservation</td>
+</tr>
+</tbody>
+</table>
+<p>These are architectural relationships, not claims of implemented integrations.</p>
+<h3 id="responsibility-boundaries">Responsibility boundaries</h3>
+<p>Observe identifies and documents changing conditions.</p>
+<p>OpenRisk may evaluate the implications of those observations.</p>
+<p>OpenData is the intended component for preserving evidence lineage.</p>
+<p>Authorized downstream processes remain responsible for consequential actions.</p>
+<h3 id="operational-separation">Operational separation</h3>
+<p><strong>Observation is not judgment.</strong></p>
+<p><strong>Judgment is not authorization.</strong></p>
+<p><strong>Authorization is not execution.</strong></p>
+<p>Maintaining these distinctions helps preserve accountability across the suite.</p>
+<h3 id="operator-compatibility">Operator compatibility</h3>
+<p>Observe follows the existing OpenLoop operator grammar:</p>
+<p><code>VERB(subject, target, [modifier])</code></p>
+<p>This exercise does not declare new canonical operators.</p>
+<p>Any future operator additions require the suite's established registration and governance process.</p>
+<hr>
+<h2 id="23-full-exercise-progression">23. Full Exercise Progression</h2>
+<p>The three Observe exercises now form a graduated learning sequence.</p>
+<h3 id="exercise-01-baseline-and-drift">Exercise 01: Baseline and Drift</h3>
+<p><strong>Operating Level:</strong> AA</p>
+<p>Students learn to:</p>
+<ul>
+<li>Establish baselines.</li>
+<li>Recognize behavioral drift.</li>
+<li>Evaluate apparent functional continuity.</li>
+<li>Separate observation from inference.</li>
+</ul>
+<h3 id="exercise-02-statistical-detection">Exercise 02: Statistical Detection</h3>
+<p><strong>Operating Level:</strong> AACC</p>
+<p>Students learn to:</p>
+<ul>
+<li>Apply statistical comparisons.</li>
+<li>Evaluate assumptions.</li>
+<li>Interpret uncertainty.</li>
+<li>Produce reproducible evidence.</li>
+</ul>
+<h3 id="exercise-03-aaccc-review-trace_1">Exercise 03: AACCC Review Trace</h3>
+<p><strong>Operating Level:</strong> AACCC</p>
+<p>Students learn to:</p>
+<ul>
+<li>Evaluate observations over time.</li>
+<li>Preserve historical evidence.</li>
+<li>Revise interpretations.</li>
+<li>Establish falsification conditions.</li>
+<li>Recommend proportionate review.</li>
+<li>Maintain observation lineage.</li>
+</ul>
+<h3 id="educational-progression">Educational progression</h3>
+<p><strong>Recognize → Measure → Evaluate → Explain → Revisit</strong></p>
+<p>The exercises move from simple observation toward sustained system responsibility.</p>
+<p>The purpose is not to make every student an enforcement decision-maker.</p>
+<p>It is to develop the ability to recognize what evidence supports, what remains unknown, and when an interpretation requires reconsideration.</p>
+<hr>
+<h2 id="24-framework-context">24. Framework Context</h2>
+<p>This exercise belongs to the TriadicFrameworks OpenLoop Suite.</p>
+<p>It applies AACCC as a proposed structural framework for observation, evidence evaluation, and continuity.</p>
+<p><strong>Declared context:</strong></p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<p>The RTT relationship is conceptual.</p>
+<p>The synthetic observations and statistical comparisons do not constitute empirical validation of Resonance-Time Theory.</p>
+<h3 id="references">References</h3>
+<p><strong>TriadicFrameworks</strong></p>
+<ul>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><a href="01-baseline-and-drift.html">Exercise 01: Baseline and Drift</a></li>
+<li><a href="02-statistical-detection.html">Exercise 02: Statistical Detection</a></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
+<hr>
+<h2 id="25-closing-principle">25. Closing Principle</h2>
+<p>Exercise 01 established that a system can satisfy its existing rules while its observable conditions change.</p>
+<p>Exercise 02 established that statistical methods can help evaluate those changes without independently explaining their causes.</p>
+<p>Exercise 03 establishes that an observation must remain accountable to future evidence.</p>
+<p>A historical observation may remain correct.</p>
+<p>Its interpretation may change.</p>
+<p>A recommendation may become unnecessary.</p>
+<p>A previously closed condition may require renewed attention.</p>
+<p>Continuity preserves the relationships between these developments.</p>
+<blockquote>
+<p><strong>Awareness identifies what changed.</strong></p>
+<p><strong>Alignment examines what remains continuous.</strong></p>
+<p><strong>Coherence evaluates whether the evidence is consistent.</strong></p>
+<p><strong>Clarity makes the findings inspectable.</strong></p>
+<p><strong>Continuity preserves the ability to reconsider them.</strong></p>
+</blockquote>
+<p>A responsible system should not merely remember what it concluded.</p>
+<p>It should preserve enough evidence to understand why the conclusion was reached and whether that conclusion still deserves confidence.</p>
+<p><strong>Observe first. Measure carefully. Preserve evidence. Revisit conclusions.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · Observe</em><br>
+<em>Exercise 03: AACCC Review Trace · v0.1.0</em><br>
+<em>Author: Nawder Loswin</em><br>
+<em>Status: Educational Exercise</em></p>
+  </main>
+</body>
+</html>

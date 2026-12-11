@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/Observe/exercises/01-baseline-and-drift.md">
+  <title>Exercise 01: Baseline and Drift</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/Observe/exercises/01-baseline-and-drift.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/Observe/exercises/01-baseline-and-drift.md</code>
+    &middot;
+    <a href="../../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="exercise-01-baseline-and-drift">Exercise 01: Baseline and Drift</h1>
+<h2 id="learning-to-observe-change-before-classifying-it">Learning to Observe Change Before Classifying It</h2>
+<p><strong>Suite:</strong> TriadicFrameworks · OpenLoop<br>
+<strong>Module:</strong> Observe<br>
+<strong>Module ID:</strong> <code>openloop-observe</code><br>
+<strong>Exercise:</strong> 01 · Baseline and Drift<br>
+<strong>Version:</strong> 0.1.0<br>
+<strong>Status:</strong> Educational Exercise<br>
+<strong>Author:</strong> Nawder Loswin<br>
+<strong>Operating Level:</strong> AA<br>
+<strong>AACCC Emphasis:</strong> Awareness + Alignment<br>
+<strong>Data:</strong> Synthetic<br>
+<strong>Difficulty:</strong> Introductory<br>
+<strong>Estimated Time:</strong> 30–45 minutes  </p>
+<hr>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>Systems frequently evaluate behavior against predefined rules.</p>
+<p>A rule may identify when an account exceeds a posting threshold, violates a constraint, or matches a previously established signature.</p>
+<p>However, satisfying a rule does not necessarily mean that behavior has remained unchanged.</p>
+<p>This exercise introduces students to <strong>baseline-relative observation</strong>.</p>
+<p>Rather than asking only whether an account violated a rule, students will investigate whether its observable behavior changed relative to its own history.</p>
+<p>The exercise applies the first two AACCC dimensions:</p>
+<ol>
+<li><strong>Awareness:</strong> What changed?</li>
+<li><strong>Alignment:</strong> Does the observable function remain continuous?</li>
+</ol>
+<p>The objective is not to identify wrongdoing.</p>
+<p>The objective is to develop disciplined observation.</p>
+<blockquote>
+<p>A condition can change without violating a rule.</p>
+<p>A changed condition does not automatically indicate a problem.</p>
+</blockquote>
+<hr>
+<h2 id="2-learning-objectives">2. Learning Objectives</h2>
+<p>By completing this exercise, students should be able to:</p>
+<ul>
+<li>Explain the purpose of a behavioral baseline.</li>
+<li>Distinguish historical observations from recent observations.</li>
+<li>Calculate basic behavioral measurements.</li>
+<li>Identify changes in posting cadence.</li>
+<li>Compare baseline-relative observation with static thresholds.</li>
+<li>Evaluate apparent functional continuity.</li>
+<li>Identify alternative explanations for behavioral change.</li>
+<li>Distinguish observation from inference.</li>
+<li>Produce a short AA observation record.</li>
+</ul>
+<p>Students should also recognize that a baseline is a reference, not necessarily a definition of correct behavior.</p>
+<hr>
+<h2 id="3-prerequisites">3. Prerequisites</h2>
+<p>Before beginning, read:</p>
+<p><em>A potentially unsafe link has been removed</em></p>
+<p>Focus on:</p>
+<ul>
+<li>The fictional Account-X scenario.</li>
+<li>Historical and recent observation windows.</li>
+<li>Inter-post intervals.</li>
+<li>Static review rules.</li>
+<li>Functional continuity.</li>
+</ul>
+<p>The statistical comparison and complete AACCC trace in the reference example are not required for this exercise.</p>
+<h3 id="required-materials">Required materials</h3>
+<ul>
+<li>This exercise.</li>
+<li>A calculator or spreadsheet.</li>
+<li>A place to record observations.</li>
+</ul>
+<p>Python is optional.</p>
+<p>No real social-media accounts or personal information are required.</p>
+<hr>
+<h2 id="4-scenario">4. Scenario</h2>
+<p>You are examining a fictional account named <code>Account-X</code>.</p>
+<p>The account regularly shares links to publicly available educational resources.</p>
+<p>A platform applies the following review rule:</p>
+<p><strong>Flag accounts exceeding 10 posts per day.</strong></p>
+<p>Account-X has remained below this threshold.</p>
+<p>However, an observer notices that its publishing schedule may have changed.</p>
+<p>Your task is to determine:</p>
+<ol>
+<li>What the historical behavior looked like.</li>
+<li>What the recent behavior looks like.</li>
+<li>Whether measurable drift occurred.</li>
+<li>Whether the account's apparent function continued.</li>
+<li>What the evidence does and does not establish.</li>
+</ol>
+<p>You are not being asked to recommend enforcement.</p>
+<hr>
+<h2 id="5-part-a-establish-the-baseline">5. Part A: Establish the Baseline</h2>
+<h3 id="awareness-task-1">Awareness Task 1</h3>
+<p>Examine the following historical activity.</p>
+<p>The timestamps represent elapsed hours within a synthetic observation window.</p>
+<h3 id="historical-observations">Historical observations</h3>
+<table>
+<thead>
+<tr>
+<th>Post</th>
+<th style="text-align: right;">Elapsed Hour</th>
+<th>Content Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B01</td>
+<td style="text-align: right;">0</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B02</td>
+<td style="text-align: right;">4</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B03</td>
+<td style="text-align: right;">8</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B04</td>
+<td style="text-align: right;">12</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B05</td>
+<td style="text-align: right;">16</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B06</td>
+<td style="text-align: right;">20</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B07</td>
+<td style="text-align: right;">24</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B08</td>
+<td style="text-align: right;">28</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>B09</td>
+<td style="text-align: right;">32</td>
+<td>Educational resource</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Observation window:</strong> 32 hours</p>
+<h3 id="student-tasks">Student tasks</h3>
+<p><strong>Task A1: Count observations</strong></p>
+<p>Determine:</p>
+<ul>
+<li>Total number of posts.</li>
+<li>Number of intervals between posts.</li>
+<li>Total elapsed time.</li>
+</ul>
+<p><strong>Task A2: Calculate intervals</strong></p>
+<p>Subtract each timestamp from the next timestamp.</p>
+<p>Record the resulting inter-post intervals.</p>
+<p><strong>Task A3: Establish typical cadence</strong></p>
+<p>Calculate:</p>
+<ul>
+<li>Minimum interval.</li>
+<li>Maximum interval.</li>
+<li>Mean interval.</li>
+<li>Median interval.</li>
+</ul>
+<p><strong>Task A4: Describe the baseline</strong></p>
+<p>Write two or three sentences describing the account's historical publishing behavior.</p>
+<p>Avoid interpreting the account's motivation.</p>
+<h3 id="baseline-worksheet">Baseline worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Student Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total posts</td>
+<td></td>
+</tr>
+<tr>
+<td>Total intervals</td>
+<td></td>
+</tr>
+<tr>
+<td>Observation duration</td>
+<td></td>
+</tr>
+<tr>
+<td>Minimum interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Maximum interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Mean interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Primary observable function</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reflection">Reflection</h3>
+<p>Why might a historical baseline provide information that a global posting threshold cannot?</p>
+<hr>
+<h2 id="6-part-b-observe-recent-behavior">6. Part B: Observe Recent Behavior</h2>
+<h3 id="awareness-task-2">Awareness Task 2</h3>
+<p>The account is observed during a second synthetic 32-hour window.</p>
+<h3 id="recent-observations">Recent observations</h3>
+<table>
+<thead>
+<tr>
+<th>Post</th>
+<th style="text-align: right;">Elapsed Hour</th>
+<th>Content Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R01</td>
+<td style="text-align: right;">0</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>R02</td>
+<td style="text-align: right;">8</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>R03</td>
+<td style="text-align: right;">16</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>R04</td>
+<td style="text-align: right;">24</td>
+<td>Educational resource</td>
+</tr>
+<tr>
+<td>R05</td>
+<td style="text-align: right;">32</td>
+<td>Educational resource</td>
+</tr>
+</tbody>
+</table>
+<h3 id="student-tasks_1">Student tasks</h3>
+<p><strong>Task B1: Count recent activity</strong></p>
+<p>Determine:</p>
+<ul>
+<li>Total posts.</li>
+<li>Number of intervals.</li>
+<li>Observation duration.</li>
+</ul>
+<p><strong>Task B2: Calculate recent intervals</strong></p>
+<p>Construct the inter-post interval sequence.</p>
+<p><strong>Task B3: Measure recent cadence</strong></p>
+<p>Calculate:</p>
+<ul>
+<li>Minimum interval.</li>
+<li>Maximum interval.</li>
+<li>Mean interval.</li>
+<li>Median interval.</li>
+</ul>
+<h3 id="recent-observation-worksheet">Recent observation worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Student Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total posts</td>
+<td></td>
+</tr>
+<tr>
+<td>Total intervals</td>
+<td></td>
+</tr>
+<tr>
+<td>Observation duration</td>
+<td></td>
+</tr>
+<tr>
+<td>Minimum interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Maximum interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Mean interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td></td>
+</tr>
+<tr>
+<td>Primary observable function</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reflection_1">Reflection</h3>
+<p>What differences can you identify without using statistical hypothesis tests?</p>
+<hr>
+<h2 id="7-part-c-measure-behavioral-drift">7. Part C: Measure Behavioral Drift</h2>
+<h3 id="awareness-task-3">Awareness Task 3</h3>
+<p>Compare the baseline and recent observations.</p>
+<p>Complete the following table.</p>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Baseline</th>
+<th>Recent</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total posts</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mean interval</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Minimum interval</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Maximum interval</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Observable function</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="calculate-relative-change">Calculate relative change</h3>
+<p>Use the following expression:</p>
+<p><strong>Relative change (%) = ((Recent − Baseline) / Baseline) × 100</strong></p>
+<p>Apply this calculation to the median inter-post interval.</p>
+<p>Record:</p>
+<ul>
+<li>Baseline median.</li>
+<li>Recent median.</li>
+<li>Absolute difference.</li>
+<li>Percentage change.</li>
+</ul>
+<p>If the baseline value is zero, the percentage change is undefined. Report the absolute difference instead.</p>
+<h3 id="interpretation-questions">Interpretation questions</h3>
+<ol>
+<li>Did the account post more frequently or less frequently?</li>
+<li>Did its typical interval increase or decrease?</li>
+<li>Was the change measurable?</li>
+<li>Did the account exceed the static review threshold?</li>
+<li>Can both of the following statements be true?</li>
+</ol>
+<ul>
+<li>The account satisfied the existing rule.</li>
+<li>The account's observable behavior changed.</li>
+</ul>
+<p>Explain your answer.</p>
+<h3 id="important-distinction">Important distinction</h3>
+<p>A measured difference is not automatically evidence of harmful behavior.</p>
+<p>At this stage, students should describe the change without assigning intent.</p>
+<hr>
+<h2 id="8-part-d-compare-static-rules-and-observation">8. Part D: Compare Static Rules and Observation</h2>
+<p>The platform uses the rule:</p>
+<p><strong>Flag if posts per day exceed 10.</strong></p>
+<p>For this exercise, evaluate the rule using complete, non-overlapping 24-hour periods within the supplied data. The final eight hours form an incomplete period and should not be treated as a full day.</p>
+<h3 id="student-tasks_2">Student tasks</h3>
+<p><strong>Task D1</strong></p>
+<p>Determine whether Account-X exceeds the rule during either observation window.</p>
+<p><strong>Task D2</strong></p>
+<p>Explain what the static rule detects.</p>
+<p><strong>Task D3</strong></p>
+<p>Explain what the baseline comparison detects.</p>
+<p><strong>Task D4</strong></p>
+<p>Complete the following comparison.</p>
+<table>
+<thead>
+<tr>
+<th>Review Approach</th>
+<th>Question Answered</th>
+<th>Student Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Static threshold</td>
+<td>Was the posting limit exceeded?</td>
+<td></td>
+</tr>
+<tr>
+<td>Baseline comparison</td>
+<td>Did posting behavior change?</td>
+<td></td>
+</tr>
+<tr>
+<td>Functional comparison</td>
+<td>Did the apparent purpose continue?</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="reflection_2">Reflection</h3>
+<p>Does a static rule become incorrect simply because it does not detect behavioral drift?</p>
+<p>Explain the difference between a rule functioning as designed and a system possessing sufficient observational coverage.</p>
+<hr>
+<h2 id="9-part-e-evaluate-functional-alignment">9. Part E: Evaluate Functional Alignment</h2>
+<h3 id="alignment-task-1">Alignment Task 1</h3>
+<p>Posting cadence is a surface characteristic.</p>
+<p>An account's observable function describes what its activity appears to accomplish.</p>
+<p>For this scenario, the supplied content classifications indicate that Account-X continues sharing educational resources.</p>
+<h3 id="functional-comparison">Functional comparison</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Historical Behavior</th>
+<th>Recent Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary activity</td>
+<td>Resource sharing</td>
+<td>Resource sharing</td>
+</tr>
+<tr>
+<td>Content category</td>
+<td>Educational</td>
+<td>Educational</td>
+</tr>
+<tr>
+<td>Posting cadence</td>
+<td>Baseline pattern</td>
+<td>Recent pattern</td>
+</tr>
+<tr>
+<td>Public resource links</td>
+<td>Present</td>
+<td>Present</td>
+</tr>
+</tbody>
+</table>
+<h3 id="student-tasks_3">Student tasks</h3>
+<p><strong>Task E1</strong></p>
+<p>Identify the feature that changed.</p>
+<p><strong>Task E2</strong></p>
+<p>Identify the features that appear continuous.</p>
+<p><strong>Task E3</strong></p>
+<p>Write one sentence describing the relationship between surface drift and functional continuity.</p>
+<p><strong>Task E4</strong></p>
+<p>Explain why functional continuity does not establish deliberate evasion.</p>
+<h3 id="alignment-questions">Alignment questions</h3>
+<ul>
+<li>Does the recent activity still appear to serve the previous function?</li>
+<li>What evidence supports that interpretation?</li>
+<li>What additional evidence would strengthen it?</li>
+<li>What observation might contradict it?</li>
+</ul>
+<h3 id="important-limitation">Important limitation</h3>
+<p>The supplied content categories are simplified descriptions.</p>
+<p>They do not establish that every post has an identical purpose.</p>
+<p>A real functional comparison would require sufficient content evidence and attention to alternative explanations.</p>
+<hr>
+<h2 id="10-part-f-consider-alternative-explanations">10. Part F: Consider Alternative Explanations</h2>
+<h3 id="alignment-task-2">Alignment Task 2</h3>
+<p>You have established that posting cadence changed.</p>
+<p>Now consider why.</p>
+<p>Possible explanations include:</p>
+<ol>
+<li>A revised publishing schedule.</li>
+<li>Reduced time available for posting.</li>
+<li>Changes in content-production capacity.</li>
+<li>Platform scheduling changes.</li>
+<li>Ordinary behavioral evolution.</li>
+<li>Deliberate adaptation.</li>
+</ol>
+<h3 id="student-tasks_4">Student tasks</h3>
+<p>Choose three possible explanations.</p>
+<p>For each, identify:</p>
+<ul>
+<li>Why it could explain the observations.</li>
+<li>What additional evidence would be needed.</li>
+<li>Whether the supplied data supports selecting it over the alternatives.</li>
+</ul>
+<h3 id="explanation-worksheet">Explanation worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Possible Explanation</th>
+<th>Supporting Observation</th>
+<th>Missing Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Explanation 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Explanation 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Explanation 3</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="critical-thinking-question">Critical-thinking question</h3>
+<p>Can two different explanations produce the same observable posting pattern?</p>
+<p>If so, what does that tell us about the limits of behavioral observation?</p>
+<hr>
+<h2 id="11-part-g-produce-an-aa-observation-record">11. Part G: Produce an AA Observation Record</h2>
+<p>Students will now combine Awareness and Alignment into one concise record.</p>
+<h3 id="record-template">Record template</h3>
+<p><strong>Observation ID:</strong> EX01-ACCOUNT-X-001</p>
+<p><strong>Subject:</strong> Account-X</p>
+<p><strong>Operating Level:</strong> AA</p>
+<p><strong>Data Source:</strong> Synthetic observations</p>
+<h4 id="awareness">Awareness</h4>
+<ul>
+<li>Baseline observation window:</li>
+<li>Recent observation window:</li>
+<li>Historical median interval:</li>
+<li>Recent median interval:</li>
+<li>Absolute interval change:</li>
+<li>Relative interval change:</li>
+<li>Static threshold result:</li>
+</ul>
+<p><strong>Awareness statement:</strong></p>
+<p>Describe the measured behavioral change in one or two sentences.</p>
+<h4 id="alignment">Alignment</h4>
+<ul>
+<li>Historical observable function:</li>
+<li>Recent apparent function:</li>
+<li>Evidence of continuity:</li>
+<li>Alternative explanations:</li>
+<li>Evidence still needed:</li>
+</ul>
+<p><strong>Alignment statement:</strong></p>
+<p>Describe whether the observable function appears continuous and identify the limits of that interpretation.</p>
+<h3 id="final-observation-statement">Final observation statement</h3>
+<p>Write a short paragraph combining the two dimensions.</p>
+<p>Your statement should:</p>
+<ol>
+<li>Identify the observed change.</li>
+<li>Include the relevant measurements.</li>
+<li>Describe apparent functional continuity.</li>
+<li>Acknowledge uncertainty.</li>
+<li>Avoid unsupported intent attribution.</li>
+</ol>
+<h3 id="example-structure">Example structure</h3>
+<blockquote>
+<p>Account-X demonstrates a measurable change in [observed feature] relative to its historical baseline.</p>
+<p>The baseline measurement was [value], while the recent measurement was [value].</p>
+<p>The supplied observations suggest [functional interpretation].</p>
+<p>However, the available evidence does not establish [unsupported conclusion].</p>
+</blockquote>
+<p>Students should replace the bracketed prompts with their own findings.</p>
+<hr>
+<h2 id="12-part-h-challenge-your-observation">12. Part H: Challenge Your Observation</h2>
+<p>A good observer must consider what could make an interpretation unreliable.</p>
+<h3 id="student-questions">Student questions</h3>
+<p><strong>Question 1: Baseline quality</strong></p>
+<p>What if the historical observation window was unusually active?</p>
+<p><strong>Question 2: Missing observations</strong></p>
+<p>What if several posts were absent from the dataset?</p>
+<p><strong>Question 3: Temporary changes</strong></p>
+<p>What if the account returns to its original cadence?</p>
+<p><strong>Question 4: Functional uncertainty</strong></p>
+<p>What if the recent educational links serve a substantially different purpose?</p>
+<p><strong>Question 5: Observer bias</strong></p>
+<p>What happens if the observer begins with the assumption that the account is attempting to evade review?</p>
+<h3 id="required-response">Required response</h3>
+<p>Choose two questions.</p>
+<p>For each:</p>
+<ul>
+<li>Explain how the condition could affect your conclusion.</li>
+<li>Identify what additional evidence would help.</li>
+<li>State whether you would preserve, revise, or withdraw your interpretation.</li>
+</ul>
+<h3 id="foundational-principle">Foundational principle</h3>
+<blockquote>
+<p>Observation should remain open to correction.</p>
+<p>A baseline is a reference, not a verdict.</p>
+</blockquote>
+<hr>
+<h2 id="13-student-deliverables">13. Student Deliverables</h2>
+<p>Submit the following:</p>
+<h3 id="deliverable-1-baseline-worksheet">Deliverable 1: Baseline Worksheet</h3>
+<p>A completed historical measurement table.</p>
+<h3 id="deliverable-2-recent-observation-worksheet">Deliverable 2: Recent Observation Worksheet</h3>
+<p>A completed recent measurement table.</p>
+<h3 id="deliverable-3-drift-comparison">Deliverable 3: Drift Comparison</h3>
+<p>A comparison showing the measured changes.</p>
+<h3 id="deliverable-4-static-rule-comparison">Deliverable 4: Static Rule Comparison</h3>
+<p>A short explanation of the difference between threshold compliance and baseline-relative drift.</p>
+<h3 id="deliverable-5-aa-observation-record">Deliverable 5: AA Observation Record</h3>
+<p>A concise Awareness and Alignment trace.</p>
+<h3 id="deliverable-6-evidence-challenge">Deliverable 6: Evidence Challenge</h3>
+<p>Two explanations of how additional evidence could alter the interpretation.</p>
+<h3 id="submission-format">Submission format</h3>
+<p>Students may submit:</p>
+<ul>
+<li>A Markdown document.</li>
+<li>A spreadsheet with a short written explanation.</li>
+<li>A notebook containing calculations and observations.</li>
+</ul>
+<p>All calculations must be reproducible from the supplied synthetic data.</p>
+<hr>
+<h2 id="14-evaluation-rubric">14. Evaluation Rubric</h2>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Correct baseline measurements</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Correct recent measurements</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Accurate drift calculations</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>Static-rule distinction</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Functional alignment reasoning</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Alternative explanations</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Clear AA observation record</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>100</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="evaluation-principles">Evaluation principles</h3>
+<p>High-quality submissions should demonstrate:</p>
+<ul>
+<li>Accurate calculations.</li>
+<li>Clear separation of observation and inference.</li>
+<li>Appropriate treatment of uncertainty.</li>
+<li>Recognition of functional continuity without assuming intent.</li>
+<li>Willingness to revise conclusions when evidence changes.</li>
+</ul>
+<p>Students should not receive additional credit for labeling an account suspicious.</p>
+<p>The purpose is disciplined observation, not aggressive classification.</p>
+<hr>
+<h2 id="15-instructor-reference">15. Instructor Reference</h2>
+<p>This section provides the expected numerical results.</p>
+<p>Students should complete the exercise before consulting it.</p>
+<h3 id="historical-baseline">Historical baseline</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Posts</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Intervals</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>Observation duration</td>
+<td style="text-align: right;">32 hours</td>
+</tr>
+<tr>
+<td>Minimum interval</td>
+<td style="text-align: right;">4 hours</td>
+</tr>
+<tr>
+<td>Maximum interval</td>
+<td style="text-align: right;">4 hours</td>
+</tr>
+<tr>
+<td>Mean interval</td>
+<td style="text-align: right;">4 hours</td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td style="text-align: right;">4 hours</td>
+</tr>
+</tbody>
+</table>
+<h3 id="recent-observations_1">Recent observations</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Posts</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Intervals</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Observation duration</td>
+<td style="text-align: right;">32 hours</td>
+</tr>
+<tr>
+<td>Minimum interval</td>
+<td style="text-align: right;">8 hours</td>
+</tr>
+<tr>
+<td>Maximum interval</td>
+<td style="text-align: right;">8 hours</td>
+</tr>
+<tr>
+<td>Mean interval</td>
+<td style="text-align: right;">8 hours</td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td style="text-align: right;">8 hours</td>
+</tr>
+</tbody>
+</table>
+<h3 id="drift-results">Drift results</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Absolute median change</td>
+<td style="text-align: right;">+4 hours</td>
+</tr>
+<tr>
+<td>Relative median change</td>
+<td style="text-align: right;">+100%</td>
+</tr>
+<tr>
+<td>Change in post count</td>
+<td style="text-align: right;">−4 posts</td>
+</tr>
+<tr>
+<td>Static threshold exceeded</td>
+<td style="text-align: right;">No</td>
+</tr>
+<tr>
+<td>Observable cadence drift</td>
+<td style="text-align: right;">Yes</td>
+</tr>
+<tr>
+<td>Apparent functional continuity</td>
+<td style="text-align: right;">Provisionally supported</td>
+</tr>
+<tr>
+<td>Deliberate evasion established</td>
+<td style="text-align: right;">No</td>
+</tr>
+</tbody>
+</table>
+<h3 id="expected-interpretation">Expected interpretation</h3>
+<p>The account's median inter-post interval doubled.</p>
+<p>The account continued sharing educational resources according to the supplied synthetic classifications.</p>
+<p>The static posting threshold was not exceeded.</p>
+<p>The evidence supports a change in observable cadence.</p>
+<p>It does not establish why the change occurred.</p>
+<h3 id="appropriate-aa-conclusion">Appropriate AA conclusion</h3>
+<blockquote>
+<p>Account-X demonstrates measurable cadence drift relative to its historical baseline.</p>
+<p>Its median posting interval increased from four hours to eight hours, representing a 100% increase.</p>
+<p>The supplied content classifications suggest that its resource-sharing function continued.</p>
+<p>The evidence establishes behavioral change but does not establish deliberate evasion, harmful intent, or a policy violation.</p>
+</blockquote>
+<p>This is an AA observation.</p>
+<p>It is not a risk classification or enforcement recommendation.</p>
+<hr>
+<h2 id="16-openloop-integration">16. OpenLoop Integration</h2>
+<p>This exercise belongs to the Observe module within the OpenLoop Suite.</p>
+<p>Its scope is intentionally limited to Awareness and Alignment.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Exercise Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observe</td>
+<td>Baseline construction and drift observation</td>
+</tr>
+<tr>
+<td>OpenIAM</td>
+<td>Identity context, not exercised</td>
+</tr>
+<tr>
+<td>OpenGeo</td>
+<td>Additional grounding, not exercised</td>
+</tr>
+<tr>
+<td>OpenLLM</td>
+<td>Optional interpretation support, not required</td>
+</tr>
+<tr>
+<td>OpenRisk</td>
+<td>Downstream risk evaluation, not exercised</td>
+</tr>
+<tr>
+<td>OpenGPU</td>
+<td>Computational scaling, not required</td>
+</tr>
+<tr>
+<td>OpenData</td>
+<td>Future evidence-lineage integration</td>
+</tr>
+</tbody>
+</table>
+<p>The student worksheet is a local educational record.</p>
+<p>It does not claim to invoke live OpenLoop services or persist records in OpenData.</p>
+<p>No new canonical operators are introduced.</p>
+<hr>
+<h2 id="17-connection-to-exercise-02">17. Connection to Exercise 02</h2>
+<p>Exercise 01 establishes the foundational observation process.</p>
+<p>Students now understand how to:</p>
+<ul>
+<li>Establish a baseline.</li>
+<li>Measure recent behavior.</li>
+<li>Calculate simple drift.</li>
+<li>Evaluate apparent functional continuity.</li>
+<li>Identify uncertainty.</li>
+<li>Produce an AA observation.</li>
+</ul>
+<p>Exercise 02 will introduce statistical detection methods.</p>
+<p>Students will investigate whether observed differences are distinguishable from ordinary variation under appropriate statistical assumptions.</p>
+<p>The next exercise expands the observational depth toward AACC:</p>
+<p><strong>Awareness → Alignment → Coherence → Clarity</strong></p>
+<p>Students will learn that statistical significance and operational importance are different questions.</p>
+<hr>
+<h2 id="18-framework-context">18. Framework Context</h2>
+<p>This exercise applies the proposed AACCC framework within the TriadicFrameworks OpenLoop Suite.</p>
+<p><strong>Declared context:</strong></p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<p>The RTT relationship is conceptual.</p>
+<p>The calculations demonstrate behavioral comparison, not empirical validation of Resonance-Time Theory.</p>
+<h3 id="references">References</h3>
+<ul>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
+<hr>
+<h2 id="19-closing-principle">19. Closing Principle</h2>
+<p>The account satisfied the static rule.</p>
+<p>Its observable behavior nevertheless changed.</p>
+<p>The student measured that change.</p>
+<p>The student examined whether the apparent function continued.</p>
+<p>Neither observation required an accusation.</p>
+<p>That is the purpose of Awareness and Alignment.</p>
+<blockquote>
+<p><strong>Awareness identifies the change.</strong></p>
+<p><strong>Alignment examines what remains continuous.</strong></p>
+<p><strong>Neither requires assuming why the change occurred.</strong></p>
+</blockquote>
+<p>Before a system can evaluate what action is justified, it must first understand what its observations actually establish.</p>
+<p><strong>Observe first. Measure carefully. Interpret responsibly.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · Observe</em><br>
+<em>Exercise 01: Baseline and Drift · v0.1.0</em><br>
+<em>Author: Nawder Loswin</em><br>
+<em>Status: Educational Exercise</em></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/Observe/examples/minimal-account-review.md">
+  <title>Detecting Adaptive Accounts</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/Observe/examples/minimal-account-review.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/Observe/examples/minimal-account-review.md</code>
+    &middot;
+    <a href="../../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="detecting-adaptive-accounts">Detecting Adaptive Accounts</h1>
+<h2 id="a-minimal-aaccc-account-review-example">A Minimal AACCC Account-Review Example</h2>
+<p><strong>Suite:</strong> TriadicFrameworks · OpenLoop<br>
+<strong>Module:</strong> Observe<br>
+<strong>Module ID:</strong> <code>openloop-observe</code><br>
+<strong>Example:</strong> Minimal Account Review<br>
+<strong>Version:</strong> 0.1.0<br>
+<strong>Status:</strong> Educational Reference<br>
+<strong>Author:</strong> Nawder Loswin<br>
+<strong>Operating Level:</strong> AACCC<br>
+<strong>Data:</strong> Synthetic  </p>
+<hr>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>This example demonstrates how Observe identifies measurable
+changes in account behavior that a static review rule
+may not detect.</p>
+<p>The objective is not to classify an account as malicious.</p>
+<p>The objective is to establish whether:</p>
+<ol>
+<li>Observable behavior has changed.</li>
+<li>The change exceeds an established baseline.</li>
+<li>The account's observable function remains continuous.</li>
+<li>The evidence supports further observation or review.</li>
+<li>The resulting interpretation can be reproduced.</li>
+</ol>
+<p>The example applies the complete AACCC sequence:</p>
+<ul>
+<li>Awareness</li>
+<li>Alignment</li>
+<li>Coherence</li>
+<li>Clarity</li>
+<li>Continuity</li>
+</ul>
+<blockquote>
+<p>Observation precedes responsible action.</p>
+</blockquote>
+<hr>
+<h2 id="2-scenario">2. Scenario</h2>
+<p>A fictional social-media account, <code>Account-X</code>, regularly
+publishes informational posts directing readers toward
+a collection of public resources.</p>
+<p>Historically, the account publishes approximately
+one post every four hours.</p>
+<p>A platform's existing review system uses a simple
+posting-frequency threshold.</p>
+<p>Accounts exceeding ten posts per day are flagged
+for additional review.</p>
+<p>Account-X has never exceeded this threshold.</p>
+<p>Over time, its posting frequency decreases.</p>
+<p>The account continues publishing similar resources,
+but its posting cadence changes substantially.</p>
+<p>The static rule remains satisfied.</p>
+<p>Observe asks a different question:</p>
+<blockquote>
+<p>Has the account's behavior changed relative to
+its own established baseline?</p>
+</blockquote>
+<p>This distinction is the foundation of the example.</p>
+<hr>
+<h2 id="3-synthetic-observation-data">3. Synthetic Observation Data</h2>
+<p>All account activity in this example is fictional.</p>
+<p>No real accounts, users, or platform records are involved.</p>
+<p>For simplicity, observations are represented using
+elapsed hours from the beginning of each observation window.</p>
+<p>Both windows cover 32 hours.</p>
+<h3 id="31-baseline-window">3.1 Baseline Window</h3>
+<p>Account-X publishes nine posts.</p>
+<table>
+<thead>
+<tr>
+<th>Post</th>
+<th style="text-align: right;">Elapsed Hour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B01</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>B02</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>B03</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>B04</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>B05</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>B06</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>B07</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>B08</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr>
+<td>B09</td>
+<td style="text-align: right;">32</td>
+</tr>
+</tbody>
+</table>
+<p>Inter-post intervals:</p>
+<p><code>[4, 4, 4, 4, 4, 4, 4, 4]</code></p>
+<p><strong>Median interval:</strong> 4 hours</p>
+<h3 id="32-recent-window">3.2 Recent Window</h3>
+<p>Account-X publishes five posts.</p>
+<table>
+<thead>
+<tr>
+<th>Post</th>
+<th style="text-align: right;">Elapsed Hour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R01</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>R02</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>R03</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>R04</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>R05</td>
+<td style="text-align: right;">32</td>
+</tr>
+</tbody>
+</table>
+<p>Inter-post intervals:</p>
+<p><code>[8, 8, 8, 8]</code></p>
+<p><strong>Median interval:</strong> 8 hours</p>
+<h3 id="33-initial-comparison">3.3 Initial Comparison</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">Baseline</th>
+<th style="text-align: right;">Recent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observation duration</td>
+<td style="text-align: right;">32 hours</td>
+<td style="text-align: right;">32 hours</td>
+</tr>
+<tr>
+<td>Posts observed</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Inter-post intervals</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td style="text-align: right;">4 hours</td>
+<td style="text-align: right;">8 hours</td>
+</tr>
+<tr>
+<td>Maximum posts in any 24-hour window</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Static threshold exceeded</td>
+<td style="text-align: right;">No</td>
+<td style="text-align: right;">No</td>
+</tr>
+</tbody>
+</table>
+<p>The median interval has doubled.</p>
+<p>The account remains below the static review threshold.</p>
+<p>This demonstrates a condition the static rule
+does not describe.</p>
+<p><strong>Important:</strong> The data deliberately exaggerates
+the cadence difference for educational clarity.</p>
+<p>Real account behavior is typically less regular.</p>
+<hr>
+<h2 id="4-static-review-versus-observe">4. Static Review Versus Observe</h2>
+<h3 id="static-review">Static Review</h3>
+<p>The existing platform rule is:</p>
+<p><code>Flag account if posts_per_day &gt; 10</code></p>
+<p>Account-X remains below the threshold.</p>
+<p>Result:</p>
+<p><strong>No threshold violation detected.</strong></p>
+<p>This result is correct according to the rule.</p>
+<p>However, the rule does not evaluate changes
+relative to the account's own historical behavior.</p>
+<h3 id="observe-review">Observe Review</h3>
+<p>Observe compares the recent observation window
+against the account's historical baseline.</p>
+<p>It identifies:</p>
+<ul>
+<li>A change in posting cadence.</li>
+<li>A reduction in posting frequency.</li>
+<li>Continued publication of similar resources.</li>
+<li>No violation of the existing static threshold.</li>
+</ul>
+<p>Result:</p>
+<p><strong>Observable cadence drift detected.</strong></p>
+<p>The two review methods answer different questions.</p>
+<table>
+<thead>
+<tr>
+<th>Review Method</th>
+<th>Question</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Static rule</td>
+<td>Was the threshold exceeded?</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Observe</td>
+<td>Did behavior change relative to baseline?</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Functional review</td>
+<td>Does the observable function continue?</td>
+<td>Apparently yes</td>
+</tr>
+<tr>
+<td>Intent assessment</td>
+<td>Was the change deliberately evasive?</td>
+<td>Not established</td>
+</tr>
+</tbody>
+</table>
+<p>Observe adds information without invalidating
+the static rule.</p>
+<hr>
+<h2 id="5-minimal-statistical-comparison">5. Minimal Statistical Comparison</h2>
+<p>A two-sample Kolmogorov–Smirnov test provides
+a simple measurement of distributional difference.</p>
+<p>The test compares the empirical distributions
+of the baseline and recent inter-post intervals.</p>
+<h3 id="input">Input</h3>
+<p>Baseline intervals:</p>
+<p><code>[4, 4, 4, 4, 4, 4, 4, 4]</code></p>
+<p>Recent intervals:</p>
+<p><code>[8, 8, 8, 8]</code></p>
+<h3 id="python-implementation">Python Implementation</h3>
+<pre><code class="language-python">import numpy as np
+from scipy.stats import ks_2samp
+
+baseline = np.array([4, 4, 4, 4, 4, 4, 4, 4])
+recent = np.array([8, 8, 8, 8])
+
+result = ks_2samp(
+    baseline,
+    recent,
+    alternative=&quot;two-sided&quot;
+)
+
+print(f&quot;KS statistic: {result.statistic:.3f}&quot;)
+print(f&quot;p-value: {result.pvalue:.4f}&quot;)
+</code></pre>
+<h3 id="expected-output">Expected Output</h3>
+<pre><code class="language-text">KS statistic: 1.000
+p-value: 0.0040
+</code></pre>
+<p>The KS statistic reaches its maximum value
+because the two interval distributions do not overlap.</p>
+<p>The p-value is calculated under the test's
+independent-sample assumptions.</p>
+<h3 id="interpretation">Interpretation</h3>
+<p>The example demonstrates a complete separation
+between the two observed interval distributions.</p>
+<p>However, the data is deliberately deterministic.</p>
+<p>The intervals are derived from consecutive timestamps,
+and temporal observations may not be independent.</p>
+<p>Consequently, this result should not be interpreted
+as production-quality statistical evidence.</p>
+<p>The KS statistic demonstrates the observed difference.</p>
+<p>The p-value illustrates the test mechanics.</p>
+<p>A real monitoring implementation would require
+more observations, representative baseline windows,
+and appropriate treatment of temporal dependence.</p>
+<h3 id="what-the-test-establishes">What the test establishes</h3>
+<p>The observed cadence distributions differ.</p>
+<h3 id="what-the-test-does-not-establish">What the test does not establish</h3>
+<p>The test does not establish:</p>
+<ul>
+<li>Malicious intent</li>
+<li>Deliberate evasion</li>
+<li>Coordinated manipulation</li>
+<li>Platform-policy violations</li>
+<li>A need for account enforcement</li>
+</ul>
+<p>Statistical drift and functional interpretation
+remain separate operations.</p>
+<hr>
+<h2 id="6-functional-continuity">6. Functional Continuity</h2>
+<p>Posting cadence is only one observable characteristic.</p>
+<p>Observe must also examine whether the account's
+previously established function continues.</p>
+<p>For this example, Account-X historically publishes
+links to publicly available informational resources.</p>
+<p>Its recent posts continue serving that same
+observable purpose.</p>
+<h3 id="synthetic-functional-comparison">Synthetic Functional Comparison</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Baseline</th>
+<th>Recent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary activity</td>
+<td>Resource sharing</td>
+<td>Resource sharing</td>
+</tr>
+<tr>
+<td>Content category</td>
+<td>Informational</td>
+<td>Informational</td>
+</tr>
+<tr>
+<td>External links</td>
+<td>Present</td>
+<td>Present</td>
+</tr>
+<tr>
+<td>Audience interaction</td>
+<td>Public replies</td>
+<td>Public replies</td>
+</tr>
+<tr>
+<td>Posting cadence</td>
+<td>Four-hour intervals</td>
+<td>Eight-hour intervals</td>
+</tr>
+</tbody>
+</table>
+<p>The example therefore contains:</p>
+<p><strong>Surface change:</strong> Posting cadence</p>
+<p><strong>Apparent functional continuity:</strong> Resource sharing</p>
+<p>This supports a limited interpretation:</p>
+<blockquote>
+<p>Account-X has changed its posting cadence while
+continuing its previously observed resource-sharing
+function.</p>
+</blockquote>
+<p>It does not establish why the change occurred.</p>
+<p>Possible explanations include:</p>
+<ul>
+<li>A revised publishing schedule</li>
+<li>Reduced availability</li>
+<li>Changes in content-production capacity</li>
+<li>A platform scheduling adjustment</li>
+<li>Ordinary behavioral evolution</li>
+<li>Deliberate adaptation</li>
+</ul>
+<p>The available evidence does not distinguish
+among these explanations.</p>
+<hr>
+<h2 id="7-aaccc-observation-trace">7. AACCC Observation Trace</h2>
+<p>The following trace demonstrates how Observe
+organizes the available evidence.</p>
+<h3 id="71-awareness">7.1 Awareness</h3>
+<p><strong>Question: What changed?</strong></p>
+<p>Observed conditions:</p>
+<ul>
+<li>Baseline median interval: 4 hours</li>
+<li>Recent median interval: 8 hours</li>
+<li>Median interval increase: 100%</li>
+<li>Static threshold: Not exceeded</li>
+</ul>
+<p>Awareness conclusion:</p>
+<blockquote>
+<p>Account-X demonstrates measurable cadence drift
+relative to its historical baseline.</p>
+</blockquote>
+<p>No intent classification is made.</p>
+<h3 id="72-alignment">7.2 Alignment</h3>
+<p><strong>Question: Does the observable function continue?</strong></p>
+<p>The account continues publishing informational
+resources.</p>
+<p>Its primary observable function appears unchanged.</p>
+<p>Alignment conclusion:</p>
+<blockquote>
+<p>The available observations support apparent
+functional continuity despite cadence drift.</p>
+</blockquote>
+<p>This conclusion remains provisional because
+the example provides only limited content evidence.</p>
+<h3 id="73-coherence">7.3 Coherence</h3>
+<p><strong>Question: Are the observations internally consistent?</strong></p>
+<p>The recent timestamps show a consistent
+eight-hour posting interval.</p>
+<p>The account continues publishing similar
+types of content.</p>
+<p>No contradictory observations are included
+in the synthetic record.</p>
+<p>Coherence conclusion:</p>
+<blockquote>
+<p>The observed cadence shift is internally
+consistent within the supplied data.</p>
+</blockquote>
+<p>This does not establish coordination with
+other accounts.</p>
+<p>No linked-account analysis is performed.</p>
+<h3 id="74-clarity">7.4 Clarity</h3>
+<p><strong>Question: Can another observer reproduce the finding?</strong></p>
+<p>The observation record contains:</p>
+<ul>
+<li>Baseline timestamps</li>
+<li>Recent timestamps</li>
+<li>Derived intervals</li>
+<li>Statistical method</li>
+<li>Measured difference</li>
+<li>Functional comparison</li>
+<li>Interpretation boundaries</li>
+</ul>
+<p>Clarity statement:</p>
+<blockquote>
+<p>Account-X changed from a four-hour median
+posting interval to an eight-hour median
+interval while apparently maintaining its
+resource-sharing function.</p>
+<p>The supplied observations establish cadence
+drift but do not establish adaptive evasion
+or malicious intent.</p>
+</blockquote>
+<p>Another observer can reproduce the numerical
+comparison using the supplied arrays.</p>
+<h3 id="75-continuity">7.5 Continuity</h3>
+<p><strong>Question: What should happen next?</strong></p>
+<p>Recommended action:</p>
+<p><strong>Continue observation.</strong></p>
+<p>The evidence does not justify an enforcement
+recommendation.</p>
+<p>A subsequent observation window should determine
+whether the new cadence persists, returns toward
+the baseline, or changes again.</p>
+<p>The original baseline and current observation
+should remain available for comparison.</p>
+<p>Continuity conclusion:</p>
+<blockquote>
+<p>Preserve the observation record and reassess
+the condition when additional evidence becomes
+available.</p>
+</blockquote>
+<hr>
+<h2 id="8-minimal-detection-note">8. Minimal Detection Note</h2>
+<p>The completed AACCC trace can be reduced to
+a concise, inspectable observation record.</p>
+<h3 id="observation-record">Observation Record</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observation ID</td>
+<td>OBS-ACCOUNT-X-001</td>
+</tr>
+<tr>
+<td>Subject</td>
+<td>Account-X</td>
+</tr>
+<tr>
+<td>Module</td>
+<td>Observe</td>
+</tr>
+<tr>
+<td>Operating level</td>
+<td>AACCC</td>
+</tr>
+<tr>
+<td>Baseline window</td>
+<td>Synthetic 32-hour window B</td>
+</tr>
+<tr>
+<td>Recent window</td>
+<td>Synthetic 32-hour window R</td>
+</tr>
+<tr>
+<td>Primary metric</td>
+<td>Inter-post interval</td>
+</tr>
+<tr>
+<td>Baseline median</td>
+<td>4 hours</td>
+</tr>
+<tr>
+<td>Recent median</td>
+<td>8 hours</td>
+</tr>
+<tr>
+<td>Relative median change</td>
+<td>+100%</td>
+</tr>
+<tr>
+<td>KS statistic</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td>KS p-value</td>
+<td>Approximately 0.0040</td>
+</tr>
+<tr>
+<td>Functional continuity</td>
+<td>Provisionally supported</td>
+</tr>
+<tr>
+<td>Intent attribution</td>
+<td>Not established</td>
+</tr>
+<tr>
+<td>Static threshold violation</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Recommended action</td>
+<td>Continued observation</td>
+</tr>
+<tr>
+<td>Enforcement recommendation</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Lineage reference</td>
+<td>OBS-ACCOUNT-X-001</td>
+</tr>
+</tbody>
+</table>
+<h3 id="detection-note">Detection Note</h3>
+<blockquote>
+<p><strong>OBS-ACCOUNT-X-001</strong></p>
+<p>Account-X demonstrates measurable posting-cadence
+drift relative to its historical baseline.</p>
+<p>Its median inter-post interval increased from
+four hours to eight hours.</p>
+<p>The supplied synthetic observations produce
+a KS statistic of 1.000.</p>
+<p>The account continues its apparent resource-sharing
+function and remains below the existing static
+review threshold.</p>
+<p>The evidence supports behavioral drift but does
+not establish deliberate adaptation or evasion.</p>
+<p>Continued observation is recommended.</p>
+<p>No enforcement action is indicated by this record.</p>
+</blockquote>
+<hr>
+<h2 id="9-falsification-conditions">9. Falsification Conditions</h2>
+<p>An observation trace should identify evidence
+that could challenge its interpretation.</p>
+<p>This prevents the review process from becoming
+a mechanism that only accumulates confirming evidence.</p>
+<h3 id="conditions-that-could-challenge-the-finding">Conditions that could challenge the finding</h3>
+<p><strong>1. Baseline instability</strong></p>
+<p>A longer historical window reveals that
+eight-hour intervals were already common.</p>
+<p>Implication:</p>
+<p>The apparent drift may reflect an unrepresentative
+baseline rather than a meaningful behavioral change.</p>
+<p><strong>2. Temporary scheduling disruption</strong></p>
+<p>Additional observations show that the cadence
+returns to its historical pattern.</p>
+<p>Implication:</p>
+<p>The detected condition may have been temporary.</p>
+<p><strong>3. Functional discontinuity</strong></p>
+<p>A content review reveals that the account's
+observable purpose changed substantially.</p>
+<p>Implication:</p>
+<p>The interpretation of surface adaptation with
+functional continuity would no longer be supported.</p>
+<p><strong>4. Measurement error</strong></p>
+<p>Timestamp corrections or missing records
+invalidate the calculated intervals.</p>
+<p>Implication:</p>
+<p>The statistical comparison must be repeated.</p>
+<h3 id="falsification-principle">Falsification principle</h3>
+<blockquote>
+<p>An observation is useful only when the
+conditions that could invalidate its
+interpretation remain visible.</p>
+</blockquote>
+<p>Observe must preserve contradictory evidence,
+not merely supporting evidence.</p>
+<hr>
+<h2 id="10-openloop-integration">10. OpenLoop Integration</h2>
+<p>Observe is a component of the OpenLoop Suite.</p>
+<p>This example illustrates a proposed evidence flow,
+not a new independent execution pipeline.</p>
+<h3 id="suite-responsibilities">Suite Responsibilities</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observe</td>
+<td>Detect and document behavioral drift</td>
+</tr>
+<tr>
+<td>OpenIAM</td>
+<td>Supply authorized identity and access context</td>
+</tr>
+<tr>
+<td>OpenGeo</td>
+<td>Provide spatial or temporal grounding when needed</td>
+</tr>
+<tr>
+<td>OpenLLM</td>
+<td>Optionally assist with content comparison</td>
+</tr>
+<tr>
+<td>OpenRisk</td>
+<td>Evaluate downstream risk when warranted</td>
+</tr>
+<tr>
+<td>OpenGPU</td>
+<td>Support larger-scale computation when needed</td>
+</tr>
+<tr>
+<td>OpenData</td>
+<td>Preserve evidence and lineage</td>
+</tr>
+</tbody>
+</table>
+<h3 id="minimal-flow">Minimal Flow</h3>
+<ol>
+<li>Observe receives synthetic account observations.</li>
+<li>Observe establishes the historical baseline.</li>
+<li>Observe compares current behavior.</li>
+<li>Observe evaluates apparent functional continuity.</li>
+<li>Observe produces the AACCC trace.</li>
+<li>OpenRisk may receive the trace if additional
+   risk evaluation is justified.</li>
+<li>OpenData is the intended destination for
+   evidence and lineage preservation.</li>
+</ol>
+<p>For this minimal example, the trace is represented
+directly in this document.</p>
+<p>No live OpenLoop service calls are performed.</p>
+<p>No production integration is claimed.</p>
+<h3 id="operator-compatibility">Operator Compatibility</h3>
+<p>The example respects the OpenLoop operator form:</p>
+<p><code>VERB(subject, target, [modifier])</code></p>
+<p>It does not introduce new canonical operators.</p>
+<p>Any future Observe-specific operators must follow
+the suite's established registration and governance
+requirements.</p>
+<hr>
+<h2 id="11-reproduction-checklist">11. Reproduction Checklist</h2>
+<p>A student or reviewer should be able to:</p>
+<ul>
+<li>[ ] Identify the baseline window.</li>
+<li>[ ] Identify the recent observation window.</li>
+<li>[ ] Reconstruct both interval arrays.</li>
+<li>[ ] Calculate the median intervals.</li>
+<li>[ ] Verify the 100% median increase.</li>
+<li>[ ] Run the KS comparison.</li>
+<li>[ ] Explain the meaning of the KS statistic.</li>
+<li>[ ] Identify the statistical limitations.</li>
+<li>[ ] Distinguish drift from intent.</li>
+<li>[ ] Evaluate the supplied functional evidence.</li>
+<li>[ ] Reproduce the AACCC trace.</li>
+<li>[ ] Identify at least one falsification condition.</li>
+<li>[ ] Explain why continued observation is recommended.</li>
+</ul>
+<p>Successful reproduction does not require
+access to real social-media accounts.</p>
+<p>Only Python, NumPy, SciPy, and the supplied
+synthetic observations are needed for the
+statistical demonstration.</p>
+<p>The conceptual AACCC trace can also be
+completed without running Python.</p>
+<hr>
+<h2 id="12-boundaries-and-limitations">12. Boundaries and Limitations</h2>
+<p>This example is intentionally minimal.</p>
+<p>It does not implement:</p>
+<ul>
+<li>Live platform monitoring</li>
+<li>Account scraping</li>
+<li>Automated moderation</li>
+<li>Identity attribution</li>
+<li>Coordinated-network detection</li>
+<li>Production statistical calibration</li>
+<li>Real-time alerting</li>
+<li>Automated account enforcement</li>
+</ul>
+<p>The example also does not establish that
+adaptive accounts necessarily evade static
+review systems.</p>
+<p>It demonstrates a narrower proposition:</p>
+<blockquote>
+<p>A rule-based review can remain satisfied
+while an account's observable behavior
+changes relative to its own baseline.</p>
+</blockquote>
+<p>That proposition is sufficient to demonstrate
+the purpose of Observe.</p>
+<h3 id="statistical-limitations">Statistical limitations</h3>
+<p>The example uses:</p>
+<ul>
+<li>A small number of observations</li>
+<li>Perfectly regular synthetic intervals</li>
+<li>A single behavioral metric</li>
+<li>A simplified functional comparison</li>
+<li>No external validation data</li>
+</ul>
+<p>These limitations are deliberate.</p>
+<p>They make the structural distinction visible
+before students encounter more realistic data.</p>
+<p>The statistical tests are educational tools,
+not independent enforcement criteria.</p>
+<hr>
+<h2 id="13-connection-to-student-exercises">13. Connection to Student Exercises</h2>
+<p>This example establishes the reference case
+for three planned exercises.</p>
+<h3 id="exercise-01-baseline-and-drift">Exercise 01: Baseline and Drift</h3>
+<p>Students will construct and compare
+behavioral baselines.</p>
+<p><strong>Primary emphasis:</strong> AA</p>
+<h3 id="exercise-02-statistical-detection">Exercise 02: Statistical Detection</h3>
+<p>Students will apply complementary statistical
+methods and evaluate their assumptions.</p>
+<p><strong>Primary emphasis:</strong> AACC</p>
+<h3 id="exercise-03-aaccc-review-trace">Exercise 03: AACCC Review Trace</h3>
+<p>Students will produce an inspectable
+observation record with uncertainty,
+falsification conditions, and a
+continuity recommendation.</p>
+<p><strong>Primary emphasis:</strong> AACCC</p>
+<p>Each exercise will extend the same foundational
+distinction demonstrated here.</p>
+<p>The exercises will be developed separately.</p>
+<hr>
+<h2 id="14-framework-context">14. Framework Context</h2>
+<p>This example belongs to the TriadicFrameworks
+OpenLoop Suite and follows the Observe module's
+declared structural context.</p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<p>The example applies AACCC as an observation
+and evidence-organization framework.</p>
+<p>Its RTT relationship is conceptual.</p>
+<p>The statistical comparison does not constitute
+empirical validation of Resonance-Time Theory.</p>
+<h3 id="references">References</h3>
+<ul>
+<li>../README.md</li>
+<li>../module.json</li>
+<li>../../README.md</li>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
+<hr>
+<h2 id="15-closing-principle">15. Closing Principle</h2>
+<p>The static rule was satisfied.</p>
+<p>The observable behavior changed.</p>
+<p>Both statements can be true.</p>
+<p>Observe exists to preserve that distinction.</p>
+<p>It does not assume that change is harmful.</p>
+<p>It does not assume that continuity proves intent.</p>
+<p>It establishes what changed, what remained
+observable, and what the evidence permits
+another observer to conclude.</p>
+<blockquote>
+<p>A satisfied rule is not evidence
+that conditions remained unchanged.</p>
+<p>A changed condition is not evidence
+that wrongdoing occurred.</p>
+<p>Responsible action begins by
+preserving the distinction.</p>
+</blockquote>
+<p><strong>Observe first. Interpret carefully. Act responsibly.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · Observe</em><br>
+<em>Minimal Account Review · v0.1.0</em><br>
+<em>Author: Nawder Loswin</em><br>
+<em>Status: Educational Reference</em></p>
+  </main>
+</body>
+</html>

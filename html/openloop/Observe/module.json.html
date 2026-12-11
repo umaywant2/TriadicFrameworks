@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/Observe/module.json.md">
+  <title>docs/openloop/Observe/module.json</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/Observe/module.json.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/Observe/module.json.md</code>
+    &middot;
+    <a href="../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<p>Excellent, Nawder! 😎 We're officially starting Observe.</p>
+<p>I checked the Observe/module.json. It's currently empty, so we have a clean starting point.</p>
+<p>I also checked the parent OpenLoop manifest and the existing Risk module for structural consistency.</p>
+<p>Here's my proposed initial manifest.</p>
+<h3 id="docsopenloopobservemodulejson">docs/openloop/Observe/module.json</h3>
+<pre><code class="language-json">{
+  &quot;module_id&quot;: &quot;openloop-observe&quot;,
+  &quot;module_name&quot;: &quot;Observe&quot;,
+  &quot;module_summary&quot;: &quot;Observation and behavioral drift analysis within the OpenLoop Suite. Establishes historical baselines, identifies measurable changes, evaluates functional continuity, and produces inspectable AACCC observation traces without presuming intent or determining enforcement.&quot;,
+  &quot;category&quot;: &quot;openloop&quot;,
+  &quot;version&quot;: &quot;0.1.0&quot;,
+  &quot;status&quot;: &quot;development&quot;,
+  &quot;author&quot;: &quot;Nawder Loswin&quot;,
+  &quot;suite&quot;: &quot;OpenLoop&quot;,
+  &quot;analyzer_layer&quot;: &quot;observation&quot;,
+  &quot;regime&quot;: &quot;bounded-observation&quot;,
+
+  &quot;identity&quot;: {
+    &quot;purpose&quot;: &quot;Make changing system conditions visible before downstream interpretation, risk evaluation, or action.&quot;,
+    &quot;signature&quot;: &quot;openloop-observe&quot;,
+    &quot;drift&quot;: &quot;bounded&quot;,
+    &quot;coherence&quot;: &quot;declared&quot;,
+    &quot;paradox&quot;: &quot;structural&quot;,
+    &quot;rtt&quot;: true
+  },
+
+  &quot;aaccc&quot;: {
+    &quot;awareness&quot;: &quot;Observe and record changes relative to historical baselines.&quot;,
+    &quot;alignment&quot;: &quot;Evaluate whether observable function remains continuous.&quot;,
+    &quot;coherence&quot;: &quot;Check consistency across related observations and system surfaces.&quot;,
+    &quot;clarity&quot;: &quot;Produce reproducible evidence and an inspectable detection note.&quot;,
+    &quot;continuity&quot;: &quot;Preserve observation lineage and support subsequent review.&quot;
+  },
+
+  &quot;operating_levels&quot;: {
+    &quot;AA&quot;: &quot;Awareness and Alignment&quot;,
+    &quot;AAC&quot;: &quot;Awareness, Alignment, and Coherence&quot;,
+    &quot;AACC&quot;: &quot;Awareness, Alignment, Coherence, and Clarity&quot;,
+    &quot;AACCC&quot;: &quot;Full observation, evidence, and continuity trace&quot;
+  },
+
+  &quot;capabilities&quot;: {
+    &quot;baseline_construction&quot;: true,
+    &quot;behavioral_drift_detection&quot;: true,
+    &quot;statistical_comparison&quot;: true,
+    &quot;functional_continuity_review&quot;: true,
+    &quot;observation_lineage&quot;: true,
+    &quot;automated_enforcement&quot;: false,
+    &quot;intent_attribution&quot;: false
+  },
+
+  &quot;statistical_methods&quot;: [
+    &quot;kolmogorov_smirnov&quot;,
+    &quot;mann_whitney_u&quot;,
+    &quot;wilcoxon_signed_rank&quot;,
+    &quot;sign_test&quot;,
+    &quot;paired_bootstrap&quot;,
+    &quot;paired_permutation&quot;
+  ],
+
+  &quot;integration&quot;: {
+    &quot;risk&quot;: &quot;Downstream risk evaluation&quot;,
+    &quot;data&quot;: &quot;Observation records and evidence lineage&quot;,
+    &quot;iam&quot;: &quot;Identity and access context&quot;,
+    &quot;llm&quot;: &quot;Optional interpretation and explanation support&quot;
+  },
+
+  &quot;governance&quot;: {
+    &quot;drift_policy&quot;: &quot;bounded&quot;,
+    &quot;coherence_policy&quot;: &quot;suite-inherited&quot;,
+    &quot;evidence_policy&quot;: &quot;inspectable&quot;,
+    &quot;lineage_policy&quot;: &quot;preserve-observation-history&quot;,
+    &quot;enforcement_policy&quot;: &quot;downstream-only&quot;,
+    &quot;intent_policy&quot;: &quot;no-unsupported-attribution&quot;
+  },
+
+  &quot;files&quot;: {
+    &quot;README&quot;: &quot;README.md&quot;,
+    &quot;EXAMPLE&quot;: &quot;examples/minimal-account-review.md&quot;,
+    &quot;EXERCISE_01&quot;: &quot;exercises/01-baseline-and-drift.md&quot;,
+    &quot;EXERCISE_02&quot;: &quot;exercises/02-statistical-detection.md&quot;,
+    &quot;EXERCISE_03&quot;: &quot;exercises/03-aaccc-review-trace.md&quot;,
+    &quot;OBSERVATION_TEMPLATE&quot;: &quot;templates/observation-log.md&quot;
+  }
+}
+</code></pre>
+<h3 id="design-decisions">Design decisions</h3>
+<ul>
+<li>Observe belongs to OpenLoop, not a separate suite.</li>
+<li>AACCC is graduated, allowing AA through AACCC operating depths.</li>
+<li>Observation precedes action, keeping enforcement outside Observe.</li>
+<li>Statistical tests provide evidence, not conclusions about intent.</li>
+<li>Existing suite components remain reusable, particularly Risk, Data, IAM, and LLM.</li>
+<li>The minimal example comes first. Exercises follow once the reference example is established.</li>
+</ul>
+<p>The file references describe our planned structure, not completed implementations.</p>
+<p>One important distinction: this is a proposed extension of the existing manifest conventions, not yet a schema-validated replacement.</p>
+<p><strong>Observe's foundational principle:</strong></p>
+<blockquote>
+<p>Observe identifies changing conditions, preserves their evidence, and makes them available for responsible downstream decisions.</p>
+<p>That's our starting foundation, my friend. 😊</p>
+</blockquote>
+  </main>
+</body>
+</html>

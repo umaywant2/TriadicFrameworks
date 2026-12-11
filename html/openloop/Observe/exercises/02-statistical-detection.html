@@ -1,0 +1,1385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/openloop/Observe/exercises/02-statistical-detection.md">
+  <title>Exercise 02: Statistical Detection</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/openloop/Observe/exercises/02-statistical-detection.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/openloop/Observe/exercises/02-statistical-detection.md</code>
+    &middot;
+    <a href="../../../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="exercise-02-statistical-detection">Exercise 02: Statistical Detection</h1>
+<h2 id="measuring-behavioral-drift-testing-evidence-and-establishing-clarity">Measuring Behavioral Drift, Testing Evidence, and Establishing Clarity</h2>
+<p><strong>Suite:</strong> TriadicFrameworks · OpenLoop<br>
+<strong>Module:</strong> Observe<br>
+<strong>Module ID:</strong> <code>openloop-observe</code><br>
+<strong>Exercise:</strong> 02 · Statistical Detection<br>
+<strong>Version:</strong> 0.1.0<br>
+<strong>Status:</strong> Educational Exercise<br>
+<strong>Author:</strong> Nawder Loswin<br>
+<strong>Operating Level:</strong> AACC<br>
+<strong>AACCC Emphasis:</strong> Awareness + Alignment + Coherence + Clarity<br>
+<strong>Data:</strong> Synthetic<br>
+<strong>Difficulty:</strong> Intermediate<br>
+<strong>Estimated Time:</strong> 60–90 minutes  </p>
+<hr>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>Exercise 01 demonstrated that an account can remain within a static rule while exhibiting measurable behavioral drift.</p>
+<p>Students established historical baselines, calculated changes, and evaluated apparent functional continuity.</p>
+<p>However, a measured difference raises another question:</p>
+<p><strong>How much confidence should an observer place in the difference?</strong></p>
+<p>Real systems contain natural variation.</p>
+<p>Posting intervals fluctuate. Engagement changes. Activity follows daily and weekly rhythms.</p>
+<p>A difference between two observation windows may reflect:</p>
+<ul>
+<li>Ordinary variation.</li>
+<li>A temporary disruption.</li>
+<li>A sustained behavioral shift.</li>
+<li>Measurement error.</li>
+<li>Changes in the operating environment.</li>
+<li>A combination of several conditions.</li>
+</ul>
+<p>This exercise introduces statistical methods that help students evaluate observed differences.</p>
+<p>The objective is not to automate judgment.</p>
+<p>The objective is to strengthen the evidence supporting an observation.</p>
+<blockquote>
+<p>Statistical analysis can strengthen an observation.</p>
+<p>It cannot independently establish why the observed condition occurred.</p>
+</blockquote>
+<hr>
+<h2 id="2-learning-objectives">2. Learning Objectives</h2>
+<p>By completing this exercise, students should be able to:</p>
+<ol>
+<li>Distinguish descriptive drift from statistical evidence.</li>
+<li>Explain the purpose of hypothesis testing.</li>
+<li>Select statistical methods according to data structure.</li>
+<li>Apply the Kolmogorov–Smirnov test.</li>
+<li>Apply the Mann–Whitney U test.</li>
+<li>Apply the Wilcoxon signed-rank test.</li>
+<li>Understand the sign test.</li>
+<li>Estimate uncertainty using paired bootstrap resampling.</li>
+<li>Understand paired permutation testing.</li>
+<li>Interpret statistical significance and effect magnitude separately.</li>
+<li>Recognize statistical assumptions and limitations.</li>
+<li>Produce an inspectable AACC observation record.</li>
+</ol>
+<p>The central learning objective is:</p>
+<p><strong>Use statistics to evaluate evidence without confusing evidence with interpretation.</strong></p>
+<hr>
+<h2 id="3-prerequisites">3. Prerequisites</h2>
+<p>Complete:</p>
+<p><a href="01-baseline-and-drift.html">Exercise 01: Baseline and Drift</a></p>
+<p>Review:</p>
+<p><em>A potentially unsafe link has been removed</em></p>
+<p>Students should understand:</p>
+<ul>
+<li>Historical baselines.</li>
+<li>Recent observation windows.</li>
+<li>Inter-post intervals.</li>
+<li>Median and mean calculations.</li>
+<li>Relative behavioral drift.</li>
+<li>Apparent functional continuity.</li>
+<li>The distinction between observation and intent attribution.</li>
+</ul>
+<h3 id="required-materials">Required materials</h3>
+<ul>
+<li>Python 3.</li>
+<li>NumPy.</li>
+<li>SciPy.</li>
+<li>A notebook or Python execution environment.</li>
+<li>A place to record findings.</li>
+</ul>
+<p>A spreadsheet may be used for descriptive calculations.</p>
+<p>The Python examples are educational and do not connect to live platform services.</p>
+<hr>
+<h2 id="4-aaccc-operating-context">4. AACCC Operating Context</h2>
+<p>Exercise 01 operated at AA:</p>
+<p><strong>Awareness → Alignment</strong></p>
+<p>Exercise 02 expands the observation process to AACC:</p>
+<p><strong>Awareness → Alignment → Coherence → Clarity</strong></p>
+<h3 id="awareness">Awareness</h3>
+<p>Identify measurable differences between observation windows.</p>
+<h3 id="alignment">Alignment</h3>
+<p>Determine whether the observable function appears continuous.</p>
+<h3 id="coherence">Coherence</h3>
+<p>Evaluate whether measurements, statistical methods, and interpretations remain mutually consistent.</p>
+<h3 id="clarity">Clarity</h3>
+<p>Produce a reproducible record of the methods, results, assumptions, and uncertainty.</p>
+<h3 id="continuity">Continuity</h3>
+<p>Continuity remains outside the required operating level for this exercise.</p>
+<p>Students will preserve their findings for Exercise 03, where full AACCC review will be introduced.</p>
+<hr>
+<h2 id="5-scenario-account-x-revisited">5. Scenario: Account-X Revisited</h2>
+<p>Account-X is a fictional account that publishes links to educational resources.</p>
+<p>In Exercise 01, its median posting interval increased from four hours to eight hours.</p>
+<p>The original example used perfectly regular intervals to make the change easy to recognize.</p>
+<p>Real activity is less predictable.</p>
+<p>For this exercise, the account's observations contain variation.</p>
+<p>The supplied values represent synthetic inter-post intervals measured in hours.</p>
+<h3 id="baseline-observations">Baseline observations</h3>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th style="text-align: right;">Interval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B01</td>
+<td style="text-align: right;">3.5</td>
+</tr>
+<tr>
+<td>B02</td>
+<td style="text-align: right;">4.2</td>
+</tr>
+<tr>
+<td>B03</td>
+<td style="text-align: right;">3.8</td>
+</tr>
+<tr>
+<td>B04</td>
+<td style="text-align: right;">4.5</td>
+</tr>
+<tr>
+<td>B05</td>
+<td style="text-align: right;">4.0</td>
+</tr>
+<tr>
+<td>B06</td>
+<td style="text-align: right;">3.7</td>
+</tr>
+<tr>
+<td>B07</td>
+<td style="text-align: right;">4.3</td>
+</tr>
+<tr>
+<td>B08</td>
+<td style="text-align: right;">4.1</td>
+</tr>
+<tr>
+<td>B09</td>
+<td style="text-align: right;">3.9</td>
+</tr>
+<tr>
+<td>B10</td>
+<td style="text-align: right;">4.4</td>
+</tr>
+<tr>
+<td>B11</td>
+<td style="text-align: right;">3.6</td>
+</tr>
+<tr>
+<td>B12</td>
+<td style="text-align: right;">4.0</td>
+</tr>
+</tbody>
+</table>
+<h3 id="recent-observations">Recent observations</h3>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th style="text-align: right;">Interval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R01</td>
+<td style="text-align: right;">6.5</td>
+</tr>
+<tr>
+<td>R02</td>
+<td style="text-align: right;">7.2</td>
+</tr>
+<tr>
+<td>R03</td>
+<td style="text-align: right;">8.1</td>
+</tr>
+<tr>
+<td>R04</td>
+<td style="text-align: right;">7.8</td>
+</tr>
+<tr>
+<td>R05</td>
+<td style="text-align: right;">8.5</td>
+</tr>
+<tr>
+<td>R06</td>
+<td style="text-align: right;">6.9</td>
+</tr>
+<tr>
+<td>R07</td>
+<td style="text-align: right;">7.5</td>
+</tr>
+<tr>
+<td>R08</td>
+<td style="text-align: right;">8.3</td>
+</tr>
+<tr>
+<td>R09</td>
+<td style="text-align: right;">7.1</td>
+</tr>
+<tr>
+<td>R10</td>
+<td style="text-align: right;">8.0</td>
+</tr>
+<tr>
+<td>R11</td>
+<td style="text-align: right;">7.6</td>
+</tr>
+<tr>
+<td>R12</td>
+<td style="text-align: right;">8.2</td>
+</tr>
+</tbody>
+</table>
+<p>These are synthetic measurements.</p>
+<p>The two collections are not matched observations.</p>
+<p>They represent separate observation windows.</p>
+<p>For the initial statistical demonstration, students will treat them as independent samples.</p>
+<p>That assumption will be examined later.</p>
+<hr>
+<h2 id="6-part-a-descriptive-statistical-analysis">6. Part A: Descriptive Statistical Analysis</h2>
+<h3 id="awareness-task-1">Awareness Task 1</h3>
+<p>Before conducting hypothesis tests, describe the data.</p>
+<p>Calculate:</p>
+<ul>
+<li>Sample size.</li>
+<li>Mean.</li>
+<li>Median.</li>
+<li>Minimum.</li>
+<li>Maximum.</li>
+<li>Standard deviation.</li>
+<li>Absolute median difference.</li>
+<li>Relative median difference.</li>
+</ul>
+<h3 id="python-example">Python example</h3>
+<pre><code class="language-python">import numpy as np
+
+baseline = np.array([
+    3.5, 4.2, 3.8, 4.5,
+    4.0, 3.7, 4.3, 4.1,
+    3.9, 4.4, 3.6, 4.0
+])
+
+recent = np.array([
+    6.5, 7.2, 8.1, 7.8,
+    8.5, 6.9, 7.5, 8.3,
+    7.1, 8.0, 7.6, 8.2
+])
+
+def summarize(values):
+    return {
+        &quot;count&quot;: len(values),
+        &quot;mean&quot;: np.mean(values),
+        &quot;median&quot;: np.median(values),
+        &quot;minimum&quot;: np.min(values),
+        &quot;maximum&quot;: np.max(values),
+        &quot;std&quot;: np.std(values, ddof=1)
+    }
+
+print(&quot;Baseline:&quot;, summarize(baseline))
+print(&quot;Recent:&quot;, summarize(recent))
+
+median_change = (
+    np.median(recent) - np.median(baseline)
+)
+
+relative_change = (
+    median_change / np.median(baseline)
+) * 100
+
+print(&quot;Median change:&quot;, median_change)
+print(&quot;Relative change:&quot;, relative_change)
+</code></pre>
+<h3 id="student-worksheet">Student worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th>Baseline</th>
+<th>Recent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sample size</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mean</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Median</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Minimum</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Maximum</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Standard deviation</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="questions">Questions</h3>
+<ol>
+<li>Which window has the longer typical interval?</li>
+<li>Do the observed ranges overlap?</li>
+<li>Does the median describe the change adequately?</li>
+<li>Could the difference be detected without a hypothesis test?</li>
+<li>What additional information might statistical testing provide?</li>
+</ol>
+<h3 id="interpretation-principle">Interpretation principle</h3>
+<p>A large descriptive difference does not automatically establish a statistically reliable population-level difference.</p>
+<p>Statistical inference requires assumptions about how observations were generated.</p>
+<hr>
+<h2 id="7-part-b-kolmogorovsmirnov-test">7. Part B: Kolmogorov–Smirnov Test</h2>
+<h3 id="awareness-task-2">Awareness Task 2</h3>
+<p>The two-sample Kolmogorov–Smirnov test compares empirical distributions.</p>
+<p>Its statistic measures the maximum absolute difference between their cumulative distribution functions.</p>
+<p>The test can detect differences involving:</p>
+<ul>
+<li>Location.</li>
+<li>Distributional shape.</li>
+<li>Spread.</li>
+<li>Other differences in the cumulative distributions.</li>
+</ul>
+<h3 id="hypotheses">Hypotheses</h3>
+<p><strong>Null hypothesis:</strong></p>
+<p>The two independent samples originate from the same continuous distribution.</p>
+<p><strong>Alternative hypothesis:</strong></p>
+<p>The underlying distributions differ.</p>
+<h3 id="python-example_1">Python example</h3>
+<pre><code class="language-python">from scipy.stats import ks_2samp
+
+ks_result = ks_2samp(
+    baseline,
+    recent,
+    alternative=&quot;two-sided&quot;
+)
+
+print(&quot;KS statistic:&quot;, ks_result.statistic)
+print(&quot;p-value:&quot;, ks_result.pvalue)
+</code></pre>
+<h3 id="student-tasks">Student tasks</h3>
+<ol>
+<li>Execute the test.</li>
+<li>Record the KS statistic.</li>
+<li>Record the p-value.</li>
+<li>Explain what the statistic measures.</li>
+<li>Determine whether the result falls below an illustrative significance threshold of 0.05.</li>
+<li>Explain why the result does not establish deliberate adaptation.</li>
+</ol>
+<h3 id="interpretation-worksheet">Interpretation worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Student Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Statistical method</td>
+<td>Kolmogorov–Smirnov</td>
+</tr>
+<tr>
+<td>Null hypothesis</td>
+<td></td>
+</tr>
+<tr>
+<td>KS statistic</td>
+<td></td>
+</tr>
+<tr>
+<td>p-value</td>
+<td></td>
+</tr>
+<tr>
+<td>Illustrative alpha</td>
+<td>0.05</td>
+</tr>
+<tr>
+<td>Statistical interpretation</td>
+<td></td>
+</tr>
+<tr>
+<td>Important limitation</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="important-limitation">Important limitation</h3>
+<p>The classical two-sample KS test assumes independent observations from continuous distributions.</p>
+<p>Posting intervals can exhibit temporal dependence.</p>
+<p>Therefore, students must distinguish the numerical test result from the strength of the real-world inference.</p>
+<hr>
+<h2 id="8-part-c-mannwhitney-u-test">8. Part C: Mann–Whitney U Test</h2>
+<h3 id="awareness-task-3">Awareness Task 3</h3>
+<p>The Mann–Whitney U test evaluates relative ordering between two independent samples.</p>
+<p>It is useful when the research question concerns whether observations in one group tend to be larger or smaller than observations in another.</p>
+<p>Unlike the KS test, it focuses on rank ordering rather than the maximum distance between cumulative distributions.</p>
+<h3 id="hypotheses_1">Hypotheses</h3>
+<p>For the two-sided test:</p>
+<p><strong>Null hypothesis:</strong></p>
+<p>The underlying distributions are equal.</p>
+<p><strong>Alternative hypothesis:</strong></p>
+<p>The distributions differ in their relative ordering.</p>
+<p>Under additional assumptions about distributional shape, results may be interpreted as evidence of a location shift.</p>
+<h3 id="python-example_2">Python example</h3>
+<pre><code class="language-python">from scipy.stats import mannwhitneyu
+
+mw_result = mannwhitneyu(
+    recent,
+    baseline,
+    alternative=&quot;two-sided&quot;
+)
+
+print(&quot;U statistic:&quot;, mw_result.statistic)
+print(&quot;p-value:&quot;, mw_result.pvalue)
+</code></pre>
+<h3 id="student-tasks_1">Student tasks</h3>
+<ol>
+<li>Run the test.</li>
+<li>Record the U statistic.</li>
+<li>Record the p-value.</li>
+<li>Compare the result with the KS test.</li>
+<li>Explain what each test emphasizes.</li>
+</ol>
+<h3 id="effect-magnitude">Effect magnitude</h3>
+<p>A useful companion is the common-language effect estimate.</p>
+<p>For the sample ordering used above:</p>
+<pre><code class="language-python">n_recent = len(recent)
+n_baseline = len(baseline)
+
+common_language_effect = (
+    mw_result.statistic /
+    (n_recent * n_baseline)
+)
+
+print(
+    &quot;Common-language effect:&quot;,
+    common_language_effect
+)
+</code></pre>
+<p>This estimates the proportion of recent-versus-baseline comparisons in which the recent observation is larger, counting ties as one-half.</p>
+<p>It describes the observed ordering rather than proving a cause.</p>
+<h3 id="comparison-worksheet">Comparison worksheet</h3>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>KS</th>
+<th>Mann–Whitney</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What does the statistic measure?</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>What assumptions are relevant?</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>What difference is emphasized?</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>What does the result establish?</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>What remains unknown?</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="9-part-d-paired-observations">9. Part D: Paired Observations</h2>
+<h3 id="coherence-task-1">Coherence Task 1</h3>
+<p>The previous tests treated observations as independent samples.</p>
+<p>Some behavioral comparisons have a different structure.</p>
+<p>For example:</p>
+<ul>
+<li>Monday activity compared with Monday activity.</li>
+<li>Tuesday activity compared with Tuesday activity.</li>
+<li>Matching hourly observation slots.</li>
+<li>Corresponding content categories.</li>
+</ul>
+<p>When observations are meaningfully matched, paired statistical methods may be appropriate.</p>
+<h3 id="synthetic-paired-dataset">Synthetic paired dataset</h3>
+<p>The following values represent posting counts in eight matched observation slots.</p>
+<p>Each row is an explicitly defined pair.</p>
+<table>
+<thead>
+<tr>
+<th>Pair</th>
+<th style="text-align: right;">Baseline</th>
+<th style="text-align: right;">Recent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>5</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>7</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>8</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">9</td>
+</tr>
+</tbody>
+</table>
+<p>The data are synthetic and separate from the earlier interval dataset.</p>
+<p>The pairing is defined for educational purposes.</p>
+<h3 id="student-tasks_2">Student tasks</h3>
+<ol>
+<li>Calculate the difference for every pair.</li>
+<li>Identify positive, negative, and zero differences.</li>
+<li>Calculate the mean paired difference.</li>
+<li>Calculate the median paired difference.</li>
+<li>Explain why these observations should not automatically be analyzed as unrelated samples.</li>
+</ol>
+<h3 id="paired-difference-convention">Paired difference convention</h3>
+<p>Throughout this exercise:</p>
+<p><strong>Difference = Recent − Baseline</strong></p>
+<p>Negative differences indicate reduced activity.</p>
+<hr>
+<h2 id="10-part-e-wilcoxon-signed-rank-test">10. Part E: Wilcoxon Signed-Rank Test</h2>
+<h3 id="coherence-task-2">Coherence Task 2</h3>
+<p>The Wilcoxon signed-rank test evaluates paired differences.</p>
+<p>It uses both the direction and relative magnitude of nonzero differences.</p>
+<p>Its conventional interpretation requires suitable assumptions about the distribution of paired differences, including symmetry for a median-shift interpretation.</p>
+<h3 id="python-example_3">Python example</h3>
+<pre><code class="language-python">from scipy.stats import wilcoxon
+
+paired_baseline = np.array([
+    12, 10, 14, 11, 13, 9, 15, 12
+])
+
+paired_recent = np.array([
+    8, 7, 9, 8, 10, 7, 11, 9
+])
+
+w_result = wilcoxon(
+    paired_recent,
+    paired_baseline,
+    alternative=&quot;two-sided&quot;
+)
+
+print(&quot;Wilcoxon statistic:&quot;, w_result.statistic)
+print(&quot;p-value:&quot;, w_result.pvalue)
+</code></pre>
+<h3 id="student-tasks_3">Student tasks</h3>
+<ol>
+<li>Execute the test.</li>
+<li>Record the statistic and p-value.</li>
+<li>Explain the role of pairing.</li>
+<li>Identify the direction of the observed shift.</li>
+<li>Explain why the test does not establish the reason for reduced posting.</li>
+</ol>
+<h3 id="reflection">Reflection</h3>
+<p>Would the test remain appropriate if the baseline and recent observations were paired arbitrarily?</p>
+<p>Explain why meaningful pairing matters.</p>
+<hr>
+<h2 id="11-part-f-sign-test">11. Part F: Sign Test</h2>
+<h3 id="coherence-task-3">Coherence Task 3</h3>
+<p>The sign test evaluates the direction of paired differences.</p>
+<p>Unlike Wilcoxon, it does not use their magnitudes.</p>
+<p>It asks whether positive and negative differences occur with equal probability under the null hypothesis.</p>
+<h3 id="python-example_4">Python example</h3>
+<pre><code class="language-python">from scipy.stats import binomtest
+
+differences = paired_recent - paired_baseline
+
+nonzero = differences[differences != 0]
+
+positive_count = np.sum(nonzero &gt; 0)
+
+sign_result = binomtest(
+    positive_count,
+    n=len(nonzero),
+    p=0.5,
+    alternative=&quot;two-sided&quot;
+)
+
+print(&quot;Positive differences:&quot;, positive_count)
+print(&quot;Nonzero pairs:&quot;, len(nonzero))
+print(&quot;Sign-test p-value:&quot;, sign_result.pvalue)
+</code></pre>
+<h3 id="student-tasks_4">Student tasks</h3>
+<ol>
+<li>Count positive differences.</li>
+<li>Count negative differences.</li>
+<li>Identify zero differences.</li>
+<li>Run the sign test.</li>
+<li>Compare its interpretation with Wilcoxon.</li>
+</ol>
+<h3 id="discussion">Discussion</h3>
+<p>Which method uses more information about the magnitude of change?</p>
+<p>Why might a simpler test still be useful?</p>
+<hr>
+<h2 id="12-part-g-paired-bootstrap-confidence-interval">12. Part G: Paired Bootstrap Confidence Interval</h2>
+<h3 id="clarity-task-1">Clarity Task 1</h3>
+<p>A hypothesis test provides evidence about a specified null hypothesis.</p>
+<p>It does not necessarily communicate the practical magnitude of a change.</p>
+<p>Confidence intervals can help describe uncertainty in an estimated effect.</p>
+<p>A paired bootstrap resamples the observed paired differences.</p>
+<h3 id="python-example_5">Python example</h3>
+<pre><code class="language-python">rng = np.random.default_rng(42)
+
+differences = (
+    paired_recent - paired_baseline
+)
+
+observed_mean = np.mean(differences)
+
+bootstrap_means = []
+
+for _ in range(10000):
+    sample = rng.choice(
+        differences,
+        size=len(differences),
+        replace=True
+    )
+
+    bootstrap_means.append(
+        np.mean(sample)
+    )
+
+ci_low, ci_high = np.percentile(
+    bootstrap_means,
+    [2.5, 97.5]
+)
+
+print(&quot;Observed mean difference:&quot;, observed_mean)
+print(&quot;95% bootstrap CI:&quot;, ci_low, ci_high)
+</code></pre>
+<h3 id="student-tasks_5">Student tasks</h3>
+<ol>
+<li>Run the bootstrap.</li>
+<li>Record the observed mean difference.</li>
+<li>Record the confidence interval.</li>
+<li>Explain what the interval estimates.</li>
+<li>Explain why a narrow interval is not proof of causal attribution.</li>
+</ol>
+<h3 id="important-limitation_1">Important limitation</h3>
+<p>The percentile bootstrap is an introductory method.</p>
+<p>Its coverage may be unreliable for small samples, extreme skewness, or dependent observations.</p>
+<p>The eight-pair dataset is intentionally small.</p>
+<p>The resulting interval illustrates the method rather than establishing production-grade uncertainty.</p>
+<hr>
+<h2 id="13-part-h-paired-permutation-test">13. Part H: Paired Permutation Test</h2>
+<h3 id="clarity-task-2">Clarity Task 2</h3>
+<p>A paired sign-flip permutation test constructs a reference distribution by changing the signs of paired differences.</p>
+<p>Under an appropriate exchangeability or symmetry assumption, this provides a way to evaluate the observed paired shift.</p>
+<h3 id="python-example_6">Python example</h3>
+<pre><code class="language-python">rng = np.random.default_rng(42)
+
+differences = (
+    paired_recent - paired_baseline
+)
+
+observed = abs(np.mean(differences))
+
+n_permutations = 10000
+
+extreme_count = 0
+
+for _ in range(n_permutations):
+    signs = rng.choice(
+        [-1, 1],
+        size=len(differences)
+    )
+
+    permuted = abs(
+        np.mean(signs * differences)
+    )
+
+    if permuted &gt;= observed:
+        extreme_count += 1
+
+p_value = (
+    extreme_count + 1
+) / (
+    n_permutations + 1
+)
+
+print(&quot;Observed absolute mean:&quot;, observed)
+print(&quot;Permutation p-value:&quot;, p_value)
+</code></pre>
+<h3 id="student-tasks_6">Student tasks</h3>
+<ol>
+<li>Run the permutation test.</li>
+<li>Record the estimated p-value.</li>
+<li>Compare it with the Wilcoxon result.</li>
+<li>Explain why random sign changes construct a reference distribution.</li>
+<li>Identify the assumptions required for the procedure.</li>
+</ol>
+<h3 id="important-distinction">Important distinction</h3>
+<p>Bootstrap confidence intervals and permutation tests answer different questions.</p>
+<p>The bootstrap example estimates uncertainty around an effect.</p>
+<p>The permutation example evaluates evidence against a specified null hypothesis.</p>
+<p>Students should not assume the methods are interchangeable.</p>
+<hr>
+<h2 id="14-part-i-statistical-method-selection">14. Part I: Statistical Method Selection</h2>
+<h3 id="coherence-task-4">Coherence Task 4</h3>
+<p>Complete the following table.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Independent or Paired?</th>
+<th>Main Question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kolmogorov–Smirnov</td>
+<td>Independent</td>
+<td></td>
+</tr>
+<tr>
+<td>Mann–Whitney U</td>
+<td>Independent</td>
+<td></td>
+</tr>
+<tr>
+<td>Wilcoxon signed-rank</td>
+<td>Paired</td>
+<td></td>
+</tr>
+<tr>
+<td>Sign test</td>
+<td>Paired</td>
+<td></td>
+</tr>
+<tr>
+<td>Paired bootstrap</td>
+<td>Paired</td>
+<td></td>
+</tr>
+<tr>
+<td>Paired permutation</td>
+<td>Paired</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="selection-scenarios">Selection scenarios</h3>
+<p><strong>Scenario A</strong></p>
+<p>Two independent observation windows contain posting intervals with potentially different distributional shapes.</p>
+<p>Which method would you select?</p>
+<p><strong>Scenario B</strong></p>
+<p>Recent engagement values appear consistently larger than historical values, and the samples are independent.</p>
+<p>Which method would you select?</p>
+<p><strong>Scenario C</strong></p>
+<p>Posting counts are matched by corresponding observation slots.</p>
+<p>Which method would you select?</p>
+<p><strong>Scenario D</strong></p>
+<p>You want an uncertainty interval for the average change in paired posting counts.</p>
+<p>Which method would you select?</p>
+<p><strong>Scenario E</strong></p>
+<p>You only trust the direction of each paired difference, not its magnitude.</p>
+<p>Which method would you select?</p>
+<h3 id="required-explanation">Required explanation</h3>
+<p>For each scenario, identify:</p>
+<ul>
+<li>The proposed method.</li>
+<li>The measurement being evaluated.</li>
+<li>The required assumptions.</li>
+<li>The expected output.</li>
+<li>One limitation.</li>
+</ul>
+<hr>
+<h2 id="15-part-j-statistical-coherence">15. Part J: Statistical Coherence</h2>
+<h3 id="coherence-task-5">Coherence Task 5</h3>
+<p>Statistical results must be evaluated together with their assumptions.</p>
+<p>A small p-value is not automatically a coherent interpretation.</p>
+<p>Consider the following conditions.</p>
+<h3 id="condition-1-temporal-dependence">Condition 1: Temporal dependence</h3>
+<p>Posting intervals are derived from sequential account activity.</p>
+<p>Adjacent intervals may be related.</p>
+<h3 id="condition-2-baseline-selection">Condition 2: Baseline selection</h3>
+<p>The historical window may not represent typical activity.</p>
+<h3 id="condition-3-repeated-testing">Condition 3: Repeated testing</h3>
+<p>A monitoring system may evaluate many metrics and observation windows.</p>
+<p>Repeated testing increases the opportunity for false-positive findings unless the analysis accounts for multiplicity.</p>
+<h3 id="condition-4-small-samples">Condition 4: Small samples</h3>
+<p>A small dataset may produce unstable estimates.</p>
+<h3 id="condition-5-external-influences">Condition 5: External influences</h3>
+<p>Platform changes, holidays, outages, or scheduling changes may affect activity.</p>
+<h3 id="student-tasks_7">Student tasks</h3>
+<p>For each condition:</p>
+<ol>
+<li>Describe the potential statistical problem.</li>
+<li>Explain how it could affect interpretation.</li>
+<li>Propose a reasonable validation step.</li>
+</ol>
+<h3 id="additional-challenge">Additional challenge</h3>
+<p>Suppose a monitoring system tests 100 independent null hypotheses using an unadjusted significance threshold of 0.05.</p>
+<p>Under the simplified assumption that every null hypothesis is true and each test has a 5% false-positive probability, the expected number of false positives is five.</p>
+<p>Explain why this matters when monitoring large numbers of accounts or metrics.</p>
+<h3 id="coherence-principle">Coherence principle</h3>
+<blockquote>
+<p>Statistical coherence requires agreement between the question, data structure, method, assumptions, and interpretation.</p>
+</blockquote>
+<hr>
+<h2 id="16-part-k-produce-an-aacc-observation-record">16. Part K: Produce an AACC Observation Record</h2>
+<p>Students will now produce an inspectable record using four AACCC dimensions.</p>
+<h3 id="observation-identity">Observation identity</h3>
+<p><strong>Observation ID:</strong> EX02-ACCOUNT-X-001</p>
+<p><strong>Subject:</strong> Account-X</p>
+<p><strong>Operating Level:</strong> AACC</p>
+<p><strong>Data Source:</strong> Synthetic observations</p>
+<p><strong>Analysis Environment:</strong> Python + NumPy + SciPy</p>
+<h3 id="awareness_1">Awareness</h3>
+<p>Record:</p>
+<ul>
+<li>Baseline interval distribution.</li>
+<li>Recent interval distribution.</li>
+<li>Descriptive statistics.</li>
+<li>Observed cadence drift.</li>
+</ul>
+<p><strong>Awareness statement:</strong></p>
+<p>What changed?</p>
+<h3 id="alignment_1">Alignment</h3>
+<p>Record:</p>
+<ul>
+<li>Historical observable function.</li>
+<li>Recent apparent function.</li>
+<li>Evidence of continuity.</li>
+<li>Alternative explanations.</li>
+<li>Missing functional evidence.</li>
+</ul>
+<p><strong>Alignment statement:</strong></p>
+<p>What appears continuous, and what remains uncertain?</p>
+<h3 id="coherence_1">Coherence</h3>
+<p>Record:</p>
+<ul>
+<li>Statistical methods selected.</li>
+<li>Independent versus paired data structure.</li>
+<li>Assumptions.</li>
+<li>Agreement or disagreement between methods.</li>
+<li>Potential confounding conditions.</li>
+<li>Limitations.</li>
+</ul>
+<p><strong>Coherence statement:</strong></p>
+<p>Are the statistical methods and resulting interpretations consistent with the supplied evidence?</p>
+<h3 id="clarity_1">Clarity</h3>
+<p>Record:</p>
+<ul>
+<li>Statistical test names.</li>
+<li>Test statistics.</li>
+<li>p-values.</li>
+<li>Effect estimates.</li>
+<li>Confidence intervals where applicable.</li>
+<li>Sample sizes.</li>
+<li>Significance threshold.</li>
+<li>Reproducibility details.</li>
+<li>Interpretation boundaries.</li>
+</ul>
+<p><strong>Clarity statement:</strong></p>
+<p>What can another observer independently verify?</p>
+<hr>
+<h2 id="17-detection-note-template">17. Detection Note Template</h2>
+<p>Students must produce one concise detection note.</p>
+<h3 id="required-structure">Required structure</h3>
+<p><strong>Observation:</strong> EX02-ACCOUNT-X-001</p>
+<p><strong>Observed condition:</strong> Cadence drift</p>
+<p><strong>Baseline:</strong> Historical synthetic intervals</p>
+<p><strong>Recent:</strong> Recent synthetic intervals</p>
+<p><strong>Methods:</strong> KS and Mann–Whitney U</p>
+<p><strong>Supporting paired demonstration:</strong> Wilcoxon, sign test, bootstrap, and permutation</p>
+<p><strong>Statistical evidence:</strong> Student-calculated results</p>
+<p><strong>Functional continuity:</strong> Provisionally supported by the scenario's content classifications</p>
+<p><strong>Uncertainty:</strong> Statistical assumptions, baseline quality, and limited functional evidence</p>
+<p><strong>Interpretation:</strong> Evidence of measurable behavioral change</p>
+<p><strong>Unsupported conclusions:</strong> Deliberate evasion, malicious intent, or policy violation</p>
+<h3 id="final-paragraph">Final paragraph</h3>
+<p>Write a paragraph that:</p>
+<ol>
+<li>Identifies the measured drift.</li>
+<li>Reports relevant statistical evidence.</li>
+<li>Describes the apparent functional continuity.</li>
+<li>States the limitations.</li>
+<li>Avoids unsupported causal claims.</li>
+</ol>
+<p>The note must be understandable to someone who has not executed the Python code.</p>
+<hr>
+<h2 id="18-part-l-challenge-the-statistical-conclusion">18. Part L: Challenge the Statistical Conclusion</h2>
+<p>A statistical result should remain open to revision.</p>
+<h3 id="challenge-1-expanded-baseline">Challenge 1: Expanded baseline</h3>
+<p>A longer historical window reveals that eight-hour intervals were previously common.</p>
+<p>Would this weaken the interpretation of unusual drift?</p>
+<h3 id="challenge-2-missing-timestamps">Challenge 2: Missing timestamps</h3>
+<p>Several historical posts were not captured.</p>
+<p>How could this affect the interval distribution?</p>
+<h3 id="challenge-3-temporal-dependence">Challenge 3: Temporal dependence</h3>
+<p>Posting intervals follow a strong daily schedule.</p>
+<p>Would ordinary independent-sample p-values necessarily provide reliable uncertainty estimates?</p>
+<h3 id="challenge-4-functional-change">Challenge 4: Functional change</h3>
+<p>A content review reveals that the recent posts no longer serve the same apparent function.</p>
+<p>Would the cadence finding remain valid?</p>
+<p>Would the functional-continuity interpretation remain valid?</p>
+<h3 id="challenge-5-conflicting-methods">Challenge 5: Conflicting methods</h3>
+<p>One statistical method produces a small p-value while another does not.</p>
+<p>Does this automatically mean one method is incorrect?</p>
+<h3 id="required-response">Required response</h3>
+<p>Choose three challenges.</p>
+<p>For each:</p>
+<ul>
+<li>Identify the affected conclusion.</li>
+<li>Explain the statistical or interpretive limitation.</li>
+<li>Describe additional evidence needed.</li>
+<li>State whether the original interpretation should be preserved, qualified, or revised.</li>
+</ul>
+<hr>
+<h2 id="19-student-deliverables">19. Student Deliverables</h2>
+<p>Submit the following.</p>
+<h3 id="deliverable-1-descriptive-analysis">Deliverable 1: Descriptive Analysis</h3>
+<p>Completed baseline and recent statistical summaries.</p>
+<h3 id="deliverable-2-independent-sample-tests">Deliverable 2: Independent-Sample Tests</h3>
+<p>Results and interpretations for:</p>
+<ul>
+<li>Kolmogorov–Smirnov.</li>
+<li>Mann–Whitney U.</li>
+</ul>
+<h3 id="deliverable-3-paired-sample-analysis">Deliverable 3: Paired-Sample Analysis</h3>
+<p>Results and interpretations for:</p>
+<ul>
+<li>Wilcoxon signed-rank.</li>
+<li>Sign test.</li>
+</ul>
+<h3 id="deliverable-4-resampling-analysis">Deliverable 4: Resampling Analysis</h3>
+<ul>
+<li>Paired bootstrap confidence interval.</li>
+<li>Paired permutation result.</li>
+</ul>
+<h3 id="deliverable-5-method-selection">Deliverable 5: Method Selection</h3>
+<p>Completed method-selection table and scenario explanations.</p>
+<h3 id="deliverable-6-statistical-coherence-review">Deliverable 6: Statistical Coherence Review</h3>
+<p>Discussion of assumptions, uncertainty, and potential confounding conditions.</p>
+<h3 id="deliverable-7-aacc-observation-record">Deliverable 7: AACC Observation Record</h3>
+<p>A complete Awareness, Alignment, Coherence, and Clarity trace.</p>
+<h3 id="deliverable-8-evidence-challenge">Deliverable 8: Evidence Challenge</h3>
+<p>Three examples demonstrating how additional evidence could alter the interpretation.</p>
+<h3 id="submission-format">Submission format</h3>
+<p>Students may submit:</p>
+<ul>
+<li>A Markdown report.</li>
+<li>A Jupyter notebook.</li>
+<li>Python code with a written interpretation.</li>
+<li>A spreadsheet supplemented by the required statistical results.</li>
+</ul>
+<p>All reported numerical results must be reproducible.</p>
+<hr>
+<h2 id="20-evaluation-rubric">20. Evaluation Rubric</h2>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align: right;">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Descriptive statistical analysis</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>KS implementation and interpretation</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Mann–Whitney implementation and interpretation</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Paired Wilcoxon and sign tests</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Bootstrap and permutation analysis</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Statistical method selection</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>Assumptions and coherence evaluation</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td>AACC observation record</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Evidence challenges</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>100</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="evaluation-principles">Evaluation principles</h3>
+<p>High-quality submissions demonstrate:</p>
+<ul>
+<li>Correct statistical implementation.</li>
+<li>Appropriate method selection.</li>
+<li>Recognition of data assumptions.</li>
+<li>Clear separation of statistical significance and effect magnitude.</li>
+<li>Appropriate uncertainty reporting.</li>
+<li>Reproducible evidence.</li>
+<li>No unsupported intent attribution.</li>
+</ul>
+<p>Students should not receive additional credit for producing more statistically significant results.</p>
+<p>The objective is sound reasoning, not maximizing detection flags.</p>
+<hr>
+<h2 id="21-instructor-reference">21. Instructor Reference</h2>
+<h3 id="descriptive-results">Descriptive results</h3>
+<p>For the independent interval dataset:</p>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">Baseline</th>
+<th style="text-align: right;">Recent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sample size</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>Mean interval</td>
+<td style="text-align: right;">4.00</td>
+<td style="text-align: right;">7.64</td>
+</tr>
+<tr>
+<td>Median interval</td>
+<td style="text-align: right;">4.00</td>
+<td style="text-align: right;">7.70</td>
+</tr>
+<tr>
+<td>Minimum interval</td>
+<td style="text-align: right;">3.50</td>
+<td style="text-align: right;">6.50</td>
+</tr>
+<tr>
+<td>Maximum interval</td>
+<td style="text-align: right;">4.50</td>
+<td style="text-align: right;">8.50</td>
+</tr>
+</tbody>
+</table>
+<p>The recent median interval is approximately 92.5% greater than the baseline median.</p>
+<p>The two observed interval ranges do not overlap.</p>
+<h3 id="expected-ks-result">Expected KS result</h3>
+<p>The two empirical distributions are completely separated.</p>
+<p><strong>KS statistic: 1.000</strong></p>
+<p>The exact p-value is small under the classical independent-sample model.</p>
+<p>Students should calculate and report the value returned by their installed SciPy version.</p>
+<h3 id="expected-mannwhitney-result">Expected Mann–Whitney result</h3>
+<p>All recent observations exceed all baseline observations.</p>
+<p>With recent observations supplied as the first sample:</p>
+<p><strong>U statistic: 144</strong></p>
+<p>The corresponding common-language effect estimate is:</p>
+<p><strong>1.000</strong></p>
+<p>This describes complete observed ordering.</p>
+<p>It does not establish why the difference occurred.</p>
+<h3 id="expected-paired-analysis">Expected paired analysis</h3>
+<p>For the eight matched posting-count observations:</p>
+<ul>
+<li>Every paired difference is negative.</li>
+<li>The mean paired difference is −3.375 posts.</li>
+<li>The median paired difference is −3 posts.</li>
+<li>The sign test identifies zero positive differences among eight nonzero pairs.</li>
+</ul>
+<p>For the two-sided sign test:</p>
+<p><strong>p = 0.0078125</strong></p>
+<p>For the two-sided Wilcoxon signed-rank test, the statistic is zero, with p-value calculation depending on the selected method and tie handling.</p>
+<h3 id="bootstrap-interpretation">Bootstrap interpretation</h3>
+<p>The bootstrap confidence interval should describe uncertainty around the estimated mean paired difference.</p>
+<p>Results are reproducible when the supplied random seed and implementation are preserved.</p>
+<h3 id="permutation-interpretation">Permutation interpretation</h3>
+<p>The sign-flip permutation test evaluates the paired shift under its exchangeability assumptions.</p>
+<p>Monte Carlo estimates may vary slightly across implementations or random seeds.</p>
+<h3 id="expected-aacc-conclusion">Expected AACC conclusion</h3>
+<p>The synthetic evidence demonstrates a substantial change in posting cadence.</p>
+<p>The independent-sample tests identify a strong difference between the supplied interval distributions under their assumed sampling model.</p>
+<p>The paired demonstration separately illustrates a reduction in matched posting counts.</p>
+<p>These are distinct synthetic datasets and must not be presented as independent confirmation of one empirical event.</p>
+<p>The scenario's content classifications provisionally support functional continuity.</p>
+<p>The statistical evidence does not establish intent, causation, or a policy violation.</p>
+<hr>
+<h2 id="22-openloop-integration">22. OpenLoop Integration</h2>
+<p>Exercise 02 operates within the Observe module.</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Exercise Relationship</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observe</td>
+<td>Statistical behavioral comparison</td>
+</tr>
+<tr>
+<td>OpenIAM</td>
+<td>Identity context, not exercised</td>
+</tr>
+<tr>
+<td>OpenGeo</td>
+<td>Optional temporal grounding</td>
+</tr>
+<tr>
+<td>OpenLLM</td>
+<td>Optional interpretation assistance</td>
+</tr>
+<tr>
+<td>OpenRisk</td>
+<td>Downstream risk assessment, not exercised</td>
+</tr>
+<tr>
+<td>OpenGPU</td>
+<td>Potential computational scaling</td>
+</tr>
+<tr>
+<td>OpenData</td>
+<td>Intended evidence-lineage integration</td>
+</tr>
+</tbody>
+</table>
+<p>The exercise uses local synthetic data.</p>
+<p>It does not invoke live OpenLoop services.</p>
+<p>It does not create production account-review decisions.</p>
+<p>No new canonical operators are introduced.</p>
+<h3 id="evidence-preservation">Evidence preservation</h3>
+<p>The student's AACC record should retain:</p>
+<ul>
+<li>Dataset definitions.</li>
+<li>Analysis code.</li>
+<li>Statistical methods.</li>
+<li>Numerical outputs.</li>
+<li>Assumptions.</li>
+<li>Interpretations.</li>
+<li>Known limitations.</li>
+</ul>
+<p>These records will become inputs for Exercise 03.</p>
+<hr>
+<h2 id="23-connection-to-exercise-03">23. Connection to Exercise 03</h2>
+<p>Exercise 01 established:</p>
+<p><strong>Awareness + Alignment</strong></p>
+<p>Exercise 02 adds:</p>
+<p><strong>Coherence + Clarity</strong></p>
+<p>Exercise 03 will introduce:</p>
+<p><strong>Continuity</strong></p>
+<p>The final exercise will ask students to assemble the complete AACCC observation trace.</p>
+<p>Students will consider:</p>
+<ul>
+<li>Whether an observation persists.</li>
+<li>Whether additional evidence changes the interpretation.</li>
+<li>What should be preserved.</li>
+<li>When downstream review is justified.</li>
+<li>What would falsify a recommendation.</li>
+<li>How observation records support later accountability.</li>
+</ul>
+<p>The emphasis will shift from statistical detection toward responsible operational interpretation.</p>
+<hr>
+<h2 id="24-framework-context">24. Framework Context</h2>
+<p>This exercise belongs to the TriadicFrameworks OpenLoop Suite.</p>
+<p>It applies AACCC as a proposed structural framework for observation, evidence evaluation, and reproducibility.</p>
+<p><strong>Declared context:</strong></p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<p>The RTT relationship is conceptual.</p>
+<p>Statistical results do not constitute empirical validation of Resonance-Time Theory.</p>
+<h3 id="references">References</h3>
+<p><strong>TriadicFrameworks</strong></p>
+<ul>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><a href="01-baseline-and-drift.html">Exercise 01: Baseline and Drift</a></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a></li>
+<li><a href="https://docs.triadicframeworks.org/spine/">TriadicFrameworks Spine</a></li>
+</ul>
+<p><strong>Statistical documentation</strong></p>
+<ul>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+<li><em>A potentially unsafe link has been removed</em></li>
+</ul>
+<hr>
+<h2 id="25-closing-principle">25. Closing Principle</h2>
+<p>Exercise 01 taught students to recognize behavioral drift.</p>
+<p>Exercise 02 teaches them to evaluate the evidence supporting that observation.</p>
+<p>Statistical methods can identify differences.</p>
+<p>They can estimate uncertainty.</p>
+<p>They can test specific hypotheses.</p>
+<p>But they do not independently determine why a system changed.</p>
+<p>A statistically significant result is not automatically an operationally important result.</p>
+<p>An operationally important result is not automatically evidence of wrongdoing.</p>
+<p>And a reproducible observation is not automatically justification for intervention.</p>
+<blockquote>
+<p><strong>Awareness identifies the condition.</strong></p>
+<p><strong>Alignment examines functional continuity.</strong></p>
+<p><strong>Coherence evaluates consistency and assumptions.</strong></p>
+<p><strong>Clarity makes the evidence reproducible.</strong></p>
+</blockquote>
+<p>The next responsibility is determining how the observation should be preserved and revisited.</p>
+<p>That is the work of Continuity.</p>
+<p><strong>Observe first. Measure carefully. Test assumptions. Preserve clarity.</strong></p>
+<hr>
+<p><em>TriadicFrameworks · OpenLoop Suite · Observe</em><br>
+<em>Exercise 02: Statistical Detection · v0.1.0</em><br>
+<em>Author: Nawder Loswin</em><br>
+<em>Status: Educational Exercise</em></p>
+  </main>
+</body>
+</html>
