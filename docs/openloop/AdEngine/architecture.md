@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_AdEngine_architecture_" src="https://github.com/user-attachments/assets/646da3e7-bee3-4e41-9cee-b573637d1a75" />
+<img width="1024" height="682" alt="openloop_AdEngine_architecture_" src="https://github.com/user-attachments/assets/dcc4971d-1442-4cb8-8b88-57d7275b969e" />
 
 # 📢 **OpenAdEngine — architecture.md**  
 **OpenWarden Suite — Contextual Advertising Substrate**  
