@@ -1,105 +1,287 @@
 {
   "$schema": "../schemas/module.schema.json",
   "module_id": "openloop",
-  "module_name": "Open Loop Suite",
-  "module_summary": "Open-aperture surface suite exposing signature, operators, drift surface, and lineage hooks for all Open* domains. Governed by three rings (Trust, Motion, Meaning) and a five-step operational loop.",
+  "module_name": "OpenLoop Suite",
+  "module_summary": "Ring-structured suite for cross-domain AI operations, observation, governance, execution, and evidence lineage. Preserves six canonical operational modules, a five-step operational loop, and three responsibility rings while supporting integrated capabilities such as Observe.",
   "category": "openloop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "active",
   "author": "Nawder Loswin",
   "publication_date": "2025",
-  "last_reviewed": "2026-09-27",
+  "last_reviewed": "2026-12-11",
   "canonical_url": "https://docs.triadicframeworks.org/docs/openloop/",
-  "rings": ["Trust", "Motion", "Meaning"],
+
+  "architecture": {
+    "type": "ring-structured-operational-suite",
+    "pipeline_modules": 6,
+    "pipeline_policy": "preserve-canonical-order",
+    "operational_loop_steps": 5,
+    "rings": [
+      "Trust",
+      "Motion",
+      "Meaning"
+    ],
+    "operator_grammar": "VERB(subject, target, [modifier])",
+    "lineage_terminal": "OpenData",
+    "lineage_policy": "mandatory-indexing",
+    "supporting_capabilities": true
+  },
+
+  "rings": [
+    "Trust",
+    "Motion",
+    "Meaning"
+  ],
+
+  "canonical_pipeline": [
+    {
+      "step": 1,
+      "module": "OpenIAM",
+      "verb": "VERIFY",
+      "ring": "Trust",
+      "surface": "IAM.md"
+    },
+    {
+      "step": 2,
+      "module": "OpenRisk",
+      "verb": "CLASSIFY",
+      "ring": "Trust",
+      "surface": "Risk.md"
+    },
+    {
+      "step": 3,
+      "module": "OpenGeo",
+      "verb": "ANCHOR",
+      "ring": "Motion",
+      "surface": "Geo.md"
+    },
+    {
+      "step": 4,
+      "module": "OpenLLM",
+      "verb": "NORMALIZE",
+      "ring": "Motion",
+      "surface": "LLM.md"
+    },
+    {
+      "step": 5,
+      "module": "OpenGPU",
+      "verb": "SCHEDULE",
+      "ring": "Motion",
+      "surface": "GPU.md"
+    },
+    {
+      "step": 6,
+      "module": "OpenData",
+      "verb": "INDEX",
+      "ring": "Meaning",
+      "surface": "Data.md"
+    }
+  ],
+
+  "operational_loop": {
+    "steps": [
+      "READ_SIGNATURE",
+      "SCAN_SIBLING_META",
+      "CLASSIFY_DRIFT",
+      "APPLY_OPERATOR",
+      "WRITE_LINEAGE"
+    ],
+    "terminal_step": "WRITE_LINEAGE",
+    "terminal_module": "OpenData",
+    "closure_requirement": "indexed-lineage-note"
+  },
+
+  "supporting_modules": [
+    {
+      "module_id": "openloop-observe",
+      "module_name": "Observe",
+      "path": "Observe/",
+      "manifest": "Observe/module.json",
+      "documentation": "Observe/README.md",
+      "version": "0.1.0",
+      "status": "development",
+      "classification": "supporting-capability",
+      "analyzer_layer": "observation",
+      "pipeline_stage": null,
+      "canonical_operator_authority": false,
+      "purpose": "Establish baselines, detect measurable behavioral drift, evaluate apparent functional continuity, and produce inspectable AACCC observation traces.",
+      "operating_levels": [
+        "AA",
+        "AAC",
+        "AACC",
+        "AACCC"
+      ],
+      "capabilities": [
+        "baseline_construction",
+        "behavioral_drift_detection",
+        "statistical_comparison",
+        "functional_continuity_review",
+        "observation_lineage"
+      ],
+      "integration": {
+        "OpenIAM": "Authorized identity and access context",
+        "OpenRisk": "Downstream risk evaluation",
+        "OpenGeo": "Optional spatial and temporal grounding",
+        "OpenLLM": "Optional semantic interpretation",
+        "OpenGPU": "Optional computational scaling",
+        "OpenData": "Evidence and lineage preservation"
+      },
+      "governance": {
+        "drift": "bounded",
+        "coherence": "declared",
+        "evidence": "inspectable",
+        "lineage": "preserve-observation-history",
+        "enforcement": "downstream-only",
+        "intent_attribution": "unsupported-attribution-prohibited"
+      },
+      "implementation_note": "Educational reference implementation and proposed suite relationships. Live integrations are not declared."
+    }
+  ],
+
   "legacy": {
     "prior_root": "openapi",
     "stamped": "2026-09-26",
-    "note": "Prior suite root (openapi, 13-module OpenWarden architecture) is stamped legacy: true. Redirect active. All new operations use the six-module openloop suite."
+    "note": "Prior suite root (openapi, 13-module OpenWarden architecture) is stamped legacy: true. Redirect active. All new canonical operations use the six-module OpenLoop pipeline."
   },
+
   "files": [
     {
       "path": "index.md",
       "role": "index",
       "analyzer_layer": "cross-cutting",
-      "description": "Suite root index. Navigation hub with condensed drift event on first screen."
+      "description": "Human-readable suite navigation hub covering canonical modules, supporting capabilities, and operational references."
     },
     {
       "path": "index.html",
       "role": "index",
       "analyzer_layer": "cross-cutting",
-      "description": "HTML front door for the openloop suite with canonical head block and fixed child links."
+      "description": "HTML front door with canonical metadata and suite navigation."
+    },
+    {
+      "path": "index.json",
+      "role": "reference",
+      "analyzer_layer": "cross-cutting",
+      "description": "Structured suite index for discovery and navigation."
     },
     {
       "path": "README.md",
       "role": "reference",
       "analyzer_layer": "cross-cutting",
-      "description": "Developer-facing README. Contribution guide, operator grammar reference, setup, subfolder removal commands."
+      "description": "Suite architecture, canonical pipeline, supporting capabilities, operator grammar, governance, and contribution guidance."
     },
     {
       "path": "LLM.md",
       "role": "engine",
       "analyzer_layer": "operator",
-      "description": "OpenLLM consolidated surface: architecture, canonical metadata, governance, operators, open loop, three rings, drift-event JSON, worked example."
+      "description": "OpenLLM consolidated surface: semantic normalization, operators, coherence, and operational integration."
     },
     {
       "path": "IAM.md",
       "role": "engine",
       "analyzer_layer": "operator",
-      "description": "OpenIAM consolidated surface: identity, access chain, principal registry, operators, open loop, three rings, worked example. Trust-ring anchor."
+      "description": "OpenIAM consolidated surface: identity, access management, trust governance, and canonical operators."
     },
     {
       "path": "Risk.md",
       "role": "engine",
       "analyzer_layer": "drift",
-      "description": "OpenRisk consolidated surface: risk tier definitions, severity formula, gate protocol, operators, open loop, three rings."
+      "description": "OpenRisk consolidated surface: risk classification, severity, gating, escalation, and bounded-drift governance."
     },
     {
       "path": "Geo.md",
       "role": "engine",
       "analyzer_layer": "dimensional",
-      "description": "OpenGeo consolidated surface: geospatial and temporal grounding, coordinate anchors, location scope levels, operators, open loop."
+      "description": "OpenGeo consolidated surface: spatial and temporal grounding, coordinate anchors, and transformations."
     },
     {
       "path": "GPU.md",
       "role": "engine",
       "analyzer_layer": "regime",
-      "description": "OpenGPU consolidated surface: parallel execution substrate, execution modes, throughput regimes, gate protocol, operators."
+      "description": "OpenGPU consolidated surface: parallel execution, scheduling, throughput regimes, and execution governance."
     },
     {
       "path": "Data.md",
       "role": "engine",
       "analyzer_layer": "coherence",
-      "description": "OpenData consolidated surface: data surface, lineage registry, schema registry, lineage note schema, operators, lineage store structure. Terminal step of every open loop."
+      "description": "OpenData consolidated surface: artifact validation, evidence indexing, lineage preservation, and operational loop closure."
     },
     {
       "path": "module.json",
       "role": "manifest",
       "analyzer_layer": "cross-cutting",
-      "description": "Per-module manifest listing all files, roles, and analyzer layers for this suite."
+      "description": "Suite manifest defining canonical architecture, supporting capabilities, and file-role assignments."
     },
     {
       "path": "modules.json",
       "role": "reference",
       "analyzer_layer": "cross-cutting",
-      "description": "Cross-suite registry of all Open* modules with dimension vectors, coherence thresholds, and operator affinities."
+      "description": "Cross-suite registry of canonical operational modules, dimension vectors, coherence thresholds, and operator affinities."
     },
     {
       "path": "quad.json",
       "role": "reference",
       "analyzer_layer": "cross-cutting",
-      "description": "Four-quadrant view of the suite mapped by primary ring and regime."
+      "description": "Quadrant and ring mapping for canonical operational modules."
     },
     {
       "path": "nav.json",
       "role": "reference",
       "analyzer_layer": "cross-cutting",
-      "description": "Suite navigation structure for site nav, AI agents, and sitemap generators."
+      "description": "Suite navigation and supporting-module discovery."
+    },
+    {
+      "path": "health.json",
+      "role": "reference",
+      "analyzer_layer": "cross-cutting",
+      "description": "Suite health and status metadata."
     },
     {
       "path": "sitemap.xml",
       "role": "reference",
       "analyzer_layer": "cross-cutting",
-      "description": "XML sitemap for search engines and AI crawlers."
+      "description": "XML sitemap for published suite resources."
+    },
+    {
+      "path": "Observe/module.json",
+      "role": "reference",
+      "analyzer_layer": "cross-cutting",
+      "description": "Observe supporting-module manifest defining AACCC capabilities, operating levels, and governance boundaries."
+    },
+    {
+      "path": "Observe/README.md",
+      "role": "reference",
+      "analyzer_layer": "cross-cutting",
+      "description": "Observe architecture, behavioral drift analysis, AACCC framework, and OpenLoop integration."
+    },
+    {
+      "path": "Observe/examples/minimal-account-review.md",
+      "role": "example",
+      "analyzer_layer": "drift",
+      "description": "Synthetic account-review demonstration comparing static rules with baseline-relative behavioral drift."
+    },
+    {
+      "path": "Observe/exercises/01-baseline-and-drift.md",
+      "role": "example",
+      "analyzer_layer": "drift",
+      "description": "Student exercise introducing Awareness, Alignment, baseline construction, and behavioral drift."
+    },
+    {
+      "path": "Observe/exercises/02-statistical-detection.md",
+      "role": "example",
+      "analyzer_layer": "coherence",
+      "description": "Student exercise applying statistical methods, evidence evaluation, and reproducible AACC analysis."
+    },
+    {
+      "path": "Observe/exercises/03-aaccc-review-trace.md",
+      "role": "example",
+      "analyzer_layer": "cross-cutting",
+      "description": "Student exercise completing AACCC through longitudinal review, falsification, and observation lineage."
+    },
+    {
+      "path": "Observe/templates/observation-log.md",
+      "role": "template",
+      "analyzer_layer": "cross-cutting",
+      "description": "Graduated AA-through-AACCC observation record for evidence, uncertainty, review, and continuity."
     }
   ]
 }

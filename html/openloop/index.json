@@ -1,11 +1,432 @@
 {
+  "index_id": "openloop/index",
+  "suite": "openloop",
+  "suite_name": "TriadicFrameworks OpenLoop Suite",
+  "version": "1.1.0",
+  "status": "active",
+  "author": "Nawder Loswin",
+  "last_reviewed": "2026-12-11",
+
   "endpoint": "/api/openloop",
-  "description": "OpenLoop module overview.",
+  "endpoint_status": "declared-unverified",
+
+  "canonical_url": "https://docs.triadicframeworks.org/docs/openloop/",
+
+  "description": "Machine-readable discovery index for the OpenLoop Suite. Identifies six canonical operational modules, supporting capabilities, educational resources, and governance references without changing pipeline responsibilities.",
+
+  "architecture": {
+    "type": "ring-structured-operational-suite",
+    "canonical_pipeline_modules": 6,
+    "operational_loop_steps": 5,
+    "supporting_capabilities": true,
+
+    "rings": [
+      "Trust",
+      "Motion",
+      "Meaning"
+    ],
+
+    "pipeline_order": [
+      "openloop/IAM",
+      "openloop/Risk",
+      "openloop/Geo",
+      "openloop/LLM",
+      "openloop/GPU",
+      "openloop/Data"
+    ],
+
+    "operator_grammar": "VERB(subject, target, [modifier])",
+
+    "lineage": {
+      "terminal_module": "OpenData",
+      "terminal_operator": "INDEX",
+      "closure_policy": "mandatory-indexed-lineage"
+    }
+  },
+
   "modules": [
     {
-      "id": "OL1",
-      "name": "OpenLoop Module 1",
-      "href": "/api/openloop/modules/OL1.json"
+      "id": "openloop/IAM",
+      "name": "OpenIAM",
+      "classification": "canonical-pipeline",
+      "pipeline_step": 1,
+      "ring_primary": "Trust",
+      "domain": "Identity & Access Management",
+      "verb": "VERIFY",
+      "file": "IAM.md",
+      "href": "/docs/openloop/IAM",
+      "registry": "modules.json",
+      "status": "active",
+      "version": "1.0.0",
+      "coherence_threshold": 0.85
+    },
+    {
+      "id": "openloop/Risk",
+      "name": "OpenRisk",
+      "classification": "canonical-pipeline",
+      "pipeline_step": 2,
+      "ring_primary": "Trust",
+      "domain": "Risk Regime Classification",
+      "verb": "CLASSIFY",
+      "file": "Risk.md",
+      "href": "/docs/openloop/Risk",
+      "registry": "modules.json",
+      "status": "active",
+      "version": "1.0.0",
+      "coherence_threshold": 0.80
+    },
+    {
+      "id": "openloop/Geo",
+      "name": "OpenGeo",
+      "classification": "canonical-pipeline",
+      "pipeline_step": 3,
+      "ring_primary": "Motion",
+      "domain": "Geospatial & Temporal Grounding",
+      "verb": "ANCHOR",
+      "file": "Geo.md",
+      "href": "/docs/openloop/Geo",
+      "registry": "modules.json",
+      "status": "active",
+      "version": "1.0.0",
+      "coherence_threshold": 0.76
+    },
+    {
+      "id": "openloop/LLM",
+      "name": "OpenLLM",
+      "classification": "canonical-pipeline",
+      "pipeline_step": 4,
+      "ring_primary": "Motion",
+      "domain": "Language Model Infrastructure",
+      "verb": "NORMALIZE",
+      "file": "LLM.md",
+      "href": "/docs/openloop/LLM",
+      "registry": "modules.json",
+      "status": "active",
+      "version": "1.0.0",
+      "coherence_threshold": 0.78
+    },
+    {
+      "id": "openloop/GPU",
+      "name": "OpenGPU",
+      "classification": "canonical-pipeline",
+      "pipeline_step": 5,
+      "ring_primary": "Motion",
+      "domain": "Parallel Execution Substrate",
+      "verb": "SCHEDULE",
+      "file": "GPU.md",
+      "href": "/docs/openloop/GPU",
+      "registry": "modules.json",
+      "status": "active",
+      "version": "1.0.0",
+      "coherence_threshold": 0.72
+    },
+    {
+      "id": "openloop/Data",
+      "name": "OpenData",
+      "classification": "canonical-pipeline",
+      "pipeline_step": 6,
+      "ring_primary": "Meaning",
+      "domain": "Data Surface & Lineage Registry",
+      "verb": "INDEX",
+      "file": "Data.md",
+      "href": "/docs/openloop/Data",
+      "registry": "modules.json",
+      "status": "active",
+      "version": "1.0.0",
+      "coherence_threshold": 0.82,
+      "terminal": true
     }
-  ]
+  ],
+
+  "supporting_modules": [
+    {
+      "id": "openloop-observe",
+      "name": "Observe",
+      "classification": "supporting-capability",
+      "category": "observation",
+      "version": "0.1.0",
+      "status": "development",
+
+      "pipeline_membership": false,
+      "pipeline_step": null,
+      "ring_primary": null,
+      "ring_relationship": "cross-cutting",
+
+      "canonical_operator_authority": false,
+      "canonical_coherence_floor": null,
+
+      "path": "Observe/",
+      "file": "Observe/README.md",
+      "manifest": "Observe/module.json",
+      "href": "/docs/openloop/Observe/README.md",
+
+      "description": "Supporting observation capability for historical baselines, measurable behavioral drift, functional continuity, evidence evaluation, and longitudinal AACCC review.",
+
+      "framework_context": {
+        "rtt": true,
+        "coherence": "declared",
+        "drift": "bounded",
+        "paradox": "structural"
+      },
+
+      "aaccc": {
+        "dimensions": [
+          "Awareness",
+          "Alignment",
+          "Coherence",
+          "Clarity",
+          "Continuity"
+        ],
+
+        "operating_levels": {
+          "AA": [
+            "Awareness",
+            "Alignment"
+          ],
+          "AAC": [
+            "Awareness",
+            "Alignment",
+            "Coherence"
+          ],
+          "AACC": [
+            "Awareness",
+            "Alignment",
+            "Coherence",
+            "Clarity"
+          ],
+          "AACCC": [
+            "Awareness",
+            "Alignment",
+            "Coherence",
+            "Clarity",
+            "Continuity"
+          ]
+        }
+      },
+
+      "capabilities": [
+        "baseline_construction",
+        "behavioral_drift_detection",
+        "statistical_comparison",
+        "functional_continuity_review",
+        "observation_lineage"
+      ],
+
+      "governance": {
+        "observation_before_action": true,
+        "automated_enforcement": false,
+        "intent_attribution": false,
+        "downstream_review_required_for_action": true,
+        "evidence_policy": "inspectable",
+        "lineage_policy": "preserve-observation-history"
+      },
+
+      "implementation": {
+        "maturity": "educational-reference",
+        "live_monitoring": false,
+        "production_integration": false,
+        "automated_moderation": false
+      },
+
+      "resources": {
+        "overview": {
+          "title": "Observe Overview",
+          "path": "Observe/README.md",
+          "type": "reference"
+        },
+
+        "manifest": {
+          "title": "Observe Module Manifest",
+          "path": "Observe/module.json",
+          "type": "manifest"
+        },
+
+        "minimal_example": {
+          "id": "observe-minimal-account-review",
+          "title": "Detecting Adaptive Accounts",
+          "path": "Observe/examples/minimal-account-review.md",
+          "type": "example",
+          "operating_level": "AACCC",
+          "data": "synthetic"
+        },
+
+        "exercises": [
+          {
+            "id": "observe-exercise-01",
+            "title": "Baseline and Drift",
+            "path": "Observe/exercises/01-baseline-and-drift.md",
+            "type": "exercise",
+            "sequence": 1,
+            "operating_level": "AA",
+            "difficulty": "introductory"
+          },
+          {
+            "id": "observe-exercise-02",
+            "title": "Statistical Detection",
+            "path": "Observe/exercises/02-statistical-detection.md",
+            "type": "exercise",
+            "sequence": 2,
+            "operating_level": "AACC",
+            "difficulty": "intermediate"
+          },
+          {
+            "id": "observe-exercise-03",
+            "title": "AACCC Review Trace",
+            "path": "Observe/exercises/03-aaccc-review-trace.md",
+            "type": "exercise",
+            "sequence": 3,
+            "operating_level": "AACCC",
+            "difficulty": "intermediate-advanced"
+          }
+        ],
+
+        "templates": [
+          {
+            "id": "observe-observation-log",
+            "title": "Observation Log Template",
+            "path": "Observe/templates/observation-log.md",
+            "type": "template",
+            "operating_levels": [
+              "AA",
+              "AAC",
+              "AACC",
+              "AACCC"
+            ]
+          }
+        ]
+      },
+
+      "integration": {
+        "OpenIAM": "identity-context",
+        "OpenRisk": "downstream-risk-evaluation",
+        "OpenGeo": "spatial-temporal-grounding",
+        "OpenLLM": "semantic-support",
+        "OpenGPU": "computational-support",
+        "OpenData": "evidence-lineage"
+      },
+
+      "integration_status": "proposed"
+    }
+  ],
+
+  "references": [
+    {
+      "id": "openloop-readme",
+      "title": "OpenLoop Suite README",
+      "path": "README.md",
+      "type": "documentation"
+    },
+    {
+      "id": "openloop-manifest",
+      "title": "Suite Manifest",
+      "path": "module.json",
+      "type": "manifest"
+    },
+    {
+      "id": "openloop-registry",
+      "title": "Modules Registry",
+      "path": "modules.json",
+      "type": "registry"
+    },
+    {
+      "id": "openloop-navigation",
+      "title": "Navigation Registry",
+      "path": "nav.json",
+      "type": "navigation"
+    },
+    {
+      "id": "openloop-quadrants",
+      "title": "Quadrant Map",
+      "path": "quad.json",
+      "type": "structural-map"
+    },
+    {
+      "id": "openloop-health",
+      "title": "Health Registry",
+      "path": "health.json",
+      "type": "status"
+    },
+    {
+      "id": "openloop-sitemap",
+      "title": "Sitemap",
+      "path": "sitemap.xml",
+      "type": "discovery"
+    },
+    {
+      "id": "openloop-index",
+      "title": "Suite Navigation Hub",
+      "path": "index.md",
+      "type": "documentation"
+    },
+    {
+      "id": "openloop-html",
+      "title": "HTML Front Door",
+      "path": "index.html",
+      "type": "presentation"
+    }
+  ],
+
+  "discovery_policy": {
+    "canonical_modules_source": "modules.json/modules",
+    "supporting_modules_source": "modules.json/supporting_modules",
+    "navigation_source": "nav.json",
+    "manifest_source": "module.json",
+
+    "canonical_pipeline_order_required": true,
+    "supporting_modules_separate": true,
+    "supporting_modules_receive_pipeline_steps": false,
+
+    "resource_paths": "repository-relative",
+    "published_routes_require_verification": true,
+
+    "api_endpoint": {
+      "declared": "/api/openloop",
+      "verified": false,
+      "legacy_placeholder": "OL1",
+      "placeholder_retained_as_module": false,
+      "compatibility_note": "The original endpoint declaration is preserved. This index does not assert that the endpoint or its previous OL1 resource is implemented."
+    }
+  },
+
+  "registry_consistency": {
+    "canonical_module_count": 6,
+    "supporting_module_count": 1,
+
+    "canonical_pipeline_preserved": true,
+    "operator_grammar_unchanged": true,
+    "coherence_floors_unchanged": true,
+    "lineage_terminal_unchanged": true,
+
+    "observe_pipeline_membership": false,
+    "observe_canonical_operator_authority": false,
+
+    "production_integration_claimed": false,
+    "schema_alignment_pending": true
+  },
+
+  "refresh": {
+    "version": "1.1.0",
+    "date": "2026-12-11",
+    "type": "machine-readable-discovery-refresh",
+
+    "changes": [
+      "Replaced the generic OL1 module placeholder.",
+      "Registered six canonical operational modules.",
+      "Preserved established pipeline order.",
+      "Preserved declared coherence floors.",
+      "Registered Observe as a supporting capability.",
+      "Added graduated AACCC operating levels.",
+      "Indexed the minimal Observe example.",
+      "Indexed three student exercises.",
+      "Indexed the observation-log template.",
+      "Added suite reference and governance discovery.",
+      "Preserved the legacy API endpoint declaration without asserting implementation."
+    ],
+
+    "architectural_breaking_change": false,
+    "legacy_index_shape_changed": true,
+    "consumer_compatibility_review_required": true,
+    "pending_schema_alignment": true,
+    "pending_published_url_verification": true
+  }
 }
