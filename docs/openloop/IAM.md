@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_IAM_" src="https://github.com/user-attachments/assets/5e0ab71d-5c0f-4076-8991-e60a7c47047c" />
+<img width="1024" height="682" alt="openloop_IAM_" src="https://github.com/user-attachments/assets/96199460-9b07-475f-8f16-0506e1f0429c" />
 
 # OpenIAM — TriadicFrameworks OpenLoop Surface
 
