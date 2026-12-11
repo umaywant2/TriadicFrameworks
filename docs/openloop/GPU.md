@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_GPU_" src="https://github.com/user-attachments/assets/9075a4ef-e5b9-49fd-aea0-702387185785" />
+<img width="1024" height="682" alt="openloop_GPU_" src="https://github.com/user-attachments/assets/c05592cc-9310-42ad-a666-5999beb9e1fa" />
 
 # OpenGPU — TriadicFrameworks OpenLoop Surface
 
