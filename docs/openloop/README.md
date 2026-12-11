@@ -642,7 +642,7 @@ Before publishing, verify:
 From the repository root:
 
 ```bash
-grep -r "triadicframeworks\.com" docs/openloop/
+grep -r "triadicframeworks.com" docs/openloop/
 ```
 
 Unexpected `.com` references should be reviewed against the declared `.org` canonical domain.
