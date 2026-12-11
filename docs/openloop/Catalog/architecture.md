@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Catalog_architecture_" src="https://github.com/user-attachments/assets/97d53b45-76b9-4eb3-96ba-c39049a96602" />
+<img width="1024" height="682" alt="openloop_Catalog_architecture_" src="https://github.com/user-attachments/assets/4b98cb6f-5530-47a6-ad53-9cc4ffe4696b" />
 
 # 🛒 **OpenCatalog — architecture.md**  
 **OpenLoop Suite — Product Catalog Substrate**  
