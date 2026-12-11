@@ -1,3 +1,4 @@
+<img width="1024" height="682" alt="openloop_Risk__" src="https://github.com/user-attachments/assets/a902cd01-010a-42e1-b120-3a6761c383e5" />
 
 # OpenRisk — TriadicFrameworks OpenLoop Surface
 
