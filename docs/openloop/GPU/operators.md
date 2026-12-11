@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_GPU_operators_" src="https://github.com/user-attachments/assets/5ed96d80-a768-4e10-a7a7-af4cf4979691" />
+<img width="1024" height="682" alt="openloop_GPU_operators_" src="https://github.com/user-attachments/assets/c5529685-c5ca-4656-80f2-f65484281cc6" />
 
 # operators — TFT.OpenGPU.Stack.Module
 **Operator Registry for TFT.OpenGPU.Stack.Module**  
