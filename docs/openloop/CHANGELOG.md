@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_CHANGELOG_" src="https://github.com/user-attachments/assets/fff6331c-d1d2-42fe-8cc1-95bf37b0b0ba" />
+
 # OpenLoop Suite · Changelog
 
 ## [1.1.0] - 2026-12-11
