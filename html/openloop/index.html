@@ -11,7 +11,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="language" content="en" />
-<meta name="last-modified" content="2026-09-27" />
+<meta name="last-modified" content="2026-12-11" />
 <meta name="generator" content="TriadicFrameworks Static Canon Engine" />
 <meta name="creator" content="TriadicFrameworks" />
 <meta name="author" content="Nawder Loswin" />
@@ -20,7 +20,7 @@
 <title>OpenLoop Suite — TriadicFrameworks</title>
 
 <meta name="description"
-      content="TriadicFrameworks OpenLoop Suite — canonical multi‑module surface integrating AdEngine, Catalog, Feed, Geo, GPU, IAM, LLM, Risk, SEO, SoN, Stream, and Vitals. Provides unified operators, architecture maps, governance regimes, and AI‑ready metadata for cross‑module discovery." />
+      content="TriadicFrameworks OpenLoop Suite: six canonical operational modules, a five-step loop, three responsibility rings, and Observe supporting behavioral drift analysis and AACCC evidence." />
 
 <meta name="keywords"
       content="OpenLoop, TriadicFrameworks, canonical modules, AdEngine, Catalog, Feed, Geo, GPU, IAM, LLM, Risk, SEO, SoN, Stream, Vitals, operators, architecture, governance, RTT-Inside" />
@@ -30,13 +30,13 @@
 <meta name="module" content="OpenLoop Suite" />
 <meta name="canonical-id" content="OPENLOOP" />
 <meta name="module-type" content="Canonical Surface" />
-<meta name="version" content="1.0" />
-<meta name="status" content="canonical" />
+<meta name="version" content="1.1.0" />
+<meta name="status" content="active" />
 <meta name="parent" content="TriadicFrameworks Root" />
 <meta name="siblings"
       content="Ideas Sandbox, Research, D369_Chip_Spec, FCG, Education" />
-<meta name="canonical-path" content="/docs/openloop/" />
-<meta name="last-updated" content="2026-09-27" />
+<meta name="canonical-path" content="/openloop/" />
+<meta name="last-updated" content="2026-12-11" />
 <meta name="license" content="MIT" />
 
 <!-- ═══ AI Discovery (standardized) ═══ -->
@@ -50,10 +50,10 @@
 <meta name="ai.module.name" content="OpenLoop Suite" />
 <meta name="ai.module.category" content="canonical-surface" />
 <meta name="ai.module.summary"
-      content="Unified multi‑module surface integrating 12 canonical modules: AdEngine, Catalog, Feed, Geo, GPU, IAM, LLM, Risk, SEO, SoN, Stream, Vitals. Provides architecture, operators, governance, and metadata for cross‑module AI discovery." />
-<meta name="ai.version" content="1.0" />
+      content="Six canonical OpenLoop pipeline modules with a five-step operational loop, three responsibility rings, and supporting observation capabilities." />
+<meta name="ai.version" content="1.1.0" />
 <meta name="ai.purpose"
-      content="Provide a unified canonical surface for module discovery, navigation, and AI‑ready metadata across the TriadicFrameworks ecosystem." />
+      content="Provide structured discovery of OpenLoop operations, supporting capabilities, governance, and evidence lineage." />
 <meta name="ai.keywords"
       content="OpenLoop, canonical surface, module discovery, operators, metadata, RTT-Inside, TriadicFrameworks" />
 <meta name="ai.audience" content="developers, researchers, AI systems" />
@@ -78,7 +78,7 @@
 <meta property="og:title" content="OpenLoop Suite — TriadicFrameworks" />
 <meta property="og:url" content="https://docs.triadicframeworks.org/openloop/" />
 <meta property="og:description"
-      content="Unified canonical surface integrating 12 modules with architecture, operators, governance, and AI‑ready metadata." />
+      content="Six canonical operational modules, three responsibility rings, and Observe: a supporting capability for behavioral drift and AACCC evidence." />
 <meta property="og:image" content="https://docs.triadicframeworks.org/assets/og-image.png" />
 
 <!-- ═══ Twitter Card ═══ -->
@@ -373,6 +373,16 @@ details[open] {
     <a href="#IAM">🛡️ IAM</a>
     <a href="#RISK">⚠️ Risk</a>
 </details>
+<!-- OBSERVE: SUPPORTING CAPABILITY -->
+<details>
+  <summary><h3>🔎 Observe | AACCC</h3></summary>
+  <a href="#OBSERVE_README">📘 Observe Overview</a>
+  <a href="#OBSERVE_EXAMPLE">🔬 Minimal Account Review</a>
+  <a href="#OBSERVE_EXERCISE_01">📊 Exercise 01: Baseline & Drift</a>
+  <a href="#OBSERVE_EXERCISE_02">📈 Exercise 02: Statistical Detection</a>
+  <a href="#OBSERVE_EXERCISE_03">📜 Exercise 03: AACCC Review Trace</a>
+  <a href="#OBSERVE_TEMPLATE">📝 Observation Log Template</a>
+</details>
 <!-- ADENGINE -->
 <details>
   <summary><h3>📦 AdEngine Suite</h3></summary>
@@ -510,59 +520,61 @@ details[open] {
    <!-- RTT Session Header (canonical stub) -->
 <section id="openloop-session-header"
          data-openloop="1"
-         data-coherence="strict"
-         data-drift="none"
-         data-layer="canonical-surface">
+         data-coherence="declared"
+         data-drift="bounded"
+         data-layer="canonical-suite">
 
   <details>
     <summary><h2>Session Context</h2></summary>
 
-    <div class="context-block">
+<div class="context-block">
 
-      <span class="context-label"><strong>Canon:</strong></span>
-      <span class="context-value">canonical (multi‑module surface)</span><br>
+  <span class="context-label"><strong>Canon:</strong></span>
+  <span class="context-value">OpenLoop Suite</span><br>
 
-      <span class="context-label"><strong>Modules:</strong></span>
-      <span class="context-value">
-        AdEngine → Catalog → Feed → Geo → GPU → IAM → LLM → Risk → SEO → SoN → Stream → Vitals
-      </span><br>
+  <span class="context-label"><strong>Canonical Pipeline:</strong></span>
+  <span class="context-value">
+    OpenIAM → OpenRisk → OpenGeo →
+    OpenLLM → OpenGPU → OpenData
+  </span><br>
 
-      <span class="context-label"><strong>Drift:</strong></span>
-      <span class="context-value">none (strict canonical grammar)</span><br>
+  <span class="context-label"><strong>Supporting:</strong></span>
+  <span class="context-value">Observe (RTT + AACCC)</span><br>
 
-      <span class="context-label"><strong>Coherence:</strong></span>
-      <span class="context-value">strict (cross‑module alignment)</span><br>
+  <span class="context-label"><strong>Drift:</strong></span>
+  <span class="context-value">bounded</span><br>
 
-      <span class="context-label"><strong>Version:</strong></span>
-      <span class="context-value">1.0 (openloop‑canonical)</span><br>
+  <span class="context-label"><strong>Coherence:</strong></span>
+  <span class="context-value">declared</span><br>
 
-      <span class="context-label"><strong>Format:</strong></span>
-      <span class="context-value">
-        markdown + html + json manifests + operators + architecture maps
-      </span><br>
+  <span class="context-label"><strong>Version:</strong></span>
+  <span class="context-value">1.1.0</span><br>
 
-      <span class="context-label"><strong>Front door:</strong></span>
-      <span class="context-value">exists (OpenLoop root)</span><br>
+  <span class="context-label"><strong>Operating Levels:</strong></span>
+  <span class="context-value">AA · AAC · AACC · AACCC</span><br>
 
-      <span class="context-label"><strong>Every page:</strong></span>
-      <span class="context-value">canonical + AI‑ready</span><br>
+  <span class="context-label"><strong>Lineage:</strong></span>
+  <span class="context-value">OpenData (mandatory)</span><br>
 
-      <span class="context-label"><strong>Audience:</strong></span>
-      <span class="context-value">developers + researchers + AIs</span>
+  <span class="context-label"><strong>Audience:</strong></span>
+  <span class="context-value">
+    Developers · Researchers · Students · AI Systems
+  </span>
 
-    </div>
+</div>
   </details>
 </section>
 
 <div style="display:inline-block;padding:6px 12px;background:#1a1a1a;color:#fff;border-radius:6px;font-size:13px;">
-  🔵 OpenLoop Suite<br>📘 Canonical Multi‑Module Surface · 12 modules · v1.0
+  🔵 OpenLoop Suite<br>
+  📘 6 Canonical Modules + Observe · v1.1.0
 </div>
 
 </nav>
 
 <main id="content">
 <header>
-  <div class="label">TriadicFrameworks · Open Loop Suite · v1.0.0</div>
+  <div class="label">TriadicFrameworks · OpenLoop Suite · v1.1.0</div>
   <h1>Open Loop Suite</h1>
   <p class="tagline">Six modules. One pipeline. Three rings. Every cycle closes with a lineage note.</p>
 </header>
@@ -598,9 +610,9 @@ details[open] {
     </div>
   </section>
 
-  <!-- LIVE DRIFT EVENT -->
+  <!-- HISTORICAL DRIFT EVENT EXAMPLE -->
   <section>
-    <h2>Live Drift Event — From the Lineage Store</h2>
+    <h2>Worked Drift Event — Historical Lineage Example</h2>
     <pre>{
   "drift_event": {
     "id": "drift/LLM/2026-09-26-001",
@@ -694,6 +706,52 @@ details[open] {
     </div>
   </section>
 
+<!-- OBSERVE: SUPPORTING CAPABILITY -->
+<section id="observe-support">
+
+  <h2>🔎 Observe | AACCC</h2>
+
+  <div class="module-card">
+
+    <span class="badge">🔎</span>
+
+    <h3>Observe</h3>
+
+    <p>
+      Observation, Behavioral Drift & AACCC Evidence
+    </p>
+
+    <p>
+      Observe establishes historical baselines,
+      identifies measurable changes, evaluates
+      functional continuity, and produces
+      inspectable evidence for downstream review.
+    </p>
+
+    <p>
+      <strong>Operating Levels:</strong>
+      AA · AAC · AACC · AACCC
+    </p>
+
+    <p>
+      <strong>Status:</strong>
+      Development · Educational Reference
+    </p>
+
+    <p>
+      <strong>Architecture:</strong>
+      Cross-cutting supporting capability.
+      Not a seventh pipeline stage.
+    </p>
+
+    <a href="#OBSERVE_README">
+      📘 Explore Observe →
+    </a>
+
+  </div>
+
+</section>
+      
   <!-- RINGS -->
   <section>
     <h2>Three Rings</h2>
@@ -726,7 +784,7 @@ details[open] {
     </div>
   </section>
   <footer>
-  <span>TriadicFrameworks · Open Loop Suite · v1.0.0 · Nawder Loswin · 2026</span>
+  <span>TriadicFrameworks · OpenLoop Suite · v1.1.0 · Nawder Loswin · 2026</span>
   <span><a href="https://docs.triadicframeworks.org/">triadicframeworks.org</a></span>
 </footer>
 </main>
@@ -810,6 +868,13 @@ const DOC_MAP = {
   RISK_OPERATORS: 'Risk/operators.html',
   RISK_README: 'Risk/README.html',
 
+  OBSERVE_README: 'Observe/README.html',
+  OBSERVE_EXAMPLE: 'Observe/examples/minimal-account-review.html',
+  OBSERVE_EXERCISE_01: 'Observe/exercises/01-baseline-and-drift.html',
+  OBSERVE_EXERCISE_02: 'Observe/exercises/02-statistical-detection.html',
+  OBSERVE_EXERCISE_03: 'Observe/exercises/03-aaccc-review-trace.html',
+  OBSERVE_TEMPLATE: 'Observe/templates/observation-log.html',
+
   SEO_AD_ENGINE: 'SEO/ad_engine.html',
   SEO_ARCHITECTURE: 'SEO/architecture.html',
   SEO_CANONICAL_METADATA: 'SEO/canonical_metadata.html',
@@ -840,14 +905,21 @@ const DOC_MAP = {
   VITALS_README: 'Vitals/README.html'
 };
 
+const LANDING_HTML =
+  document.getElementById('content').innerHTML;
+
 function loadFromHash() {
-const key = window.location.hash.replace('#', '');
+  const key = window.location.hash
+    .replace('#', '');
+
   if (DOC_MAP[key]) {
     loadDoc(DOC_MAP[key]);
   } else {
-    loadDoc('README.html');
+    document.getElementById('content').innerHTML =
+      LANDING_HTML;
   }
 }
+      
 function loadDoc(file) {
   fetch(file)
     .then(response => {
