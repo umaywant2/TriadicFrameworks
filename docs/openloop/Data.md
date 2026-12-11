@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Data_" src="https://github.com/user-attachments/assets/d19818b0-e14e-43e1-b738-fe19a16cbbd6" />
+<img width="1024" height="682" alt="openloop_Data_" src="https://github.com/user-attachments/assets/f6c8dac8-946b-473b-8613-3fbbb7742af9" />
 
 # OpenData — TriadicFrameworks OpenLoop Surface
 
