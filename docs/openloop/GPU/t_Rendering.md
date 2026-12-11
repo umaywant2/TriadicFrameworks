@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_GPU_t_Rendering_" src="https://github.com/user-attachments/assets/0e5132a3-cfc1-458e-886f-adab4cfc9868" />
+<img width="1024" height="682" alt="openloop_GPU_t_Rendering_" src="https://github.com/user-attachments/assets/603e14a7-b0a0-4db3-b6d8-c25dd06267df" />
 
 # t_Rendering — TFT.OpenGPU.Stack.Module
 **Resonance-Time Theory Rendering Document**  
