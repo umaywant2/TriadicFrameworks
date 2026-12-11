@@ -1,4 +1,4 @@
-<img width="682" height="682" alt="TFT_OpenGPU_module" src="https://github.com/user-attachments/assets/14827458-49a8-481d-8270-a946155d7b64" />
+<img width="1024" height="682" alt="openloop_GPU_t_Source_" src="https://github.com/user-attachments/assets/ba60b86b-5708-4588-afc8-7e27664760de" />
 
 # t_Capture.md
 - raw source
