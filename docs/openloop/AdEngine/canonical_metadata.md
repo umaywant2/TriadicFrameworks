@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_AdEngine_canonical_metadata_" src="https://github.com/user-attachments/assets/10ee4ccd-678d-4858-bcc4-2ed8eecfee96" />
+<img width="1024" height="682" alt="openloop_AdEngine_canonical_metadata_" src="https://github.com/user-attachments/assets/6c9c6457-ec25-4464-95b7-b9a49b769f26" />
 
 # 📢 **OpenAdEngine — canonical_metadata.md**  
 **OpenWarden Suite — Contextual Advertising Substrate**  
