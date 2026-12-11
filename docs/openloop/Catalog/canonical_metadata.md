@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Catalog_canonical_metadata_" src="https://github.com/user-attachments/assets/b590fa9f-4a3d-41df-a07c-e4d619b6f92e" />
+<img width="1024" height="682" alt="openloop_Catalog_canonical_metadata_" src="https://github.com/user-attachments/assets/585c6a66-1dc1-4df2-a0c2-68899406be47" />
 
 # 🛒 **OpenCatalog — canonical_metadata.md**  
 **OpenWarden Suite — Product Catalog Substrate**  
