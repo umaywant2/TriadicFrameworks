@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="OpenAdEngine_" src="https://github.com/user-attachments/assets/c06800ff-1aeb-4920-8064-5250f52072ab" />
+<img width="1024" height="682" alt="openloop_AdEngine_README_" src="https://github.com/user-attachments/assets/ce359277-f160-462b-8e80-2ae341618264" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenAdEngine/module.json) — Agentic module schema role assignments
 
