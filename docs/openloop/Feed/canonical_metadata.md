@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Feed_canonical_metadata_" src="https://github.com/user-attachments/assets/ea64ba06-09f3-4deb-9f19-f529cf73d482" />
+<img width="1024" height="682" alt="openloop_Feed_canonical_metadata_" src="https://github.com/user-attachments/assets/1ef381c3-19ba-4c09-b7ce-f1c1e39a552a" />
 
 # 📡 **OpenFeed — canonical_metadata.md**  
 **OpenWarden Suite — Social Feed Substrate**  
