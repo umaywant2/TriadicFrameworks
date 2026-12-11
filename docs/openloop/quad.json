@@ -2,69 +2,447 @@
   "$schema": "../schemas/module.schema.json",
   "quad_id": "openloop/quad",
   "suite": "openloop",
-  "version": "1.0.0",
-  "generated": "2026-09-27T22:38:00-04:00",
+  "suite_name": "TriadicFrameworks OpenLoop Suite",
+  "version": "1.1.0",
+  "generated": "2026-12-11",
   "author": "Nawder Loswin",
   "canonical_url": "https://www.triadicframeworks.org/docs/openloop/quad.json",
-  "description": "Four-quadrant view of the Open Loop suite mapped by primary ring and regime.",
+  "status": "active",
+
+  "description": "Four-quadrant structural map of the six canonical OpenLoop operational modules, with separately declared cross-cutting supporting capabilities.",
+
+  "architecture": {
+    "type": "ring-structured-operational-suite",
+    "canonical_pipeline_modules": 6,
+    "quadrant_count": 4,
+    "ring_count": 3,
+    "operational_loop_steps": 5,
+    "supporting_capabilities": true,
+    "pipeline_policy": "preserve-canonical-order",
+    "quadrant_policy": "canonical-modules-only",
+    "supporting_module_policy": "cross-cutting-separate-registration",
+    "lineage_terminal": "OpenData",
+    "operator_grammar": "VERB(subject, target, [modifier])"
+  },
+
   "axes": {
     "x": {
       "label": "Ring Priority",
-      "poles": ["Trust-first", "Motion-first"]
+      "poles": [
+        "Trust-first",
+        "Motion-first"
+      ]
     },
     "y": {
       "label": "Regime Orientation",
-      "poles": ["Governance", "Execution"]
+      "poles": [
+        "Governance",
+        "Execution"
+      ]
     }
   },
+
   "quadrants": {
     "Q1": {
       "label": "Governance · Trust",
       "description": "Modules whose primary ring is Trust and whose regime is governance or classification. These modules gate and verify before anything moves.",
-      "modules": ["openloop/IAM", "openloop/Risk"],
-      "operators": ["VERIFY", "REVOKE", "DELEGATE", "ESCALATE", "CLASSIFY", "GATE", "ABSORB"]
+      "modules": [
+        "openloop/IAM",
+        "openloop/Risk"
+      ],
+      "operators": [
+        "VERIFY",
+        "REVOKE",
+        "DELEGATE",
+        "ESCALATE",
+        "CLASSIFY",
+        "GATE",
+        "ABSORB"
+      ]
     },
+
     "Q2": {
       "label": "Governance · Meaning",
-      "description": "Modules whose regime is registry/governance but that carry Meaning-ring responsibilities — maintaining the permanent record of operations.",
-      "modules": ["openloop/Data"],
-      "operators": ["INGEST", "VALIDATE", "INDEX", "PROPAGATE", "ANNOTATE"]
+      "description": "Modules whose regime is registry/governance but that carry Meaning-ring responsibilities, maintaining the permanent record of operations.",
+      "modules": [
+        "openloop/Data"
+      ],
+      "operators": [
+        "INGEST",
+        "VALIDATE",
+        "INDEX",
+        "PROPAGATE",
+        "ANNOTATE"
+      ]
     },
+
     "Q3": {
       "label": "Execution · Trust",
       "description": "Modules whose primary ring bridges Trust and execution substrate. Execution only proceeds after Trust clearance from OpenIAM.",
-      "modules": ["openloop/GPU"],
-      "operators": ["SCHEDULE", "PARTITION", "PIPELINE", "FLUSH", "ALIGN"]
+      "modules": [
+        "openloop/GPU"
+      ],
+      "operators": [
+        "SCHEDULE",
+        "PARTITION",
+        "PIPELINE",
+        "FLUSH",
+        "ALIGN"
+      ]
     },
+
     "Q4": {
       "label": "Execution · Motion",
-      "description": "Modules whose primary concern is active operation in time and space — semantic generation, geospatial grounding.",
-      "modules": ["openloop/LLM", "openloop/Geo"],
-      "operators": ["NORMALIZE", "ALIGN", "PROPAGATE", "COLLAPSE", "REFRAME", "ANCHOR", "OFFSET", "PROJECT"]
+      "description": "Modules whose primary concern is active operation in time and space, including semantic generation and geospatial grounding.",
+      "modules": [
+        "openloop/LLM",
+        "openloop/Geo"
+      ],
+      "operators": [
+        "NORMALIZE",
+        "ALIGN",
+        "PROPAGATE",
+        "COLLAPSE",
+        "REFRAME",
+        "ANCHOR",
+        "OFFSET",
+        "PROJECT"
+      ]
     }
   },
+
   "ring_map": {
-    "Trust":   ["openloop/IAM", "openloop/Risk", "openloop/Data"],
-    "Motion":  ["openloop/LLM", "openloop/GPU", "openloop/Geo"],
-    "Meaning": ["openloop/LLM", "openloop/IAM", "openloop/Data", "openloop/Geo"]
-  },
-  "coherence_spectrum": [
-    {"module": "openloop/GPU",  "threshold": 0.72, "position": "lowest",   "note": "Declared floor — execution tolerates higher variance"},
-    {"module": "openloop/Geo",  "threshold": 0.76, "position": "low",      "note": "Declared floor — grounding layer"},
-    {"module": "openloop/LLM",  "threshold": 0.78, "position": "mid-low",  "note": "Declared floor — generative surface"},
-    {"module": "openloop/Risk", "threshold": 0.80, "position": "mid",      "note": "Declared floor — classification gate"},
-    {"module": "openloop/Data", "threshold": 0.82, "position": "mid-high", "note": "Declared floor — lineage record must be coherent"},
-    {"module": "openloop/IAM",  "threshold": 0.85, "position": "highest",  "note": "Declared floor — Trust-ring anchor, highest in suite"}
-  ],
-  "execution_order": {
-    "description": "Canonical operator application sequence across the suite for a full cross-domain operation.",
-    "steps": [
-      {"order": 1, "module": "openloop/IAM",  "verb": "VERIFY",   "action": "Verify principal identity and issue access clearance"},
-      {"order": 2, "module": "openloop/Risk", "verb": "CLASSIFY", "action": "Classify risk envelope and issue GATE decision"},
-      {"order": 3, "module": "openloop/Geo",  "verb": "ANCHOR",   "action": "Anchor operation in spatial and temporal coordinates"},
-      {"order": 4, "module": "openloop/LLM",  "verb": "NORMALIZE","action": "Normalize language model payload to target schema"},
-      {"order": 5, "module": "openloop/GPU",  "verb": "SCHEDULE", "action": "Schedule and execute parallel computation"},
-      {"order": 6, "module": "openloop/Data", "verb": "INDEX",    "action": "Index lineage note and close the loop"}
+    "Trust": [
+      "openloop/IAM",
+      "openloop/Risk",
+      "openloop/Data"
+    ],
+    "Motion": [
+      "openloop/LLM",
+      "openloop/GPU",
+      "openloop/Geo"
+    ],
+    "Meaning": [
+      "openloop/LLM",
+      "openloop/IAM",
+      "openloop/Data",
+      "openloop/Geo"
     ]
+  },
+
+  "coherence_spectrum": [
+    {
+      "module": "openloop/GPU",
+      "threshold": 0.72,
+      "position": "lowest",
+      "note": "Declared floor — execution tolerates higher variance"
+    },
+    {
+      "module": "openloop/Geo",
+      "threshold": 0.76,
+      "position": "low",
+      "note": "Declared floor — grounding layer"
+    },
+    {
+      "module": "openloop/LLM",
+      "threshold": 0.78,
+      "position": "mid-low",
+      "note": "Declared floor — generative surface"
+    },
+    {
+      "module": "openloop/Risk",
+      "threshold": 0.80,
+      "position": "mid",
+      "note": "Declared floor — classification gate"
+    },
+    {
+      "module": "openloop/Data",
+      "threshold": 0.82,
+      "position": "mid-high",
+      "note": "Declared floor — lineage record must be coherent"
+    },
+    {
+      "module": "openloop/IAM",
+      "threshold": 0.85,
+      "position": "highest",
+      "note": "Declared floor — Trust-ring anchor, highest in suite"
+    }
+  ],
+
+  "execution_order": {
+    "description": "Canonical operator application sequence across the six operational modules for a full cross-domain operation.",
+    "steps": [
+      {
+        "order": 1,
+        "module": "openloop/IAM",
+        "verb": "VERIFY",
+        "action": "Verify principal identity and issue access clearance"
+      },
+      {
+        "order": 2,
+        "module": "openloop/Risk",
+        "verb": "CLASSIFY",
+        "action": "Classify risk envelope and issue GATE decision"
+      },
+      {
+        "order": 3,
+        "module": "openloop/Geo",
+        "verb": "ANCHOR",
+        "action": "Anchor operation in spatial and temporal coordinates"
+      },
+      {
+        "order": 4,
+        "module": "openloop/LLM",
+        "verb": "NORMALIZE",
+        "action": "Normalize language model payload to target schema"
+      },
+      {
+        "order": 5,
+        "module": "openloop/GPU",
+        "verb": "SCHEDULE",
+        "action": "Schedule and execute parallel computation"
+      },
+      {
+        "order": 6,
+        "module": "openloop/Data",
+        "verb": "INDEX",
+        "action": "Index lineage note and close the loop"
+      }
+    ]
+  },
+
+  "supporting_capabilities": {
+    "classification_policy": "outside-canonical-quadrants",
+    "pipeline_membership_default": false,
+    "canonical_operator_authority_default": false,
+    "numerical_coherence_floor_required": false,
+
+    "modules": [
+      {
+        "id": "openloop-observe",
+        "name": "Observe",
+        "classification": "supporting-capability",
+        "category": "observation",
+        "version": "0.1.0",
+        "status": "development",
+
+        "path": "Observe/",
+        "manifest": "Observe/module.json",
+        "documentation": "Observe/README.md",
+
+        "pipeline_membership": false,
+        "pipeline_step": null,
+        "quadrant": null,
+        "ring_primary": null,
+        "ring_relationship": "cross-cutting",
+
+        "canonical_operator_authority": false,
+        "canonical_coherence_floor": null,
+
+        "regime": "bounded-observation",
+        "analyzer_layer": "observation",
+
+        "purpose": "Make changing system conditions visible through historical baselines, measurable behavioral drift, functional continuity evaluation, and inspectable AACCC observation traces.",
+
+        "framework_context": {
+          "rtt": true,
+          "coherence": "declared",
+          "drift": "bounded",
+          "paradox": "structural"
+        },
+
+        "aaccc": {
+          "dimensions": [
+            "Awareness",
+            "Alignment",
+            "Coherence",
+            "Clarity",
+            "Continuity"
+          ],
+          "operating_levels": [
+            "AA",
+            "AAC",
+            "AACC",
+            "AACCC"
+          ],
+          "operating_policy": "graduated-by-consequence-and-evidence-requirements"
+        },
+
+        "capabilities": [
+          "baseline_construction",
+          "behavioral_drift_detection",
+          "statistical_comparison",
+          "functional_continuity_review",
+          "observation_lineage"
+        ],
+
+        "ring_contributions": {
+          "Trust": {
+            "relationship": "observational-evidence",
+            "description": "May provide inspectable behavioral evidence to support authorized identity and risk review.",
+            "related_modules": [
+              "openloop/IAM",
+              "openloop/Risk"
+            ],
+            "operator_authority": false
+          },
+
+          "Motion": {
+            "relationship": "operational-observation",
+            "description": "May measure changing temporal, spatial, semantic, or computational conditions.",
+            "related_modules": [
+              "openloop/Geo",
+              "openloop/LLM",
+              "openloop/GPU"
+            ],
+            "operator_authority": false
+          },
+
+          "Meaning": {
+            "relationship": "evidence-interpretation-and-lineage",
+            "description": "May produce reproducible observation records for subsequent evidence preservation and review.",
+            "related_modules": [
+              "openloop/Data",
+              "openloop/LLM"
+            ],
+            "operator_authority": false
+          }
+        },
+
+        "quadrant_relationships": {
+          "Q1": {
+            "relationship": "evidence-input",
+            "description": "Observation evidence may inform authorized Trust and governance evaluation.",
+            "membership": false
+          },
+
+          "Q2": {
+            "relationship": "lineage-support",
+            "description": "Observation records may be submitted for evidence indexing and historical preservation.",
+            "membership": false
+          },
+
+          "Q3": {
+            "relationship": "execution-condition-observation",
+            "description": "Measurements may describe changes in execution conditions without authorizing execution.",
+            "membership": false
+          },
+
+          "Q4": {
+            "relationship": "grounding-and-semantic-observation",
+            "description": "Observations may describe temporal, spatial, or semantic drift without replacing canonical grounding or normalization.",
+            "membership": false
+          }
+        },
+
+        "governance": {
+          "observation_before_action": true,
+          "automated_enforcement": false,
+          "intent_attribution": false,
+          "canonical_risk_classification": false,
+          "canonical_operator_registration": false,
+          "evidence_policy": "inspectable",
+          "drift_policy": "bounded",
+          "coherence_policy": "declared",
+          "lineage_policy": "preserve-observation-history",
+          "review_policy": "proportionate-to-evidence-and-consequence",
+          "enforcement_policy": "downstream-only"
+        },
+
+        "implementation": {
+          "maturity": "educational-reference",
+          "production_integration": false,
+          "live_monitoring": false,
+          "automated_moderation": false,
+          "note": "Ring and quadrant relationships describe proposed evidence contributions, not implemented operational integrations."
+        }
+      }
+    ]
+  },
+
+  "mapping_governance": {
+    "canonical_quadrants": {
+      "count": 4,
+      "membership_source": "modules.json/modules",
+      "membership_policy": "canonical-operational-modules-only",
+      "preserve_existing_assignments": true
+    },
+
+    "canonical_rings": {
+      "count": 3,
+      "membership_source": "modules.json/modules",
+      "preserve_existing_assignments": true,
+      "supporting_capabilities_may_contribute": true,
+      "supporting_contribution_is_membership": false
+    },
+
+    "coherence": {
+      "source": "modules.json/modules",
+      "preserve_declared_floors": true,
+      "supporting_capabilities_inherit_floors": false,
+      "numerical_floor_requires_explicit_governance": true
+    },
+
+    "execution": {
+      "source": "modules.json/modules",
+      "canonical_pipeline_steps": 6,
+      "preserve_order": true,
+      "terminal_module": "openloop/Data",
+      "terminal_operator": "INDEX",
+      "supporting_capabilities_in_execution_order": false
+    },
+
+    "supporting_capabilities": {
+      "registry_source": "modules.json/supporting_modules",
+      "navigation_source": "nav.json/supporting_nav",
+      "mapping_policy": "cross-cutting-separate-registration",
+      "quadrant_membership_default": false,
+      "ring_membership_default": false,
+      "operator_authority_default": false,
+      "integration_policy": "explicitly-declared",
+      "implementation_policy": "distinguish-proposed-from-operational"
+    }
+  },
+
+  "consistency": {
+    "canonical_module_count": 6,
+    "canonical_quadrant_count": 4,
+    "canonical_ring_count": 3,
+    "canonical_execution_steps": 6,
+
+    "canonical_pipeline_preserved": true,
+    "quadrant_assignments_preserved": true,
+    "ring_map_preserved": true,
+    "coherence_spectrum_preserved": true,
+    "execution_order_preserved": true,
+
+    "observe_pipeline_membership": false,
+    "observe_quadrant_membership": false,
+    "observe_canonical_ring_membership": false,
+    "observe_canonical_operator_authority": false,
+    "observe_numerical_coherence_floor": null
+  },
+
+  "refresh": {
+    "version": "1.1.0",
+    "date": "2026-12-11",
+    "type": "supporting-capability-structural-mapping",
+
+    "changes": [
+      "Preserved all four canonical quadrants.",
+      "Preserved six canonical operational module assignments.",
+      "Preserved the original three-ring map.",
+      "Preserved all declared coherence floors.",
+      "Preserved canonical execution order.",
+      "Registered Observe outside canonical quadrant membership.",
+      "Documented Observe contributions across Trust, Motion, and Meaning.",
+      "Documented proposed relationships with all four quadrants.",
+      "Clarified supporting-capability mapping governance.",
+      "Separated observational evidence from canonical operator authority."
+    ],
+
+    "architectural_breaking_change": false,
+    "pending_schema_alignment": true,
+    "production_integration_claimed": false
   }
 }
