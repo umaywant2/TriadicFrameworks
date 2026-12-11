@@ -2,32 +2,106 @@
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/openloop/module.json) — Agentic module schema role assignments
 
-# TriadicFrameworks · Open Loop Suite
+# TriadicFrameworks · OpenLoop Suite
 
 **Path:** `docs/openloop/`  
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Author:** Nawder Loswin  
-**Last reviewed:** 2026-09-27  
-**Canonical URL:** https://www.triadicframeworks.org/docs/openloop/
+**Last reviewed:** 2026-12-11  
+**Canonical URL:** https://www.triadicframeworks.org/docs/openloop/  
+**Status:** Active · Suite Integration Refresh
 
 ---
 
-## What this suite is
+## 1. What This Suite Is
 
-The Open Loop suite is a six-module, ring-structured framework for cross-domain AI operations. It defines:
+The OpenLoop Suite is a ring-structured framework for cross-domain AI operations, observation, governance, execution, and evidence lineage.
 
-- A **five-step operational loop** for every cross-domain action
-- A **canonical operator grammar** for identity verification, risk classification, geospatial grounding, language normalization, parallel execution, and lineage indexing
-- A **three-ring model** (Trust → Motion → Meaning) that governs pipeline order and accountability
-- A **lineage store** that closes the loop: no operation is complete until OpenData indexes the lineage note
+Its architecture contains:
 
-The suite is named `openloop` after the five-step loop — not after any external standard or protocol. The `Open*` prefix on each module (`OpenIAM`, `OpenRisk`, `OpenGeo`, `OpenLLM`, `OpenGPU`, `OpenData`) signals aperture: the module's signature, operators, drift surface, and lineage hooks are exposed to cross-domain inspection.
+- Six canonical operational pipeline modules.
+- A five-step operational loop.
+- A three-ring responsibility model.
+- A canonical operator grammar.
+- Declared coherence floors and bounded-drift governance.
+- Supporting capabilities that extend the suite without redefining its pipeline.
+- A lineage requirement that preserves operational accountability.
+
+The suite is named `openloop` after its five-step operational loop.
+
+It is not named after an external standard or protocol.
+
+The `Open*` prefix on the six canonical pipeline modules signals aperture: module signatures, operators, drift surfaces, and lineage hooks are exposed to cross-domain inspection.
+
+Supporting modules may use names appropriate to their role within the suite.
+
+### Architectural principle
+
+> The pipeline determines how operations proceed.
+>
+> Supporting capabilities make the conditions surrounding those operations visible, inspectable, and accountable.
+
+The distinction allows OpenLoop to expand without requiring every new capability to become a mandatory pipeline stage.
 
 ---
 
-## Pipeline order
+## 2. Architectural Layers
 
-This is a pipeline, not a directory. Operations flow in this order:
+OpenLoop distinguishes three architectural responsibilities.
+
+### 2.1 Core Operational Pipeline
+
+The six canonical modules define the operational sequence:
+
+1. OpenIAM
+2. OpenRisk
+3. OpenGeo
+4. OpenLLM
+5. OpenGPU
+6. OpenData
+
+These modules retain their established responsibilities, operator affinities, coherence floors, and lineage requirements.
+
+### 2.2 Supporting Suite Capabilities
+
+Supporting capabilities extend the operational environment.
+
+They may provide:
+
+- Observation and measurement.
+- Evidence preparation.
+- Contextual analysis.
+- Educational demonstrations.
+- Domain-specific applications.
+- Specialized processing.
+
+Supporting capabilities do not automatically become canonical pipeline stages.
+
+Their responsibilities must remain distinguishable from those of the operational modules.
+
+### 2.3 Evidence and Continuity
+
+OpenData remains the canonical terminal module for operational lineage.
+
+Supporting capabilities may produce evidence that is subsequently incorporated into the established lineage process.
+
+Producing an observation record does not independently satisfy the OpenData indexing requirement.
+
+### Foundational distinction
+
+**Observation is not classification.**
+
+**Classification is not authorization.**
+
+**Authorization is not execution.**
+
+**Execution is not complete without the required lineage record.**
+
+---
+
+## 3. Canonical Pipeline Order
+
+The operational pipeline remains unchanged.
 
 | Step | Module | Verb | Domain | Ring |
 |---|---|---|---|---|
@@ -38,33 +112,66 @@ This is a pipeline, not a directory. Operations flow in this order:
 | 5 | OpenGPU | SCHEDULE | Parallel Execution Substrate | Motion |
 | 6 | OpenData | INDEX | Data Surface & Lineage Registry | Meaning |
 
----
+This table describes pipeline order, not directory order.
 
-## The five-step Open Loop
-
-Every cross-domain operation runs this loop regardless of which module is active:
-
-```
-1. READ SIGNATURE      — confirm identity contract for this module
-2. SCAN SIBLING META   — compare Open* modules for dimension_vector mismatches
-3. CLASSIFY DRIFT      — assign drift type + severity via OpenRisk
-4. APPLY OPERATOR      — execute canonical grammar: VERB(subject, target, [modifier])
-5. WRITE LINEAGE       — INDEX note in lineage/<module>/<timestamp>.md via OpenData
-```
-
-Loop step 5 is mandatory. A loop that does not produce a lineage note is not closed.
+Supporting capabilities are not inserted into this sequence unless a separate architectural and governance decision explicitly changes the pipeline.
 
 ---
 
-## Operator grammar reference
+## 4. The Five-Step Open Loop
 
-All operators follow this canonical grammar:
+Every canonical cross-domain operation follows the established five-step loop.
 
+```text
+1. READ SIGNATURE
+   Confirm the identity contract for the active module.
+
+2. SCAN SIBLING META
+   Compare Open* module metadata for dimension_vector mismatches.
+
+3. CLASSIFY DRIFT
+   Assign drift type and severity through OpenRisk.
+
+4. APPLY OPERATOR
+   Execute the canonical operator grammar.
+
+5. WRITE LINEAGE
+   INDEX the lineage note through OpenData.
 ```
+
+### Lineage requirement
+
+The fifth step is mandatory.
+
+A loop that does not produce its required indexed lineage note is not considered closed.
+
+The canonical lineage convention is:
+
+```text
+lineage/<module>/<timestamp>.md
+```
+
+### Supporting observation
+
+Supporting modules may provide evidence before, during, or after operational processing.
+
+For example, Observe may identify a changing condition and produce an inspectable record.
+
+That record may subsequently inform OpenRisk or other authorized review processes.
+
+However, Observe does not independently perform the canonical classification, authorization, or lineage-indexing operations.
+
+---
+
+## 5. Operator Grammar
+
+All canonical operators follow:
+
+```text
 VERB(subject, target, [modifier])
 ```
 
-### Full operator table
+### Canonical operator table
 
 | Verb | Module | Purpose |
 |---|---|---|
@@ -72,7 +179,7 @@ VERB(subject, target, [modifier])
 | REVOKE | OpenIAM | Invalidate credential immediately |
 | DELEGATE | OpenIAM | Transfer access scope |
 | ESCALATE | OpenIAM, OpenRisk | Elevate to human steward |
-| ALIGN | all | Cross-domain signature reconciliation |
+| ALIGN | All canonical modules | Cross-domain signature reconciliation |
 | CLASSIFY | OpenRisk | Assign T0–T3 risk tier |
 | GATE | OpenRisk | Block operation pending required operator |
 | ABSORB | OpenRisk | Contain bounded drift within current tier |
@@ -82,7 +189,7 @@ VERB(subject, target, [modifier])
 | PROJECT | OpenGeo | Transform coordinate reference system |
 | NORMALIZE | OpenLLM | Standardize language model output |
 | COLLAPSE | OpenLLM | Reduce semantic ambiguity |
-| REFRAME | OpenLLM | Shift semantic frame to match target context |
+| REFRAME | OpenLLM | Shift semantic frame to target context |
 | ANNOTATE | OpenLLM, OpenData | Attach semantic label or steward note |
 | SCHEDULE | OpenGPU | Queue job for execution |
 | PARTITION | OpenGPU | Split job into parallel workers |
@@ -90,11 +197,11 @@ VERB(subject, target, [modifier])
 | FLUSH | OpenGPU | Terminate job and release resources |
 | INGEST | OpenData | Accept and validate artifact |
 | VALIDATE | OpenData | Check schema conformance without committing |
-| INDEX | OpenData | Write lineage note to store — closes the loop |
+| INDEX | OpenData | Write lineage note and close the loop |
 
 ### Composition example
 
-```
+```text
 VERIFY(agent_007, access_chain)
   → FAIL (trust_score 0.55 < floor 0.70)
   → ESCALATE(agent_007, steward)
@@ -107,147 +214,709 @@ VERIFY(agent_007, access_chain)
   → INDEX(lineage/IAM/2026-09-26-001.md, IAM)
 ```
 
+This example illustrates operator composition.
+
+It does not establish a new operator sequence or replace module-specific governance.
+
+### Supporting-module operators
+
+Supporting modules may use internal procedures, measurements, or analytical methods.
+
+These do not automatically become canonical OpenLoop operators.
+
+Any proposed canonical operator must be reviewed, registered, and reflected in the relevant suite documentation and lineage records.
+
 ---
 
-## Three rings
+## 6. Three-Ring Architecture
 
-| Ring | Position | Concern | Primary modules |
+OpenLoop retains its three-ring structure.
+
+| Ring | Position | Primary Concern | Primary Modules |
 |---|---|---|---|
 | Trust | Innermost | Identity, governance, signature validity | OpenIAM, OpenRisk |
-| Motion | Middle | Operator application, drift propagation, loop execution | OpenGeo, OpenLLM, OpenGPU |
-| Meaning | Outer | Semantic coherence, output interpretation, cross-domain alignment | OpenData, OpenLLM |
+| Motion | Middle | Operator application, drift propagation, execution | OpenGeo, OpenLLM, OpenGPU |
+| Meaning | Outer | Semantic coherence, interpretation, alignment | OpenData, OpenLLM |
+
+### Ring responsibilities
+
+**Trust**
+
+Establishes whether an operation has appropriate identity, authorization, and governance context.
+
+**Motion**
+
+Supports grounding, transformation, and execution within established operational constraints.
+
+**Meaning**
+
+Preserves the interpretability, coherence, and lineage of operational outputs.
+
+### Supporting capabilities and rings
+
+A supporting capability may contribute evidence relevant to multiple rings.
+
+This does not require assigning it a new canonical ring position.
+
+For example, Observe may support:
+
+- Trust through inspectable behavioral evidence.
+- Motion through measurements of changing operating conditions.
+- Meaning through reproducible observation records.
+
+These relationships are architectural integration possibilities.
+
+They do not establish Observe as a replacement for any existing ring responsibility.
 
 ---
 
-## Coherence floors (declared)
+## 7. Declared Coherence Floors
 
-These are declared operational floors — not empirically benchmarked values. A module below its floor will not accept a cross-domain payload without a GATE or ESCALATE from OpenRisk.
+The original six-module coherence floors remain unchanged.
+
+These values are declared operational thresholds, not empirically benchmarked performance measurements.
 
 | Module | Floor | Notes |
 |---|---|---|
-| OpenIAM | 0.85 | Highest — Trust-ring anchor |
-| OpenData | 0.82 | Second-highest — lineage record must be coherent |
+| OpenIAM | 0.85 | Trust-ring anchor |
+| OpenData | 0.82 | Lineage coherence |
 | OpenRisk | 0.80 | Classification gate |
 | OpenLLM | 0.78 | Generative surface |
 | OpenGeo | 0.76 | Grounding layer |
-| OpenGPU | 0.72 | Lowest — execution tolerates more variance |
+| OpenGPU | 0.72 | Execution substrate |
+
+A module operating below its declared floor requires the applicable OpenRisk GATE or ESCALATE handling before accepting a cross-domain payload.
+
+### Supporting-module thresholds
+
+Supporting modules do not automatically inherit numerical coherence floors from canonical pipeline modules.
+
+Their measurement and evidence requirements should be documented according to their own operating responsibilities.
+
+Any proposed numerical threshold must distinguish:
+
+- Declared design requirements.
+- Empirically calibrated measurements.
+- Operational acceptance criteria.
+- Statistical uncertainty.
+
+The Observe module currently declares coherence and bounded-drift policies without introducing a new canonical numerical floor.
 
 ---
 
-## File structure
+## 8. Observe: Supporting Observation Capability
 
-```
+**Module:** Observe  
+**Module ID:** `openloop-observe`  
+**Path:** `docs/openloop/Observe/`  
+**Version:** 0.1.0  
+**Status:** Development  
+**Framework:** RTT + AACCC
+
+[Observe Documentation](Observe/README.md)
+
+Observe is a supporting module within the OpenLoop Suite.
+
+Its purpose is to make changing system conditions visible before downstream interpretation, classification, or action.
+
+Observe provides a structured approach to:
+
+- Establishing historical baselines.
+- Recording current observations.
+- Measuring behavioral drift.
+- Evaluating apparent functional continuity.
+- Examining evidence consistency.
+- Producing inspectable observation records.
+- Preserving relationships between successive observations.
+- Supporting subsequent review.
+
+### 8.1 Observation precedes action
+
+Many operational systems rely on fixed rules, known signatures, or established thresholds.
+
+These mechanisms can remain useful while failing to describe changes occurring within their permitted operating ranges.
+
+Observe adds baseline-relative observation.
+
+It asks:
+
+> Has the observable condition changed, even when the existing operational rule remains satisfied?
+
+A detected change does not automatically represent failure, risk, or malicious intent.
+
+Observe distinguishes measurable conditions from interpretations of those conditions.
+
+### 8.2 AACCC framework
+
+Observe applies five structural dimensions:
+
+1. Awareness
+2. Alignment
+3. Coherence
+4. Clarity
+5. Continuity
+
+These dimensions support graduated observation depth.
+
+| Level | Dimensions | Primary Responsibility |
+|---|---|---|
+| AA | Awareness + Alignment | Recognize and contextualize change |
+| AAC | AA + Coherence | Evaluate consistency |
+| AACC | AAC + Clarity | Produce inspectable evidence |
+| AACCC | AACC + Continuity | Preserve and revisit conclusions |
+
+Not every operation requires the full AACCC process.
+
+The appropriate depth should reflect the consequences, uncertainty, and evidence requirements of the specific activity.
+
+### 8.3 Responsibility boundaries
+
+Observe may identify a condition that warrants additional review.
+
+It does not independently:
+
+- Determine wrongdoing.
+- Attribute malicious intent.
+- Assign canonical OpenRisk tiers.
+- Authorize enforcement.
+- Execute punitive actions.
+- Replace established professional judgment.
+- Close the canonical OpenLoop lineage process.
+
+### 8.4 Suite relationships
+
+| Component | Proposed Observe Relationship |
+|---|---|
+| OpenIAM | Authorized identity and access context |
+| OpenRisk | Downstream risk evaluation |
+| OpenGeo | Spatial and temporal grounding |
+| OpenLLM | Optional semantic interpretation |
+| OpenGPU | Optional computational scaling |
+| OpenData | Evidence and lineage preservation |
+
+These are proposed integration relationships.
+
+They do not imply that live service integrations have been implemented.
+
+### 8.5 Educational reference
+
+Observe includes a minimal synthetic account-review example.
+
+The example demonstrates that an account can remain below a static review threshold while exhibiting measurable behavioral drift relative to its own baseline.
+
+The example does not attempt to prove deliberate evasion.
+
+[Minimal Account Review](Observe/examples/minimal-account-review.md)
+
+### 8.6 Student exercises
+
+Observe provides three progressive exercises.
+
+| Exercise | Operating Level | Focus |
+|---|---|---|
+| 01: Baseline and Drift | AA | Establish baselines and recognize change |
+| 02: Statistical Detection | AACC | Evaluate evidence and uncertainty |
+| 03: AACCC Review Trace | AACCC | Preserve, review, and revise conclusions |
+
+- [Exercise 01: Baseline and Drift](Observe/exercises/01-baseline-and-drift.md)
+- [Exercise 02: Statistical Detection](Observe/exercises/02-statistical-detection.md)
+- [Exercise 03: AACCC Review Trace](Observe/exercises/03-aaccc-review-trace.md)
+
+### 8.7 Observation template
+
+Observe includes a reusable graduated observation record.
+
+[Observation Log Template](Observe/templates/observation-log.md)
+
+The template supports AA through AACCC without requiring every observation to use every dimension.
+
+### 8.8 Development boundary
+
+Observe is presently documented as a development-stage supporting capability.
+
+Its educational examples and proposed integration relationships should not be interpreted as production monitoring, automated moderation, or completed service integration.
+
+---
+
+## 9. Supporting and Specialized Directories
+
+The OpenLoop repository also contains specialized directories beyond the six canonical Markdown surfaces.
+
+These directories should not automatically be interpreted as additional pipeline stages.
+
+### Supporting-directory categories
+
+**Canonical module resources**
+
+Directories containing additional material associated with established pipeline modules.
+
+**Supporting capabilities**
+
+Modules such as Observe that extend suite functionality without redefining the pipeline.
+
+**Specialized applications**
+
+Domain-specific or application-oriented resources maintained within the suite.
+
+**Educational resources**
+
+Examples, exercises, templates, and explanatory materials.
+
+### Current directory inventory
+
+The repository includes directories such as:
+
+- `AdEngine/`
+- `Catalog/`
+- `Feed/`
+- `GPU/`
+- `Geo/`
+- `IAM/`
+- `LLM/`
+- `Observe/`
+- `Risk/`
+- `SEO/`
+- `SoN/`
+- `Stream/`
+- `Vitals/`
+- `modules/`
+
+The presence of a directory does not establish:
+
+- Canonical pipeline membership.
+- A declared coherence floor.
+- Operator authority.
+- Production readiness.
+- A new ring assignment.
+
+Those properties must be established through the relevant manifests, registries, and governance records.
+
+The responsibilities and statuses of specialized directories should be documented individually rather than inferred from their names.
+
+---
+
+## 10. File Structure
+
+The following structure summarizes the principal suite files and Observe's educational materials.
+
+It is not an exhaustive repository tree.
+
+```text
 docs/openloop/
-├── index.md            — Suite navigation hub, condensed drift event on first screen
-├── index.html          — HTML front door with canonical head block
-├── README.md           — This file
-├── LLM.md              — OpenLLM surface
-├── IAM.md              — OpenIAM surface (Trust anchor)
-├── Risk.md             — OpenRisk surface
-├── Geo.md              — OpenGeo surface
-├── GPU.md              — OpenGPU surface
-├── Data.md             — OpenData surface (loop terminal)
-├── module.json         — Per-module manifest
-├── modules.json        — Cross-suite registry of all Open* modules
-├── quad.json           — Four-quadrant view by ring and regime
-├── nav.json            — Suite navigation structure
-└── sitemap.xml         — XML sitemap for search engines and AI crawlers
-
-lineage/
+├── README.md
+├── index.md
+├── index.html
+├── index.json
+├── module.json
+├── modules.json
+├── nav.json
+├── quad.json
+├── health.json
+├── sitemap.xml
+│
+├── IAM.md
+├── Risk.md
+├── Geo.md
+├── LLM.md
+├── GPU.md
+├── Data.md
+│
+├── Observe/
+│   ├── README.md
+│   ├── module.json
+│   ├── examples/
+│   │   └── minimal-account-review.md
+│   ├── exercises/
+│   │   ├── 01-baseline-and-drift.md
+│   │   ├── 02-statistical-detection.md
+│   │   └── 03-aaccc-review-trace.md
+│   └── templates/
+│       └── observation-log.md
+│
+├── AdEngine/
+├── Catalog/
+├── Feed/
+├── GPU/
+├── Geo/
+├── IAM/
 ├── LLM/
-│   └── 2026-09-26-001.md   — LLM→IAM ALIGN drift event
+├── Risk/
+├── SEO/
+├── SoN/
+├── Stream/
+├── Vitals/
+└── modules/
+```
+
+### Canonical lineage convention
+
+```text
+lineage/
 ├── IAM/
 ├── Risk/
 ├── Geo/
+├── LLM/
 ├── GPU/
 └── Data/
 ```
 
+The lineage structure above describes the canonical module convention.
+
+Supporting-module evidence should be incorporated according to the established OpenData governance process.
+
+A local observation record does not imply that a corresponding canonical lineage entry has already been indexed.
+
 ---
 
-## Setup
+## 11. Suite Registries and Discovery
 
-No build step required. All surface files are standalone Markdown. The HTML front door (`index.html`) uses no external dependencies.
+The suite maintains several central records.
 
-### Verify canonical URLs
+| File | Responsibility |
+|---|---|
+| `module.json` | Suite manifest and file-role declarations |
+| `modules.json` | Canonical operational module registry |
+| `nav.json` | Navigation structure |
+| `quad.json` | Quadrant and ring mapping |
+| `index.json` | Structured index |
+| `index.md` | Human-readable navigation hub |
+| `index.html` | HTML entry point |
+| `health.json` | Health and status metadata |
+| `sitemap.xml` | Published URL discovery |
 
-All files in this suite point to `https://www.triadicframeworks.org/`. Check these fields for correctness before publishing:
+### Registry authority
 
-- `module.json` → `canonical_url`
-- `modules.json` → module entries `canonical_url`
-- `sitemap.xml` → all `<loc>` elements
-- `index.html` → `<link rel="canonical">` and Open Graph `og:url`
+The canonical pipeline remains defined by the six operational modules.
 
-Run a quick check from the repo root:
+Supporting capabilities should be represented explicitly without altering the meaning of pipeline order.
+
+A supporting module should not receive an invented pipeline step merely to make it discoverable.
+
+### Observe registration
+
+Observe should be represented in the suite's central records as a supporting capability.
+
+Recommended properties include:
+
+- Module identity.
+- Manifest path.
+- Documentation path.
+- Supporting-module classification.
+- Development status.
+- AACCC operating levels.
+- Proposed integration relationships.
+- Explicit non-enforcement boundary.
+
+The exact registry fields must conform to the relevant schema.
+
+This README establishes the intended relationship; it does not claim that every central registry has already been synchronized.
+
+---
+
+## 12. Setup and Verification
+
+The documentation surfaces are maintained primarily as Markdown and supporting metadata.
+
+No build step is required to read the Markdown source files.
+
+The HTML front door is maintained separately.
+
+### Canonical domain
+
+The declared canonical domain is:
+
+https://www.triadicframeworks.org/
+
+Before publishing, verify:
+
+- `module.json` canonical URL.
+- `modules.json` canonical URLs.
+- `sitemap.xml` location entries.
+- `index.html` canonical link.
+- Open Graph URL metadata.
+- Navigation references.
+- Internal documentation links.
+
+### Domain consistency check
+
+From the repository root:
 
 ```bash
 grep -r "triadicframeworks\.com" docs/openloop/
 ```
 
-Any matches are bugs — the live domain is `.org`.
+Unexpected `.com` references should be reviewed against the declared `.org` canonical domain.
+
+### Supporting-module checks
+
+When adding or refreshing a supporting module, verify:
+
+1. Its manifest exists.
+2. Its documentation path resolves.
+3. Its status is accurately represented.
+4. Its dependencies are documented.
+5. Its governance boundaries are explicit.
+6. Its registry entries match the applicable schema.
+7. Its navigation and discovery references are consistent.
+8. Its examples do not claim unimplemented capabilities.
+
+### Observation evidence
+
+When statistical examples are included, verify:
+
+- Input values.
+- Calculations.
+- Statistical assumptions.
+- Reproducibility.
+- Interpretation boundaries.
+- Falsification conditions.
 
 ---
 
-## Contribution guide
+## 13. Contribution Guide
 
-### Adding a new surface file
+OpenLoop distinguishes contributions to canonical pipeline modules from contributions to supporting capabilities.
 
-1. Create `docs/openloop/<ModuleName>.md` following the ten-section template in any existing surface file.
-2. Add the module to `modules.json` with its `dimension_vector`, `coherence_threshold`, `operator_affinity`, and `rings`.
-3. Add the module to `module.json` file list with its `role` and `analyzer_layer`.
-4. Add a nav entry to `nav.json` with `url` (no `.md` extension).
-5. Add a `<url>` block to `sitemap.xml`.
-6. Add the module to `quad.json` under the appropriate quadrant and ring map.
-7. Write a lineage note to `lineage/<ModuleName>/YYYY-MM-DD-001.md` and submit it for indexing via OpenData.
+### 13.1 Adding a canonical operational surface
 
-### Modifying a coherence floor
+Changes to the canonical pipeline require architectural review.
 
-A coherence floor change is a MAJOR version event.
+The established contribution sequence includes:
 
-1. Write a lineage note explaining the change and rationale before any file is modified.
-2. Update the floor in the surface `.md` §1 Identity table and §2 signature YAML.
-3. Update `modules.json` `coherence_threshold`.
-4. Update `quad.json` `coherence_spectrum`.
-5. Increment the MAJOR version in all affected files.
-6. Index the lineage note via OpenData.
+1. Create the module surface following the existing canonical template.
+2. Register its metadata in `modules.json`.
+3. Declare the relevant role in `module.json`.
+4. Update `nav.json`.
+5. Update `sitemap.xml`.
+6. Update `quad.json`.
+7. Document lineage and governance implications.
+8. Index the required lineage record through OpenData.
 
-### Modifying operator grammar
+Canonical module additions must not be treated as routine documentation changes.
 
-1. Update the operator table in the relevant surface `.md` §5.
-2. Update `operator_affinity` in `modules.json`.
-3. Update this README's operator table.
-4. Write a lineage note and index it.
+They may affect pipeline order, operator grammar, ring responsibilities, and coherence governance.
+
+### 13.2 Adding a supporting capability
+
+A supporting capability may be introduced without changing the six-stage pipeline.
+
+Recommended process:
+
+1. Create a dedicated directory.
+2. Establish a module manifest.
+3. Document purpose and boundaries.
+4. Identify relevant suite relationships.
+5. Declare maturity and implementation status.
+6. Add examples or exercises where appropriate.
+7. Update suite discovery records using schema-compatible fields.
+8. Preserve required governance and lineage evidence.
+
+Supporting capabilities should not receive canonical pipeline steps, operator authority, or numerical coherence floors without explicit architectural approval.
+
+### 13.3 Modifying a coherence floor
+
+A canonical coherence-floor change is a MAJOR version event under the existing suite policy.
+
+Required sequence:
+
+1. Write a lineage note documenting the proposed change.
+2. Update the affected module identity and signature declarations.
+3. Update `modules.json`.
+4. Update `quad.json`.
+5. Increment affected MAJOR versions.
+6. Index the lineage note through OpenData.
+
+This refresh does not modify any coherence floor.
+
+### 13.4 Modifying operator grammar
+
+Changes to canonical operator grammar require:
+
+1. Updating the affected module surface.
+2. Updating operator affinities in the registry.
+3. Updating this README.
+4. Documenting the change in lineage.
+5. Completing the applicable governance review.
+
+This refresh does not introduce new canonical operators.
+
+### 13.5 Updating educational examples
+
+Educational changes should preserve:
+
+- Accurate calculations.
+- Explicit assumptions.
+- Clear synthetic-data labeling.
+- Reproducibility.
+- Evidence limitations.
+- Appropriate separation of observation and judgment.
+
+Where an example is intended to demonstrate a supporting capability, it should not imply that the full suite integration has been implemented.
 
 ---
 
-## Removing old subfolders
+## 14. Legacy and Migration Governance
 
-If you need to remove superseded subfolders (e.g., old per-module directories that have been consolidated into surface `.md` files), run from the repo root:
+Historical structures should remain distinguishable from the current suite.
 
-```bash
-# Remove a specific subfolder
-git rm -r docs/openloop/<subfolder>/
-git commit -m "Remove superseded <subfolder> — consolidated into <Module>.md"
+### OpenWarden legacy
 
-# Remove the old openapi suite root if switching from docs/openapi/ to docs/openloop/
-git rm -r docs/openapi/
-git commit -m "Remove docs/openapi/ — superseded by docs/openloop/ (suite rename 2026-09-27)"
-```
+The previous OpenWarden root used a thirteen-module architecture.
 
-Stamp the old root as legacy before removing it — write a lineage note at `lineage/<module>/YYYY-MM-DD-legacy.md` with `event_type: legacy_stamp`.
+It was stamped as legacy on 2026-09-26.
+
+The six-module OpenLoop pipeline remains the canonical operational architecture described here.
+
+### Superseded directories
+
+Older directories should not be removed solely because a consolidated Markdown surface exists.
+
+Before removal:
+
+1. Confirm that the directory is genuinely superseded.
+2. Identify active references.
+3. Preserve required historical evidence.
+4. Record the migration or removal rationale.
+5. Update navigation and registry references.
+6. Complete the applicable lineage process.
+
+Where removal is justified, use normal version-controlled repository operations.
+
+### Legacy principle
+
+> Preserve historical meaning before changing structural representation.
+
+A directory's age does not establish that it is obsolete.
 
 ---
 
-## Legacy note
+## 15. Framework Context
 
-The prior OpenWarden root (thirteen-module architecture) was stamped `legacy: true` on 2026-09-26. Redirect notice is active at the old URL. All new operations use the six-module `openloop` suite.
+OpenLoop belongs to the broader TriadicFrameworks ecosystem.
+
+Relevant conceptual relationships include:
+
+- Resonance-Time Theory (RTT).
+- Framework Field Theory (FFT).
+- Triadic Framework Theory (TFT).
+- AACCC.
+- Bounded drift.
+- Structural coherence.
+- Evidence lineage.
+
+These relationships provide conceptual context.
+
+They do not imply that the framework's proposed scientific or structural claims have been empirically validated.
+
+### Observe context
+
+Observe declares:
+
+`rtt=1 | coherence=declared | drift=bounded | paradox=structural`
+
+Its AACCC approach is intended to support observation, evidence evaluation, and continuity.
+
+### Framework references
+
+- [Resonance-Time Theory](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html)
+- [TriadicFrameworks Spine](https://www.triadicframeworks.org/spine/)
+- [OpenLoop Suite](https://www.triadicframeworks.org/docs/openloop/)
+
+---
+
+## 16. Refresh Scope and Versioning
+
+### Version 1.1.0
+
+This proposed documentation refresh:
+
+- Preserves the six canonical operational modules.
+- Preserves the five-step operational loop.
+- Preserves the Trust, Motion, and Meaning rings.
+- Preserves existing operator grammar.
+- Preserves declared coherence floors.
+- Introduces Observe as a documented supporting capability.
+- Clarifies supporting-module responsibilities.
+- Updates the repository structure overview.
+- Expands contribution guidance.
+- Establishes expectations for subsequent registry synchronization.
+
+### Unchanged architectural commitments
+
+No change is proposed to:
+
+- Canonical pipeline order.
+- Risk-tier definitions.
+- Operator semantics.
+- Coherence-floor values.
+- OpenData terminal responsibility.
+- Existing lineage governance.
+
+### Pending synchronization
+
+The following central records should be reviewed after this README refresh:
+
+1. `module.json`
+2. `modules.json`
+3. `nav.json`
+4. `index.md`
+5. `index.json`
+6. `quad.json`
+7. `sitemap.xml`
+8. `index.html`
+9. `health.json`
+
+These are synchronization targets, not declarations that changes have already been implemented.
+
+---
+
+## 17. Foundational Principle
+
+OpenLoop provides a structured operational path.
+
+Its supporting capabilities strengthen the evidence available to that path.
+
+Observe contributes a particularly important distinction:
+
+A system may satisfy its existing rules while its operating conditions continue to change.
+
+Recognizing those changes does not automatically justify intervention.
+
+It creates an opportunity for better-informed review.
+
+The suite should therefore preserve the relationship between:
+
+- What was observed.
+- What was measured.
+- What was interpreted.
+- What was authorized.
+- What was executed.
+- What evidence was preserved.
+- What later observations revealed.
+
+> **Observe conditions.**
+>
+> **Evaluate evidence.**
+>
+> **Preserve governance.**
+>
+> **Execute responsibly.**
+>
+> **Maintain lineage.**
+
+The OpenLoop architecture remains operationally structured while allowing supporting capabilities to evolve.
+
+**Observation strengthens action without replacing accountability.**
 
 ---
 
 ## License
 
-Open educational use permitted. See `https://www.triadicframeworks.org/` for full terms.
+Open educational use permitted.
+
+See the [TriadicFrameworks website](https://www.triadicframeworks.org/) for applicable terms.
 
 ---
 
-*TriadicFrameworks · Open Loop Suite · README · v1.0.0 · Nawder Loswin · 2026*
+*TriadicFrameworks · OpenLoop Suite · README · v1.1.0*  
+*Author: Nawder Loswin · December 2026*
