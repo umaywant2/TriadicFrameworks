@@ -1,10 +1,10 @@
-<img width="1194" height="672" alt="TFT OpenGPU Stack Module_" src="https://github.com/user-attachments/assets/44c63e91-ec99-497f-9011-d3ae026a7cc7" />
-
-###### 📄 TFT.OpenGPU.Stack.Module  
+<img width="1024" height="682" alt="openloop_GPU_README_" src="https://github.com/user-attachments/assets/bfae8904-8474-4f7c-a8ea-2ae51802fa62" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/TFT.OpenGPU.Stack.Module/module.json) — Agentic module schema role assignments
 - [`module_graph.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/TFT.OpenGPU.Stack.Module/module_graph.json) — Agentic module schema role assignments
 - [`primitive_registry.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/TFT.OpenGPU.Stack.Module/primitive_registry.json) — Agentic module schema role assignments
+
+###### 📄 TFT.OpenGPU.Stack.Module  
 
 **TriadicFrameworks Canon Module**  
 **RTT:** 1  
