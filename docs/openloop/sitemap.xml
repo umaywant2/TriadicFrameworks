@@ -2,20 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:ai="https://www.triadicframeworks.org/schemas/ai-sitemap/1.0">
 
-  <!-- TriadicFrameworks Open Loop Suite Sitemap -->
-  <!-- Suite root: /docs/openloop/ -->
-  <!-- Generated: 2026-09-27T22:38:00-04:00 -->
+  <!-- TriadicFrameworks OpenLoop Suite Sitemap -->
+  <!-- Suite version: 1.1.0 -->
+  <!-- Proposed refresh: 2026-12-11 -->
   <!-- Author: Nawder Loswin -->
+  <!-- Canonical pipeline: six modules -->
+  <!-- Supporting capability: Observe -->
+  <!-- IMPORTANT: Verify new published routes before deployment. -->
+
+  <!-- ======================================== -->
+  <!-- SUITE ROOT                               -->
+  <!-- ======================================== -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <ai:module>openloop</ai:module>
     <ai:role>index</ai:role>
-    <ai:description>Open Loop suite root. Navigation hub for all Open* surface modules. Five-step loop on first screen.</ai:description>
+    <ai:description>OpenLoop Suite navigation hub. Six canonical operational modules, five-step loop, three rings, and supporting observation capabilities.</ai:description>
   </url>
+
+  <!-- ======================================== -->
+  <!-- CANONICAL OPERATIONAL PIPELINE           -->
+  <!-- ======================================== -->
+
+  <!-- Step 1: OpenIAM -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/IAM</loc>
@@ -27,9 +40,11 @@
     <ai:ring>Trust</ai:ring>
     <ai:regime>governance</ai:regime>
     <ai:pipeline_step>1</ai:pipeline_step>
-    <ai:description>OpenIAM surface: identity, access chain, principal registry, operators, open loop, three rings, worked example.</ai:description>
-    <ai:note>Suite Trust-ring anchor. Highest coherence floor (0.85, declared).</ai:note>
+    <ai:description>OpenIAM: identity verification, access management, principal registry, and Trust-ring governance.</ai:description>
+    <ai:note>Canonical Trust anchor. Declared coherence floor: 0.85.</ai:note>
   </url>
+
+  <!-- Step 2: OpenRisk -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/Risk</loc>
@@ -41,8 +56,10 @@
     <ai:ring>Trust</ai:ring>
     <ai:regime>classification</ai:regime>
     <ai:pipeline_step>2</ai:pipeline_step>
-    <ai:description>OpenRisk surface: risk tiers T0–T3, severity formula, gate protocol, operators, open loop.</ai:description>
+    <ai:description>OpenRisk: risk classification, T0-T3 tiers, gating, escalation, and bounded-drift governance.</ai:description>
   </url>
+
+  <!-- Step 3: OpenGeo -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/Geo</loc>
@@ -54,8 +71,10 @@
     <ai:ring>Motion</ai:ring>
     <ai:regime>grounding</ai:regime>
     <ai:pipeline_step>3</ai:pipeline_step>
-    <ai:description>OpenGeo surface: geospatial and temporal grounding, coordinate anchors, location scope levels, operators.</ai:description>
+    <ai:description>OpenGeo: spatial and temporal grounding, coordinate anchors, and location transformations.</ai:description>
   </url>
+
+  <!-- Step 4: OpenLLM -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/LLM</loc>
@@ -67,8 +86,10 @@
     <ai:ring>Motion</ai:ring>
     <ai:regime>generative</ai:regime>
     <ai:pipeline_step>4</ai:pipeline_step>
-    <ai:description>OpenLLM surface: signature, operators, open loop, three rings, drift-event JSON, worked example (LLM→IAM ALIGN).</ai:description>
+    <ai:description>OpenLLM: semantic normalization, language-model infrastructure, coherence, and cross-domain alignment.</ai:description>
   </url>
+
+  <!-- Step 5: OpenGPU -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/GPU</loc>
@@ -80,8 +101,10 @@
     <ai:ring>Motion</ai:ring>
     <ai:regime>execution</ai:regime>
     <ai:pipeline_step>5</ai:pipeline_step>
-    <ai:description>OpenGPU surface: parallel execution substrate, execution modes, throughput regimes, SCHEDULE/FLUSH operators.</ai:description>
+    <ai:description>OpenGPU: parallel execution, workload scheduling, partitioning, and computational throughput.</ai:description>
   </url>
+
+  <!-- Step 6: OpenData -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/Data</loc>
@@ -93,55 +116,176 @@
     <ai:ring>Meaning</ai:ring>
     <ai:regime>registry</ai:regime>
     <ai:pipeline_step>6</ai:pipeline_step>
-    <ai:description>OpenData surface: lineage registry, schema registry, lineage note schema, INDEX operator. Terminal step of every open loop.</ai:description>
-    <ai:note>Loop is not closed until OpenData indexes the lineage note.</ai:note>
+    <ai:description>OpenData: evidence indexing, schema validation, lineage registry, and canonical loop closure.</ai:description>
+    <ai:note>Terminal operational module. Loop closure requires indexed lineage.</ai:note>
   </url>
 
-  <!-- Config and reference files -->
+  <!-- ======================================== -->
+  <!-- SUPPORTING CAPABILITY: OBSERVE           -->
+  <!-- Proposed published routes.              -->
+  <!-- Verify before sitemap deployment.       -->
+  <!-- ======================================== -->
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/README.md</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>reference</ai:role>
+    <ai:classification>supporting-capability</ai:classification>
+    <ai:regime>bounded-observation</ai:regime>
+    <ai:status>development</ai:status>
+    <ai:description>Observe: historical baselines, behavioral drift, functional continuity, inspectable evidence, and graduated AACCC review.</ai:description>
+    <ai:note>Supporting capability. Not a seventh canonical pipeline stage.</ai:note>
+  </url>
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/module.json</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>manifest</ai:role>
+    <ai:classification>supporting-capability</ai:classification>
+    <ai:description>Observe manifest defining AACCC operating levels, observation capabilities, governance boundaries, and planned suite integration.</ai:description>
+  </url>
+
+  <!-- Observe Minimal Example -->
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/examples/minimal-account-review.md</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>example</ai:role>
+    <ai:classification>educational-reference</ai:classification>
+    <ai:operating_level>AACCC</ai:operating_level>
+    <ai:description>Synthetic account-review example comparing static thresholds with baseline-relative behavioral drift and functional continuity.</ai:description>
+    <ai:note>Educational synthetic data. No live monitoring or enforcement.</ai:note>
+  </url>
+
+  <!-- Observe Exercise 01 -->
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/exercises/01-baseline-and-drift.md</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>exercise</ai:role>
+    <ai:sequence>1</ai:sequence>
+    <ai:operating_level>AA</ai:operating_level>
+    <ai:description>Student exercise introducing historical baselines, behavioral drift, Awareness, and Alignment.</ai:description>
+  </url>
+
+  <!-- Observe Exercise 02 -->
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/exercises/02-statistical-detection.md</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>exercise</ai:role>
+    <ai:sequence>2</ai:sequence>
+    <ai:operating_level>AACC</ai:operating_level>
+    <ai:description>Student exercise applying statistical drift detection, uncertainty evaluation, Coherence, and Clarity.</ai:description>
+  </url>
+
+  <!-- Observe Exercise 03 -->
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/exercises/03-aaccc-review-trace.md</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>exercise</ai:role>
+    <ai:sequence>3</ai:sequence>
+    <ai:operating_level>AACCC</ai:operating_level>
+    <ai:description>Student exercise completing AACCC through longitudinal observation, falsification, review, and evidence lineage.</ai:description>
+  </url>
+
+  <!-- Observe Observation Template -->
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/Observe/templates/observation-log.md</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <ai:module>openloop-observe</ai:module>
+    <ai:role>template</ai:role>
+    <ai:classification>educational-reference</ai:classification>
+    <ai:operating_levels>AA,AAC,AACC,AACCC</ai:operating_levels>
+    <ai:description>Graduated observation-log template supporting baseline comparison, functional continuity, evidence evaluation, and longitudinal review.</ai:description>
+  </url>
+
+  <!-- ======================================== -->
+  <!-- SUITE REGISTRIES AND REFERENCES          -->
+  <!-- ======================================== -->
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/module.json</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <ai:role>manifest</ai:role>
-    <ai:description>Per-module manifest. Lists all files, roles, and analyzer layers for the Open Loop suite.</ai:description>
+    <ai:description>OpenLoop suite manifest defining canonical architecture, file roles, and supporting capabilities.</ai:description>
   </url>
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/modules.json</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <ai:role>reference</ai:role>
-    <ai:description>Cross-suite registry. All Open* modules with dimension vectors, coherence thresholds, operator affinities.</ai:description>
-  </url>
-
-  <url>
-    <loc>https://www.triadicframeworks.org/docs/openloop/quad.json</loc>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-    <ai:role>reference</ai:role>
-    <ai:description>Four-quadrant view of the suite mapped by primary ring and regime.</ai:description>
+    <ai:description>Registry of six canonical operational modules and separately declared supporting capabilities.</ai:description>
   </url>
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/nav.json</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <ai:role>reference</ai:role>
-    <ai:description>Suite navigation structure. Used by site nav, AI agents, and sitemap generators.</ai:description>
+    <ai:description>Navigation registry for canonical modules, supporting capabilities, and educational resources.</ai:description>
+  </url>
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/quad.json</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <ai:role>reference</ai:role>
+    <ai:description>Four-quadrant structural map preserving canonical assignments and documenting cross-cutting supporting capabilities.</ai:description>
+  </url>
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/index.json</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <ai:role>reference</ai:role>
+    <ai:description>Machine-readable discovery index for canonical modules, supporting capabilities, and suite resources.</ai:description>
+  </url>
+
+  <url>
+    <loc>https://www.triadicframeworks.org/docs/openloop/health.json</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <ai:role>reference</ai:role>
+    <ai:description>Suite health and status metadata.</ai:description>
   </url>
 
   <url>
     <loc>https://www.triadicframeworks.org/docs/openloop/README.md</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
     <ai:role>reference</ai:role>
-    <ai:description>Developer-facing README. Contribution guide, operator grammar reference, setup, subfolder removal commands.</ai:description>
+    <ai:description>OpenLoop architecture, canonical pipeline, Observe integration, operator grammar, governance, and contribution guidance.</ai:description>
   </url>
 
 </urlset>
