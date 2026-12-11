@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_GPU_t_Execution_" src="https://github.com/user-attachments/assets/fd46f8e5-2275-4a02-91f4-1fbe6995c585" />
+<img width="1024" height="682" alt="openloop_GPU_t_Execution_" src="https://github.com/user-attachments/assets/e1d3e78f-0c65-4a16-8baf-82dac1b5c41e" />
 
 # t_Execution — TFT.OpenGPU.Stack.Module
 **Resonance-Time Theory Execution Document**  
