@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="TFT_OpenGPU_module_image" src="https://github.com/user-attachments/assets/2eb0a3b4-55be-41f4-839c-58114befcdb1" />
+<img width="1024" height="682" alt="openloop_GPU_t_Capture_" src="https://github.com/user-attachments/assets/013e0c99-4661-4975-875d-9e86faec8b9a" />
 
 # t_Capture — TFT.OpenGPU.Stack.Module
 **Resonance-Time Theory Capture Document**  
