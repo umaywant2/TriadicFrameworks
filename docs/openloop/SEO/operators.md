@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_SEO_operators_" src="https://github.com/user-attachments/assets/6555e0df-f811-4214-90ad-70f514435b6e" />
+<img width="1024" height="682" alt="openloop_SEO_operators_" src="https://github.com/user-attachments/assets/02668388-cb10-4350-aaae-1f59bb243424" />
 
 # **operators.md — OpenSEO**  
 **TriadicFrameworks Canon — Operator Grammar Specification**  
