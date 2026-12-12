@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Observe_templates_observation_log_" src="https://github.com/user-attachments/assets/717a2fcd-6cff-4226-b3e9-a070e0f9a64d" />
+
 # Observe: Observation Log Template
 ## AACCC Behavioral Observation, Evidence & Continuity Record
 
