@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_Risk_canonical_metadata_" src="https://github.com/user-attachments/assets/bd26b350-613c-43e9-b145-17c3fde6a062" />
+<img width="1024" height="682" alt="openloop_Risk_canonical_metadata_" src="https://github.com/user-attachments/assets/34b0ff68-e442-4ffb-9d69-b41980bceaec" />
 
 # ⚠️ **OpenRisk — canonical_metadata.md**  
 **OpenWarden Suite — Risk Analysis Substrate**  
