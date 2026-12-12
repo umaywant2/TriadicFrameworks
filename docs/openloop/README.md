@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_README__" src="https://github.com/user-attachments/assets/373bb70e-8a86-438b-922c-a310f011bd5a" />
+<img width="1024" height="682" alt="openloop_README__" src="https://github.com/user-attachments/assets/be34a4c9-45d9-4daf-9e2b-667255ee3671" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/openloop/module.json) — Agentic module schema role assignments
 
