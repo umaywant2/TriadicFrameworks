@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_SEO_canonical_metadata_" src="https://github.com/user-attachments/assets/2e80b6f5-211a-472c-89b5-a6eb7a36aaa9" />
+<img width="1024" height="682" alt="openloop_SEO_canonical_metadata_" src="https://github.com/user-attachments/assets/e383329b-5a62-4b31-befb-9e5cdba15605" />
 
 # **canonical_metadata.md — OpenSEO**  
 **TriadicFrameworks Canon — Metadata Specification**  
