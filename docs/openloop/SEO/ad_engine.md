@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_SEO_ad_engine_" src="https://github.com/user-attachments/assets/17cebda7-0a43-46bb-a462-678633e7a2ef" />
+<img width="1024" height="682" alt="openloop_SEO_ad_engine_" src="https://github.com/user-attachments/assets/fccfdac5-6ed5-4b6c-8ee2-bb18a1aec8dd" />
 
 # **ad_engine.md — OpenSEO**  
 **TriadicFrameworks Canon — Contextual Ad Engine Specification**  
