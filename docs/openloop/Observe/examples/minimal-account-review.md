@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Observe_examples_minimal_account_review_" src="https://github.com/user-attachments/assets/4e8e3323-dda2-47ce-a588-0f68ff9b2f11" />
+
 # Detecting Adaptive Accounts
 ## A Minimal AACCC Account-Review Example
 
