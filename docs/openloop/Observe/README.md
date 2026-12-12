@@ -1,3 +1,7 @@
+<img width="1024" height="682" alt="openloop_Observe_README_" src="https://github.com/user-attachments/assets/6e956e7f-1f12-4e1c-862f-6ac6566920f4" />
+
+- [`module.json`](module.json) — Agentic module schema role assignments
+
 # Observe
 ## Observation, Behavioral Drift & AACCC Evidence
 
