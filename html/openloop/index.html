@@ -907,18 +907,12 @@ const DOC_MAP = {
   VITALS_README: 'Vitals/README.html'
 };
 
-const LANDING_HTML =
-  document.getElementById('content').innerHTML;
-
 function loadFromHash() {
-  const key = window.location.hash
-    .replace('#', '');
-
+  const key = window.location.hash.replace('#', '');
   if (DOC_MAP[key]) {
     loadDoc(DOC_MAP[key]);
   } else {
-    document.getElementById('content').innerHTML =
-      LANDING_HTML;
+    loadDoc('README.html');
   }
 }
       
