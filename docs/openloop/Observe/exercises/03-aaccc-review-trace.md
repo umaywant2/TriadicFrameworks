@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Observe_exercises_03_aaccc_review_trace_" src="https://github.com/user-attachments/assets/30caab1b-ec0f-44b7-9acd-079f397763f3" />
+
 # Exercise 03: AACCC Review Trace
 ## From Behavioral Evidence to Responsible System Continuity
 
