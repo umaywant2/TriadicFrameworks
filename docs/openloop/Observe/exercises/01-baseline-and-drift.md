@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Observe_exercises_01_baseline_and_drift_" src="https://github.com/user-attachments/assets/a9339c1b-619f-47a3-89ab-2fcb13476098" />
+
 # Exercise 01: Baseline and Drift
 ## Learning to Observe Change Before Classifying It
 
