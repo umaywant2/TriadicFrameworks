@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_SoN_o_Capture_" src="https://github.com/user-attachments/assets/3d2f648f-12a1-4e93-a6b7-603fe793b858" />
+<img width="1024" height="682" alt="openloop_SoN_o_Capture_" src="https://github.com/user-attachments/assets/31a95678-c9a1-4abe-ac04-2cff12722d20" />
 
 # **o_Capture.md — OpenSoN Capture Operator**  
 **Module:** OpenSoN  
