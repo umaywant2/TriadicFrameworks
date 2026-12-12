@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_IAM_architecture_" src="https://github.com/user-attachments/assets/a8327cf1-3d3c-48db-90bf-0e9c4609ad2f" />
+<img width="1024" height="682" alt="openloop_IAM_architecture_" src="https://github.com/user-attachments/assets/1118e55a-5eb9-4e7a-a17a-c6d5986f1338" />
 
 # 🛡️ **OpenIAM — architecture.md**  
 **OpenWarden Suite — Identity & Access Substrate**  
