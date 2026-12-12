@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_SEO_m_Source_" src="https://github.com/user-attachments/assets/c668c451-6da8-4a54-9368-6a120df57a8b" />
+<img width="1024" height="682" alt="openloop_SEO_m_Source_" src="https://github.com/user-attachments/assets/93af8f24-40b1-44b5-a7ce-812376d393c9" />
 
 # **m_Source.md — OpenSEO**  
 **TriadicFrameworks Canon — Source Capture File**  
