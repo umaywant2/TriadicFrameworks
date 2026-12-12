@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="OpenRisk_" src="https://github.com/user-attachments/assets/c302e51f-45cc-4371-9a1c-bb5750544800" />
+<img width="1024" height="682" alt="openloop_Risk_README_" src="https://github.com/user-attachments/assets/ee16ede3-b03e-4e78-83e5-e68a3584903e" />
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenRisk/module.json) — Agentic module schema role assignments
 
