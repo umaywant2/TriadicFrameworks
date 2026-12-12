@@ -69,3 +69,4 @@ Clarity
 Continuity
     ↓
 Independent Application
+```
