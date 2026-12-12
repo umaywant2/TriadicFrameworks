@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_IAM_canonical_metadata_" src="https://github.com/user-attachments/assets/81d3dbe3-0d47-401c-8a08-15745e8e4feb" />
+<img width="1024" height="682" alt="openloop_IAM_canonical_metadata_" src="https://github.com/user-attachments/assets/946ad8f8-1584-41fb-b3de-87fb9efbe39b" />
 
 # 🛡️ **OpenIAM — canonical_metadata.md**  
 **OpenWarden Suite — Identity & Access Substrate**  
