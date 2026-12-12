@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_IAM_operators_" src="https://github.com/user-attachments/assets/cf41a9bb-3ed6-4e10-a99a-db5763fb41d9" />
+<img width="1024" height="682" alt="openloop_IAM_operators_" src="https://github.com/user-attachments/assets/6e6cf631-0655-4241-bc38-03ec53cab86a" />
 
 # 🛡️ **OpenIAM — operators.md**  
 **OpenWarden Suite — Identity & Access Substrate**  
