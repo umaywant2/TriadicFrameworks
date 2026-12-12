@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="openloop_Observe_exercises_02_statistical_detection_" src="https://github.com/user-attachments/assets/0029065a-8ae9-4b59-93f8-ef0dbb24acc4" />
+
 # Exercise 02: Statistical Detection
 ## Measuring Behavioral Drift, Testing Evidence, and Establishing Clarity
 
