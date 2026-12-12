@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_SoN_architecture_" src="https://github.com/user-attachments/assets/3c0984d7-da65-4ca5-b0d2-62a8bc2eaf98" />
+<img width="1024" height="682" alt="openloop_SoN_architecture_" src="https://github.com/user-attachments/assets/88d5c110-15da-4cf5-adc9-3d03cf64436e" />
 
 # **OpenSoN Architecture — Narrative Substrate Design**
 
