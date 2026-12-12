@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_GPU_t_Substrate_" src="https://github.com/user-attachments/assets/6466fd57-6c8c-4841-b621-9374d7dfdeec" />
+<img width="1024" height="682" alt="openloop_GPU_t_Substrate_" src="https://github.com/user-attachments/assets/74cfb007-3279-47f6-9989-18aa323bc81a" />
 
 # t_Substrate — TFT.OpenGPU.Stack.Module
 **Resonance-Time Theory Substrate Document**  
