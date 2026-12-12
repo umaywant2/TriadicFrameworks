@@ -2,7 +2,7 @@
 
 - [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/openloop/module.json) — Agentic module schema role assignments
 
-# TriadicFrameworks · OpenLoop Suite
+# TriadicFrameworks · OpenLoop Suite 
 
 **Path:** `docs/openloop/`  
 **Version:** 1.1.0  
