@@ -1,4 +1,4 @@
-<img width="1024" height="682" alt="openloop_LLM_governance_" src="https://github.com/user-attachments/assets/5c76b386-8bad-4a73-bab1-ac22f3500bb5" />
+<img width="1024" height="682" alt="openloop_LLM_governance_" src="https://github.com/user-attachments/assets/51c6796b-89e7-460d-9807-ec1f18f236b7" />
 
 # 🤖 **OpenLLM — governance.md**  
 **OpenWarden Suite — Large Language Model Substrate**  
