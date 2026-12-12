@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="openloop_README__" src="https://github.com/user-attachments/assets/be34a4c9-45d9-4daf-9e2b-667255ee3671" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/openloop/module.json) — Agentic module schema role assignments
+- [`module.json`](openloop/module.json) — Agentic module schema role assignments
 
 # TriadicFrameworks · OpenLoop Suite 
 
@@ -8,7 +8,7 @@
 **Version:** 1.1.0  
 **Author:** Nawder Loswin  
 **Last reviewed:** 2026-12-11  
-**Canonical URL:** https://www.triadicframeworks.org/docs/openloop/  
+**Canonical URL:** https://www.triadicframeworks.org/openloop/  
 **Status:** Active · Suite Integration Refresh
 
 ---
@@ -820,7 +820,7 @@ Its AACCC approach is intended to support observation, evidence evaluation, and 
 
 - [Resonance-Time Theory](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html)
 - [TriadicFrameworks Spine](https://www.triadicframeworks.org/spine/)
-- [OpenLoop Suite](https://www.triadicframeworks.org/docs/openloop/)
+- [OpenLoop Suite](https://www.triadicframeworks.org/openloop/)
 
 ---
 
