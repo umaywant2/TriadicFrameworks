@@ -301,16 +301,6 @@ OpenLoop maintains structured records describing its architecture, navigation, a
 | `health.json` | Suite health and status metadata |
 | `sitemap.xml` | Published resource discovery |
 
-### Registry Links
-
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-- *A potentially unsafe link has been removed*
-
 ### Registry Consistency
 
 The central records should preserve the distinction between:
