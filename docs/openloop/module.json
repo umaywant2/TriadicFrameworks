@@ -9,7 +9,7 @@
   "author": "Nawder Loswin",
   "publication_date": "2025",
   "last_reviewed": "2026-12-11",
-  "canonical_url": "https://www.triadicframeworks.org/docs/openloop/",
+  "canonical_url": "https://www.triadicframeworks.org/openloop/",
 
   "architecture": {
     "type": "ring-structured-operational-suite",
