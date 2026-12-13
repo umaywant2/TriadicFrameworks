@@ -13,95 +13,105 @@
   "canonical_text": "https://www.archives.gov/founding-docs/constitution-transcript",
   "structural_map": {
     "primary_regimes": [
-      {
-        "id": "article-i",
-        "name": "Legislative Power",
-        "description": "Congress — enumerated powers, bicameral structure, necessary and proper clause as bounded extension operator."
-      },
-      {
-        "id": "article-ii",
-        "name": "Executive Power",
-        "description": "President — execution, commander-in-chief, appointments, veto as check."
-      },
-      {
-        "id": "article-iii",
-        "name": "Judicial Power",
-        "description": "Supreme Court and inferior courts — cases and controversies, judicial review as correct/capture operator."
-      },
-      {
-        "id": "article-iv",
-        "name": "Federalism & Full Faith",
-        "description": "State relations, privileges and immunities, republican form of government."
-      },
-      {
-        "id": "article-v",
-        "name": "Amendment Process",
-        "description": "Lineage mechanism — proposal and ratification as extend/correct operators with high coherence threshold."
-      },
-      {
-        "id": "article-vi",
-        "name": "Supremacy & Oath",
-        "description": "Constitution as supreme law; continuity of obligation."
-      },
-      {
-        "id": "article-vii",
-        "name": "Ratification",
-        "description": "Original continuity event establishing the substrate."
-      }
+      {"id": "article-i", "name": "Legislative Power", "description": "Congress — enumerated powers, bicameral structure, necessary and proper clause as bounded extension operator."},
+      {"id": "article-ii", "name": "Executive Power", "description": "President — execution, commander-in-chief, appointments, veto as check."},
+      {"id": "article-iii", "name": "Judicial Power", "description": "Supreme Court and inferior courts — cases and controversies, judicial review as correct/capture operator."},
+      {"id": "article-iv", "name": "Federalism & Full Faith", "description": "State relations, privileges and immunities, republican form of government."},
+      {"id": "article-v", "name": "Amendment Process", "description": "Lineage mechanism — proposal and ratification as extend/correct operators with high coherence threshold."},
+      {"id": "article-vi", "name": "Supremacy & Oath", "description": "Constitution as supreme law; continuity of obligation."},
+      {"id": "article-vii", "name": "Ratification", "description": "Original continuity event establishing the substrate."}
     ],
     "boundary_regimes": [
-      {
-        "id": "bill-of-rights",
-        "name": "Bill of Rights (Amendments 1–10)",
-        "description": "Primary individual boundary constraints on governmental power."
-      },
-      {
-        "id": "reconstruction-amendments",
-        "name": "Reconstruction Amendments (13–15)",
-        "description": "Expansion of citizenship, due process, and equal protection as coherence recalibration."
-      }
+      {"id": "bill-of-rights", "name": "Bill of Rights (Amendments 1–10)", "description": "Primary individual boundary constraints on governmental power."},
+      {"id": "reconstruction-amendments", "name": "Reconstruction Amendments (13–15)", "description": "Expansion of citizenship, due process, and equal protection as coherence recalibration."}
     ]
   },
   "operator_grammar": {
-    "extend": {
-      "description": "Add detail or new provision without altering core identity (legislation within enumerated powers; proposed amendments).",
-      "constitutional_map": ["Article I §8", "Article V"]
-    },
-    "condense": {
-      "description": "Simplify or consolidate while preserving meaning (statutory interpretation, structural reduction).",
-      "constitutional_map": ["Judicial construction"]
-    },
-    "refactor": {
-      "description": "Reorganize for clarity or stability without changing declared identity (structural interpretation).",
-      "constitutional_map": ["Separation of powers doctrine"]
-    },
-    "capture": {
-      "description": "Record events, precedents, or lineage (judicial opinions, amendment history).",
-      "constitutional_map": ["Article III", "Amendment history"]
-    },
-    "annotate": {
-      "description": "Add governance-safe notes or declarations (preambles, findings, concurrences).",
-      "constitutional_map": ["Preamble", "Legislative findings"]
-    },
-    "correct": {
-      "description": "Repair misalignment or drift (judicial review, amendment, impeachment).",
-      "constitutional_map": ["Judicial review", "Article V", "Impeachment"]
-    }
+    "extend": {"description": "Add detail or new provision without altering core identity (legislation within enumerated powers; proposed amendments).", "constitutional_map": ["Article I §8", "Article V"]},
+    "condense": {"description": "Simplify or consolidate while preserving meaning (statutory interpretation, structural reduction).", "constitutional_map": ["Judicial construction"]},
+    "refactor": {"description": "Reorganize for clarity or stability without changing declared identity (structural interpretation).", "constitutional_map": ["Separation of powers doctrine"]},
+    "capture": {"description": "Record events, precedents, or lineage (judicial opinions, amendment history).", "constitutional_map": ["Article III", "Amendment history"]},
+    "annotate": {"description": "Add governance-safe notes or declarations (preambles, findings, concurrences).", "constitutional_map": ["Preamble", "Legislative findings"]},
+    "correct": {"description": "Repair misalignment or drift (judicial review, amendment, impeachment).", "constitutional_map": ["Judicial review", "Article V", "Impeachment"]}
   },
-  "drift_types": [
-    "power_drift",
-    "boundary_drift",
-    "lineage_drift",
-    "coherence_drift",
-    "metadata_drift"
-  ],
-  "drift_responses": [
-    "flag",
-    "suppress",
-    "correct",
-    "recalibrate",
-    "update_lineage"
-  ],
+  "drift_types": ["power_drift", "boundary_drift", "lineage_drift", "coherence_drift", "metadata_drift"],
+  "drift_responses": ["flag", "suppress", "correct", "recalibrate", "update_lineage"],
+  "lineage": {
+    "original_continuity": {
+      "event": "Ratification",
+      "period": "1787–1788",
+      "description": "Original continuity event establishing the constitutional substrate (Article VII).",
+      "ratification_details": {"method": "state conventions", "proposal": "Philadelphia Convention", "threshold": "9 of 13 states", "notes": "Article VII requirement"}
+    },
+    "amendment_lineage": [
+      {"number": 1, "year": 1791, "title": "Freedom of Religion, Speech, Press, Assembly, Petition", "type": "boundary", "description": "Primary expressive and religious boundary constraints.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["establishment clause", "free exercise clause", "freedom of speech", "freedom of the press", "right to assemble and petition"]},
+      {"number": 2, "year": 1791, "title": "Right to Keep and Bear Arms", "type": "boundary", "description": "Militia and individual arms boundary.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["well regulated militia", "right of the people to keep and bear arms"]},
+      {"number": 3, "year": 1791, "title": "Quartering of Soldiers", "type": "boundary", "description": "Privacy boundary against peacetime quartering.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["no quartering in peacetime without consent", "wartime quartering only as prescribed by law"]},
+      {"number": 4, "year": 1791, "title": "Search and Seizure", "type": "boundary", "description": "Warrant and probable cause boundary.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["unreasonable searches and seizures", "warrants upon probable cause", "particular description of place and persons or things"]},
+      {"number": 5, "year": 1791, "title": "Due Process, Self-Incrimination, Double Jeopardy, Takings", "type": "boundary", "description": "Criminal and property process boundaries.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["grand jury", "double jeopardy", "self-incrimination", "due process of law", "just compensation for takings"]},
+      {"number": 6, "year": 1791, "title": "Speedy and Public Trial, Counsel", "type": "boundary", "description": "Criminal procedure boundaries.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["speedy and public trial", "impartial jury", "confrontation of witnesses", "compulsory process", "assistance of counsel"]},
+      {"number": 7, "year": 1791, "title": "Jury Trial in Civil Cases", "type": "boundary", "description": "Civil jury boundary.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["trial by jury in suits at common law", "facts tried by jury reexamined only according to common law rules"]},
+      {"number": 8, "year": 1791, "title": "Cruel and Unusual Punishment, Excessive Bail", "type": "boundary", "description": "Punishment and bail boundaries.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["excessive bail", "excessive fines", "cruel and unusual punishments"]},
+      {"number": 9, "year": 1791, "title": "Unenumerated Rights", "type": "boundary", "description": "Reservation of rights not enumerated.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["enumeration of certain rights shall not be construed to deny or disparage others retained by the people"]},
+      {"number": 10, "year": 1791, "title": "Powers Reserved to States or People", "type": "boundary", "description": "Federalism boundary — residual powers.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Part of the Bill of Rights package"}, "key_clauses": ["powers not delegated to the United States nor prohibited to the States are reserved to the States or to the people"]},
+      {"number": 11, "year": 1795, "title": "Suits Against States", "type": "structural", "description": "Sovereign immunity clarification.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["judicial power shall not extend to suits against a State by citizens of another State or foreign state"]},
+      {"number": 12, "year": 1804, "title": "Election of President and Vice President", "type": "structural", "description": "Electoral process refinement.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["separate ballots for President and Vice President", "contingent election procedures"]},
+      {"number": 13, "year": 1865, "title": "Abolition of Slavery", "type": "coherence", "description": "Reconstruction — prohibition of involuntary servitude.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Reconstruction amendment"}, "key_clauses": ["neither slavery nor involuntary servitude shall exist", "except as punishment for crime"]},
+      {"number": 14, "year": 1868, "title": "Citizenship, Due Process, Equal Protection", "type": "coherence", "description": "Reconstruction — citizenship, privileges or immunities, due process, equal protection.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Reconstruction amendment"}, "key_clauses": ["citizenship clause", "privileges or immunities", "due process", "equal protection of the laws"]},
+      {"number": 15, "year": 1870, "title": "Right to Vote Not Denied by Race", "type": "coherence", "description": "Reconstruction — racial suffrage boundary.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Reconstruction amendment"}, "key_clauses": ["right to vote shall not be denied or abridged on account of race, color, or previous condition of servitude"]},
+      {"number": 16, "year": 1913, "title": "Income Tax", "type": "structural", "description": "Congressional taxing power extension.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["Congress shall have power to lay and collect taxes on incomes without apportionment"]},
+      {"number": 17, "year": 1913, "title": "Direct Election of Senators", "type": "structural", "description": "Electoral process change.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["Senate composed of two Senators from each State elected by the people"]},
+      {"number": 18, "year": 1919, "title": "Prohibition", "type": "structural", "description": "Later repealed by Amendment 21.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Repealed by Amendment 21"}, "key_clauses": ["manufacture, sale, or transportation of intoxicating liquors prohibited"]},
+      {"number": 19, "year": 1920, "title": "Women's Suffrage", "type": "coherence", "description": "Sex-based suffrage boundary removal.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["right to vote shall not be denied or abridged on account of sex"]},
+      {"number": 20, "year": 1933, "title": "Presidential Term and Succession", "type": "structural", "description": "Lame-duck and succession refinement.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["terms of President and Vice President end at noon on January 20", "Congress assembles on January 3"]},
+      {"number": 21, "year": 1933, "title": "Repeal of Prohibition", "type": "correct", "description": "Repeal of Amendment 18.", "ratification_details": {"method": "state conventions", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Only amendment ratified by state conventions"}, "key_clauses": ["repeal of the Eighteenth Amendment", "transportation into states in violation of state law prohibited"]},
+      {"number": 22, "year": 1951, "title": "Presidential Term Limits", "type": "structural", "description": "Two-term limit.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["no person shall be elected President more than twice"]},
+      {"number": 23, "year": 1961, "title": "District of Columbia Electors", "type": "structural", "description": "Electoral participation for D.C.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["District of Columbia appoint electors equal to the least populous state"]},
+      {"number": 24, "year": 1964, "title": "Poll Tax Prohibition", "type": "coherence", "description": "Suffrage boundary — no poll tax.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["right to vote shall not be denied or abridged by reason of failure to pay poll tax"]},
+      {"number": 25, "year": 1967, "title": "Presidential Disability and Succession", "type": "structural", "description": "Succession and disability procedures.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["Vice President becomes President upon removal, death, or resignation", "disability declaration procedures"]},
+      {"number": 26, "year": 1971, "title": "Voting Age 18", "type": "coherence", "description": "Age-based suffrage boundary.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": null}, "key_clauses": ["right to vote shall not be denied or abridged on account of age if eighteen years or older"]},
+      {"number": 27, "year": 1992, "title": "Congressional Compensation", "type": "structural", "description": "Delayed effect of pay changes.", "ratification_details": {"method": "state legislatures", "proposal": "Congress", "threshold": "three-fourths of the states", "notes": "Proposed 1789; ratified 1992 — longest ratification interval"}, "key_clauses": ["no law varying compensation of Senators and Representatives shall take effect until an election of Representatives has intervened"]}
+    ]
+  },
+  "ratification_methods": {
+    "article_v_framework": {
+      "description": "Article V establishes two proposal paths and two ratification paths. All amendments to date have used congressional proposal.",
+      "proposal_paths": [
+        {"method": "congressional", "description": "Two-thirds of both Houses of Congress propose an amendment.", "usage": "All 27 amendments"},
+        {"method": "convention", "description": "Two-thirds of state legislatures call a convention for proposing amendments.", "usage": "Never used"}
+      ],
+      "ratification_paths": [
+        {"method": "state legislatures", "description": "Three-fourths of the state legislatures ratify.", "usage": "Amendments 1–20, 22–27", "structural_notes": "Default path; preserves ordinary legislative process at state level."},
+        {"method": "state conventions", "description": "Three-fourths of state conventions ratify.", "usage": "Amendment 21 only", "structural_notes": "Higher deliberative threshold; used once to reverse prior amendment."}
+      ],
+      "original_ratification": {"method": "state conventions", "threshold": "9 of 13 states", "notes": "Article VII; distinct from later Article V process."}
+    },
+    "observed_patterns": [
+      "Congressional proposal has been the sole proposal method used.",
+      "State legislatures have been the dominant ratification method.",
+      "State conventions have been used only for the original Constitution and for the repeal of Prohibition.",
+      "No amendment has been proposed by a national convention."
+    ]
+  },
+  "state_constitutional_processes": {
+    "overview": "Each state maintains an independent constitutional amendment process. These processes govern both internal state constitutional change and the mechanics by which a state participates in federal Article V ratification.",
+    "common_methods": [
+      {"method": "legislative proposal + popular ratification", "description": "Legislature proposes (usually by supermajority in one or successive sessions); voters ratify by ballot.", "prevalence": "Dominant method in the majority of states"},
+      {"method": "constitutional convention", "description": "Convention called by legislature or automatically; proposes amendments or full revision subject to voter approval.", "prevalence": "Available in many states; mandatory periodic review in a few"},
+      {"method": "citizen initiative", "description": "Registered voters propose amendments by petition signature thresholds; then ratified by popular vote.", "prevalence": "Present in approximately half the states"},
+      {"method": "commission-assisted or hybrid", "description": "Appointed or elected commission drafts language for subsequent legislative or popular consideration.", "prevalence": "Used primarily for comprehensive revision rather than single amendments"}
+    ],
+    "typical_thresholds": {
+      "legislative_proposal": "Two-thirds or three-fifths of each chamber; some states require passage in two successive legislative sessions.",
+      "popular_ratification": "Simple majority of votes cast on the measure; a minority of states require a supermajority or a majority of all ballots cast in the election.",
+      "initiative_signatures": "Percentage of votes cast in a prior statewide election (commonly 8–10 %)."
+    },
+    "variation_patterns": [
+      "Initiative states exhibit higher amendment frequency.",
+      "States with successive-session or supermajority legislative requirements show greater rigidity.",
+      "No state process may add extra-constitutional barriers that prevent the state from performing its Article V ratification function."
+    ]
+  },
   "federal_amendment_procedures": {
     "article_v_text_structure": {
       "description": "Article V is the sole formal mechanism for altering the Constitution. It creates a high-coherence threshold by requiring supermajorities at both proposal and ratification stages.",
@@ -113,820 +123,96 @@
       ]
     },
     "procedure_steps": [
-      {
-        "stage": "proposal",
-        "options": [
-          "Congressional proposal (two-thirds of both Houses)",
-          "Convention proposal (called by Congress on application of two-thirds of state legislatures)"
-        ],
-        "historical_usage": "Congressional proposal only (all 27 amendments)"
-      },
-      {
-        "stage": "transmission",
-        "description": "Proposed amendment is transmitted to the states; Congress may specify the ratification mode."
-      },
-      {
-        "stage": "ratification",
-        "options": [
-          "State legislatures (three-fourths)",
-          "State conventions (three-fourths)"
-        ],
-        "historical_usage": "Legislatures for 26 amendments; conventions for Amendment 21 only"
-      },
-      {
-        "stage": "certification",
-        "description": "Archivist of the United States certifies ratification once the three-fourths threshold is reached."
-      }
+      {"stage": "proposal", "options": ["Congressional proposal (two-thirds of both Houses)", "Convention proposal (called by Congress on application of two-thirds of state legislatures)"], "historical_usage": "Congressional proposal only (all 27 amendments)"},
+      {"stage": "transmission", "description": "Proposed amendment is transmitted to the states; Congress may specify the ratification mode."},
+      {"stage": "ratification", "options": ["State legislatures (three-fourths)", "State conventions (three-fourths)"], "historical_usage": "Legislatures for 26 amendments; conventions for Amendment 21 only"},
+      {"stage": "certification", "description": "Archivist of the United States certifies ratification once the three-fourths threshold is reached."}
     ],
-    "unused_paths": [
-      {
-        "path": "state-called convention for proposal",
-        "status": "never invoked",
-        "notes": "Article V permits it; no successful call has occurred."
-      }
-    ],
+    "unused_paths": [{"path": "state-called convention for proposal", "status": "never invoked", "notes": "Article V permits it; no successful call has occurred."}],
     "structural_constraints": [
       "Equal state suffrage in the Senate cannot be altered without the consent of the affected state.",
       "No time limit is required by Article V itself (though Congress has sometimes imposed one).",
       "Once ratified, an amendment becomes part of the Constitution with the same status as the original text."
-    ],
-    "operator_mapping": {
-      "extend": "Congressional or convention proposal of new text",
-      "correct": "Amendment used to reverse prior amendment (e.g., 21st) or repair perceived drift",
-      "capture": "Recording of proposal votes, state actions, and final certification in lineage"
-    }
-  },
-  "federalist_79_analysis": {
-    "paper": "Federalist No. 79",
-    "author": "Alexander Hamilton",
-    "date": "28 May 1788",
-    "primary_subject": "Continuation of the judiciary — compensation, independence, and removal",
-    "core_arguments": [
-      {
-        "claim": "Permanent salary protection is essential to judicial independence",
-        "reasoning": "A power over a judge’s subsistence amounts to a power over his will; the Constitution therefore forbids diminution of judicial compensation during continuance in office."
-      },
-      {
-        "claim": "The standard of good behavior is the proper limit on tenure",
-        "reasoning": "Life tenure qualified by good behavior supplies the necessary independence while still permitting removal for misconduct through impeachment."
-      },
-      {
-        "claim": "Impeachment is the appropriate remedy for judicial misbehavior",
-        "reasoning": "Rather than periodic reappointment or legislative salary control, the Constitution relies on the impeachment process (Article II) to address unfitness."
-      },
-      {
-        "claim": "Age or infirmity does not automatically terminate tenure",
-        "reasoning": "Hamilton rejects mandatory retirement ages, preferring the good-behavior standard and the possibility of voluntary resignation or impeachment."
-      }
-    ],
-    "constitutional_mapping": {
-      "article_iii_section_1": "Compensation shall not be diminished during continuance in office; tenure during good behavior",
-      "article_ii_section_4": "Impeachment for treason, bribery, or other high crimes and misdemeanors",
-      "operator_role": "Reinforces the structural conditions (compensation and tenure) that enable the judiciary to perform the correct operator without external coercion"
-    },
-    "structural_implications": [
-      "Completes the independence architecture begun in Federalist 78 by securing the material conditions of judicial office.",
-      "Distinguishes removal for cause (impeachment) from political accountability mechanisms used for the other branches.",
-      "Treats judicial compensation and tenure as boundary constraints protecting the corrective function."
-    ],
-    "relation_to_federalist_78": "Federalist 79 supplies the practical safeguards (undiminishable salary and impeachment-only removal) that make the theoretical independence argued in No. 78 operational."
-  },
-    "paper": "Federalist No. 78",
-    "author": "Alexander Hamilton",
-    "date": "28 May 1788",
-    "primary_subject": "The judiciary department",
-    "core_arguments": [
-      {
-        "claim": "The judiciary is the least dangerous branch",
-        "reasoning": "It possesses neither the sword (executive) nor the purse (legislative) and depends on the other branches for enforcement of its judgments."
-      },
-      {
-        "claim": "Judicial review is inherent in a written constitution",
-        "reasoning": "A limited constitution is meaningless unless courts may declare void legislative acts contrary to it; the Constitution is fundamental law superior to ordinary statutes."
-      },
-      {
-        "claim": "Life tenure during good behavior secures independence",
-        "reasoning": "Permanent tenure insulates judges from political pressure and enables them to defend the Constitution against transient majorities."
-      },
-      {
-        "claim": "Courts must prefer the Constitution over conflicting statutes",
-        "reasoning": "When two laws conflict, courts apply the higher law; this does not imply judicial supremacy over the other branches but fidelity to the paramount instrument."
-      }
-    ],
-    "constitutional_mapping": {
-      "article_iii": "Vesting of judicial power, life tenure, and jurisdiction",
-      "supremacy_clause": "Article VI — Constitution as supreme law",
-      "operator_role": "Foundational exposition of the correct operator (judicial review) and of judicial independence as a structural check"
-    },
-    "structural_implications": [
-      "Establishes courts as the primary institutional mechanism for detecting and correcting legislative or executive drift relative to the constitutional text.",
-      "Frames judicial review as a duty of fidelity rather than a grant of policy-making power.",
-      "Anticipates later tension between judicial independence and democratic accountability."
-    ],
-    "lineage_note": "Federalist 78 became the principal contemporaneous authority cited for the legitimacy of judicial review, later instantiated in Marbury v. Madison (1803)."
-  },
-    "overview": "The Federalist Papers (1787–1788), written by Alexander Hamilton, James Madison, and John Jay under the pseudonym Publius, constitute the principal contemporaneous exposition of the Constitution’s structural design. They function as foundational annotations on the original substrate.",
-    "key_structural_arguments": [
-      {
-        "papers": "Federalist 10",
-        "author": "Madison",
-        "core_claim": "A large republic better controls factions than a small one by multiplying interests and making majority tyranny more difficult.",
-        "constitutional_map": ["Extended republic", "Representation", "Federalism"]
-      },
-      {
-        "papers": "Federalist 39",
-        "author": "Madison",
-        "core_claim": "The Constitution is neither wholly national nor wholly federal but a compound republic.",
-        "constitutional_map": ["Federalism", "Article IV", "Article V"]
-      },
-      {
-        "papers": "Federalist 47–51",
-        "author": "Madison",
-        "core_claim": "Separation of powers and checks and balances prevent concentration of authority; ambition must counteract ambition.",
-        "constitutional_map": ["Articles I–III", "Separation of powers", "Checks"]
-      },
-      {
-        "papers": "Federalist 78",
-        "author": "Hamilton",
-        "core_claim": "The judiciary is the least dangerous branch; judicial review is implied by a written constitution as higher law.",
-        "constitutional_map": ["Article III", "Judicial review as correct operator"]
-      },
-      {
-        "papers": "Federalist 84",
-        "author": "Hamilton",
-        "core_claim": "A bill of rights is unnecessary and potentially dangerous because the Constitution grants only enumerated powers.",
-        "constitutional_map": ["Later resolved by Amendments 1–10"]
-      }
-    ],
-    "recurring_themes": [
-      "Enumerated powers as a boundary on federal authority",
-      "Compound republic as a structural solution to faction and consolidation",
-      "Checks and balances as internal drift-correction mechanisms",
-      "Energy in the executive balanced by legislative and judicial constraints",
-      "Written constitution as supreme, alterable only by the Article V process"
-    ],
-    "structural_role": "Primary contemporaneous capture and annotate operators on the original text. They supply the interpretive lineage against which later amendments and judicial constructions are often measured.",
-    "operator_mapping": {
-      "annotate": "Explanatory defense of structural choices",
-      "capture": "Recording of design intent and anticipated objections",
-      "correct": "Anticipatory arguments against feared consolidations or weaknesses"
-    }
-  },
-    "overview": "State ratification debates have occurred in two principal settings: the original 1787–1788 conventions that adopted the Constitution, and the subsequent legislative or convention deliberations on individual amendments.",
-    "original_ratification_1787_1788": {
-      "forums": "State conventions elected for the purpose of considering the proposed Constitution",
-      "central_controversies": [
-        "Scope of federal power versus reserved state sovereignty",
-        "Absence of a bill of rights",
-        "Representation and the Senate’s equal state suffrage",
-        "Taxation, commerce, and the necessary-and-proper clause",
-        "The judiciary and potential consolidation"
-      ],
-      "major_positions": {
-        "federalist": "Advocated ratification, arguing that the Constitution created a limited government of enumerated powers with adequate checks.",
-        "anti_federalist": "Opposed or conditioned ratification, warning of consolidated power and demanding explicit rights protections and structural safeguards."
-      },
-      "outcome_pattern": "Narrow majorities in several key states (Massachusetts, Virginia, New York); many conventions recommended amendments that later formed the Bill of Rights.",
-      "structural_notes": "The debates produced the first major lineage annotations (recommended amendments) and established the expectation that the new substrate would be quickly refined by boundary constraints."
-    },
-    "amendment_ratification_debates": {
-      "typical_forums": "State legislatures (majority of amendments) or specially called state conventions (Amendment 21)",
-      "recurring_themes": [
-        "Federal versus state authority",
-        "Individual rights boundaries",
-        "Electoral and representational changes",
-        "Economic and social policy encoded as constitutional text"
-      ],
-      "notable_examples": [
-        {
-          "amendment": 14,
-          "focus": "Citizenship, due process, and equal protection; intense post-Civil War debate over the scope of national power over the states"
-        },
-        {
-          "amendment": 18,
-          "focus": "Prohibition; moral and federalism arguments"
-        },
-        {
-          "amendment": 21,
-          "focus": "Repeal; conducted in state conventions rather than legislatures"
-        },
-        {
-          "amendment": 19,
-          "focus": "Women’s suffrage; protracted state-by-state campaigns"
-        }
-      ]
-    },
-    "structural_observations": [
-      "Original debates centered on whether to adopt the substrate at all; later debates have centered on discrete extend or correct operations.",
-      "Close votes and recommended amendments in 1788 functioned as early drift flags that were resolved by the Bill of Rights.",
-      "State debates remain the distributed capture mechanism through which national proposals are locally examined before lineage update."
     ]
   },
-    "overview": "An Article V convention is triggered solely by applications from state legislatures. Congress’s role is mandatory once the numerical threshold is met, but the precise conditions that constitute a valid triggering set of applications remain partially unsettled.",
-    "formal_trigger": {
-      "constitutional_text": "on the Application of the Legislatures of two thirds of the several States, [Congress] shall call a Convention for proposing Amendments",
-      "numerical_threshold": "34 of 50 states (two-thirds)",
-      "acting_body": "State legislatures only; governors, courts, or popular initiatives cannot substitute"
-    },
-    "application_requirements": [
-      {
-        "element": "form",
-        "description": "Must be a formal legislative resolution or joint resolution of the state legislature."
-      },
-      {
-        "element": "subject_matter",
-        "description": "Applications must be sufficiently similar in purpose. Whether they must be identical or may be aggregated across related subjects is debated."
-      },
-      {
-        "element": "contemporaneity",
-        "description": "No constitutional time limit exists. Congress and scholars differ on whether applications remain valid indefinitely or expire."
-      },
-      {
-        "element": "rescission",
-        "description": "Several states have attempted to rescind prior applications. The legal effect of rescission is unsettled."
-      }
-    ],
-    "congressional_role_once_triggered": {
-      "duty": "Shall call a convention",
-      "discretion": "Limited. Congress determines the time and place and may specify the ratification mode, but may not refuse the call once 34 valid applications exist.",
-      "open_questions": [
-        "May Congress define the convention’s agenda or voting rules in the call?",
-        "Who judges the validity and similarity of state applications?"
-      ]
-    },
-    "historical_application_patterns": {
-      "description": "Hundreds of applications have been submitted since 1789 on subjects including direct election of senators, balanced budget, term limits, and campaign finance. No single subject has ever simultaneously commanded applications from 34 states.",
-      "notable_clusters": [
-        "Early 20th century: direct election of senators (contributed to pressure for the 17th Amendment)",
-        "Late 20th / early 21st century: balanced-budget amendment applications"
-      ]
-    },
-    "structural_character": "Distributed, high-threshold trigger that functions as a state-initiated extend operator outside ordinary congressional proposal. The absence of successful invocation preserves the path as a latent corrective mechanism."
-  },
-    "overview": "Constitutional conventions appear in two distinct contexts: the original 1787 Philadelphia Convention that produced the Constitution, and the unused Article V path by which two-thirds of state legislatures may compel Congress to call a convention for proposing amendments.",
-    "original_philadelphia_convention": {
-      "date": "1787",
-      "call": "Congress under the Articles of Confederation invited states to send delegates for the sole purpose of revising the Articles.",
-      "actual_action": "Delegates exceeded the revision mandate and drafted an entirely new Constitution.",
-      "ratification_path": "Submitted to state conventions rather than state legislatures (Article VII).",
-      "threshold": "Nine of thirteen states.",
-      "structural_notes": "Demonstrates that a convention, once seated, may redefine its own scope unless tightly constrained by the call."
-    },
-    "article_v_convention_path": {
-      "trigger": "Application by the legislatures of two-thirds of the states.",
-      "congressional_duty": "Congress 'shall call a Convention for proposing Amendments.'",
-      "scope_control": "The Constitution is silent on whether the call may limit the convention’s subject matter; historical and scholarly debate continues on this point.",
-      "proposal_power": "The convention proposes amendments; it does not itself ratify them.",
-      "ratification": "Same as congressional proposals — three-fourths of state legislatures or state conventions, as Congress may direct.",
-      "historical_status": "Never successfully invoked. Numerous state applications have been submitted, but never simultaneously by two-thirds of the states on a sufficiently common subject.",
-      "structural_character": "High-threshold alternative proposal mechanism; functions as a distributed extend operator outside ordinary congressional control."
-    },
-    "key_mechanics_and_open_questions": [
-      "Who sets the agenda and rules of an Article V convention?",
-      "May Congress or the states limit the convention to a single subject?",
-      "How are delegates selected and apportioned?",
-      "What voting rule governs the convention itself (majority, supermajority, one-state-one-vote)?",
-      "Can a convention propose a wholesale replacement rather than discrete amendments?"
-    ],
-    "operator_mapping": {
-      "extend": "Convention proposal of new amendment text",
-      "refactor": "Potential reorganization of existing structural provisions",
-      "correct": "Possible use to reverse or repair prior amendments or perceived drift",
-      "capture": "Recording of state applications, the call, convention proceedings, and any resulting proposals"
-    },
-    "structural_observations": [
-      "The original convention operated without a pre-existing Article V framework and produced the document that created Article V.",
-      "The Article V convention path remains the only formal mechanism by which states can initiate federal constitutional change without congressional proposal.",
-      "Because the path has never been used, its precise operational rules remain unsettled — a deliberate high-coherence, low-frequency design."
-    ]
-  },
+  "legislative_proposal_comparison": {
     "overview": "Legislative proposal is the dominant method for initiating constitutional change at both the federal and state levels, yet the thresholds, chambers, and subsequent ratification requirements differ substantially.",
     "federal_article_v": {
       "body": "United States Congress",
       "threshold": "Two-thirds of both the House and the Senate",
       "session_requirement": "Single Congress; no successive-session rule",
       "subsequent_step": "Transmission to states for ratification by three-fourths of state legislatures or conventions",
-      "historical_use": "Sole proposal method for all 27 amendments",
-      "structural_character": "High national coherence threshold; bicameral supermajority"
+      "historical_use": "Sole proposal method for all 27 amendments"
     },
     "state_legislative_proposal": {
       "body": "State legislature (bicameral in 49 states; unicameral in Nebraska)",
       "threshold": "Commonly two-thirds or three-fifths of each chamber; some states require simple majority",
       "session_requirement": "Many states require passage in two successive legislative sessions; others allow single-session passage",
       "subsequent_step": "Popular ratification by voters in most states",
-      "historical_use": "Primary method in the large majority of states",
-      "structural_character": "Variable rigidity; often pairs supermajority proposal with majoritarian ratification"
-    },
-    "key_differences": [
-      {
-        "dimension": "Supermajority level",
-        "federal": "Fixed two-thirds of both houses",
-        "state": "Ranges from simple majority to two-thirds; frequently lower than federal"
-      },
-      {
-        "dimension": "Successive sessions",
-        "federal": "Not required",
-        "state": "Required in a substantial number of states, increasing temporal coherence"
-      },
-      {
-        "dimension": "Ratification body",
-        "federal": "State legislatures or state conventions (three-fourths)",
-        "state": "Usually the electorate by popular vote"
-      },
-      {
-        "dimension": "Scope of change",
-        "federal": "Alters the national Constitution",
-        "state": "Alters only the proposing state’s constitution"
-      }
-    ],
-    "structural_observations": [
-      "Federal legislative proposal imposes a higher and more uniform coherence threshold than most state processes.",
-      "State successive-session rules introduce a cooling-off period absent from Article V.",
-      "Both levels treat legislative proposal as an extend operator, but the federal version is followed by a distributed state ratification step while most state versions are followed by a direct popular vote."
-    ]
-  },
-    "overview": "Each state maintains an independent constitutional amendment process. These processes govern both internal state constitutional change and the mechanics by which a state participates in federal Article V ratification.",
-    "common_methods": [
-      {
-        "method": "legislative proposal + popular ratification",
-        "description": "Legislature proposes (usually by supermajority in one or successive sessions); voters ratify by ballot.",
-        "prevalence": "Dominant method in the majority of states",
-        "examples": ["Most states require two-thirds legislative vote followed by simple majority popular vote"]
-      },
-      {
-        "method": "constitutional convention",
-        "description": "Convention called by legislature or automatically; proposes amendments or full revision subject to voter approval.",
-        "prevalence": "Available in many states; mandatory periodic review in a few",
-        "examples": ["Some states require a convention question on the ballot at fixed intervals"]
-      },
-      {
-        "method": "citizen initiative",
-        "description": "Registered voters propose amendments by petition signature thresholds; then ratified by popular vote.",
-        "prevalence": "Present in approximately half the states",
-        "examples": ["Signature requirements typically range from 5–15 % of recent gubernatorial or presidential vote"]
-      },
-      {
-        "method": "commission-assisted or hybrid",
-        "description": "Appointed or elected commission drafts language for subsequent legislative or popular consideration.",
-        "prevalence": "Used primarily for comprehensive revision rather than single amendments"
-      }
-    ],
-    "typical_thresholds": {
-      "legislative_proposal": "Two-thirds or three-fifths of each chamber; some states require passage in two successive legislative sessions.",
-      "popular_ratification": "Simple majority of votes cast on the measure; a minority of states require a supermajority or a majority of all ballots cast in the election.",
-      "initiative_signatures": "Percentage of votes cast in a prior statewide election (commonly 8–10 %)."
-    },
-    "variation_patterns": [
-      "Initiative states exhibit higher amendment frequency.",
-      "States with successive-session or supermajority legislative requirements show greater rigidity.",
-      "A small number of states permit the legislature to amend the constitution without a popular vote under limited conditions.",
-      "No state process may add extra-constitutional barriers that prevent the state from performing its Article V ratification function."
-    ],
-    "relation_to_federal_ratification": {
-      "description": "When Congress specifies ratification by state legislatures, each state’s internal rules (quorum, voting majority, timing) control how its legislature acts, provided those rules do not impose a higher threshold than Article V itself.",
-      "convention_mode": "When Congress specifies state conventions, the state determines the method of selecting convention delegates according to its own law."
+      "historical_use": "Primary method in the large majority of states"
     }
   },
-    "article_v_framework": {
-      "description": "Article V establishes two proposal paths and two ratification paths. All amendments to date have used congressional proposal.",
-      "proposal_paths": [
-        {
-          "method": "congressional",
-          "description": "Two-thirds of both Houses of Congress propose an amendment.",
-          "usage": "All 27 amendments"
-        },
-        {
-          "method": "convention",
-          "description": "Two-thirds of state legislatures call a convention for proposing amendments.",
-          "usage": "Never used"
-        }
-      ],
-      "ratification_paths": [
-        {
-          "method": "state legislatures",
-          "description": "Three-fourths of the state legislatures ratify.",
-          "usage": "Amendments 1–20, 22–27",
-          "structural_notes": "Default path; preserves ordinary legislative process at state level."
-        },
-        {
-          "method": "state conventions",
-          "description": "Three-fourths of state conventions ratify.",
-          "usage": "Amendment 21 only",
-          "structural_notes": "Higher deliberative threshold; used once to reverse prior amendment."
-        }
-      ],
-      "original_ratification": {
-        "method": "state conventions",
-        "threshold": "9 of 13 states",
-        "notes": "Article VII; distinct from later Article V process."
-      }
+  "constitutional_convention_mechanics": {
+    "overview": "Constitutional conventions appear in two distinct contexts: the original 1787 Philadelphia Convention that produced the Constitution, and the unused Article V path by which two-thirds of state legislatures may compel Congress to call a convention for proposing amendments.",
+    "original_philadelphia_convention": {
+      "date": "1787",
+      "call": "Congress under the Articles of Confederation invited states to send delegates for the sole purpose of revising the Articles.",
+      "actual_action": "Delegates exceeded the revision mandate and drafted an entirely new Constitution.",
+      "ratification_path": "Submitted to state conventions rather than state legislatures (Article VII).",
+      "threshold": "Nine of thirteen states."
     },
-    "observed_patterns": [
-      "Congressional proposal has been the sole proposal method used.",
-      "State legislatures have been the dominant ratification method.",
-      "State conventions have been used only for the original Constitution and for the repeal of Prohibition.",
-      "No amendment has been proposed by a national convention."
+    "article_v_convention_path": {
+      "trigger": "Application by the legislatures of two-thirds of the states.",
+      "congressional_duty": "Congress 'shall call a Convention for proposing Amendments.'",
+      "historical_status": "Never successfully invoked."
+    }
+  },
+  "article_v_convention_triggers": {
+    "overview": "An Article V convention is triggered solely by applications from state legislatures. Congress’s role is mandatory once the numerical threshold is met.",
+    "formal_trigger": {
+      "constitutional_text": "on the Application of the Legislatures of two thirds of the several States, [Congress] shall call a Convention for proposing Amendments",
+      "numerical_threshold": "34 of 50 states (two-thirds)",
+      "acting_body": "State legislatures only"
+    },
+    "historical_status": "Never successfully invoked."
+  },
+  "state_ratification_debates": {
+    "overview": "State ratification debates have occurred in two principal settings: the original 1787–1788 conventions that adopted the Constitution, and the subsequent legislative or convention deliberations on individual amendments.",
+    "original_ratification_1787_1788": {
+      "forums": "State conventions elected for the purpose of considering the proposed Constitution",
+      "central_controversies": ["Scope of federal power versus reserved state sovereignty", "Absence of a bill of rights", "Representation and the Senate’s equal state suffrage"]
+    }
+  },
+  "federalist_papers_arguments": {
+    "overview": "The Federalist Papers (1787–1788) constitute the principal contemporaneous exposition of the Constitution’s structural design.",
+    "key_structural_arguments": [
+      {"papers": "Federalist 10", "author": "Madison", "core_claim": "A large republic better controls factions than a small one."},
+      {"papers": "Federalist 51", "author": "Madison", "core_claim": "Ambition must be made to counteract ambition through separation of powers and checks."},
+      {"papers": "Federalist 78", "author": "Hamilton", "core_claim": "The judiciary is the least dangerous branch; judicial review follows from a written constitution."}
     ]
   },
-    "original_continuity": {
-      "event": "Ratification",
-      "period": "1787–1788",
-      "description": "Original continuity event establishing the constitutional substrate (Article VII).",
-      "ratification_details": {
-        "method": "state conventions",
-        "proposal": "Philadelphia Convention",
-        "threshold": "9 of 13 states",
-        "notes": "Article VII requirement"
-      }
-    },
-    "amendment_lineage": [
-      {
-        "number": 1,
-        "year": 1791,
-        "title": "Freedom of Religion, Speech, Press, Assembly, Petition",
-        "type": "boundary",
-        "description": "Primary expressive and religious boundary constraints.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["establishment clause", "free exercise clause", "freedom of speech", "freedom of the press", "right to assemble and petition"]
-      },
-      {
-        "number": 2,
-        "year": 1791,
-        "title": "Right to Keep and Bear Arms",
-        "type": "boundary",
-        "description": "Militia and individual arms boundary.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["well regulated militia", "right of the people to keep and bear arms"]
-      },
-      {
-        "number": 3,
-        "year": 1791,
-        "title": "Quartering of Soldiers",
-        "type": "boundary",
-        "description": "Privacy boundary against peacetime quartering.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["no quartering in peacetime without consent", "wartime quartering only as prescribed by law"]
-      },
-      {
-        "number": 4,
-        "year": 1791,
-        "title": "Search and Seizure",
-        "type": "boundary",
-        "description": "Warrant and probable cause boundary.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["unreasonable searches and seizures", "warrants upon probable cause", "particular description of place and persons or things"]
-      },
-      {
-        "number": 5,
-        "year": 1791,
-        "title": "Due Process, Self-Incrimination, Double Jeopardy, Takings",
-        "type": "boundary",
-        "description": "Criminal and property process boundaries.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["grand jury", "double jeopardy", "self-incrimination", "due process of law", "just compensation for takings"]
-      },
-      {
-        "number": 6,
-        "year": 1791,
-        "title": "Speedy and Public Trial, Counsel",
-        "type": "boundary",
-        "description": "Criminal procedure boundaries.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["speedy and public trial", "impartial jury", "confrontation of witnesses", "compulsory process", "assistance of counsel"]
-      },
-      {
-        "number": 7,
-        "year": 1791,
-        "title": "Jury Trial in Civil Cases",
-        "type": "boundary",
-        "description": "Civil jury boundary.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["trial by jury in suits at common law", "facts tried by jury reexamined only according to common law rules"]
-      },
-      {
-        "number": 8,
-        "year": 1791,
-        "title": "Cruel and Unusual Punishment, Excessive Bail",
-        "type": "boundary",
-        "description": "Punishment and bail boundaries.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["excessive bail", "excessive fines", "cruel and unusual punishments"]
-      },
-      {
-        "number": 9,
-        "year": 1791,
-        "title": "Unenumerated Rights",
-        "type": "boundary",
-        "description": "Reservation of rights not enumerated.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["enumeration of certain rights shall not be construed to deny or disparage others retained by the people"]
-      },
-      {
-        "number": 10,
-        "year": 1791,
-        "title": "Powers Reserved to States or People",
-        "type": "boundary",
-        "description": "Federalism boundary — residual powers.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Part of the Bill of Rights package"
-        },
-        "key_clauses": ["powers not delegated to the United States nor prohibited to the States are reserved to the States or to the people"]
-      },
-      {
-        "number": 11,
-        "year": 1795,
-        "title": "Suits Against States",
-        "type": "structural",
-        "description": "Sovereign immunity clarification.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["judicial power shall not extend to suits against a State by citizens of another State or foreign state"]
-      },
-      {
-        "number": 12,
-        "year": 1804,
-        "title": "Election of President and Vice President",
-        "type": "structural",
-        "description": "Electoral process refinement.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["separate ballots for President and Vice President", "contingent election procedures"]
-      },
-      {
-        "number": 13,
-        "year": 1865,
-        "title": "Abolition of Slavery",
-        "type": "coherence",
-        "description": "Reconstruction — prohibition of involuntary servitude.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Reconstruction amendment"
-        },
-        "key_clauses": ["neither slavery nor involuntary servitude shall exist", "except as punishment for crime"]
-      },
-      {
-        "number": 14,
-        "year": 1868,
-        "title": "Citizenship, Due Process, Equal Protection",
-        "type": "coherence",
-        "description": "Reconstruction — citizenship, privileges or immunities, due process, equal protection.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Reconstruction amendment"
-        },
-        "key_clauses": ["citizenship clause", "privileges or immunities", "due process", "equal protection of the laws"]
-      },
-      {
-        "number": 15,
-        "year": 1870,
-        "title": "Right to Vote Not Denied by Race",
-        "type": "coherence",
-        "description": "Reconstruction — racial suffrage boundary.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Reconstruction amendment"
-        },
-        "key_clauses": ["right to vote shall not be denied or abridged on account of race, color, or previous condition of servitude"]
-      },
-      {
-        "number": 16,
-        "year": 1913,
-        "title": "Income Tax",
-        "type": "structural",
-        "description": "Congressional taxing power extension.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["Congress shall have power to lay and collect taxes on incomes without apportionment"]
-      },
-      {
-        "number": 17,
-        "year": 1913,
-        "title": "Direct Election of Senators",
-        "type": "structural",
-        "description": "Electoral process change.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["Senate composed of two Senators from each State elected by the people"]
-      },
-      {
-        "number": 18,
-        "year": 1919,
-        "title": "Prohibition",
-        "type": "structural",
-        "description": "Later repealed by Amendment 21.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Repealed by Amendment 21"
-        },
-        "key_clauses": ["manufacture, sale, or transportation of intoxicating liquors prohibited"]
-      },
-      {
-        "number": 19,
-        "year": 1920,
-        "title": "Women's Suffrage",
-        "type": "coherence",
-        "description": "Sex-based suffrage boundary removal.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["right to vote shall not be denied or abridged on account of sex"]
-      },
-      {
-        "number": 20,
-        "year": 1933,
-        "title": "Presidential Term and Succession",
-        "type": "structural",
-        "description": "Lame-duck and succession refinement.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["terms of President and Vice President end at noon on January 20", "Congress assembles on January 3"]
-      },
-      {
-        "number": 21,
-        "year": 1933,
-        "title": "Repeal of Prohibition",
-        "type": "correct",
-        "description": "Repeal of Amendment 18.",
-        "ratification_details": {
-          "method": "state conventions",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Only amendment ratified by state conventions"
-        },
-        "key_clauses": ["repeal of the Eighteenth Amendment", "transportation into states in violation of state law prohibited"]
-      },
-      {
-        "number": 22,
-        "year": 1951,
-        "title": "Presidential Term Limits",
-        "type": "structural",
-        "description": "Two-term limit.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["no person shall be elected President more than twice"]
-      },
-      {
-        "number": 23,
-        "year": 1961,
-        "title": "District of Columbia Electors",
-        "type": "structural",
-        "description": "Electoral participation for D.C.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["District of Columbia appoint electors equal to the least populous state"]
-      },
-      {
-        "number": 24,
-        "year": 1964,
-        "title": "Poll Tax Prohibition",
-        "type": "coherence",
-        "description": "Suffrage boundary — no poll tax.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["right to vote shall not be denied or abridged by reason of failure to pay poll tax"]
-      },
-      {
-        "number": 25,
-        "year": 1967,
-        "title": "Presidential Disability and Succession",
-        "type": "structural",
-        "description": "Succession and disability procedures.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["Vice President becomes President upon removal, death, or resignation", "disability declaration procedures"]
-      },
-      {
-        "number": 26,
-        "year": 1971,
-        "title": "Voting Age 18",
-        "type": "coherence",
-        "description": "Age-based suffrage boundary.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": null
-        },
-        "key_clauses": ["right to vote shall not be denied or abridged on account of age if eighteen years or older"]
-      },
-      {
-        "number": 27,
-        "year": 1992,
-        "title": "Congressional Compensation",
-        "type": "structural",
-        "description": "Delayed effect of pay changes.",
-        "ratification_details": {
-          "method": "state legislatures",
-          "proposal": "Congress",
-          "threshold": "three-fourths of the states",
-          "notes": "Proposed 1789; ratified 1992 — longest ratification interval"
-        },
-        "key_clauses": ["no law varying compensation of Senators and Representatives shall take effect until an election of Representatives has intervened"]
-      }
+  "federalist_78_analysis": {
+    "paper": "Federalist No. 78",
+    "author": "Alexander Hamilton",
+    "primary_subject": "The judiciary department",
+    "core_arguments": [
+      "The judiciary is the least dangerous branch",
+      "Judicial review is inherent in a written constitution",
+      "Life tenure during good behavior secures independence"
+    ],
+    "lineage_note": "Principal contemporaneous authority later cited for judicial review in Marbury v. Madison (1803)."
+  },
+  "federalist_79_analysis": {
+    "paper": "Federalist No. 79",
+    "author": "Alexander Hamilton",
+    "primary_subject": "Judiciary — compensation, independence, and removal",
+    "core_arguments": [
+      "Permanent salary protection is essential to judicial independence",
+      "Good behavior is the proper limit on tenure",
+      "Impeachment is the appropriate remedy for judicial misbehavior"
     ]
   },
-  "cross_module_alignment": [
-    "OpenWarden",
-    "Law",
-    "OpenIAM",
-    "OpenRisk",
-    "OpenCatalog"
-  ],
+  "cross_module_alignment": ["OpenWarden", "Law", "OpenIAM", "OpenRisk", "OpenCatalog"],
   "required_metadata": [
     "open.const.signature",
     "open.const.regime",
@@ -937,13 +223,6 @@
     "open.const.version",
     "open.const.module"
   ],
-  "files": [
-    "us_const_module.json",
-    "architecture.md",
-    "canonical_metadata.md",
-    "governance.md",
-    "operators.md",
-    "README.md"
-  ],
-  "notes": "Initial structural skeleton. Canonical text remains the Constitution itself. Operators and regimes are mapped for AI agent consumption while preserving human authority and original meaning."
+  "files": ["us_const_module.json", "README.md", "us_const_module.schema.json"],
+  "notes": "Clean structural skeleton with full amendment lineage, ratification mechanics, Federalist analyses, and JSON Schema. Canonical text remains the Constitution itself."
 }
