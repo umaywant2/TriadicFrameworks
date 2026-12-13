@@ -1,1 +1,137 @@
+{
+  "module": "US_Constitution",
+  "version": "1.0",
+  "suite": "AI_Edition",
+  "analyzer_layer": "structural",
+  "regime": "constitutional-governance",
+  "rtt": "1",
+  "coherence": "declared",
+  "drift": "bounded",
+  "paradox": "structural",
+  "title": "United States Constitution — RTT Agentic Module",
+  "description": "Canonical structural substrate mapping the U.S. Constitution to TriadicFrameworks operator grammar, regimes, nodes, and lineage. Provides AI agents with a transparent, human-authored constitutional layer for reasoning about powers, rights, checks, amendments, and drift correction.",
+  "canonical_text": "https://www.archives.gov/founding-docs/constitution-transcript",
+  "structural_map": {
+    "primary_regimes": [
+      {
+        "id": "article-i",
+        "name": "Legislative Power",
+        "description": "Congress — enumerated powers, bicameral structure, necessary and proper clause as bounded extension operator."
+      },
+      {
+        "id": "article-ii",
+        "name": "Executive Power",
+        "description": "President — execution, commander-in-chief, appointments, veto as check."
+      },
+      {
+        "id": "article-iii",
+        "name": "Judicial Power",
+        "description": "Supreme Court and inferior courts — cases and controversies, judicial review as correct/capture operator."
+      },
+      {
+        "id": "article-iv",
+        "name": "Federalism & Full Faith",
+        "description": "State relations, privileges and immunities, republican form of government."
+      },
+      {
+        "id": "article-v",
+        "name": "Amendment Process",
+        "description": "Lineage mechanism — proposal and ratification as extend/correct operators with high coherence threshold."
+      },
+      {
+        "id": "article-vi",
+        "name": "Supremacy & Oath",
+        "description": "Constitution as supreme law; continuity of obligation."
+      },
+      {
+        "id": "article-vii",
+        "name": "Ratification",
+        "description": "Original continuity event establishing the substrate."
+      }
+    ],
+    "boundary_regimes": [
+      {
+        "id": "bill-of-rights",
+        "name": "Bill of Rights (Amendments 1–10)",
+        "description": "Primary individual boundary constraints on governmental power."
+      },
+      {
+        "id": "reconstruction-amendments",
+        "name": "Reconstruction Amendments (13–15)",
+        "description": "Expansion of citizenship, due process, and equal protection as coherence recalibration."
+      }
+    ]
+  },
+  "operator_grammar": {
+    "extend": {
+      "description": "Add detail or new provision without altering core identity (legislation within enumerated powers; proposed amendments).",
+      "constitutional_map": ["Article I §8", "Article V"]
+    },
+    "condense": {
+      "description": "Simplify or consolidate while preserving meaning (statutory interpretation, structural reduction).",
+      "constitutional_map": ["Judicial construction"]
+    },
+    "refactor": {
+      "description": "Reorganize for clarity or stability without changing declared identity (structural interpretation).",
+      "constitutional_map": ["Separation of powers doctrine"]
+    },
+    "capture": {
+      "description": "Record events, precedents, or lineage (judicial opinions, amendment history).",
+      "constitutional_map": ["Article III", "Amendment history"]
+    },
+    "annotate": {
+      "description": "Add governance-safe notes or declarations (preambles, findings, concurrences).",
+      "constitutional_map": ["Preamble", "Legislative findings"]
+    },
+    "correct": {
+      "description": "Repair misalignment or drift (judicial review, amendment, impeachment).",
+      "constitutional_map": ["Judicial review", "Article V", "Impeachment"]
+    }
+  },
+  "drift_types": [
+    "power_drift",
+    "boundary_drift",
+    "lineage_drift",
+    "coherence_drift",
+    "metadata_drift"
+  ],
+  "drift_responses": [
+    "flag",
+    "suppress",
+    "correct",
+    "recalibrate",
+    "update_lineage"
+  ],
+  "lineage": {
+    "original": "1787–1788 ratification",
+    "amendments": "1–27 as sequential continuity events",
+    "parent": null
+  },
+  "cross_module_alignment": [
+    "OpenWarden",
+    "Law",
+    "OpenIAM",
+    "OpenRisk",
+    "OpenCatalog"
+  ],
+  "required_metadata": [
+    "open.const.signature",
+    "open.const.regime",
+    "open.const.boundary",
+    "open.const.coherence",
+    "open.const.drift",
+    "open.const.lineage",
+    "open.const.version",
+    "open.const.module"
+  ],
+  "files": [
+    "us_const_module.json",
+    "architecture.md",
+    "canonical_metadata.md",
+    "governance.md",
+    "operators.md",
+    "README.md"
+  ],
+  "notes": "Initial structural skeleton. Canonical text remains the Constitution itself. Operators and regimes are mapped for AI agent consumption while preserving human authority and original meaning."
+}
 
