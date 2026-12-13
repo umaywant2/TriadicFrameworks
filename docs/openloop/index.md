@@ -371,7 +371,7 @@ They do not constitute empirical validation of its theoretical claims.
 
 - [Resonance-Time Theory](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html)
 - [TriadicFrameworks Spine](https://www.triadicframeworks.org/spine/)
-- [OpenLoop Suite Website](https://www.triadicframeworks.org/docs/openloop/)
+- [OpenLoop Suite Website](https://www.triadicframeworks.org)
 
 ---
 
