@@ -1,6 +1,6 @@
-<img width="1194" height="672" alt="OpenVitals_" src="https://github.com/user-attachments/assets/de99e71b-7b88-427d-9995-7dd179d68ba9" />
+<img width="1194" height="672" alt="openloop_Vitals_README_" src="https://github.com/user-attachments/assets/a69a2d65-8d04-4c24-8098-98b80fb9b9b4" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenVitals/module.json) — Agentic module schema role assignments
+- [`module.json`](module.json) — Agentic module schema role assignments
 
 # 🫀 **OpenVitals — README.md**  
 **OpenWarden Suite — Health & Physiological Signal Substrate**  
