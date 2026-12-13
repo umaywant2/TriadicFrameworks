@@ -1,0 +1,329 @@
+{
+  "module": "US_Constitution",
+  "version": "1.0",
+  "suite": "AI_Edition",
+  "analyzer_layer": "structural",
+  "regime": "constitutional-governance",
+  "rtt": "1",
+  "coherence": "declared",
+  "drift": "bounded",
+  "paradox": "structural",
+  "title": "United States Constitution — RTT Agentic Module",
+  "description": "Canonical structural substrate mapping the U.S. Constitution to TriadicFrameworks operator grammar, regimes, nodes, and lineage. Provides AI agents with a transparent, human-authored constitutional layer for reasoning about powers, rights, checks, amendments, and drift correction.",
+  "canonical_text": "https://www.archives.gov/founding-docs/constitution-transcript",
+  "structural_map": {
+    "primary_regimes": [
+      {
+        "id": "article-i",
+        "name": "Legislative Power",
+        "description": "Congress — enumerated powers, bicameral structure, necessary and proper clause as bounded extension operator."
+      },
+      {
+        "id": "article-ii",
+        "name": "Executive Power",
+        "description": "President — execution, commander-in-chief, appointments, veto as check."
+      },
+      {
+        "id": "article-iii",
+        "name": "Judicial Power",
+        "description": "Supreme Court and inferior courts — cases and controversies, judicial review as correct/capture operator."
+      },
+      {
+        "id": "article-iv",
+        "name": "Federalism & Full Faith",
+        "description": "State relations, privileges and immunities, republican form of government."
+      },
+      {
+        "id": "article-v",
+        "name": "Amendment Process",
+        "description": "Lineage mechanism — proposal and ratification as extend/correct operators with high coherence threshold."
+      },
+      {
+        "id": "article-vi",
+        "name": "Supremacy & Oath",
+        "description": "Constitution as supreme law; continuity of obligation."
+      },
+      {
+        "id": "article-vii",
+        "name": "Ratification",
+        "description": "Original continuity event establishing the substrate."
+      }
+    ],
+    "boundary_regimes": [
+      {
+        "id": "bill-of-rights",
+        "name": "Bill of Rights (Amendments 1–10)",
+        "description": "Primary individual boundary constraints on governmental power."
+      },
+      {
+        "id": "reconstruction-amendments",
+        "name": "Reconstruction Amendments (13–15)",
+        "description": "Expansion of citizenship, due process, and equal protection as coherence recalibration."
+      }
+    ]
+  },
+  "operator_grammar": {
+    "extend": {
+      "description": "Add detail or new provision without altering core identity (legislation within enumerated powers; proposed amendments).",
+      "constitutional_map": ["Article I §8", "Article V"]
+    },
+    "condense": {
+      "description": "Simplify or consolidate while preserving meaning (statutory interpretation, structural reduction).",
+      "constitutional_map": ["Judicial construction"]
+    },
+    "refactor": {
+      "description": "Reorganize for clarity or stability without changing declared identity (structural interpretation).",
+      "constitutional_map": ["Separation of powers doctrine"]
+    },
+    "capture": {
+      "description": "Record events, precedents, or lineage (judicial opinions, amendment history).",
+      "constitutional_map": ["Article III", "Amendment history"]
+    },
+    "annotate": {
+      "description": "Add governance-safe notes or declarations (preambles, findings, concurrences).",
+      "constitutional_map": ["Preamble", "Legislative findings"]
+    },
+    "correct": {
+      "description": "Repair misalignment or drift (judicial review, amendment, impeachment).",
+      "constitutional_map": ["Judicial review", "Article V", "Impeachment"]
+    }
+  },
+  "drift_types": [
+    "power_drift",
+    "boundary_drift",
+    "lineage_drift",
+    "coherence_drift",
+    "metadata_drift"
+  ],
+  "drift_responses": [
+    "flag",
+    "suppress",
+    "correct",
+    "recalibrate",
+    "update_lineage"
+  ],
+  "lineage": {
+    "original_continuity": {
+      "event": "Ratification",
+      "period": "1787–1788",
+      "description": "Original continuity event establishing the constitutional substrate (Article VII)."
+    },
+    "amendment_lineage": [
+      {
+        "number": 1,
+        "year": 1791,
+        "title": "Freedom of Religion, Speech, Press, Assembly, Petition",
+        "type": "boundary",
+        "description": "Primary expressive and religious boundary constraints."
+      },
+      {
+        "number": 2,
+        "year": 1791,
+        "title": "Right to Keep and Bear Arms",
+        "type": "boundary",
+        "description": "Militia and individual arms boundary."
+      },
+      {
+        "number": 3,
+        "year": 1791,
+        "title": "Quartering of Soldiers",
+        "type": "boundary",
+        "description": "Privacy boundary against peacetime quartering."
+      },
+      {
+        "number": 4,
+        "year": 1791,
+        "title": "Search and Seizure",
+        "type": "boundary",
+        "description": "Warrant and probable cause boundary."
+      },
+      {
+        "number": 5,
+        "year": 1791,
+        "title": "Due Process, Self-Incrimination, Double Jeopardy, Takings",
+        "type": "boundary",
+        "description": "Criminal and property process boundaries."
+      },
+      {
+        "number": 6,
+        "year": 1791,
+        "title": "Speedy and Public Trial, Counsel",
+        "type": "boundary",
+        "description": "Criminal procedure boundaries."
+      },
+      {
+        "number": 7,
+        "year": 1791,
+        "title": "Jury Trial in Civil Cases",
+        "type": "boundary",
+        "description": "Civil jury boundary."
+      },
+      {
+        "number": 8,
+        "year": 1791,
+        "title": "Cruel and Unusual Punishment, Excessive Bail",
+        "type": "boundary",
+        "description": "Punishment and bail boundaries."
+      },
+      {
+        "number": 9,
+        "year": 1791,
+        "title": "Unenumerated Rights",
+        "type": "boundary",
+        "description": "Reservation of rights not enumerated."
+      },
+      {
+        "number": 10,
+        "year": 1791,
+        "title": "Powers Reserved to States or People",
+        "type": "boundary",
+        "description": "Federalism boundary — residual powers."
+      },
+      {
+        "number": 11,
+        "year": 1795,
+        "title": "Suits Against States",
+        "type": "structural",
+        "description": "Sovereign immunity clarification."
+      },
+      {
+        "number": 12,
+        "year": 1804,
+        "title": "Election of President and Vice President",
+        "type": "structural",
+        "description": "Electoral process refinement."
+      },
+      {
+        "number": 13,
+        "year": 1865,
+        "title": "Abolition of Slavery",
+        "type": "coherence",
+        "description": "Reconstruction — prohibition of involuntary servitude."
+      },
+      {
+        "number": 14,
+        "year": 1868,
+        "title": "Citizenship, Due Process, Equal Protection",
+        "type": "coherence",
+        "description": "Reconstruction — citizenship, privileges or immunities, due process, equal protection."
+      },
+      {
+        "number": 15,
+        "year": 1870,
+        "title": "Right to Vote Not Denied by Race",
+        "type": "coherence",
+        "description": "Reconstruction — racial suffrage boundary."
+      },
+      {
+        "number": 16,
+        "year": 1913,
+        "title": "Income Tax",
+        "type": "structural",
+        "description": "Congressional taxing power extension."
+      },
+      {
+        "number": 17,
+        "year": 1913,
+        "title": "Direct Election of Senators",
+        "type": "structural",
+        "description": "Electoral process change."
+      },
+      {
+        "number": 18,
+        "year": 1919,
+        "title": "Prohibition",
+        "type": "structural",
+        "description": "Later repealed by Amendment 21."
+      },
+      {
+        "number": 19,
+        "year": 1920,
+        "title": "Women's Suffrage",
+        "type": "coherence",
+        "description": "Sex-based suffrage boundary removal."
+      },
+      {
+        "number": 20,
+        "year": 1933,
+        "title": "Presidential Term and Succession",
+        "type": "structural",
+        "description": "Lame-duck and succession refinement."
+      },
+      {
+        "number": 21,
+        "year": 1933,
+        "title": "Repeal of Prohibition",
+        "type": "correct",
+        "description": "Repeal of Amendment 18."
+      },
+      {
+        "number": 22,
+        "year": 1951,
+        "title": "Presidential Term Limits",
+        "type": "structural",
+        "description": "Two-term limit."
+      },
+      {
+        "number": 23,
+        "year": 1961,
+        "title": "District of Columbia Electors",
+        "type": "structural",
+        "description": "Electoral participation for D.C."
+      },
+      {
+        "number": 24,
+        "year": 1964,
+        "title": "Poll Tax Prohibition",
+        "type": "coherence",
+        "description": "Suffrage boundary — no poll tax."
+      },
+      {
+        "number": 25,
+        "year": 1967,
+        "title": "Presidential Disability and Succession",
+        "type": "structural",
+        "description": "Succession and disability procedures."
+      },
+      {
+        "number": 26,
+        "year": 1971,
+        "title": "Voting Age 18",
+        "type": "coherence",
+        "description": "Age-based suffrage boundary."
+      },
+      {
+        "number": 27,
+        "year": 1992,
+        "title": "Congressional Compensation",
+        "type": "structural",
+        "description": "Delayed effect of pay changes."
+      }
+    ]
+  },
+  "cross_module_alignment": [
+    "OpenWarden",
+    "Law",
+    "OpenIAM",
+    "OpenRisk",
+    "OpenCatalog"
+  ],
+  "required_metadata": [
+    "open.const.signature",
+    "open.const.regime",
+    "open.const.boundary",
+    "open.const.coherence",
+    "open.const.drift",
+    "open.const.lineage",
+    "open.const.version",
+    "open.const.module"
+  ],
+  "files": [
+    "us_const_module.json",
+    "architecture.md",
+    "canonical_metadata.md",
+    "governance.md",
+    "operators.md",
+    "README.md"
+  ],
+  "notes": "Initial structural skeleton. Canonical text remains the Constitution itself. Operators and regimes are mapped for AI agent consumption while preserving human authority and original meaning."
+}
