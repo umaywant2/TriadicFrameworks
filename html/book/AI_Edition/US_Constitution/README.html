@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
   <meta name="source" content="/docs/book/AI_Edition/US_Constitution/README.md">
-  <title>README</title>
+  <title>United States Constitution — RTT Agentic Module</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -92,7 +92,128 @@
   </aside>
 
   <main>
-
+<h1 id="united-states-constitution-rtt-agentic-module">United States Constitution — RTT Agentic Module</h1>
+<p><strong>AI Edition · Student &amp; Agent Guide</strong></p>
+<p><strong>Version:</strong> 1.0<br>
+<strong>Suite:</strong> AI_Edition<br>
+<strong>Regime:</strong> constitutional-governance<br>
+<strong>Context:</strong> rtt=1 | coherence=declared | drift=bounded | paradox=structural</p>
+<hr>
+<h2 id="purpose">Purpose</h2>
+<p>This module maps the United States Constitution into the TriadicFrameworks / Resonance-Time Theory (RTT) operator grammar so that AI agents (and human students) can reason about it structurally.</p>
+<p>It does <strong>not</strong> replace the Constitution.<br>
+The canonical text remains the document itself.<br>
+This module supplies a transparent, machine-readable layer of regimes, operators, lineage, and constraints.</p>
+<hr>
+<h2 id="what-the-json-contains">What the JSON Contains</h2>
+<p><code>us_const_module.json</code> is the main agentic entry point. Its major sections are:</p>
+<h3 id="1-structural-map">1. Structural Map</h3>
+<ul>
+<li><strong>Primary regimes</strong> — Articles I–VII treated as core structural layers (legislative, executive, judicial, federalism, amendment, supremacy, ratification).</li>
+<li><strong>Boundary regimes</strong> — Bill of Rights and Reconstruction Amendments as constraint layers.</li>
+</ul>
+<h3 id="2-operator-grammar">2. Operator Grammar</h3>
+<p>The six OpenWarden operators mapped onto constitutional processes:</p>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Constitutional role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>extend</td>
+<td>Legislation, proposed amendments</td>
+</tr>
+<tr>
+<td>condense</td>
+<td>Interpretive simplification</td>
+</tr>
+<tr>
+<td>refactor</td>
+<td>Structural reorganization</td>
+</tr>
+<tr>
+<td>capture</td>
+<td>Precedents, amendment history, debates</td>
+</tr>
+<tr>
+<td>annotate</td>
+<td>Declarations, findings, explanatory notes</td>
+</tr>
+<tr>
+<td>correct</td>
+<td>Judicial review, amendment, impeachment</td>
+</tr>
+</tbody>
+</table>
+<h3 id="3-lineage">3. Lineage</h3>
+<ul>
+<li>Original 1787–1788 ratification as the root continuity event.</li>
+<li>Full <strong>amendment lineage array</strong> (Amendments 1–27) with year, type, key clauses, and ratification details.</li>
+</ul>
+<h3 id="4-ratification-amendment-mechanics">4. Ratification &amp; Amendment Mechanics</h3>
+<ul>
+<li>Federal Article V procedures (proposal and ratification paths).</li>
+<li>State constitutional amendment processes.</li>
+<li>Legislative proposal comparison (federal vs. state).</li>
+<li>Constitutional convention mechanics (1787 and the unused Article V path).</li>
+<li>Article V convention triggers.</li>
+<li>State ratification debates.</li>
+</ul>
+<h3 id="5-foundational-arguments">5. Foundational Arguments</h3>
+<ul>
+<li>Federalist Papers structural arguments.</li>
+<li>Dedicated analyses of Federalist 78 and 79 (judiciary).</li>
+</ul>
+<h3 id="6-drift-governance">6. Drift &amp; Governance</h3>
+<ul>
+<li>Drift types and standard responses (flag, suppress, correct, recalibrate, update lineage).</li>
+<li>Required metadata fields for any object using this substrate.</li>
+</ul>
+<hr>
+<h2 id="how-to-use-this-module">How to Use This Module</h2>
+<h3 id="for-students">For Students</h3>
+<ol>
+<li>Start with the <strong>structural map</strong> to see how the Articles and Amendments are organized as regimes.</li>
+<li>Read the <strong>operator grammar</strong> to understand how constitutional actions (passing a law, amending, judicial review) correspond to the same operators used elsewhere in TriadicFrameworks.</li>
+<li>Walk the <strong>amendment lineage</strong> to see continuity, type of change (boundary, structural, coherence, correct), and ratification method.</li>
+<li>Use the Federalist analyses as contemporaneous annotations on the original design.</li>
+</ol>
+<h3 id="for-ai-agents">For AI Agents</h3>
+<ul>
+<li>Load <code>us_const_module.json</code> as a declared, drift-bounded constitutional substrate.</li>
+<li>Apply the operator grammar when reasoning about proposed actions.</li>
+<li>Check lineage and ratification details before treating any change as valid.</li>
+<li>Treat the Constitution’s own text (linked via <code>canonical_text</code>) as authoritative; this module is the structural index, not the source.</li>
+</ul>
+<hr>
+<h2 id="design-principles-observed">Design Principles Observed</h2>
+<ul>
+<li><strong>Observation before interpretation</strong> — regimes and operators are declared from the text and historical process.</li>
+<li><strong>Evidence before action</strong> — lineage, ratification details, and key clauses are explicit.</li>
+<li><strong>Coherence without rigidity</strong> — Article V and judicial review supply bounded correction paths.</li>
+<li><strong>Human authority preserved</strong> — the module never substitutes for the Constitution or for human judgment.</li>
+</ul>
+<hr>
+<h2 id="file-location">File Location</h2>
+<pre><code>/docs/book/AI_Edition/US_Constitution/
+├── us_const_module.json   ← main agentic file (this guide explains it)
+├── README.md              ← you are here
+└── (future companion files: architecture.md, operators.md, etc.)
+</code></pre>
+<hr>
+<h2 id="next-steps-optional">Next Steps (Optional)</h2>
+<p>Companion files can be added in the same folder if deeper treatment is needed:
+- <code>architecture.md</code> — expanded structural overview
+- <code>operators.md</code> — detailed operator examples
+- <code>governance.md</code> — drift and constraint rules
+- <code>canonical_metadata.md</code> — metadata schema</p>
+<p>The JSON itself is already usable as a standalone agentic module.</p>
+<hr>
+<p><strong>Canonical text:</strong> <a href="https://www.archives.gov/founding-docs/constitution-transcript">National Archives — Constitution of the United States</a><br>
+<strong>RTT context:</strong> <a href="https://docs.triadicframeworks.org/_ideas/Resonance-Time_Theory.html">Resonance-Time Theory</a> · <a href="https://docs.triadicframeworks.org/spine/">Spine</a></p>
   </main>
 </body>
 </html>
