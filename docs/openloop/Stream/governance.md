@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Stream_governance_" src="https://github.com/user-attachments/assets/459b4ae3-c32f-4f71-b1d3-3f63d0090474" />
+<img width="1194" height="672" alt="openloop_Stream_governance_" src="https://github.com/user-attachments/assets/318eb54a-0be5-4969-92f5-7bc955f5a358" />
 
 # 🌊 **OpenStream — governance.md**  
 **OpenWarden Suite — Streaming Substrate**  
