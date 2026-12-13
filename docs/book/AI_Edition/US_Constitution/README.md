@@ -1,3 +1,4 @@
+<img width="1194" height="682" alt="book_AI_Edition_US_Constitution_README_" src="https://github.com/user-attachments/assets/2a8ef6a5-c72a-451b-ae64-0488f16c2590" />
 
 - [`us_const_module.json`](us_const_module.json) — Agentic module schema role assignments
 
