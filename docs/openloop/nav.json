@@ -7,7 +7,7 @@
   "generated": "2026-12-11",
   "author": "Nawder Loswin",
   "description": "Navigation registry for the OpenLoop Suite. Preserves six canonical operational pipeline modules while providing separate discovery for supporting capabilities, educational resources, and suite metadata.",
-  "canonical_url": "https://www.triadicframeworks.org/docs/openloop/",
+  "canonical_url": "https://www.triadicframeworks.org/openloop/",
   "status": "active",
 
   "navigation_policy": {
@@ -22,10 +22,10 @@
 
   "root": {
     "label": "OpenLoop Suite",
-    "url": "/docs/openloop/",
+    "url": "/openloop/",
     "file": "index.md",
     "html": "index.html",
-    "canonical_url": "https://www.triadicframeworks.org/docs/openloop/",
+    "canonical_url": "https://www.triadicframeworks.org/openloop/",
     "description": "Entry point for the six canonical OpenLoop pipeline modules, supporting capabilities, educational resources, and suite governance.",
     "version": "1.1.0"
   },
@@ -34,9 +34,9 @@
     {
       "id": "openloop/IAM",
       "label": "OpenIAM",
-      "url": "/docs/openloop/IAM",
+      "url": "/openloop/IAM",
       "file": "IAM.md",
-      "canonical_url": "https://www.triadicframeworks.org/docs/openloop/IAM",
+      "canonical_url": "https://www.triadicframeworks.org/openloop/IAM",
       "domain": "Identity & Access Management",
       "ring_primary": "Trust",
       "regime": "governance",
@@ -48,9 +48,9 @@
     {
       "id": "openloop/Risk",
       "label": "OpenRisk",
-      "url": "/docs/openloop/Risk",
+      "url": "/openloop/Risk",
       "file": "Risk.md",
-      "canonical_url": "https://www.triadicframeworks.org/docs/openloop/Risk",
+      "canonical_url": "https://www.triadicframeworks.org/openloop/Risk",
       "domain": "Risk Regime Classification",
       "ring_primary": "Trust",
       "regime": "classification",
@@ -61,9 +61,9 @@
     {
       "id": "openloop/Geo",
       "label": "OpenGeo",
-      "url": "/docs/openloop/Geo",
+      "url": "/openloop/Geo",
       "file": "Geo.md",
-      "canonical_url": "https://www.triadicframeworks.org/docs/openloop/Geo",
+      "canonical_url": "https://www.triadicframeworks.org/openloop/Geo",
       "domain": "Geospatial & Temporal Grounding",
       "ring_primary": "Motion",
       "regime": "grounding",
@@ -74,9 +74,9 @@
     {
       "id": "openloop/LLM",
       "label": "OpenLLM",
-      "url": "/docs/openloop/LLM",
+      "url": "/openloop/LLM",
       "file": "LLM.md",
-      "canonical_url": "https://www.triadicframeworks.org/docs/openloop/LLM",
+      "canonical_url": "https://www.triadicframeworks.org/openloop/LLM",
       "domain": "Language Model Infrastructure",
       "ring_primary": "Motion",
       "regime": "generative",
@@ -87,9 +87,9 @@
     {
       "id": "openloop/GPU",
       "label": "OpenGPU",
-      "url": "/docs/openloop/GPU",
+      "url": "/openloop/GPU",
       "file": "GPU.md",
-      "canonical_url": "https://www.triadicframeworks.org/docs/openloop/GPU",
+      "canonical_url": "https://www.triadicframeworks.org/openloop/GPU",
       "domain": "Parallel Execution Substrate",
       "ring_primary": "Motion",
       "regime": "execution",
@@ -100,9 +100,9 @@
     {
       "id": "openloop/Data",
       "label": "OpenData",
-      "url": "/docs/openloop/Data",
+      "url": "/openloop/Data",
       "file": "Data.md",
-      "canonical_url": "https://www.triadicframeworks.org/docs/openloop/Data",
+      "canonical_url": "https://www.triadicframeworks.org/openloop/Data",
       "domain": "Data Surface & Lineage Registry",
       "ring_primary": "Meaning",
       "regime": "registry",
@@ -117,7 +117,7 @@
     {
       "id": "openloop-observe",
       "label": "Observe",
-      "url": "/docs/openloop/Observe/",
+      "url": "/openloop/Observe/",
       "file": "Observe/README.md",
       "manifest": "Observe/module.json",
       "repository_url": "https://github.com/umaywant2/TriadicFrameworks/tree/main/docs/openloop/Observe",
@@ -156,7 +156,7 @@
         {
           "id": "openloop-observe-readme",
           "label": "Observe Overview",
-          "url": "/docs/openloop/Observe/README.md",
+          "url": "/openloop/Observe/README.md",
           "file": "Observe/README.md",
           "type": "reference",
           "description": "Observe architecture, AACCC operating levels, behavioral drift analysis, and suite integration."
@@ -164,7 +164,7 @@
         {
           "id": "openloop-observe-example",
           "label": "Minimal Account Review",
-          "url": "/docs/openloop/Observe/examples/minimal-account-review.md",
+          "url": "/openloop/Observe/examples/minimal-account-review.md",
           "file": "Observe/examples/minimal-account-review.md",
           "type": "example",
           "description": "Synthetic account-review demonstration comparing static rules with baseline-relative observation.",
@@ -173,7 +173,7 @@
         {
           "id": "openloop-observe-exercise-01",
           "label": "Exercise 01: Baseline and Drift",
-          "url": "/docs/openloop/Observe/exercises/01-baseline-and-drift.md",
+          "url": "/openloop/Observe/exercises/01-baseline-and-drift.md",
           "file": "Observe/exercises/01-baseline-and-drift.md",
           "type": "exercise",
           "sequence": 1,
@@ -183,7 +183,7 @@
         {
           "id": "openloop-observe-exercise-02",
           "label": "Exercise 02: Statistical Detection",
-          "url": "/docs/openloop/Observe/exercises/02-statistical-detection.md",
+          "url": "/openloop/Observe/exercises/02-statistical-detection.md",
           "file": "Observe/exercises/02-statistical-detection.md",
           "type": "exercise",
           "sequence": 2,
@@ -193,7 +193,7 @@
         {
           "id": "openloop-observe-exercise-03",
           "label": "Exercise 03: AACCC Review Trace",
-          "url": "/docs/openloop/Observe/exercises/03-aaccc-review-trace.md",
+          "url": "/openloop/Observe/exercises/03-aaccc-review-trace.md",
           "file": "Observe/exercises/03-aaccc-review-trace.md",
           "type": "exercise",
           "sequence": 3,
@@ -203,7 +203,7 @@
         {
           "id": "openloop-observe-template",
           "label": "Observation Log Template",
-          "url": "/docs/openloop/Observe/templates/observation-log.md",
+          "url": "/openloop/Observe/templates/observation-log.md",
           "file": "Observe/templates/observation-log.md",
           "type": "template",
           "operating_levels": [
@@ -222,55 +222,55 @@
   "meta_nav": [
     {
       "label": "Module Manifest",
-      "url": "/docs/openloop/module.json",
+      "url": "/openloop/module.json",
       "file": "module.json",
       "description": "Suite architecture, file roles, and supporting-capability declarations."
     },
     {
       "label": "Modules Registry",
-      "url": "/docs/openloop/modules.json",
+      "url": "/openloop/modules.json",
       "file": "modules.json",
       "description": "Registry of six canonical operational modules and separately declared supporting capabilities."
     },
     {
       "label": "Structured Index",
-      "url": "/docs/openloop/index.json",
+      "url": "/openloop/index.json",
       "file": "index.json",
       "description": "Machine-readable suite discovery index."
     },
     {
       "label": "Suite Index",
-      "url": "/docs/openloop/index.md",
+      "url": "/openloop/index.md",
       "file": "index.md",
       "description": "Human-readable navigation hub for canonical and supporting modules."
     },
     {
       "label": "HTML Front Door",
-      "url": "/docs/openloop/index.html",
+      "url": "/openloop/index.html",
       "file": "index.html",
       "description": "HTML entry point for the OpenLoop Suite."
     },
     {
       "label": "Quad Map",
-      "url": "/docs/openloop/quad.json",
+      "url": "/openloop/quad.json",
       "file": "quad.json",
       "description": "Four-quadrant view of canonical operational modules by ring and regime."
     },
     {
       "label": "Health Registry",
-      "url": "/docs/openloop/health.json",
+      "url": "/openloop/health.json",
       "file": "health.json",
       "description": "Suite health and status metadata."
     },
     {
       "label": "Sitemap",
-      "url": "/docs/openloop/sitemap.xml",
+      "url": "/openloop/sitemap.xml",
       "file": "sitemap.xml",
       "description": "XML sitemap for published suite resources."
     },
     {
       "label": "README",
-      "url": "/docs/openloop/README.md",
+      "url": "/openloop/README.md",
       "file": "README.md",
       "description": "Suite architecture, governance, operator grammar, supporting capabilities, and contribution guidance."
     }
@@ -287,11 +287,11 @@
     },
     {
       "label": "OpenLoop Suite",
-      "url": "/docs/openloop/"
+      "url": "/openloop/"
     },
     {
       "label": "{module}",
-      "url": "/docs/openloop/{module_id}"
+      "url": "/openloop/{module_id}"
     }
   ],
 
@@ -306,15 +306,15 @@
     },
     {
       "label": "OpenLoop Suite",
-      "url": "/docs/openloop/"
+      "url": "/openloop/"
     },
     {
       "label": "{supporting_module}",
-      "url": "/docs/openloop/{supporting_module_id}/"
+      "url": "/openloop/{supporting_module_id}/"
     },
     {
       "label": "{resource}",
-      "url": "/docs/openloop/{supporting_module_id}/{resource_path}"
+      "url": "/openloop/{supporting_module_id}/{resource_path}"
     }
   ],
 
