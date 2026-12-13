@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="openloop_Vitals_operators_" src="https://github.com/user-attachments/assets/1ed35b0e-f38c-4bfb-b385-c6c1ffc32eab" />
+<img width="1194" height="672" alt="openloop_Vitals_operators_" src="https://github.com/user-attachments/assets/eb29d6b4-ba3f-47e9-a7f4-0ac6830cb289" />
 
 # 🫀 **OpenVitals — operators.md**  
 **OpenWarden Suite — Health & Physiological Signal Substrate**  
