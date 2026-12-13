@@ -1,3 +1,6 @@
+
+- [`us_const_module.json`](us_const_module.json) — Agentic module schema role assignments
+
 # United States Constitution — RTT Agentic Module
 **AI Edition · Student & Agent Guide**
 
