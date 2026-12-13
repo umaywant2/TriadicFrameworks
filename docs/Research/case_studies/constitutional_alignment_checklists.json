@@ -1,1 +1,1352 @@
+{
+  "schema_version": "0.1",
+  "title": "What If... The Social Triad: Constitutional Alignment Protocol",
+  "domains": [
+    "Education",
+    "Population",
+    "Arrival Substrate Model"
+  ],
+  "framework": "RTT / AACCC",
+  "session_context": {
+    "rtt": 1,
+    "coherence": "declared",
+    "drift": "bounded",
+    "paradox": "structural"
+  },
+  "purpose": "Compare existing and proposed structures using the same constitutional evaluation criteria; not a legal determination.",
+  "assessment_statuses": {
+    "A": "Supported alignment",
+    "P": "Partial alignment or identified concern",
+    "C": "Potential constitutional conflict",
+    "U": "Undetermined or insufficient evidence",
+    "N/A": "Not applicable with justification"
+  },
+  "shared_rules": [
+    "Determine constitutional applicability by actor, governmental action, and jurisdiction.",
+    "Separate constitutional requirements from statutes, policy, and theoretical framework interpretations.",
+    "Record evidence, constitutional reference, uncertainty, paradox, and follow-up for each finding.",
+    "Freeze evaluation criteria before baseline assessment; log supplemental criteria and apply consistently to both states.",
+    "Do not treat AACCC coherence as proof of constitutional compliance."
+  ],
+  "checklists": {
+    "A": {
+      "name": "Existing Social Triad Baseline",
+      "stage": "1.5",
+      "target": "Existing Education, Population, and ASM structures",
+      "objective": "Document constitutional baseline before intervention",
+      "sections": [
+        {
+          "id": "A1",
+          "key": "constitutional_authority",
+          "title": "Constitutional Authority",
+          "constitutional_references": "Articles I-III, VI; Tenth Amendment",
+          "items": [
+            {
+              "id": "A1.1",
+              "criterion": "Identify governing institution or actor.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A1.2",
+              "criterion": "Identify federal, state, local, and private responsibilities.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A1.3",
+              "criterion": "Determine which constitutional provisions apply.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A1.4",
+              "criterion": "Examine delegated versus reserved authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A1.5",
+              "criterion": "Identify overlapping or conflicting jurisdictions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A1.6",
+              "criterion": "Record unresolved questions of authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A2",
+          "key": "individual_rights",
+          "title": "Individual Rights",
+          "constitutional_references": "First, Fourth, Fifth, Ninth, and Fourteenth Amendments, where applicable",
+          "items": [
+            {
+              "id": "A2.1",
+              "criterion": "Examine applicable First Amendment protections.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A2.2",
+              "criterion": "Examine due-process protections.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A2.3",
+              "criterion": "Examine equal-protection requirements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A2.4",
+              "criterion": "Identify existing restrictions affecting individual participation.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A2.5",
+              "criterion": "Identify applicable privacy and liberty protections.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A2.6",
+              "criterion": "Document potential rights conflicts.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A3",
+          "key": "educational_structure",
+          "title": "Educational Structure",
+          "constitutional_references": "Applicable federal and state constitutional provisions; distinguish statutory and policy requirements",
+          "items": [
+            {
+              "id": "A3.1",
+              "criterion": "Identify existing educational standards.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A3.2",
+              "criterion": "Identify their legal and institutional authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A3.3",
+              "criterion": "Examine constitutional boundaries governing educational institutions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A3.4",
+              "criterion": "Examine educational access and exclusion.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A3.5",
+              "criterion": "Identify differences among federal, state, and local responsibilities.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A3.6",
+              "criterion": "Document unresolved constitutional questions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A4",
+          "key": "population_structure",
+          "title": "Population Structure",
+          "constitutional_references": "Article I; applicable Reconstruction and voting-rights amendments",
+          "items": [
+            {
+              "id": "A4.1",
+              "criterion": "Identify the population represented by existing measurements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A4.2",
+              "criterion": "Examine how individuals are classified.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A4.3",
+              "criterion": "Identify constitutionally relevant distinctions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A4.4",
+              "criterion": "Examine representation and participation.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A4.5",
+              "criterion": "Identify potential exclusion or unequal treatment.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A4.6",
+              "criterion": "Examine whether population statistics conceal disparities.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A4.7",
+              "criterion": "Preserve uncertainty surrounding demographic interpretations.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A5",
+          "key": "arrival_substrate_model",
+          "title": "Arrival Substrate Model",
+          "constitutional_references": "Constitutional provisions only where applicable to identified governmental action",
+          "items": [
+            {
+              "id": "A5.1",
+              "criterion": "Identify existing ASM assumptions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A5.2",
+              "criterion": "Identify relevant institutional and social boundaries.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A5.3",
+              "criterion": "Examine conditions governing participation and integration.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A5.4",
+              "criterion": "Identify where ASM concepts intersect with governmental authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A5.5",
+              "criterion": "Examine possible rights implications.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A5.6",
+              "criterion": "Distinguish theoretical structures from enforceable legal requirements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A5.7",
+              "criterion": "Document unresolved constitutional relationships.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A6",
+          "key": "governance_accountability",
+          "title": "Governance and Accountability",
+          "constitutional_references": "Applicable separation-of-powers, due-process, and governance requirements",
+          "items": [
+            {
+              "id": "A6.1",
+              "criterion": "Identify existing decision-making authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A6.2",
+              "criterion": "Examine available review and correction mechanisms.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A6.3",
+              "criterion": "Identify transparency and accountability requirements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A6.4",
+              "criterion": "Examine institutional checks and balances where applicable.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A6.5",
+              "criterion": "Identify potential concentrations of authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A6.6",
+              "criterion": "Document governance weaknesses.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A7",
+          "key": "structural_paradox_drift",
+          "title": "Structural Paradox and Drift",
+          "constitutional_references": "Relevant provisions depend on each documented conflict",
+          "items": [
+            {
+              "id": "A7.1",
+              "criterion": "Identify conflicts between declared standards and observed outcomes.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A7.2",
+              "criterion": "Distinguish statistical variation from constitutional misalignment.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A7.3",
+              "criterion": "Identify conflicting constitutional interpretations.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A7.4",
+              "criterion": "Record structural paradoxes without forcing resolution.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A7.5",
+              "criterion": "Preserve evidence of historical or institutional drift.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A7.6",
+              "criterion": "Identify areas requiring further legal analysis.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "A8",
+          "key": "baseline_preservation",
+          "title": "Baseline Preservation and Comparison",
+          "constitutional_references": "Recordkeeping and comparison protocol, not an independent constitutional requirement",
+          "items": [
+            {
+              "id": "A8.1",
+              "criterion": "Record all checklist findings.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A8.2",
+              "criterion": "Preserve constitutional references.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A8.3",
+              "criterion": "Preserve evidence and uncertainty.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A8.4",
+              "criterion": "Record assessment date and source versions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A8.5",
+              "criterion": "Freeze evaluation criteria.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "A8.6",
+              "criterion": "Assign baseline record identifier.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        }
+      ],
+      "output_id": "CONSTITUTIONAL_ALIGNMENT_A",
+      "completion_condition": "Existing alignment record documented with uncertainty preserved. No structural modification authorized."
+    },
+    "B": {
+      "name": "Re-Scaffolded Social Triad Assessment",
+      "stage": "4.5",
+      "target": "Proposed Education x Population x ASM architecture",
+      "objective": "Reapply original criteria after AACCC and operator selection",
+      "sections": [
+        {
+          "id": "B1",
+          "key": "constitutional_authority",
+          "title": "Constitutional Authority",
+          "constitutional_references": "Articles I-III, VI; Tenth Amendment",
+          "items": [
+            {
+              "id": "B1.1",
+              "criterion": "Identify governing authority within proposed architecture.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B1.2",
+              "criterion": "Verify applicable federal, state, local, and private boundaries.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B1.3",
+              "criterion": "Examine constitutional authority for proposed operations.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B1.4",
+              "criterion": "Determine whether delegated and reserved powers remain respected.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B1.5",
+              "criterion": "Identify newly introduced jurisdictional conflicts.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B1.6",
+              "criterion": "Compare unresolved questions of authority against A1.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B2",
+          "key": "individual_rights",
+          "title": "Individual Rights",
+          "constitutional_references": "First, Fourth, Fifth, Ninth, and Fourteenth Amendments, where applicable",
+          "items": [
+            {
+              "id": "B2.1",
+              "criterion": "Examine proposed structures against applicable First Amendment protections.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B2.2",
+              "criterion": "Examine due-process protections.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B2.3",
+              "criterion": "Examine equal-protection requirements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B2.4",
+              "criterion": "Identify new restrictions affecting individual participation.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B2.5",
+              "criterion": "Examine applicable privacy and liberty protections.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B2.6",
+              "criterion": "Compare newly introduced rights conflicts against A2.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "key": "educational_structure",
+          "title": "Educational Structure",
+          "constitutional_references": "Applicable federal and state constitutional provisions; distinguish statutory and policy requirements",
+          "items": [
+            {
+              "id": "B3.1",
+              "criterion": "Identify standards retained, modified, or proposed for replacement.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B3.2",
+              "criterion": "Verify legal and institutional authority for proposed changes.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B3.3",
+              "criterion": "Examine constitutional boundaries governing redesigned educational structures.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B3.4",
+              "criterion": "Evaluate proposed access and exclusion conditions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B3.5",
+              "criterion": "Examine proposed federal, state, and local responsibilities.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B3.6",
+              "criterion": "Compare unresolved constitutional questions against A3.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B4",
+          "key": "population_structure",
+          "title": "Population Structure",
+          "constitutional_references": "Article I; applicable Reconstruction and voting-rights amendments",
+          "items": [
+            {
+              "id": "B4.1",
+              "criterion": "Identify the population represented by proposed measurements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B4.2",
+              "criterion": "Examine proposed classification methods.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B4.3",
+              "criterion": "Identify constitutionally relevant distinctions introduced or retained.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B4.4",
+              "criterion": "Examine proposed representation and participation mechanisms.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B4.5",
+              "criterion": "Evaluate potential exclusion or unequal treatment.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B4.6",
+              "criterion": "Examine whether proposed statistics conceal disparities.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B4.7",
+              "criterion": "Compare demographic uncertainty against A4.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B5",
+          "key": "arrival_substrate_model",
+          "title": "Arrival Substrate Model",
+          "constitutional_references": "Constitutional provisions only where applicable to identified governmental action",
+          "items": [
+            {
+              "id": "B5.1",
+              "criterion": "Identify ASM assumptions retained or modified.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B5.2",
+              "criterion": "Examine proposed institutional and social boundaries.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B5.3",
+              "criterion": "Evaluate redesigned participation and integration conditions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B5.4",
+              "criterion": "Identify new intersections with governmental authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B5.5",
+              "criterion": "Examine potential rights implications introduced by ASM integration.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B5.6",
+              "criterion": "Distinguish theoretical operators from legally authorized actions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B5.7",
+              "criterion": "Compare unresolved constitutional relationships against A5.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B6",
+          "key": "governance_accountability",
+          "title": "Governance and Accountability",
+          "constitutional_references": "Applicable separation-of-powers, due-process, and governance requirements",
+          "items": [
+            {
+              "id": "B6.1",
+              "criterion": "Identify decision-making authority in proposed architecture.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B6.2",
+              "criterion": "Examine proposed review and correction mechanisms.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B6.3",
+              "criterion": "Evaluate transparency and accountability requirements.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B6.4",
+              "criterion": "Examine institutional checks and balances where applicable.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B6.5",
+              "criterion": "Identify newly introduced concentrations of authority.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B6.6",
+              "criterion": "Compare governance weaknesses against A6.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B7",
+          "key": "structural_paradox_drift",
+          "title": "Structural Paradox and Drift",
+          "constitutional_references": "Relevant provisions depend on each documented conflict",
+          "items": [
+            {
+              "id": "B7.1",
+              "criterion": "Identify conflicts between proposed standards and anticipated outcomes.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B7.2",
+              "criterion": "Distinguish statistical variation from constitutional misalignment.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B7.3",
+              "criterion": "Identify newly introduced constitutional interpretation conflicts.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B7.4",
+              "criterion": "Preserve unresolved structural paradoxes.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B7.5",
+              "criterion": "Examine whether proposed operators introduce structural drift.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B7.6",
+              "criterion": "Compare areas requiring further legal analysis against A7.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        },
+        {
+          "id": "B8",
+          "key": "baseline_preservation",
+          "title": "Baseline Preservation and Comparison",
+          "constitutional_references": "Recordkeeping and comparison protocol, not an independent constitutional requirement",
+          "items": [
+            {
+              "id": "B8.1",
+              "criterion": "Record all proposed-architecture findings.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.2",
+              "criterion": "Preserve constitutional references.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.3",
+              "criterion": "Preserve evidence and uncertainty.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.4",
+              "criterion": "Record assessment date and source versions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.5",
+              "criterion": "Confirm original evaluation criteria were retained.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.6",
+              "criterion": "Identify any supplemental criteria separately.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.7",
+              "criterion": "Compare each finding against its corresponding A record.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            },
+            {
+              "id": "B8.8",
+              "criterion": "Document improvements, regressions, unchanged conditions, and unresolved questions.",
+              "checked": false,
+              "assessment_status": null,
+              "evidence": [],
+              "actor_and_jurisdiction": null,
+              "uncertainty": null,
+              "follow_up": null,
+              "notes": null
+            }
+          ]
+        }
+      ],
+      "output_id": "CONSTITUTIONAL_ALIGNMENT_B",
+      "completion_condition": "Proposed architecture assessed against frozen criteria; differences and unresolved issues preserved. No compliance claim implied."
+    }
+  },
+  "comparison": {
+    "method": "Compare matching section/item indices and evidence under the same applicable legal criteria.",
+    "outcomes": [
+      "improved",
+      "regressed",
+      "unchanged",
+      "unresolved"
+    ],
+    "illustrative_status_transitions": {
+      "A_to_A": "Alignment remains supported",
+      "C_to_A": "Potential conflict appears resolved, subject to evidence",
+      "A_to_C": "Potential constitutional regression",
+      "U_to_A": "Previously uncertain relationship now supported",
+      "A_to_U": "Renewed examination required",
+      "C_to_C": "Potential conflict persists",
+      "NA_to_applicable": "New constitutional exposure introduced"
+    },
+    "worksheet": {
+      "baseline_record_id": null,
+      "proposed_record_id": null,
+      "criteria_version": "0.1",
+      "supplemental_criteria": [],
+      "findings": []
+    }
+  },
+  "reference_hierarchy": [
+    {
+      "role": "canonical_text",
+      "name": "National Archives, Constitution transcript",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+    },
+    {
+      "role": "interpretation",
+      "name": "Constitution Annotated, Congress",
+      "url": "https://constitution.congress.gov/"
+    },
+    {
+      "role": "framework_mapping",
+      "name": "TriadicFrameworks U.S. Constitution AI Edition",
+      "url": "https://github.com/umaywant2/TriadicFrameworks/tree/main/docs/book/AI_Edition/US_Constitution"
+    }
+  ],
+  "project_references": [
+    "https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html",
+    "https://www.triadicframeworks.org/spine/",
+    "https://www.triadicframeworks.org/arrival_substrate_model/"
+  ],
+  "governing_principle": "A structurally improved system introducing a constitutional conflict cannot be declared an unqualified improvement."
+}
 
