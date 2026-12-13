@@ -1,7 +1,7 @@
 _snippets 
 <img width="1194" height="672" alt="Snipplets_" src="https://github.com/user-attachments/assets/1a74cdb1-ff12-46a9-817f-12a1d93e91ab" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/_snippets/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🎯 How to reference these snippets in your docs
 Inside `RTT_Developer_Quick-Start.md` or any other doc:

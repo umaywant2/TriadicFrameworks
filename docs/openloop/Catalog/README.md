@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="openloop_Catalog_README_" src="https://github.com/user-attachments/assets/89ab680e-881d-4612-a61c-54937a65d7de" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenCatalog/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🛒 **OpenCatalog — README.md**  
 **OpenWarden Suite — Product Catalog Substrate**  

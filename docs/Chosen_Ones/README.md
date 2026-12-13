@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="Chosen_Ones_README_" src="https://github.com/user-attachments/assets/6757a24e-2494-42ba-a9c8-d7b3dd35b305" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Chosen_Ones/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # Chosen Ones — RTT Motivational Intelligence Module
 

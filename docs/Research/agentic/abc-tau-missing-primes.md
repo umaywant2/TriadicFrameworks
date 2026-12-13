@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: ABC Implies That Ramanujan’s Tau Function Misses Almost All Primes
 
-- [`abc-tau-missing-primes_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/abc-tau-missing-primes_module.json) — Agentic module schema role assignments
+- abc-tau-missing-primes_module.json — Agentic module schema role assignments
 
 **Module ID:** `abc_tau_missing_primes_rtt`  
 **Source paper:** https://arxiv.org/pdf/2603.29970

@@ -2109,7 +2109,7 @@ Spacetime = **a geometric operator field**.
 
 # General Relativity — A Regime‑Level Geometry of Gravity  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module_rtt3.json) — Agentic module schema role assignments
@@ -3444,5 +3444,5 @@ That's a specific profile. GU fits it precisely. It's not that RTT is weaker —
 
 # `README.md`  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/geometric_unity/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 

@@ -1,7 +1,7 @@
 projects 
 <img width="1194" height="672" alt="projects_" src="https://github.com/user-attachments/assets/aa20adce-e3c6-4c30-a65d-a62c636414e9" />
 
-- [`projects_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/projects/projects_module.json) — Agentic module schema role assignments
+- projects_module.json — Agentic module schema role assignments
 
 The **Projects Constellation** extends TriadicFrameworks into cognition, memory, data, compute, flux, identity, lensing, scientific proposals, and experimental engines.  
 Each project is a **living scroll** — active, evolving, and echoing into remix lineage.

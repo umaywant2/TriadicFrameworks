@@ -36420,7 +36420,7 @@ TriadicFrameworks Canon
 YouTube: TriadicFrameworks
 <img width="1194" height="672" alt="education_ebooks_Grammar_for_Intelligence_" src="https://github.com/user-attachments/assets/b0c98290-f27d-4501-9b61-ba6e16f189da" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/education/ebooks/Grammar_for_Intelligence/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # **Grammar for Intelligence — Module README**
 Welcome to the **Grammar for Intelligence** ebook module.  

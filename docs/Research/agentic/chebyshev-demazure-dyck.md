@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Chebyshev Quotients, Demazure Multiplicities, and Dyck‑Path Models
 
-- [`chebyshev-demazure-dyck_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/chebyshev-demazure-dyck_module.json) — Agentic module schema role assignments
+- chebyshev-demazure-dyck_module.json — Agentic module schema role assignments
 
 **Module ID:** `chebyshev_demazure_dyck_rtt`  
 **Source paper:** https://arxiv.org/pdf/2604.25246

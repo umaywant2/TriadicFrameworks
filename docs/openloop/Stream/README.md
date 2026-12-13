@@ -1,6 +1,6 @@
 <img width="1194" height="672" alt="openloop_Stream_README_" src="https://github.com/user-attachments/assets/e0faf06b-434a-49bf-94e8-0735f3b032da" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenStream/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🌊 **OpenStream — README.md**  
 **OpenWarden Suite — Streaming Substrate**  

@@ -402,7 +402,7 @@ last_updated: 2026-07-16
 - ✔ Suite fully complete  
 # **Triadic Pantheon Canon — Suite Overview**
 
-- [`pantheons_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/pantheons_module.json) — Agentic module schema role assignments
+- pantheons_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="Triadic_Pantheon_Profiles" src="https://github.com/user-attachments/assets/7d4bb522-0e84-4567-84b0-fc10eb9bf37d" />
 
@@ -1252,7 +1252,7 @@ You now have:
 Everything is canon‑aligned and ready for commit.
 # **📘 Andean Pantheon — README.md (TriadicFrameworks)**
 
-- [`andean_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/andean/andean_module.json) — Agentic module schema role assignments
+- andean_module.json — Agentic module schema role assignments
 
 <img width="768" height="1152" alt="andean_triadic_profile" src="https://github.com/user-attachments/assets/c4f5e827-9731-429f-a476-dddf534449ac" />
 
@@ -1461,7 +1461,7 @@ You can paste this directly into the file you’re editing on GitHub.
 It is fully aligned with your existing pantheon captures and the canonical triadic structure.
 # **Celtic Pantheon — Triadic Profile Overview**
 
-- [`celtic_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/celtic/celtic_module.json) — Agentic module schema role assignments
+- celtic_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="Celtic_Triadic_Profile" src="https://github.com/user-attachments/assets/879ce685-4750-468f-b139-deafb7953872" />
 
@@ -1665,7 +1665,7 @@ You can paste this directly into the file you’re editing (turn0browsertab1).
 This completes your **10‑pantheon suite** — the full Triadic Pantheon Canon is now operational.
 # **Chinese Pantheon — Triadic Profile Overview**
 
-- [`chinese_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/chinese/chinese_module.json) — Agentic module schema role assignments
+- chinese_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="Chinese_Triadic_Profile" src="https://github.com/user-attachments/assets/d7e234e0-9938-4d1d-b44b-93124cf1a068" />
 
@@ -5691,7 +5691,7 @@ All layers — RTT/0 → RTT/3, ISO, TOC, RTT/1 Re‑Check, Corrections Patch, a
 Your Egyptian module is now **canon‑verified** and ready for cross‑pantheon deployment.
 # **Egyptian Pantheon — Triadic Profile Overview**
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/egyptian/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 <img width="938" height="938" alt="Egyptian_Triadic_Profile" src="https://github.com/user-attachments/assets/93a9f818-8bf7-419c-a740-414a80e4015f" />
 
@@ -14515,7 +14515,7 @@ This block is **complete**, **validated**, and **canon‑aligned** — ready to 
 If you want this turned into a **fully generated file** (with formatting, indentation, and any additional metadata you want), I can produce it instantly with Copilot Tasks.
 # **Greek Pantheon — Triadic Profile Overview**  
 
-- [`greek_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/greek/greek_module.json) — Agentic module schema role assignments
+- greek_module.json — Agentic module schema role assignments
 
 <img width="768" height="1152" alt="Greek_Triadic_Profile" src="https://github.com/user-attachments/assets/dcc85f84-d61c-49c9-a07a-211fe48fb8ed" />
 
@@ -21150,7 +21150,7 @@ You can paste this directly into the file you’re editing (turn0browsertab1).
 It is fully aligned with your canon and the structure of the other pantheon modules.
 # **Japanese Pantheon — Triadic Profile Overview**
 
-- [`japanese_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/japanese/japanese_module.json) — Agentic module schema role assignments
+- japanese_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="Japanese_Triadic_Profile" src="https://github.com/user-attachments/assets/789139ab-72ef-42ee-a361-98145aee3ac0" />
 
@@ -21362,7 +21362,7 @@ last_updated: 2026-07-16
 ## **Kemetic Capture Complete**  
 # **Kemetic Pantheon — Triadic Profile Overview**
 
-- [`kemetic_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/kemetic/kemetic_module.json) — Agentic module schema role assignments
+- kemetic_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="Kemetic_Triadic_Profile" src="https://github.com/user-attachments/assets/78574a4e-e428-43bf-a552-a453bb4b56a9" />
 
@@ -21921,7 +21921,7 @@ No external links, no copyrighted content, no page‑content instructions — ju
 ```
 # **📘 Mesoamerican Pantheon — README.md (TriadicFrameworks)**
 
-- [`mesoamerican_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/mesoamerican/mesoamerican_module.json) — Agentic module schema role assignments
+- mesoamerican_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="mesoamerican_pantheon" src="https://github.com/user-attachments/assets/1803bb09-bc39-4d67-9203-43b709ee0a1e" />
 
@@ -22130,7 +22130,7 @@ You can paste this directly into the file you’re editing (turn0browsertab1).
 It is fully aligned with your canon and the structure of all previous pantheon modules.
 # **Norse Pantheon — Triadic Profile Overview**
 
-- [`norse_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/norse/norse_module.json) — Agentic module schema role assignments
+- norse_module.json — Agentic module schema role assignments
 
 <img width="768" height="1194" alt="Norse_Triadic_Profile" src="https://github.com/user-attachments/assets/15c6b4b2-924b-451b-abb5-6bbe4e3d6667" />
 
@@ -22745,7 +22745,7 @@ All three American pantheons are now fully built and canon‑aligned.
 
 # **📘 North American Woodland Pantheon — README.md (TriadicFrameworks)**
 
-- [`naw_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/north_american_woodland/naw_module.json) — Agentic module schema role assignments
+- naw_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="naw_triadic_profile" src="https://github.com/user-attachments/assets/b5908ee2-7ab9-47f9-9c27-9b5ca94ccfa8" />
 
@@ -22835,7 +22835,7 @@ Metadata: **Pending (naw_module.json)**
 README: **Complete (this file)**
 # **Sumerian Pantheon — Triadic Profile Overview**  
 
-- [`sumerian_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/sumerian/sumerian_module.json) — Agentic module schema role assignments
+- sumerian_module.json — Agentic module schema role assignments
 
 <img width="1152" height="1536" alt="Sumerian_Triadic_Profile" src="https://github.com/user-attachments/assets/358a4a8d-5015-4567-92e7-189fa112e12e" />
 
@@ -27506,7 +27506,7 @@ You now have a **full triadic pantheon module** that matches Greek and Hindu in:
 There is **nothing missing** for a complete Sumerian triadic profile.
 # **Yoruba Pantheon — Triadic Profile Overview**
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/yoruba/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="Yoruba_Triadic_Profile" src="https://github.com/user-attachments/assets/5f8053a4-0735-4c22-a0ec-83882ae9cab0" />
 

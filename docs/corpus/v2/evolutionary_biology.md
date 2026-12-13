@@ -1,7 +1,7 @@
 evolutionary_biology 
 # Evolutionary Biology — A Regime‑Aware Module  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module_rtt3.json) — Agentic module schema role assignments

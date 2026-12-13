@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Reciprocals of Partition Polynomials
 
-- [`reciprocals-partition-polynomials_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/reciprocals-partition-polynomials_module.json) — Agentic module schema role assignments
+- reciprocals-partition-polynomials_module.json — Agentic module schema role assignments
 
 **Module ID:** `reciprocals_partition_polynomials_rtt`  
 **Source paper:** https://arxiv.org/pdf/2605.21718

@@ -3,7 +3,7 @@ ai
 
 # AI 
 
-- [`ai_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/ai/ai_module.json) — Agentic module schema role assignments
+- ai_module.json — Agentic module schema role assignments
 
 This directory defines a minimal, layered AI instrument architecture.
 
@@ -5373,7 +5373,7 @@ All values are exact filenames with no drift.
 End of DOC_MAP.
 # AI Session Structural Conscioussciousness  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/ai/session/consciousness/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 TriadicFrameworks — /docs/ai/session/consciousness/
 

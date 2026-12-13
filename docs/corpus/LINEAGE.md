@@ -3,7 +3,7 @@ LINEAGE
 
 # 🧬 LINEAGE Module
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/LINEAGE/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`Alignments_Prompts.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/LINEAGE/Alignments_Prompts.json) — Agentic module schema role assignments
 - [`Lineage_Scan_Schema.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/LINEAGE/Lineage_Scan_Schema.json) — Agentic module schema role assignments
 

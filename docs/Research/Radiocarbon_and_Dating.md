@@ -4,7 +4,7 @@
 ### **Six Core Modules**  
 Radiocarbon • Luminescence • U‑Series • Dendrochronology • Paleomagnetism • Cosmogenic Nuclides
 
-- [`RCD_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/RCD_module.json) — Agentic module schema role assignments
+- RCD_module.json — Agentic module schema role assignments
 
 <div style="display:inline-block;padding:6px 12px;background:#1a1a1a;color:#fff;
             border-radius:6px;font-family:Arial, sans-serif;font-size:13px;">

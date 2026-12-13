@@ -1893,7 +1893,7 @@ Following these lint rules ensures module.json files remain consistent across th
 
 # Drift Taxonomy
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Drift_Taxonomy/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 ## **Overview**
 

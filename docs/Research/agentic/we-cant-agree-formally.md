@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: We Can’t Agree to Disagree, Formally
 
-- [`we-cant-agree-formally_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/we-cant-agree-formally_module.json) — Agentic module schema role assignments
+- we-cant-agree-formally_module.json — Agentic module schema role assignments
 
 **Module ID:** `we_cant_agree_formally_rtt`  
 **Source paper:** [file://C:/Users/acwil/Downloads/6837298.pdf](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6837298)

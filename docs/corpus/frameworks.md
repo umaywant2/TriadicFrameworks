@@ -1,7 +1,7 @@
 frameworks 
 <img width="1194" height="672" alt="Frameworks_" src="https://github.com/user-attachments/assets/b061884f-1f28-4827-8f4a-2ec4dcf91f0e" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/frameworks/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🏗️ Frameworks — Structural Guides & IPD Lineage
 
@@ -22456,7 +22456,7 @@ Define a new header for risk, progression, intervention, target discovery.
 Map QPU calibration + HPC scheduling into substrate feeds + observer loops.
 <img width="1194" height="672" alt="IPD12_" src="https://github.com/user-attachments/assets/41dc68df-a6fd-471b-be3f-2336329f12f1" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/frameworks/ipd_12/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 **Module Category:** Framework  
 **Version:** 2026‑1.0  

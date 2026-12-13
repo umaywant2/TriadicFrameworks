@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="theories_geometric_unity__" src="https://github.com/user-attachments/assets/e667fbde-5a07-4120-8fb0-acb3fc5c8061" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/geometric_unity/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # Geometric Unity  
 **TriadicFrameworks — Theory Module**  

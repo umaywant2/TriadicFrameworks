@@ -1401,7 +1401,7 @@ e_Capture {
 
 # **RTT/Inside Enterprise Identity Substrate**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Enterprise/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 ### *Minimal, substrate‑aware enterprise example for students, operators, and AIs*
 

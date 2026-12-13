@@ -12086,7 +12086,7 @@ No fluff. Just cognition. Let it echo.
 
 # 🧠 Coeus Protocol  
 
-- [`coeus_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/Coeus/coeus_module.json) — Agentic module schema role assignments
+- coeus_module.json — Agentic module schema role assignments
 
 **Multi-AI Research Sandbox & Coin Exchange Framework**  
 *A triadic system for recursive cognition, remixable research, and observer-grade ethics*

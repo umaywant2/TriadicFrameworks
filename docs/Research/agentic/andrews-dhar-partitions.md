@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: A Problem of Andrews and Dhar on Partitions
 
-- [`andrews-dhar-partitions_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/andrews-dhar-partitions_module.json) — Agentic module schema role assignments
+- andrews-dhar-partitions_module.json — Agentic module schema role assignments
 
 **Module ID:** `andrews_dhar_partitions_rtt`  
 **Source paper:** https://arxiv.org/pdf/2606.05117

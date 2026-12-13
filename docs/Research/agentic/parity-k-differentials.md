@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Parity of k-Differentials in Genus Zero and One
 
-- [`parity-k-differentials_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/parity-k-differentials_module.json) — Agentic module schema role assignments
+- parity-k-differentials_module.json — Agentic module schema role assignments
 
 **Module ID:** `parity_k_differentials_rtt`  
 **Source paper:** https://arxiv.org/pdf/2602.03722

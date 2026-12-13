@@ -1,6 +1,6 @@
 <img width="1194" height="672" alt="Intelligence_Class_Ladder_" src="https://github.com/user-attachments/assets/f8acef72-52cf-4886-9bf2-43cd9334ac0a" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/Intelligence_Class_Ladder/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🜁 Intelligence Class Ladder (ICL) — v2.0.0
 

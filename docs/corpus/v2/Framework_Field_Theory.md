@@ -12,7 +12,7 @@ Framework_Field_Theory
 ```
 
 # **📘 Framework Field Theory — Repo Eval Edition**  
-- [`FFT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/Framework_Field_Theory/FFT_module.json) — Agentic module schema role assignments
+- FFT_module.json — Agentic module schema role assignments
 
 ###### Book 2 planned
 <img width="1536" height="1024" alt="Inverted_Star_Ontology" src="https://github.com/user-attachments/assets/aa4d497d-400f-4846-a551-92fd18a9e245" />

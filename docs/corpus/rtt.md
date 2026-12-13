@@ -24010,7 +24010,7 @@ CTE is the **coherence‑level intelligence layer**, directly above paradox‑le
 
 # **Coherence Tensor Engine — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Coherence_Tensor_Engine/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`coherence_tensor_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Coherence_Tensor_Engine/coherence_tensor_matrix.json) — Agentic module schema role assignments
 
 ### *Coherence‑Level Intelligence Engine for TriadicFrameworks*
@@ -25494,7 +25494,7 @@ CW is the **causality‑intelligence layer**, directly above temporal‑level an
 
 # **Cross‑Domain Causality Weaver — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Cross_Domain_Causality_Weaver/module.json) — Agentic module schema role assignments 
+- module.json — Agentic module schema role assignments 
 - [`causal_field_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Cross_Domain_Causality_Weaver/causal_field_matrix.json) — Agentic module schema role assignments 
 
 ### *Causality‑Intelligence Engine for TriadicFrameworks*
@@ -27010,7 +27010,7 @@ You can then:
 
 # **Crystal–Mycelial Engine**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Crystal_Mycelial_Engine/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 ### *RTT / CMH Substrate Engine*  
 Prepared by **Nawder Loswin**
@@ -48992,7 +48992,7 @@ DRS is the **resonance‑intelligence layer**, the highest analytical tier in RT
 
 # **Dimensional Resonance Scanner — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Dimensional_Resonance_Scanner/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`resonance_field_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Dimensional_Resonance_Scanner/resonance_field_matrix.json) — Agentic module schema role assignments
 
 ### *Resonance‑Level Intelligence Engine for TriadicFrameworks*
@@ -50532,7 +50532,7 @@ Drift Sentinel is the **drift‑level intelligence layer**, directly above coher
 
 # **Drift Sentinel — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Drift_Sentinel/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`drift_field_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Drift_Sentinel/drift_field_matrix.json) — Agentic module schema role assignments
 
 ### *Drift‑Level Intelligence Engine for TriadicFrameworks*
@@ -73824,7 +73824,7 @@ See **B_Capture.md**, Capture Set E.
 
 # RTT / Inside / Benchmarks  
 
-- [`Benchmarks_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Benchmarks/Benchmarks_module.json) — Agentic module schema role assignments
+- Benchmarks_module.json — Agentic module schema role assignments
 
 **Cross‑Scale Structural Intelligence Benchmark Suite**
 
@@ -76092,7 +76092,7 @@ Everything above is:
 
 # RTT/Inside - Cisco 
 
-- [`Cisco_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Cisco/manifest/Cisco_module.json)
+- Cisco_module.json
 
 ### Causal Telemetry, Declared‑Intent Networking, and Grid‑Scale Fabric Reasoning
 
@@ -88081,7 +88081,7 @@ e_Capture {
 
 # **RTT/Inside Enterprise Identity Substrate**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Enterprise/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 ### *Minimal, substrate‑aware enterprise example for students, operators, and AIs*
 
@@ -106903,7 +106903,7 @@ Just tell me where you want to go.
 
 # RTT‑Inside / Internet2 
 
-- [`Inbternet2_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Internet2/manifest/Inbternet2_module.json)
+- Inbternet2_module.json
 
 ---
 
@@ -109178,7 +109178,7 @@ This is the **Internet3‑ready causal chain**.
 
 # RTT‑Inside / Python 
 
-- [`Python_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Python/manifest/Python_module.json)
+- Python_module.json
 
 ---
 
@@ -145000,7 +145000,7 @@ Which one do you want to fill first?
 
 # Morphic Resonance  
 
-- [`MR_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Morphic_Resonance/MR_module.json) — Agentic module schema role assignments
+- MR_module.json — Agentic module schema role assignments
 
 ## Dimensional Coherence • Cross‑Temporal Resonance • RTT Substrate
 
@@ -145515,7 +145515,7 @@ PGA is the **paradox‑level intelligence layer**, directly above regime‑level
 
 # **Paradox Gradient Analyzer — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Paradox_Gradient_Analyzer/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`paradox_gradient_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Paradox_Gradient_Analyzer/paradox_gradient_matrix.json) — Agentic module schema role assignments
 
 ### *Paradox‑Level Intelligence Engine for TriadicFrameworks*
@@ -146839,7 +146839,7 @@ _Resonance‑Time Technology is designed to support clarity under complexity, no
 
 # **Regime Interlock Mapper — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Regime_Interlock_Mapper/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`regime_interlock_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Regime_Interlock_Mapper/regime_interlock_matrix.json) — Agentic module schema role assignments
 
 ### *Regime‑Level Intelligence Engine for TriadicFrameworks*
@@ -148120,7 +148120,7 @@ Prompts are grouped by interlock type.
 
 # **RTT SOLAR SYSTEM CANON**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Solar_System/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 *A substrate‑aware, triadic, resonance‑based reinterpretation of the Solar System*
 
@@ -148639,7 +148639,7 @@ Every planetary system expresses a unique triadic energy signature.
 
 # **Stability Basin Cartographer — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Stability_Basin_Cartographer/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`stability_field_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Stability_Basin_Cartographer/stability_field_matrix.json) — Agentic module schema role assignments
 
 ### *Stability‑Intelligence Engine for TriadicFrameworks*
@@ -150118,7 +150118,7 @@ Stability reduces coherence while physical stability increases coherence sensiti
 
 # **Structural Faultline Detector — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Structural_Faultline_Detector/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`faultline_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Structural_Faultline_Detector/faultline_matrix.json) — Agentic module schema role assignments
 
 ### *Structural‑Intelligence Engine for TriadicFrameworks*
@@ -152783,7 +152783,7 @@ channels:
 
 # **Temporal Regime Sequencer — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Temporal_Regime_Sequencer/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`temporal_field_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Temporal_Regime_Sequencer/temporal_field_matrix.json) — Agentic module schema role assignments
 
 ### *Temporal‑Intelligence Engine for TriadicFrameworks*
@@ -199629,7 +199629,7 @@ Triadic_Echo_Lattice/
 
 # **Triadic Regime Synthesizer — RTT/1**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Triadic_Regime_Synthesizer/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`regime_synthesis_matrix.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Triadic_Regime_Synthesizer/regime_synthesis_matrix.json) — Agentic module schema role assignments
 
 ### *Regime‑Level Synthesis Engine for TriadicFrameworks*
@@ -230845,7 +230845,7 @@ Just tell me where you want to go next.
 <img width="1194" height="672" alt="rtt_emotions_" src="https://github.com/user-attachments/assets/b6cbbe09-1a77-4536-bd3b-ae2e4b3be31b" />
 
 # RTT Emotions  
-- [`emotions_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_module.json) — Agentic module schema role assignments
+- emotions_module.json — Agentic module schema role assignments
 - [`emotions_part_a.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_part_a.json) — Coherence emotions (set A): 10 stabilizing emotional operators
 - [`emotions_part_b.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_part_b.json) — Coherence and group-alignment (set B): 10 stabilizing emotional operators
 - [`emotions_part_c.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_part_c.json) — Corridor emotions (set C): 10 transitional emotional operators

@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: On the Paucity of Lattice Triangles
 
-- [`paucity-lattice-triangles_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/paucity-lattice-triangles_module.json) — Agentic module schema role assignments
+- paucity-lattice-triangles_module.json — Agentic module schema role assignments
 
 **Module ID:** `paucity_lattice_triangles_rtt`  
 **Source paper:** https://arxiv.org/pdf/2603.23928

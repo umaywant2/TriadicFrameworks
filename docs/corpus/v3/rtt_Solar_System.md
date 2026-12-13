@@ -3,7 +3,7 @@ rtt_Solar_System
 
 # **RTT SOLAR SYSTEM CANON**  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Solar_System/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 *A substrate‑aware, triadic, resonance‑based reinterpretation of the Solar System*
 

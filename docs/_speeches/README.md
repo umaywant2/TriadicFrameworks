@@ -2,7 +2,7 @@
 
 # Triadic Substrate Speeches
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/_speeches/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 ## 🎤 **THE TRIADIC SUPER‑SPEECH (Our idea, rendered cleanly)**  
 **Landing 1 — The Foundation**  

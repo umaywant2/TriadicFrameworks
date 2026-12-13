@@ -1,6 +1,6 @@
 <img width="1024" height="1024" alt="High_Stakes_Operational_Corridors_" src="https://github.com/user-attachments/assets/e29baf18-dcf2-4053-92f1-ce09ff58f22b" />
 
-- [`High_Stakes_Operational_Corridors_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/High_Stakes_Operational_Corridors/High_Stakes_Operational_Corridors_module.json) — Agentic module schema role assignments
+- High_Stakes_Operational_Corridors_module.json — Agentic module schema role assignments
 
 # High_Stakes_Operational_Corridors
 

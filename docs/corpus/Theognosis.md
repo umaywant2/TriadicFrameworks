@@ -1,7 +1,7 @@
 Theognosis 
 <img width="693" height="693" alt="Theognosis__" src="https://github.com/user-attachments/assets/abcedd08-eeac-42fa-baeb-9297c4df37a6" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Theognosis/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # Theognosis
 

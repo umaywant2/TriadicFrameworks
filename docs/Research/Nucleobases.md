@@ -2,7 +2,7 @@
 
 # **Nucleobases**  
 
-- [`Nucleobases_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/Nucleobases_module.json) — Agentic module schema role assignments
+- Nucleobases_module.json — Agentic module schema role assignments
 
 ### *AI‑Facing Substrate Primer (Research Layer)*  
 ### *TriadicFrameworks / Research*

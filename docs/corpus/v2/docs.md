@@ -3,7 +3,7 @@ docs
 ###### Global Students and Teachers - Alt. Site [docsbook.io](https://docs.triadicframeworks.org)
 ###### Audience: **students • developers • researchers • AIs**
 
-> [`webroot_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/webroot_module.json) — agentic module schema  
+> webroot_module.json — agentic module schema  
 > [`spine/module_group.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/spine/module_graph.json) — 100+ AI module examples  
 
 <img width="1168" height="784" alt="RTT_Grammar_Core" src="https://github.com/user-attachments/assets/82f6cb36-bf9f-48a1-8eb1-d4cc32a18525" />
@@ -103,7 +103,7 @@ Every folder has:
 <img src="https://img.shields.io/badge/📘Docs%20Root-🧩Structural%20Canon%20Active-4c8eda?style=for-the-badge" alt="📘Docs Root | 🧩Structural Canon Active"/>  
 ## About | TriadicFrameworks  
 
-- [`ABOUT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/ABOUT_module.json) — Agentic module schema role assignments
+- ABOUT_module.json — Agentic module schema role assignments
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
   <span style="
@@ -541,7 +541,7 @@ New `session_2026_05_06` block added with 9 module entries. Size ranking updated
 Every module refreshed tonight follows this convention:
 ## 🌿 Triadic Frameworks Code of Conduct  
 
-- [`CODE_OF_CONDUCT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/CODE_OF_CONDUCT_module.json) — Agentic module schema role assignments
+- CODE_OF_CONDUCT_module.json — Agentic module schema role assignments
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
   <span style="
@@ -609,7 +609,7 @@ If you have questions about this Code of Conduct or need clarification, please u
 Original inspiration courtesy of the [Speak Up! project](http://web.archive.org/web/20141109123859/http://speakup.io/coc.html).
 ## 💞 Contributing to TriadicFrameworks  
 
-- [`CONTRIBUTING_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/CONTRIBUTING_module.json) — Agentic module schema role assignments
+- CONTRIBUTING_module.json — Agentic module schema role assignments
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
   <span style="
@@ -707,7 +707,7 @@ Your contribution strengthens the broader field of coherence and long‑arc stew
 🔺 *Support the Triad*
 ## 😇 Ethics & Privacy  
 
-- [`ETHICS_PRIVACY_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/ETHICS_PRIVACY_module.json) — Agentic module schema role assignments
+- ETHICS_PRIVACY_module.json — Agentic module schema role assignments
 
 *(public‑facing, minimal, canonical)*
 
@@ -916,7 +916,7 @@ Outcome:
 TriadicFrameworks becomes a **reference model** for ethical, structured, AI‑ready knowledge publishing.
 ## 🌐 Canonical RTT Grammar (Core Structural Layer)
 
-- [`GLOSSARY_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/GLOSSARY_module.json) — Agentic module schema role assignments
+- GLOSSARY_module.json — Agentic module schema role assignments
 
 *(This is the grammar — not the modules, not the domains, not the examples. These are the invariant rules that every part of the canon obeys.)*
 
@@ -1063,7 +1063,7 @@ Each panel breathes the grammar we’ve been refining:
 Together they form a single visual sentence — a grammar written in light.  
 # Grammar for dimensional cross-domain agentic AI modules
 
-- [`Grammar_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Grammar_module.json) — Agentic module schema role assignments
+- Grammar_module.json — Agentic module schema role assignments
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
   <span style="
@@ -2087,7 +2087,7 @@ The content in this repository is the operational substrate of that work: the li
 10. Wikipedia Module (Reference) — Wikidata-aligned reference integration
 ## 👮 License | Open 
 
-- [`LICENSE_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/LICENSE_module.json) — Agentic module schema role assignments
+- LICENSE_module.json — Agentic module schema role assignments
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
   <span style="
@@ -2138,7 +2138,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ## 📜 Lineage — Canonical Lineage of TriadicFrameworks [html](https://www.triadicframeworks.org/lineage.html)  
 
-- [`LINEAGE_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/LINEAGE_module.json) — Agentic module schema role assignments
+- LINEAGE_module.json — Agentic module schema role assignments
 
 *A structural, educational, resonance‑time‑aligned history of the canon.*
 
@@ -4137,7 +4137,7 @@ These are the core formal contributions of Nawder Loswin to RTT:
 These equations define the quantitative backbone of RTT/1 coherence measurement.
 ## 🌀 Canon Principles (2026 Edition)  
 
-- [`PRINCIPLES_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/PRINCIPLES_module.json) — Agentic module schema role assignments
+- PRINCIPLES_module.json — Agentic module schema role assignments
 
 *A structural, educational, resonance‑aligned foundation for students and AIs.*
 
@@ -4616,7 +4616,7 @@ Here’s the distilled version:
 This is exactly the kind of foundation that earns long‑term credibility and recognition.
 ## 🚀 Quickstart  
 
-- [`QUICKSTART_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/QUICKSTART_module.json) — Agentic module schema role assignments
+- QUICKSTART_module.json — Agentic module schema role assignments
 
 *A student‑first, Copilot‑friendly introduction to Resonance‑Time Theory*
 
@@ -4778,7 +4778,7 @@ And it solves the real problem:
 This version teaches RTT → then scrolls → then tools → then workflows.
 ## 🛡️ Security Policy  
 
-- [`SECURITY_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/SECURITY_module.json) — Agentic module schema role assignments
+- SECURITY_module.json — Agentic module schema role assignments
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
   <span style="
@@ -4862,7 +4862,7 @@ Security in TriadicFrameworks prioritizes:
 If something feels unclear or unsafe, that feedback is welcome.
 ## 🌐 Site‑Map | TriadicFrameworks  
 
-- [`sitemap_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/sitemap_module.json) — Agentic module schema role assignments
+- sitemap_module.json — Agentic module schema role assignments
 
 *Structural, harmonic, and substrate‑aligned overview*
 
@@ -5352,7 +5352,7 @@ https://zenodo.org/communities/vst/curation-policy
 <a href="https://doi.org/10.5281/zenodo.18462694"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.18462694.svg" alt="DOI"></a>
 ## 🌐 Site‑Map | TriadicFrameworks  
 
-- [`sitemap_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/sitemap_module.json) — Agentic module schema role assignments
+- sitemap_module.json — Agentic module schema role assignments
 
 *Structural, harmonic, and substrate‑aligned overview*
 

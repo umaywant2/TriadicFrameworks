@@ -1768,7 +1768,7 @@ the scientific substrate behind the Ten.
 
 # Chaos Theory — A Regime‑Aware Module  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/chaos_theory/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/chaos_theory/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/chaos_theory/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/chaos_theory/module_rtt3.json) — Agentic module schema role assignments
@@ -4186,7 +4186,7 @@ Dynamics = **operator‑driven iteration**.
 
 # Electromagnetism — A Regime‑Aware Module  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/electromagnetism/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/electromagnetism/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/electromagnetism/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/electromagnetism/module_rtt3.json) — Agentic module schema role assignments
@@ -6885,7 +6885,7 @@ Physics = **operator‑driven coherence systems**.
 
 # Evolutionary Biology — A Regime‑Aware Module  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/evolutionary_biology/module_rtt3.json) — Agentic module schema role assignments
@@ -9496,7 +9496,7 @@ Biological systems = **multi‑scale resonance structures**.
 
 # General Relativity — A Regime‑Level Geometry of Gravity  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/general_relativity/module_rtt3.json) — Agentic module schema role assignments
@@ -12172,7 +12172,7 @@ IPD‑12 is the substrate GU was waiting for.
 This ABOUT.md completes the historical and structural explanation of the GU module.
 <img width="936" height="936" alt="Geometric_Unity" src="https://github.com/user-attachments/assets/caf39ccd-5aaf-4f5d-9986-8dcda7ccc2b6" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/geometric_unity/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # Geometric Unity  
 **TriadicFrameworks — Theory Module**  
@@ -13992,7 +13992,7 @@ This regime map is the backbone of the GU module.
 
 # Information Theory — A 0D Regime of Distinctions  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/information_theory/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/information_theory/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/information_theory/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/information_theory/module_rtt3.json) — Agentic module schema role assignments
@@ -16644,7 +16644,7 @@ Signals = **operators acting on distinction spaces**.
 
 # Morphic Resonance — A Dimensional Coherence Model of Pattern Recurrence  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/morphic_resonance/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/morphic_resonance/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/morphic_resonance/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/morphic_resonance/module_rtt3.json) — Agentic module schema role assignments
@@ -18754,7 +18754,7 @@ dimensional structure, resonance geometry, and cross‑temporal coherence.
 
 # Quantum Field Theory — A Coherence Grammar of Excitations  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_field_theory/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_field_theory/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_field_theory/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_field_theory/module_rtt3.json) — Agentic module schema role assignments
@@ -20910,7 +20910,7 @@ excitation‑based theories are built.
 
 # Quantum Mechanics — A Coherence Grammar of Amplitudes  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_mechanics/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_mechanics/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_mechanics/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/quantum_mechanics/module_rtt3.json) — Agentic module schema role assignments
@@ -26084,7 +26084,7 @@ The `operator-registry.json` file is attached above and ready to drop into your 
 
 # The Standard Model — A Sector Grammar of Excitations  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/standard_model/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/standard_model/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/standard_model/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/standard_model/module_rtt3.json) — Agentic module schema role assignments
@@ -28161,7 +28161,7 @@ The Standard Model is a **sector grammar**, not an ontology.
 
 # Thermodynamics — The Grammar of Temperature, Entropy, and Coherence  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_rtt1.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module_rtt1.json) — Agentic module schema role assignments
 - [`module_rtt2.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module_rtt2.json) — Agentic module schema role assignments
 - [`module_rtt3.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/thermodynamics/module_rtt3.json) — Agentic module schema role assignments

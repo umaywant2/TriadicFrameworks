@@ -1,7 +1,7 @@
 ipd_12 
 # IPD‑12 — Intransitive Prime‑Numbered 12‑Sided Engine  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/frameworks/ipd_12/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 **Module Category:** Framework  
 **Version:** 2026‑1.0  

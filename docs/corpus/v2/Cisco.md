@@ -1,7 +1,7 @@
 Cisco 
 # RTT‑Inside / Cisco 
 
-- [`Cisco_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Cisco/manifest/Cisco_module.json)
+- Cisco_module.json
 
 ### Causal Telemetry, Declared‑Intent Networking, and Grid‑Scale Fabric Reasoning
 

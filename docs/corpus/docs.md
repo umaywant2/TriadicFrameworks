@@ -108,7 +108,7 @@ description: "What TriadicFrameworks is, who it serves, and how its Structure, R
 
 <img width="1194" height="672" alt="About_TriadicFrameworks_" src="https://github.com/user-attachments/assets/5949fdd6-7faf-4331-86db-3702fb4a7922" />
 
-- [`ABOUT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/ABOUT_module.json) — Agentic module schema role assignments
+- ABOUT_module.json — Agentic module schema role assignments
 
 # 🧭 About TriadicFrameworks  
 ### *A Structural Learning Framework for Students and AI Systems*
@@ -394,7 +394,7 @@ Every module refreshed tonight follows this convention:
 
 <!-- <img width="682" height="682" alt="tft_code_of_conduct" src="https://github.com/user-attachments/assets/44b6ebdf-276a-4db3-975c-d04ea07c62e8" /> -->
 
-- [`CODE_OF_CONDUCT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/CODE_OF_CONDUCT_module.json) — Agentic module schema role assignments
+- CODE_OF_CONDUCT_module.json — Agentic module schema role assignments
 
 ## 🌿 Code of Conduct  
 
@@ -462,7 +462,7 @@ Original inspiration courtesy of the [Speak Up! project](http://web.archive.org/
 <img src="https://img.shields.io/badge/🌿Code%20of%20Conduct-🧩Community%20Norms%20Active-4c8eda?style=for-the-badge" alt="🌿Code of Conduct | 🧩Community Norms Active"/>
 <img width="1194" height="672" alt="CONTRIBUTING_" src="https://github.com/user-attachments/assets/930f67ad-adb3-41a3-84fd-0f4ded376dc6" />
 
-- [`CONTRIBUTING_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/CONTRIBUTING_module.json) — Agentic module schema role assignments
+- CONTRIBUTING_module.json — Agentic module schema role assignments
 
 # 💞 Contributing to TriadicFrameworks  
 
@@ -1156,7 +1156,7 @@ badge_block: 🧾
 # 🧾 TriadicFrameworks DOI Index  
 ### *A unified reference for all published research artifacts, modules, and substrate models.*
 
-- [`DOI_index_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/DOI_index_module.json) — Agentic module schema role assignments
+- DOI_index_module.json — Agentic module schema role assignments
 
 This index provides a complete, structured list of all TriadicFrameworks DOIs, including:
 
@@ -1261,7 +1261,7 @@ https://zenodo.org/communities/vst/curation-policy
 
 <!-- <img width="682" height="682" alt="tft_ethics_privacy" src="https://github.com/user-attachments/assets/9fc1e164-2853-477c-9664-f8eb7c4b374b" /> -->
 
-- [`ETHICS_PRIVACY_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/ETHICS_PRIVACY_module.json) — Agentic module schema role assignments
+- ETHICS_PRIVACY_module.json — Agentic module schema role assignments
 
 # 😇 Ethics & Privacy  
 *(public‑facing, minimal, canonical)*
@@ -1494,7 +1494,7 @@ description: "Plain-language definitions of Structure, Regime, Operator, triadic
 
 <img width="1194" height="672" alt="GLOSSARY_" src="https://github.com/user-attachments/assets/84f8b7ea-bc45-4995-9a30-3e599e45cd7a" />
 
-- [`GLOSSARY_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/GLOSSARY_module.json) — Agentic module schema role assignments
+- GLOSSARY_module.json — Agentic module schema role assignments
 
 # TriadicFrameworks Core Terms
 
@@ -1807,7 +1807,7 @@ Damping: ___
 
 <!-- <img width="682" height="682" alt="tft_license" src="https://github.com/user-attachments/assets/b9a2b4d3-28ea-4fc0-922b-c3c54663195e" /> -->
 
-- [`LICENSE_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/LICENSE_module.json) — Agentic module schema role assignments
+- LICENSE_module.json — Agentic module schema role assignments
 
 ## 👮 License | Open 
 This framework is released under the MIT License.
@@ -1877,7 +1877,7 @@ lineage:
 badge_block: 🧬
 --- -->
 
-- [`LINEAGE_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/LINEAGE_module.json) — Agentic module schema role assignments
+- LINEAGE_module.json — Agentic module schema role assignments
 
 # 🧬 TriadicFrameworks Lineage  
 ### *A concise history of how the framework evolved*
@@ -2114,7 +2114,7 @@ Here is the compact version you can embed directly into lineage metadata:
 
 <!-- <img width="682" height="682" alt="tft_principals" src="https://github.com/user-attachments/assets/f9eee97a-b420-4508-ba01-2abb40d05e4b" /> -->
 
-- [`PRINCIPLES_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/PRINCIPLES_module.json) — Agentic module schema role assignments
+- PRINCIPLES_module.json — Agentic module schema role assignments
 
 ## 🌀 Principles (2026 Edition)
 *A structural, educational, resonance‑aligned foundation for students and AIs.*
@@ -2340,7 +2340,7 @@ Its purpose is simple:
 
 <!-- <img width="682" height="682" alt="tft_quickstart" src="https://github.com/user-attachments/assets/8cba3455-c953-47ff-8cca-2195d3435e1c" /> -->
 
-- [`QUICKSTART_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/QUICKSTART_module.json) — Agentic module schema role assignments
+- QUICKSTART_module.json — Agentic module schema role assignments
 
 ## 🚀 Quickstart  
 *A student‑first, Copilot‑friendly introduction to Resonance‑Time Theory*
@@ -2503,7 +2503,7 @@ This version teaches RTT → then scrolls → then tools → then workflows.
 
 <!-- <img width="682" height="682" alt="tft_security" src="https://github.com/user-attachments/assets/8edab501-f84c-4394-9d00-bf7f3e2b1d7e" /> -->
 
-- [`SECURITY_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/SECURITY_module.json) — Agentic module schema role assignments
+- SECURITY_module.json — Agentic module schema role assignments
 
 ## 🛡️ Security Policy  
 TriadicFrameworks is a documentation‑first, scroll‑centric framework.

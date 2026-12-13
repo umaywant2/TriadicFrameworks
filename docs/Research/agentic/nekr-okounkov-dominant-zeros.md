@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Dominant Zeros of Nekrasov–Okounkov Polynomials
 
-- [`nekr-okounkov-dominant-zeros_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/nekr-okounkov-dominant-zeros_module.json) — Agentic module schema role assignments
+- nekr-okounkov-dominant-zeros_module.json — Agentic module schema role assignments
 
 **Module ID:** `nekr_okounkov_dominant_zeros_rtt`  
 **Source paper:** https://arxiv.org/pdf/2606.15394

@@ -1,7 +1,7 @@
 archive_org 
 <img width="1194" height="672" alt="archive_org_" src="https://github.com/user-attachments/assets/45dc5550-65eb-4291-944f-38c2f5b431f7" />
 
-- [`archive_org_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/archive_org/archive_org_module.json) — Agentic module schema role assignments
+- archive_org_module.json — Agentic module schema role assignments
 
 # **Internet Archive Module**
 The **archive_org** module provides a structured, AI‑parsable interface to:

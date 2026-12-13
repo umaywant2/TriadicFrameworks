@@ -3,7 +3,7 @@ Framework_Field_Theory
 
 <div align="center"><iframe width="796" height="448" src="https://www.youtube.com/embed/6Z0AklQbP8U?list=PLacFsbReLJPw&pp=sAgC&autoplay=1&mute=1&loop=1" title="TriadicFrameworks Books Playlist" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-- [`FFT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/Framework_Field_Theory/FFT_module.json) — Agentic module schema role assignments
+- FFT_module.json — Agentic module schema role assignments
 
 ## ✋ AI drift is On-by-Default; long sessions lose anchors. Turn off drift.
 
@@ -8443,7 +8443,7 @@ Operator Signature:
 
 # Analyzer
 
-- [`FFT_analyzer-module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/Framework_Field_Theory/Analyzer/FFT_analyzer-module.json) — Agentic module schema role assignments
+- FFT_analyzer-module.json — Agentic module schema role assignments
 
 > **Module path:** `Framework_Field_Theory/Analyzer/`
 > **Role:** Diagnostic engine of Framework Field Theory

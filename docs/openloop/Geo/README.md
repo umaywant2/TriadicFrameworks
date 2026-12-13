@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="openloop_Geo_README_" src="https://github.com/user-attachments/assets/38fd4b5b-c376-487b-9a4a-7a5b26a59292" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenGeo/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🌍 **OpenGeo — README.md**  
 **OpenWarden Suite — Geospatial Metadata Substrate**  

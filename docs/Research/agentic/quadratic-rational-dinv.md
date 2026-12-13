@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: A Quadratic Form Generalization of Rational dinv
 
-- [`quadratic-rational-dinv_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/quadratic-rational-dinv_module.json) — Agentic module schema role assignments
+- quadratic-rational-dinv_module.json — Agentic module schema role assignments
 
 **Module ID:** `quadratic_rational_dinv_rtt`  
 **Source paper:** https://arxiv.org/pdf/2604.13238

@@ -1,6 +1,6 @@
 <img width="1194" height="672" alt="CONTRIBUTING_" src="https://github.com/user-attachments/assets/930f67ad-adb3-41a3-84fd-0f4ded376dc6" />
 
-- [`CONTRIBUTING_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/CONTRIBUTING_module.json) — Agentic module schema role assignments
+- CONTRIBUTING_module.json — Agentic module schema role assignments
 
 # 💞 Contributing to TriadicFrameworks  
 

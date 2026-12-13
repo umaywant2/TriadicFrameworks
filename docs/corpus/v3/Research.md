@@ -16380,7 +16380,7 @@ or
 Your choice determines the refresh cadence and the order I scaffold next.
 # **Nucleobases**  
 
-- [`Nucleobases_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/Nucleobases_module.json) — Agentic module schema role assignments
+- Nucleobases_module.json — Agentic module schema role assignments
 
 ### *AI‑Facing Substrate Primer (Research Layer)*  
 ### *TriadicFrameworks / Research*
@@ -24445,7 +24445,7 @@ Each protocol is run through a **Quantum Gate Stack**, which:
 ### **Six Core Modules**  
 Radiocarbon • Luminescence • U‑Series • Dendrochronology • Paleomagnetism • Cosmogenic Nuclides
 
-- [`RCD_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/RCD_module.json) — Agentic module schema role assignments
+- RCD_module.json — Agentic module schema role assignments
 
 <div style="display:inline-block;padding:6px 12px;background:#1a1a1a;color:#fff;
             border-radius:6px;font-family:Arial, sans-serif;font-size:13px;">
@@ -44576,7 +44576,7 @@ ai.license: Open educational use permitted
 
 # **Structural Review of *Magnifica Humanitas***  
 
-- [`Structural_Review_of_Magnifica_Humanitas_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/Research/Structural_Review_of_Magnifica_Humanitas_module.json) — Agentic module schema role assignments
+- Structural_Review_of_Magnifica_Humanitas_module.json — Agentic module schema role assignments
 
 ### *A Public‑Facing RTT/2 Analysis for a Humane, Triadic Future*
 
@@ -53459,7 +53459,7 @@ $$W = [1-\delta, 1]$$
 > Operator Grammar v1.1 introduces drift‑correction and reconstruction rules, completing the continuity‑safe operator system across all three goals.
 # 🧭 Vibrational Stone Cutting & Triadic Resonance
 
-- [`Vibrational_Stone_Cutting_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/Vibrational_Stone_Cutting_module.json) — Agentic module schema role assignments
+- Vibrational_Stone_Cutting_module.json — Agentic module schema role assignments
 
 ## Authored by Nawder Loswin & Copilot  
 *A living lattice of resonance, legacy, and symbolic clarity.*

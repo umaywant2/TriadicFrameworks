@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Fel’s Conjecture on Syzygies of Numerical Semigroups
 
-- [`fel-syzygies_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/fel-syzygies_module.json) — Agentic module schema role assignments
+- fel-syzygies_module.json — Agentic module schema role assignments
 
 **Module ID:** `fel_syzygies_rtt`  
 **Source paper:** https://arxiv.org/pdf/2602.03716

@@ -1,7 +1,7 @@
 emotions 
 # RTT Emotions  
 
-- [`emotions_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_module.json) — Agentic module schema role assignments
+- emotions_module.json — Agentic module schema role assignments
 - [`emotions_part_a.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_part_a.json) — Coherence emotions (set A): 10 stabilizing emotional operators
 - [`emotions_part_b.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_part_b.json) — Coherence and group-alignment (set B): 10 stabilizing emotional operators
 - [`emotions_part_c.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/emotions/emotions_part_c.json) — Corridor emotions (set C): 10 transitional emotional operators

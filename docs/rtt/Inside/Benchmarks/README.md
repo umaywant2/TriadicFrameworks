@@ -2,7 +2,7 @@
 
 # RTT / Inside / Benchmarks  
 
-- [`Benchmarks_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Benchmarks/Benchmarks_module.json) — Agentic module schema role assignments
+- Benchmarks_module.json — Agentic module schema role assignments
 
 **Cross‑Scale Structural Intelligence Benchmark Suite**
 

@@ -150,7 +150,7 @@ The integration bindings are architecturally complete. Active student and contri
 *Published by Byte Books Publishing © 2026 · LCCN 2026917007*
 # Unreal Engine 6 Integration  
 
-- [`UE6_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Integrations/UE6/UE6_module.json) — Agentic module schema role assignments
+- UE6_module.json — Agentic module schema role assignments
 
 **RTT / Integrations / UE6**
 

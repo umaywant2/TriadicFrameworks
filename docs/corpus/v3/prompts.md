@@ -19413,7 +19413,7 @@ navigation structure.
 
 # Prompts Site
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/prompts/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 The TriadicFrameworks Prompts site provides structured, engine‑aligned prompt modules for
 all RTT engines, IPD‑12, stacks, templates, UI logic, and teaching examples.  

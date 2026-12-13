@@ -1,7 +1,7 @@
 geometric_unity 
 # `README.md`  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/theories/geometric_unity/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 # Geometric Unity Capture
 
 Three passes, clean sequence. Starting Pass 1 immediately — fetching the latest GU publication while building the plan.

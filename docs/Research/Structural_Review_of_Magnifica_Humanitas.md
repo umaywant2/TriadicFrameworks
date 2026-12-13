@@ -66,7 +66,7 @@ ai.license: Open educational use permitted
 
 # **Structural Review of *Magnifica Humanitas***  
 
-- [`Structural_Review_of_Magnifica_Humanitas_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/Research/Structural_Review_of_Magnifica_Humanitas_module.json) — Agentic module schema role assignments
+- Structural_Review_of_Magnifica_Humanitas_module.json — Agentic module schema role assignments
 
 ### *A Public‑Facing RTT/2 Analysis for a Humane, Triadic Future*
 

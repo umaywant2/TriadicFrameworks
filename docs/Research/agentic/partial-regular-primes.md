@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Almost All Primes Are Partially Regular
 
-- [`partial-regular-primes_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/partial-regular-primes_module.json) — Agentic module schema role assignments
+- partial-regular-primes_module.json — Agentic module schema role assignments
 
 **Module ID:** `partial_regular_primes_rtt`  
 **Source paper:** https://arxiv.org/pdf/2602.05090

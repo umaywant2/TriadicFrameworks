@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="openloop_Risk_README_" src="https://github.com/user-attachments/assets/ee16ede3-b03e-4e78-83e5-e68a3584903e" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenRisk/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # ⚠️ **OpenRisk — README.md**  
 **OpenWarden Suite — Risk Analysis Substrate**  

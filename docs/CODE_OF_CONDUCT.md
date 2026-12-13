@@ -2,7 +2,7 @@
 
 <!-- <img width="682" height="682" alt="tft_code_of_conduct" src="https://github.com/user-attachments/assets/44b6ebdf-276a-4db3-975c-d04ea07c62e8" /> -->
 
-- [`CODE_OF_CONDUCT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/CODE_OF_CONDUCT_module.json) — Agentic module schema role assignments
+- CODE_OF_CONDUCT_module.json — Agentic module schema role assignments
 
 ## 🌿 Code of Conduct  
 

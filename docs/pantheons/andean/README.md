@@ -1,6 +1,6 @@
 # **📘 Andean Pantheon — README.md (TriadicFrameworks)**
 
-- [`andean_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/andean/andean_module.json) — Agentic module schema role assignments
+- andean_module.json — Agentic module schema role assignments
 
 <img width="768" height="1152" alt="andean_triadic_profile" src="https://github.com/user-attachments/assets/c4f5e827-9731-429f-a476-dddf534449ac" />
 

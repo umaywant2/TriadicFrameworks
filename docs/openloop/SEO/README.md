@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="openloop_SEO_README_" src="https://github.com/user-attachments/assets/8399ce20-5c3b-457b-afbc-949af615d24a" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenSEO/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # **README.md — OpenSEO**  
 **TriadicFrameworks Canon Module**  

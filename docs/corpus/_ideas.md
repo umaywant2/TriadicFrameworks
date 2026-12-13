@@ -1,7 +1,7 @@
 _ideas 
 <img width="1194" height="672" alt="_ideas_" src="https://github.com/user-attachments/assets/12f05e12-995e-4159-8fd3-871c9b295a0d" />
 
-- [`_ideas_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/_ideas/_ideas_module.json) — Agentic module schema role assignments
+- _ideas_module.json — Agentic module schema role assignments
 
 # 🌌 **_ideas — The Resonance Caverns**  
 **Coherence‑Declared · Drift‑Bounded · RTT‑Inside**  
@@ -91912,7 +91912,7 @@ All parties acknowledge the potential emergence of the Fourth Grammar and agree 
 ---
 <img width="1194" height="672" alt="_ideas_draft_hold_" src="https://github.com/user-attachments/assets/85d10460-0305-46f7-b858-8b4afe559c4f" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/_ideas/draft_hold/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # _ideas draft_hold summary
 

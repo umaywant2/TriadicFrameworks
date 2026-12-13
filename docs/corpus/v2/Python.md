@@ -1,7 +1,7 @@
 Python 
 # RTT‑Inside / Python 
 
-- [`Python_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/rtt/Inside/Python/manifest/Python_module.json)
+- Python_module.json
 
 ---
 

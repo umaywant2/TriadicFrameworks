@@ -2,7 +2,7 @@
 
 # RTT Agentic Module: Thakur’s Hypotheses on Power Sums over F_q[t]
 
-- [`thakur-power-sums_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/thakur-power-sums_module.json) — Agentic module schema role assignments
+- thakur-power-sums_module.json — Agentic module schema role assignments
 
 **Module ID:** `thakur_power_sums_rtt`  
 **Source paper:** https://arxiv.org/pdf/2606.16239

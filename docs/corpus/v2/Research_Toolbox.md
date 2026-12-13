@@ -1,7 +1,7 @@
 Research_Toolbox 
 # **Research Toolbox**  
 
-- [`RT_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/Toolbox/RT_module.json) — Agentic module schema role assignments
+- RT_module.json — Agentic module schema role assignments
 
 **Four‑Source Substrate + RTT/1–3 Engine Patterns for Structured Research Reasoning**
 

@@ -1,7 +1,7 @@
 openloop 
 <img width="1194" height="672" alt="openloop_" src="https://github.com/user-attachments/assets/3f91dd03-aace-4233-8bf8-8e9c58ffb79f" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/openloop/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # TriadicFrameworks · Open Loop Suite
 
@@ -337,7 +337,7 @@ referenced_in:
 ---
 <img width="1194" height="672" alt="OpenAdEngine_" src="https://github.com/user-attachments/assets/c06800ff-1aeb-4920-8064-5250f52072ab" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenAdEngine/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 📢 **OpenAdEngine — README.md (TriadicFrameworks Canon)**  
 *(You can paste this directly into your GitHub editor tab.)*
@@ -1300,7 +1300,7 @@ Ads must declare operator availability:
 These fields ensure operator grammar compliance.
 <img width="1194" height="672" alt="OpenCatalog_" src="https://github.com/user-attachments/assets/90cd3fdb-1c0e-4b1d-99b7-5cdba16103e9" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenCatalog/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🛒 **OpenCatalog — README.md**  
 **OpenWarden Suite — Product Catalog Substrate**  
@@ -2534,7 +2534,7 @@ PROPAGATE carries schema updates back through the Motion ring, ensuring sibling 
 *TriadicFrameworks · Open Loop Suite · OpenData · v1.0.0 · Nawder Loswin · 2026*
 <img width="1194" height="672" alt="OpenFeed_" src="https://github.com/user-attachments/assets/90f34b10-57c4-4737-8501-b87ad8afc6fa" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenFeed/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 📡 **OpenFeed — README.md**  
 **OpenWarden Suite — Social Feed Substrate**  
@@ -3705,7 +3705,7 @@ Execution lineage notes carry Meaning: they record what ran, in what context, wi
 
 ###### 📄 TFT.OpenGPU.Stack.Module  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/TFT.OpenGPU.Stack.Module/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`module_graph.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/TFT.OpenGPU.Stack.Module/module_graph.json) — Agentic module schema role assignments
 - [`primitive_registry.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/TFT.OpenGPU.Stack.Module/primitive_registry.json) — Agentic module schema role assignments
 
@@ -7726,7 +7726,7 @@ Grounded anchors produce Meaning artifacts: scope-labeled, temporally bounded co
 *TriadicFrameworks · Open Loop Suite · OpenGeo · v1.0.0 · Nawder Loswin · 2026*
 <img width="1194" height="672" alt="OpenGeo_" src="https://github.com/user-attachments/assets/9718d3d4-1e23-47b0-be49-fa40362ef106" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenGeo/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🌍 **OpenGeo — README.md**  
 **OpenWarden Suite — Geospatial Metadata Substrate**  
@@ -9018,7 +9018,7 @@ lineage_ref: lineage/IAM/2026-09-26-001.md
 *TriadicFrameworks · Open Loop Suite · OpenIAM · v1.0.0 · Nawder Loswin · 2026*
 <img width="1194" height="672" alt="OpenIAM_" src="https://github.com/user-attachments/assets/d4fa1318-c5de-4b42-823f-bebf225f9cdd" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenIAM/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🛡️ **OpenIAM — README.md**  
 **OpenWarden Suite — Identity & Access Substrate**  
@@ -10002,7 +10002,7 @@ Identity objects must declare operator availability:
 These fields ensure operator grammar compliance.
 <img width="1194" height="672" alt="OpenLLM_" src="https://github.com/user-attachments/assets/e00616a4-24b8-4a78-8a7f-4e5edc61e90a" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenLLM/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🤖 **OpenLLM — README.md**  
 **OpenWarden Suite — Large Language Model Substrate**  
@@ -11209,7 +11209,7 @@ OpenRisk enters the Motion ring only to propagate classifications — not to exe
 *TriadicFrameworks · Open Loop Suite · OpenRisk · v1.0.0 · Nawder Loswin · 2026*
 <img width="1194" height="672" alt="OpenRisk_" src="https://github.com/user-attachments/assets/c302e51f-45cc-4371-9a1c-bb5750544800" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenRisk/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # ⚠️ **OpenRisk — README.md**  
 **OpenWarden Suite — Risk Analysis Substrate**  
@@ -12186,7 +12186,7 @@ Risk objects must declare operator availability:
 These fields ensure operator grammar compliance.
 <img width="1194" height="672" alt="OpenSEO_" src="https://github.com/user-attachments/assets/aafb2928-b5d4-41c3-95f3-3121fb9bdb6c" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenSEO/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # **README.md — OpenSEO**  
 **TriadicFrameworks Canon Module**  
@@ -13744,7 +13744,7 @@ Operators follow semantic versioning:
 OpenSEO v1.0 uses the **baseline operator set** defined in this file.
 <img width="1194" height="672" alt="OpenSoN_" src="https://github.com/user-attachments/assets/6b49c4fa-3590-4735-8833-32bdf8f70ff5" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenSoN/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # OpenSoN — Open Source Narrative Substrate
 
@@ -15161,7 +15161,7 @@ The OpenSoN operator layer provides:
 Operators are the **engine** of narrative substrate evolution.
 <img width="1194" height="672" alt="OpenStream_" src="https://github.com/user-attachments/assets/d9995f1b-0ff0-4192-9d29-de2247f89a4d" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenStream/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🌊 **OpenStream — README.md**  
 **OpenWarden Suite — Streaming Substrate**  
@@ -16147,7 +16147,7 @@ Stream objects must declare operator availability:
 These fields ensure operator grammar compliance.
 <img width="1194" height="672" alt="OpenVitals_" src="https://github.com/user-attachments/assets/de99e71b-7b88-427d-9995-7dd179d68ba9" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenVitals/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🫀 **OpenVitals — README.md**  
 **OpenWarden Suite — Health & Physiological Signal Substrate**  

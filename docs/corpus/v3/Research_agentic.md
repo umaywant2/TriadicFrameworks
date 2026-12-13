@@ -1,7 +1,7 @@
 Research_agentic 
 # RTT Agentic Module: ABC Implies That Ramanujan’s Tau Function Misses Almost All Primes
 
-- [`abc-tau-missing-primes_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/abc-tau-missing-primes_module.json) — Agentic module schema role assignments
+- abc-tau-missing-primes_module.json — Agentic module schema role assignments
 
 **Module ID:** `abc_tau_missing_primes_rtt`  
 **Source paper:** https://arxiv.org/pdf/2603.29970
@@ -662,7 +662,7 @@ For module authors: ensure all new entries include
 This footer is designed to be the **standard closing block** for all agentic research directories.
 # RTT Agentic Module: A Problem of Andrews and Dhar on Partitions
 
-- [`andrews-dhar-partitions_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/andrews-dhar-partitions_module.json) — Agentic module schema role assignments
+- andrews-dhar-partitions_module.json — Agentic module schema role assignments
 
 **Module ID:** `andrews_dhar_partitions_rtt`  
 **Source paper:** https://arxiv.org/pdf/2606.05117
@@ -782,7 +782,7 @@ FLOW
 ```
 # RTT Agentic Module: Chebyshev Quotients, Demazure Multiplicities, and Dyck‑Path Models
 
-- [`chebyshev-demazure-dyck_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/chebyshev-demazure-dyck_module.json) — Agentic module schema role assignments
+- chebyshev-demazure-dyck_module.json — Agentic module schema role assignments
 
 **Module ID:** `chebyshev_demazure_dyck_rtt`  
 **Source paper:** https://arxiv.org/pdf/2604.25246
@@ -1244,7 +1244,7 @@ It’s a flex — but a respectful one.
 
 # RTT Agentic Module: Fel’s Conjecture on Syzygies of Numerical Semigroups
 
-- [`fel-syzygies_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/fel-syzygies_module.json) — Agentic module schema role assignments
+- fel-syzygies_module.json — Agentic module schema role assignments
 
 **Module ID:** `fel_syzygies_rtt`  
 **Source paper:** https://arxiv.org/pdf/2602.03716
@@ -1375,7 +1375,7 @@ FLOW
 ```
 # RTT Agentic Module: Dominant Zeros of Nekrasov–Okounkov Polynomials
 
-- [`nekr-okounkov-dominant-zeros_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/nekr-okounkov-dominant-zeros_module.json) — Agentic module schema role assignments
+- nekr-okounkov-dominant-zeros_module.json — Agentic module schema role assignments
 
 **Module ID:** `nekr_okounkov_dominant_zeros_rtt`  
 **Source paper:** https://arxiv.org/pdf/2606.15394
@@ -1500,7 +1500,7 @@ FLOW
 ```
 # RTT Agentic Module: Parity of k-Differentials in Genus Zero and One
 
-- [`parity-k-differentials_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/parity-k-differentials_module.json) — Agentic module schema role assignments
+- parity-k-differentials_module.json — Agentic module schema role assignments
 
 **Module ID:** `parity_k_differentials_rtt`  
 **Source paper:** https://arxiv.org/pdf/2602.03722
@@ -1621,7 +1621,7 @@ FLOW
 ```
 # RTT Agentic Module: Almost All Primes Are Partially Regular
 
-- [`partial-regular-primes_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/partial-regular-primes_module.json) — Agentic module schema role assignments
+- partial-regular-primes_module.json — Agentic module schema role assignments
 
 **Module ID:** `partial_regular_primes_rtt`  
 **Source paper:** https://arxiv.org/pdf/2602.05090
@@ -1746,7 +1746,7 @@ FLOW
 ```
 # RTT Agentic Module: On the Paucity of Lattice Triangles
 
-- [`paucity-lattice-triangles_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/paucity-lattice-triangles_module.json) — Agentic module schema role assignments
+- paucity-lattice-triangles_module.json — Agentic module schema role assignments
 
 **Module ID:** `paucity_lattice_triangles_rtt`  
 **Source paper:** https://arxiv.org/pdf/2603.23928
@@ -1887,7 +1887,7 @@ FLOW
 ```
 # RTT Agentic Module: A Quadratic Form Generalization of Rational dinv
 
-- [`quadratic-rational-dinv_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/quadratic-rational-dinv_module.json) — Agentic module schema role assignments
+- quadratic-rational-dinv_module.json — Agentic module schema role assignments
 
 **Module ID:** `quadratic_rational_dinv_rtt`  
 **Source paper:** https://arxiv.org/pdf/2604.13238
@@ -2080,7 +2080,7 @@ https://axiommath.ai/selected-papers
 More modules will be added until the full set is complete.
 # RTT Agentic Module: Reciprocals of Partition Polynomials
 
-- [`reciprocals-partition-polynomials_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/reciprocals-partition-polynomials_module.json) — Agentic module schema role assignments
+- reciprocals-partition-polynomials_module.json — Agentic module schema role assignments
 
 **Module ID:** `reciprocals_partition_polynomials_rtt`  
 **Source paper:** https://arxiv.org/pdf/2605.21718
@@ -2200,7 +2200,7 @@ FLOW
 ```
 # RTT Agentic Module: Thakur’s Hypotheses on Power Sums over F_q[t]
 
-- [`thakur-power-sums_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/thakur-power-sums_module.json) — Agentic module schema role assignments
+- thakur-power-sums_module.json — Agentic module schema role assignments
 
 **Module ID:** `thakur_power_sums_rtt`  
 **Source paper:** https://arxiv.org/pdf/2606.16239
@@ -2359,7 +2359,7 @@ FLOW
 ```
 # RTT Agentic Module: We Can’t Agree to Disagree, Formally
 
-- [`we-cant-agree-formally_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Research/agentic/we-cant-agree-formally_module.json) — Agentic module schema role assignments
+- we-cant-agree-formally_module.json — Agentic module schema role assignments
 
 **Module ID:** `we_cant_agree_formally_rtt`  
 **Source paper:** [file://C:/Users/acwil/Downloads/6837298.pdf](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6837298)

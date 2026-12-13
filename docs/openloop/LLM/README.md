@@ -1,6 +1,6 @@
 <img width="1024" height="682" alt="openloop_LLM_README_" src="https://github.com/user-attachments/assets/a6c7a965-a474-4535-a00c-1361fa446416" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/OpenLLM/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🤖 **OpenLLM — README.md**  
 **OpenWarden Suite — Large Language Model Substrate**  

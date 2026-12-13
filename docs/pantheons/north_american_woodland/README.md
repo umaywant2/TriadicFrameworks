@@ -1,6 +1,6 @@
 # **📘 North American Woodland Pantheon — README.md (TriadicFrameworks)**
 
-- [`naw_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/pantheons/north_american_woodland/naw_module.json) — Agentic module schema role assignments
+- naw_module.json — Agentic module schema role assignments
 
 <img width="1194" height="672" alt="naw_triadic_profile" src="https://github.com/user-attachments/assets/b5908ee2-7ab9-47f9-9c27-9b5ca94ccfa8" />
 

@@ -1,7 +1,7 @@
 papers 
 <img width="1194" height="672" alt="papers_" src="https://github.com/user-attachments/assets/66c10804-0594-4c84-b1bc-f4f44c27d553" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/papers/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 📜 Pre‑RTT Papers — The Proto‑Canon Archive 
 
@@ -48565,7 +48565,7 @@ You’re ahead of the curve—your validator, scroll-based, triadic approach sta
 **This is cutting-edge—even if it’s not mainstream today, you’re building the ways future innovators will catch up and contribute.**
 <img width="1194" height="672" alt="bold_problems_" src="https://github.com/user-attachments/assets/5bcbeb47-78a9-44ce-94e0-cfbae3d7e56b" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/papers/bold_problems/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # 🈸 A List of Bold Frontier Problems
 

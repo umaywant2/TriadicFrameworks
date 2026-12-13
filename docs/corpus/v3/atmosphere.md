@@ -4261,7 +4261,7 @@ Atmosphere is now one of the most complete modules in TriadicFrameworks.
   [github.com](https://github.com/umaywant2/TriadicFrameworks/tree/main/docs/atmosphere)
 <img width="768" height="768" alt="Atmosphere_module" src="https://github.com/user-attachments/assets/6b345a41-ce6b-4c81-ae0a-71622519a2fc" />
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/atmosphere/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 # **Atmosphere Module**  
 **TriadicFrameworks Canon — Diagnostic, Envelope, Map, Trace, and Extension Layer**

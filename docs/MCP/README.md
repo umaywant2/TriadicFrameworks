@@ -3,7 +3,7 @@
 # **TriadicFrameworks MCP — Cosmology‑Aligned Multi‑Tool Server (R5 Canon)**  
 *(Generated from `module.json`, Freeze A applied)*
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/MCP/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 - [`sitemap.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/MCP/sitemap.json) — Agentic module schema role assignments
 
 ## 🌌 Overview  

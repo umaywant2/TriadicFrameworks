@@ -2,7 +2,7 @@
 
 # Conditions Substrate Model  
 
-- [`module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/refs/heads/main/docs/Conditions_Substrate_Model/module.json) — Agentic module schema role assignments
+- module.json — Agentic module schema role assignments
 
 ### Canonical Module — TriadicFrameworks
 

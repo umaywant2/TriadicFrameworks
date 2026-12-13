@@ -2,7 +2,7 @@
 
 <!-- <img width="682" height="682" alt="tft_license" src="https://github.com/user-attachments/assets/b9a2b4d3-28ea-4fc0-922b-c3c54663195e" /> -->
 
-- [`LICENSE_module.json`](https://raw.githubusercontent.com/umaywant2/TriadicFrameworks/main/docs/LICENSE_module.json) — Agentic module schema role assignments
+- LICENSE_module.json — Agentic module schema role assignments
 
 ## 👮 License | Open 
 This framework is released under the MIT License.
