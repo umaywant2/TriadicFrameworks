@@ -1,3 +1,6 @@
+
+- [`constitutional_alignment_checklists.json`](constitutional_alignment_checklists.json) — Agentic module schema role assignments
+
 # What If... The Social Triad
 
 ## Constitutional Alignment Protocol v0.1
