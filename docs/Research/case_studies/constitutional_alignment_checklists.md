@@ -1,3 +1,4 @@
+<img width="1194" height="672" alt="Research_case_studies_constitutional_alignment_checklists_" src="https://github.com/user-attachments/assets/8881a2e6-9094-46b3-ad83-375b2b9127d4" />
 
 - [`constitutional_alignment_checklists.json`](constitutional_alignment_checklists.json) — Agentic module schema role assignments
 
