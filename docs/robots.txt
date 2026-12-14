@@ -15,20 +15,23 @@ Disallow: /cgi-bin/
 Sitemap: https://www.triadicframeworks.org/sitemap.xml
 
 # === Explicit AI Crawlers (training + retrieval allowed) ===
+User-agent: Meta-ExternalAgent
+Disallow: /
+
 User-agent: GPTBot
-Allow: /
+Disallow: /
 
 User-agent: OAI-SearchBot
-Allow: /
+Disallow: /
 
 User-agent: ChatGPT-User
-Allow: /
+Disallow: /
 
 User-agent: ClaudeBot
-Allow: /
+Disallow: /
 
 User-agent: anthropic-ai
-Allow: /
+Disallow: /
 
 User-agent: PerplexityBot
 Allow: /
