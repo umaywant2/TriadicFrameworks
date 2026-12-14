@@ -1,5 +1,6 @@
 # TriadicFrameworks robots.txt
 # Purpose: Fully permissive for search engines + AI crawlers (educational/open content)
+# Last Update: 2026-12-14
 
 User-Agent: *
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
