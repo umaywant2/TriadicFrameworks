@@ -8,9 +8,10 @@
 This framework is released under the MIT License.
 
 But before the legalese, a note from Nawder Loswin, creator of TriadicFrameworks:
-
+> 
 > “This work is a lantern for the curious, a scaffold for the collective, and a song for the cosmos. Remix it, validate it, and pass it forward.”
-
+> [ATTRIBUTION_AND_LINEAGE.md](ATTRIBUTION_AND_LINEAGE.md)
+>
 [Full license text follows...]
 
 MIT License
