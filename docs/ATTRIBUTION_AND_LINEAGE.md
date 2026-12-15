@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Attribution_and_Lineage_" src="https://github.com/user-attachments/assets/622056a8-05d4-4fbc-984a-5816b066e73b" />
+
 # Attribution and Lineage
 ## TriadicFrameworks: Build Freely. Preserve Origins.
 
