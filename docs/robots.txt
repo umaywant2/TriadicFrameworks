@@ -1,6 +1,6 @@
 # TriadicFrameworks robots.txt
 # Purpose: Fully permissive for search engines + AI crawlers (educational/open content)
-# Last Update: 2026-12-14
+# Last Update: 2026-12-15
 
 User-Agent: *
 Content-Signal: ai-train=yes, search=yes, ai-input=yes
@@ -17,22 +17,22 @@ Sitemap: https://www.triadicframeworks.org/sitemap.xml
 
 # === Explicit AI Crawlers (training + retrieval allowed) ===
 User-agent: Meta-ExternalAgent
-Disallow: /
+Allow: /
 
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: OAI-SearchBot
-Disallow: /
+Allow: /
 
 User-agent: ChatGPT-User
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
 
 User-agent: anthropic-ai
-Disallow: /
+Allow: /
 
 User-agent: PerplexityBot
 Allow: /
