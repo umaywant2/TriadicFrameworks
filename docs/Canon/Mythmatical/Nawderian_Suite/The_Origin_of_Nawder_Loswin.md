@@ -5,9 +5,9 @@
 
 ## Once Upon a Framework...
 
-There was a fellow named Andrew Wilson.
+There was a fellow named [Andrew Wilson](https://orcid.org/0009-0002-2282-5460).
 
-He had spent much of his life solving problems, exploring systems, and asking questions that didn't always have convenient answers.
+He had spent [much of his life](https://www.triadicframeworks.org/LINEAGE/#Career_Experience_Lineage) solving problems, exploring systems, and asking questions that didn't always have convenient answers.
 
 He believed that understanding the world required more than collecting information. It required learning to recognize relationships, question assumptions, and discover how things fit together.
 
