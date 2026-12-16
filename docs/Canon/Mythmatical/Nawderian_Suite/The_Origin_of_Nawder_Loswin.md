@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Mythmatical_Nawderian_Suite_The_Origin_of_Nawder_Loswin_" src="https://github.com/user-attachments/assets/3bee4e79-66e7-4845-af97-1c0c38b68e92" />
+
 # The Origin of Nawder Loswin
 *An Inventor's Story About Giving Knowledge Away*
 
