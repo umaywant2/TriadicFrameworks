@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Concrete_scaffolds" src="https://github.com/user-attachments/assets/63f1da30-15c2-4c1e-8012-d65803310a87" />
+
 ### 5. Concrete scaffolds we could build (if we want to go there)
 
 If we decide to scaffold instead of just admire the opera, here are three very natural bridges:
