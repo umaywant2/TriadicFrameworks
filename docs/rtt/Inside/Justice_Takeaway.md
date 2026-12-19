@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Justice_Takeaway" src="https://github.com/user-attachments/assets/d4896aa3-c18e-4516-8bf4-ba2f3be1453e" />
+<img width="1024" height="682" alt="rtt_Inside_Justice_Takeaway_" src="https://github.com/user-attachments/assets/69436912-7d3d-4f2d-815c-57837d2cffa0" />
 
 ## **✨ RTT/Inside JUSTICE TAKEAWAY**
 
