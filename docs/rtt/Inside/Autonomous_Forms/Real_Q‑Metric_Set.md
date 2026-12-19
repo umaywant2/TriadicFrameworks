@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Real_Q_Metric_Set_" src="https://github.com/user-attachments/assets/ed25ed30-4681-4315-8ac7-78bcdf801282" />
+
 # **1. Real Q‑Metric Set**
 
 These are structural, not aesthetic — they measure *stability of reasoning over time*.
