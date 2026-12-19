@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Glossary" src="https://github.com/user-attachments/assets/1c457cea-2d2d-461f-976f-c9ecb079eed0" />
+<img width="1024" height="682" alt="rtt_Inside_GLOSSARY_" src="https://github.com/user-attachments/assets/dd304e59-f574-4edf-9d69-b6894aec999c" />
 
 # GLOSSARY.md — RTT/Inside · Cross-Domain Application Layer
 ### *Canonical Term Definitions, Agent Classes, Zones, Modes, and Operator Reference*
