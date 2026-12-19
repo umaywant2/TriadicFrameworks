@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_JSON_Trace_Format_" src="https://github.com/user-attachments/assets/4eb625c7-dffc-4e32-bd85-656b44e896c8" />
+
 # **1. JSON Trace Format (Web‑UI Friendly)**
 
 A single corridor run produces a JSON object like:
