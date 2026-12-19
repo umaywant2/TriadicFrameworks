@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Science_and_Research_Takeaway" src="https://github.com/user-attachments/assets/e430151a-9e54-4fc6-8eff-bef0b8723dfc" />
+<img width="1024" height="682" alt="rtt_Inside_Science_and_Research_Takeaway_" src="https://github.com/user-attachments/assets/5d206f49-bea9-4d18-bb90-b64f84b645eb" />
 
 ## **✨ RTT/Inside SCIENCE & RESEARCH TAKEAWAY**
 
