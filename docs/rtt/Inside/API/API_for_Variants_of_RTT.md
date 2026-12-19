@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_API_API_for_Variants_of_RTT_" src="https://github.com/user-attachments/assets/2fc698d0-5f77-4702-826d-aab93d5990f5" />
+
 # 🧩 Why an RTT‑Inside API becomes inevitable
 ###### By Nawder Loswin 1/4/2026 © www.TriadicFrameworks.org
 
