@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Stream_JSON_traces_live_" src="https://github.com/user-attachments/assets/472e6e77-4677-4df0-83f3-7fee736fdd08" />
+
 # **6. Optional: Stream JSON traces live**
 
 If we want real‑time UI updates:
