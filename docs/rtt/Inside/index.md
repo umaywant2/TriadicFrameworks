@@ -1,4 +1,4 @@
-<img width="938" height="938" alt="rtt_Inside" src="https://github.com/user-attachments/assets/32813e9c-7353-424a-91fa-29afe75d6b3a" />
+<img width="1024" height="682" alt="rtt_Inside_index_" src="https://github.com/user-attachments/assets/df097d19-91dc-4ace-9e14-2bb650402475" />
 
 # **RTT / Inside — INDEX.md**  
 
