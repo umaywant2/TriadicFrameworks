@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_drift_protection" src="https://github.com/user-attachments/assets/6866443d-fa40-4e72-a4c5-f5255c550b4a" />
+<img width="1024" height="682" alt="rtt_Inside_drift_protection_" src="https://github.com/user-attachments/assets/c97504fc-ad90-494b-844b-edb7550ee40c" />
 
 ## RTT/Inside — AI Drift Protection
 **Status:** Early Access  
