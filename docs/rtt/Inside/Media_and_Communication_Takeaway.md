@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Media_and_Communication_Takeaway" src="https://github.com/user-attachments/assets/76e2d92d-dcb5-435a-a665-877b63a1d281" />
+<img width="1024" height="682" alt="rtt_Inside_Media_and_Communication_Takeaway_" src="https://github.com/user-attachments/assets/f7a6efb9-06a9-4b4b-97cb-d657ce08153e" />
 
 ## **✨ RTT/Inside MEDIA & COMMUNICATION TAKEAWAY**
 
