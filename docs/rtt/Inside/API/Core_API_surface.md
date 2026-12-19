@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_API_Core_API_surface_" src="https://github.com/user-attachments/assets/1643dc8f-0d4b-4b0c-9591-a1de0d3604ac" />
+
 ### 3. Core API surface (HTTP/JSON example)
 
 We can later mirror this as gRPC, MQTT topics, etc.—but HTTP/JSON is a clean RFC baseline.
