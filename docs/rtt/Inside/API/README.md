@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_API" src="https://github.com/user-attachments/assets/5b9098e5-1433-47d7-a63a-e5d46e5677c8" />
+<img width="1024" height="682" alt="rtt_Inside_API_README_" src="https://github.com/user-attachments/assets/b2587cec-d17a-428d-9587-7947b8786794" />
 
 # 🧩 Why an RTT‑Inside API becomes inevitable
 
