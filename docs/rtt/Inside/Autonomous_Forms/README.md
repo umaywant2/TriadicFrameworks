@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Autonomous_Forms" src="https://github.com/user-attachments/assets/a5be8978-fda0-41f1-bf61-9a43b1541983" />
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_README_" src="https://github.com/user-attachments/assets/73df052b-d731-4f9e-969b-b84f923ea41a" />
 
 # 🤖 A Spark for Autonomous Forms using RTT-Inside
 
