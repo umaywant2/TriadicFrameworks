@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Single_Page_JSON_Schema" src="https://github.com/user-attachments/assets/7da653d7-1bdd-4b07-9135-24ff156fb6f3" />
+<img width="1024" height="682" alt="rtt_Inside_Single_Page_JSON_Schema" src="https://github.com/user-attachments/assets/7fe2324e-01b9-464e-ba5a-21b2d15031fa" />
 
 ## **Option A — Single‑Page JSON Schema (Minimal, Complete)**
 
