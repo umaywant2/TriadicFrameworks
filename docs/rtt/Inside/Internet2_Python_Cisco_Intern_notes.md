@@ -1,4 +1,4 @@
-<img width="1792" height="1008" alt="Internet2_Python_Cisco_Intern_notes" src="https://github.com/user-attachments/assets/50d7bbf3-e307-4b68-93dd-147e20c63b8d" />
+<img width="1024" height="682" alt="rtt_Inside_Internet2_Python_Cisco_Intern_notes_" src="https://github.com/user-attachments/assets/a09eead2-ee78-4002-991c-bddfd0840c19" />
 
 # 🌐 What Students, Developers, and Researchers Gain From This Example
 ###### [Internet2 Python Cisco](https://www.triadicframeworks.org/rtt/Inside/)
