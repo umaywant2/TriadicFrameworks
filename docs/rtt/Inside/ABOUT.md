@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_About" src="https://github.com/user-attachments/assets/40d8df4b-c4b5-49ed-88fe-c5b9025e819a" />
+<img width="1024" height="682" alt="rtt_Inside_ABOUT_" src="https://github.com/user-attachments/assets/2e2321bd-af31-47f9-a811-dcea0e7d29b3" />
 
 # ABOUT.md — RTT/Inside · Cross-Domain Application Layer
 ### *Module Identity, Design Rationale, Use Cases, and Integration Reference*
