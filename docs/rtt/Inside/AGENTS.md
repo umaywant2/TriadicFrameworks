@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="AGENTS" src="https://github.com/user-attachments/assets/c08220ae-902b-4d0b-8f27-601c193760bd" />
+<img width="1024" height="682" alt="rtt_Inside_AGENTS_" src="https://github.com/user-attachments/assets/16bc6725-9c96-4ef9-bd8d-2373457dab84" />
 
 # AGENTS.md — RTT/Inside · Cross-Domain Application Layer
 ### *Agent Classes, Boundaries, Task Catalog, Safety Rules, and Collaboration Models*
