@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_API_Core_API_Formal_JSON_Schemas_" src="https://github.com/user-attachments/assets/bded6034-14b2-4a2f-8139-aa3d5a379ebb" />
+
 # 📘 **RTT‑Inside Core API — Formal JSON Schemas (v0.1)**  
 ### *Draft 2020‑12 compliant, domain‑agnostic, RFC‑ready*
 
