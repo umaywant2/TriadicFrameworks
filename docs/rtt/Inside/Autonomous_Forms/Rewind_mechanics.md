@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Rewind_mechanics_" src="https://github.com/user-attachments/assets/16035f91-2a38-47fe-a5cf-69fa8b489b2d" />
+
 ## 1. Rewind mechanics (lineage‑based rollback)
 
 We treat `steps` as a lineage chain and allow rollback to any prior `step_id`.
