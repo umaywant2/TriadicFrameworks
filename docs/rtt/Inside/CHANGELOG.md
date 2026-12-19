@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_CHANGELOG_" src="https://github.com/user-attachments/assets/0d77557d-d04d-46e6-a520-08a2452c1108" />
+
 ## [2.1] — 2026-05-06
 
 ### Context
