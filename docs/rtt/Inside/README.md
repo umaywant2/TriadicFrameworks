@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_" src="https://github.com/user-attachments/assets/a5fee751-d560-4996-93f5-96758913a264" />
+<img width="1024" height="682" alt="rtt_Inside_README_" src="https://github.com/user-attachments/assets/2b07b358-4989-4347-9cfd-fb7395a716fd" />
 
 ## RTT/Inside Awareness | RTT 
 
