@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_API_Namepace_Versioning_Identifiers_" src="https://github.com/user-attachments/assets/9c39a730-1043-4318-a7f0-4f0aedac1e49" />
+
 ### 1. Namespace, versioning, and identifiers
 
 **Namespace (logical):**
