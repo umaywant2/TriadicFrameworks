@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Web_based_Corridor_Viewer_" src="https://github.com/user-attachments/assets/ea3153c3-da20-4927-b57c-49e5a08df113" />
+
 ## 1. Web‑based Corridor Viewer (React + D3)
 
 **Goal:** Load a `.ctf`, show the corridor as a living object: steps, Q‑metrics, status, rewinds.
