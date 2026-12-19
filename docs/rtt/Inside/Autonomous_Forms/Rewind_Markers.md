@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Rewind_Markers_" src="https://github.com/user-attachments/assets/f3908707-e003-482c-8dfa-920f46f2a963" />
+
 # 1. Rewind Markers (vertical event lines)
 
 A rewind event is a structural discontinuity — it deserves a visual “snap” in the waveform.
