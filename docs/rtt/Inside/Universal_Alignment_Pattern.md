@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="Universal_Alignment_Pattern" src="https://github.com/user-attachments/assets/1481ca4d-dcb8-4141-9667-da4e5e2260e2" />
+<img width="1024" height="682" alt="rtt_Inside_Universal_Alignment_Pattern_" src="https://github.com/user-attachments/assets/b3adde6a-62ee-41e9-9d01-ff6a72aabb9d" />
 
 ## **✨ RTT/Inside Universal Alignment Pattern**
 
