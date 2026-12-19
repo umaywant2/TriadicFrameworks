@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_JSON_Trace_Emitter_" src="https://github.com/user-attachments/assets/650ce100-be74-4eaa-8b55-236656f1fd5b" />
+
 # **2. JSON Trace Emitter (Python)**
 
 Add this to our `ResonanceCorridor` or as a standalone utility.
