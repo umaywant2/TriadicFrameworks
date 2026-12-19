@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_Inside_Meta-Layer_Takeaway" src="https://github.com/user-attachments/assets/96d5f7f4-2e10-410e-8f8d-05ad5c6c65b4" />
+<img width="1024" height="682" alt="rtt_Inside_Meta_Layer_Takeaway_" src="https://github.com/user-attachments/assets/9f8b1750-0419-42e6-877b-e96615607f8c" />
 
 ## **✨ RTT/Inside META‑LAYER TAKEAWAY**
 
