@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Q_metric_waveform_panel_" src="https://github.com/user-attachments/assets/5179c988-ce77-4911-bd37-fd7e8b3c76c9" />
+
 ### 4. D3.js Q‑metric waveform panel
 
 A small, focused component that plots multiple Q‑metrics over step index.
