@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_Inside_Autonomous_Forms_Corridor_Trace_Types" src="https://github.com/user-attachments/assets/6c1826cc-2b32-4414-b090-d2c969fe3626" />
+
 ### 1. Types for the Corridor Trace
 
 ```ts
