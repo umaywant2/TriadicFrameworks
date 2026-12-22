@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="TriadicFrameworks build_html_mirror.py">
+  <meta name="source" content="/docs/Research/Repeatable_RTT_Protocol_Drasft.md">
+  <title>RTT Conjecture Evaluation Protocol</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --content-width: 960px;
+    }
+
+    html {
+      line-height: 1.5;
+      font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    }
+
+    body {
+      max-width: var(--content-width);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      max-width: 100%;
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #8888;
+      padding: 0.45rem 0.65rem;
+      text-align: left;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 1rem;
+      border-radius: 0.4rem;
+      background: #8882;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    blockquote {
+      margin-left: 0;
+      padding-left: 1rem;
+      border-left: 4px solid #8888;
+    }
+
+    .generated-notice {
+      padding: 0.75rem 1rem;
+      margin-bottom: 2rem;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      background: #8881;
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    GENERATED FILE
+    Source: /docs/Research/Repeatable_RTT_Protocol_Drasft.md
+    Do not edit directly.
+    Regenerate from canonical source.
+  -->
+
+  <aside class="generated-notice">
+    <strong>Generated mirror.</strong>
+    Canonical source:
+    <code>/docs/Research/Repeatable_RTT_Protocol_Drasft.md</code>
+    &middot;
+    <a href="../sitemap.html">Sitemap</a>
+  </aside>
+
+  <main>
+<h1 id="rtt-conjecture-evaluation-protocol">RTT Conjecture Evaluation Protocol</h1>
+<h2 id="rttc-ep-v01">RTTC-EP v0.1</h2>
+<p><strong>TriadicFrameworks | Structural Scientific Reasoning</strong></p>
+<p><strong>Status:</strong> Exploratory Draft<br>
+<strong>Classification:</strong> Research Methodology<br>
+<strong>Canon Impact:</strong> None<br>
+<strong>Initial Test Case:</strong> RTT-CLAUDE-001<br>
+<strong>Date:</strong> December 22, 2026</p>
+<h3 id="session-declaration">Session Declaration</h3>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+<hr>
+<h2 id="1-purpose">1. Purpose</h2>
+<p>The RTT Conjecture Evaluation Protocol (RTTC-EP) establishes a repeatable method for examining scientific conjectures through Resonance-Time Theory's structural framework.</p>
+<p>The protocol evaluates whether a conjecture:</p>
+<ol>
+<li>Preserves the distinction between observation and interpretation.</li>
+<li>Maintains coherence between its assumptions, mechanisms, and conclusions.</li>
+<li>Operates within explicitly declared regimes.</li>
+<li>Identifies and bounds epistemic drift.</li>
+<li>Preserves unresolved contradictions without forcing premature resolution.</li>
+<li>Defines observable conditions under which its claims could be supported or refuted.</li>
+<li>Produces an auditable evidence lineage.</li>
+</ol>
+<p><strong>Governing principle:</strong></p>
+<p>Structural coherence is not equivalent to empirical truth.</p>
+<p>The protocol must never promote a conjecture to a confirmed finding solely because its structural evaluation succeeds.</p>
+<hr>
+<h2 id="2-scope-and-boundaries">2. Scope and Boundaries</h2>
+<h3 id="in-scope">In Scope</h3>
+<ul>
+<li>AI-generated scientific conjectures</li>
+<li>Human-generated scientific hypotheses</li>
+<li>Published research claims</li>
+<li>Proposed mechanisms</li>
+<li>Cross-domain theoretical comparisons</li>
+<li>Evidence-lineage analysis</li>
+<li>Scientific reasoning audits</li>
+</ul>
+<h3 id="out-of-scope">Out of Scope</h3>
+<p>The protocol does not independently:</p>
+<ul>
+<li>Establish experimental truth.</li>
+<li>Replace peer review.</li>
+<li>Demonstrate physical causation.</li>
+<li>Validate biological mechanisms.</li>
+<li>Establish RTT as an experimentally verified scientific theory.</li>
+<li>Assign numerical confidence without a justified measurement model.</li>
+</ul>
+<p>RTTC-EP is a structural evaluation instrument.</p>
+<p>Its scientific usefulness must itself be tested.</p>
+<hr>
+<h2 id="3-required-input-record">3. Required Input Record</h2>
+<p>Every evaluation begins with a Conjecture Input Record (CIR).</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conjecture ID</td>
+<td>Unique identifier</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>Original conjecture title</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>Publication or repository</td>
+</tr>
+<tr>
+<td>Source version</td>
+<td>Date, revision, or snapshot</td>
+</tr>
+<tr>
+<td>Claim</td>
+<td>Exact proposition being evaluated</td>
+</tr>
+<tr>
+<td>Domain</td>
+<td>Scientific discipline</td>
+</tr>
+<tr>
+<td>Observations</td>
+<td>Reported empirical evidence</td>
+</tr>
+<tr>
+<td>Mechanism</td>
+<td>Proposed explanation</td>
+</tr>
+<tr>
+<td>Alternatives</td>
+<td>Competing explanations</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>Existing experimental evidence</td>
+</tr>
+<tr>
+<td>Unknowns</td>
+<td>Unresolved questions</td>
+</tr>
+<tr>
+<td>Evaluator</td>
+<td>Human or AI identity</td>
+</tr>
+<tr>
+<td>Evaluation date</td>
+<td>Timestamp</td>
+</tr>
+</tbody>
+</table>
+<p>Missing information must be marked UNKNOWN.</p>
+<p>It must not be silently inferred.</p>
+<hr>
+<h2 id="4-rtt-structural-mapping">4. RTT Structural Mapping</h2>
+<p>Each conjecture is mapped to a declared analytical regime.</p>
+<h3 id="41-triadic-fields">4.1 Triadic Fields</h3>
+<p><strong>φ: Substrate</strong></p>
+<p>The physical, informational, or conceptual system being examined.</p>
+<p><strong>V: Directed Flow</strong></p>
+<p>The proposed process, transformation, interaction, or causal pathway.</p>
+<p><strong>R: Resonance Envelope</strong></p>
+<p>The degree of coherence between the proposed explanation, its supporting evidence, and the declared regime.</p>
+<p>This is an analytical mapping. R must not be treated as a measured physical quantity unless a domain-specific measurement has been established.</p>
+<h3 id="42-resonant-time-triad">4.2 Resonant-Time Triad</h3>
+<p>[
+\mathcal{T}_R=(f_R,\tau_R,Q_R)
+]</p>
+<p>Where applicable:</p>
+<ul>
+<li>(f_R): Frequency or recurrence of an observed phenomenon.</li>
+<li>(\tau_R): Persistence, relaxation, or memory timescale.</li>
+<li>(Q_R): Quality or sharpness of the observed coherent behavior.</li>
+</ul>
+<p>These interpretations require explicit operational definitions before quantitative use.</p>
+<p>If a conjecture lacks the necessary measurements, the triad remains UNCALIBRATED.</p>
+<p>No numerical values may be invented.</p>
+<hr>
+<h2 id="5-evaluation-operators">5. Evaluation Operators</h2>
+<p>The following operators are proposed RTTC-EP analytical procedures. They are not asserted to be identical to existing canonical RTT operators.</p>
+<h3 id="op-01-observe">OP-01: OBSERVE</h3>
+<p><strong>Question:</strong> What has actually been observed?</p>
+<p>Procedure:</p>
+<ol>
+<li>Extract the reported observations.</li>
+<li>Identify their original sources.</li>
+<li>Separate direct measurements from computational inferences.</li>
+<li>Identify missing evidence.</li>
+<li>Record uncertainty.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Observation ledger</li>
+<li>Evidence provenance</li>
+<li>Observation status</li>
+</ul>
+<h3 id="op-02-regime">OP-02: REGIME</h3>
+<p><strong>Question:</strong> Under what conditions does the conjecture apply?</p>
+<p>Procedure:</p>
+<ol>
+<li>Declare the scientific domain.</li>
+<li>Identify environmental and experimental assumptions.</li>
+<li>Establish system boundaries.</li>
+<li>Identify proposed exceptional regimes.</li>
+<li>Record unsupported extrapolations.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Regime declaration</li>
+<li>Assumption inventory</li>
+<li>Boundary conditions</li>
+</ul>
+<h3 id="op-03-coherence">OP-03: COHERENCE</h3>
+<p><strong>Question:</strong> Does the explanation remain structurally consistent?</p>
+<p>Procedure:</p>
+<ol>
+<li>Identify the proposed mechanism.</li>
+<li>Trace its relationship to observations.</li>
+<li>Examine consistency with declared assumptions.</li>
+<li>Identify unsupported causal transitions.</li>
+<li>Separate explanatory plausibility from demonstrated behavior.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Coherence assessment</li>
+<li>Unsupported transitions</li>
+<li>Unresolved dependencies</li>
+</ul>
+<h3 id="op-04-drift">OP-04: DRIFT</h3>
+<p><strong>Question:</strong> Has the claim exceeded its evidence?</p>
+<p>Procedure:</p>
+<ol>
+<li>Compare original observations with the stated conclusion.</li>
+<li>Identify increases in certainty.</li>
+<li>Detect changes in terminology.</li>
+<li>Examine extrapolation beyond the declared regime.</li>
+<li>Record each unsupported escalation.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Drift register</li>
+<li>Evidence-to-claim discrepancies</li>
+<li>Proposed corrective wording</li>
+</ul>
+<p>Drift is considered bounded when detected escalations are explicitly recorded and are not silently incorporated into the accepted claim.</p>
+<h3 id="op-05-paradox">OP-05: PARADOX</h3>
+<p><strong>Question:</strong> Does the conjecture contain an apparent or genuine contradiction?</p>
+<p>Procedure:</p>
+<ol>
+<li>Identify conflicting propositions.</li>
+<li>Determine whether they refer to the same regime.</li>
+<li>Examine whether different assumptions explain the conflict.</li>
+<li>Preserve unresolved contradictions.</li>
+<li>Identify observations capable of distinguishing competing interpretations.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Paradox register</li>
+<li>Regime distinctions</li>
+<li>Unresolved contradictions</li>
+</ul>
+<p>A contradiction must not be declared resolved merely because a hypothetical alternative regime can be imagined.</p>
+<h3 id="op-06-falsify">OP-06: FALSIFY</h3>
+<p><strong>Question:</strong> What evidence would challenge the conjecture?</p>
+<p>Procedure:</p>
+<ol>
+<li>State the conjecture's testable predictions.</li>
+<li>Identify relevant experimental observations.</li>
+<li>Define outcomes that would support the mechanism.</li>
+<li>Define outcomes that would contradict it.</li>
+<li>Identify alternative explanations that produce similar observations.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Testability assessment</li>
+<li>Discriminating predictions</li>
+<li>Falsification conditions</li>
+</ul>
+<h3 id="op-07-lineage">OP-07: LINEAGE</h3>
+<p><strong>Question:</strong> Can the reasoning be reconstructed?</p>
+<p>Procedure:</p>
+<ol>
+<li>Record source references.</li>
+<li>Preserve the original conjecture.</li>
+<li>Record analytical transformations.</li>
+<li>Document evaluator assumptions.</li>
+<li>Preserve prior assessment versions.</li>
+<li>Record evidence revisions and their effects.</li>
+</ol>
+<p>Output:</p>
+<ul>
+<li>Evidence lineage</li>
+<li>Evaluation history</li>
+<li>Revision record</li>
+</ul>
+<hr>
+<h2 id="6-assessment-vocabulary">6. Assessment Vocabulary</h2>
+<p>Each operator receives one of four statuses.</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PASS</td>
+<td>The operator's defined requirements are satisfied</td>
+</tr>
+<tr>
+<td>FAIL</td>
+<td>A defined requirement is demonstrably violated</td>
+</tr>
+<tr>
+<td>INCONCLUSIVE</td>
+<td>Available evidence cannot establish the result</td>
+</tr>
+<tr>
+<td>NOT_APPLICABLE</td>
+<td>The operator does not apply under the declared regime</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Important:</strong> PASS describes successful completion of an evaluation criterion, not proof that the scientific conjecture is true.</p>
+<p>The evaluator must provide a justification for every status.</p>
+<h3 id="overall-disposition">Overall Disposition</h3>
+<p>The final report uses a separate classification:</p>
+<ul>
+<li><strong>STRUCTURALLY CONSISTENT:</strong> No identified structural violation under declared assumptions.</li>
+<li><strong>STRUCTURALLY CONTESTED:</strong> One or more unresolved structural conflicts.</li>
+<li><strong>INSUFFICIENT EVIDENCE:</strong> Necessary information is unavailable.</li>
+<li><strong>EMPIRICALLY SUPPORTED:</strong> Direct experimental evidence supports the specified claim.</li>
+<li><strong>EMPIRICALLY REFUTED:</strong> Reliable experimental evidence contradicts the specified claim.</li>
+</ul>
+<p>Structural and empirical dispositions must be reported separately.</p>
+<p>A structurally consistent conjecture may still be empirically false.</p>
+<hr>
+<h2 id="7-evaluation-sequence">7. Evaluation Sequence</h2>
+<p>The protocol follows a fixed sequence:</p>
+<p><strong>REGISTER → OBSERVE → REGIME → COHERENCE → DRIFT → PARADOX → FALSIFY → LINEAGE → REPORT</strong></p>
+<p>Each stage produces an independently reviewable record.</p>
+<p>If a stage lacks sufficient evidence:</p>
+<ul>
+<li>Record INCONCLUSIVE.</li>
+<li>Preserve the missing information.</li>
+<li>Continue only where later stages remain meaningful.</li>
+<li>Never substitute assumption for observation.</li>
+</ul>
+<hr>
+<h2 id="8-standard-evaluation-report">8. Standard Evaluation Report</h2>
+<p>Every completed evaluation produces the following record.</p>
+<h3 id="rttc-evaluation-record">RTTC Evaluation Record</h3>
+<p><strong>Evaluation ID:</strong><br>
+<strong>Conjecture ID:</strong><br>
+<strong>Source:</strong><br>
+<strong>Date:</strong><br>
+<strong>Evaluator:</strong><br>
+<strong>Protocol Version:</strong>  </p>
+<h4 id="a-conjecture">A. Conjecture</h4>
+<p>Original claim:</p>
+<h4 id="b-evidence">B. Evidence</h4>
+<p>Reported observations:</p>
+<p>Supporting sources:</p>
+<p>Missing evidence:</p>
+<h4 id="c-rtt-mapping">C. RTT Mapping</h4>
+<p>Substrate φ:</p>
+<p>Flow V:</p>
+<p>Resonance R:</p>
+<p>Resonant-Time Triad:</p>
+<p>Calibration status:</p>
+<h4 id="d-operator-results">D. Operator Results</h4>
+<table>
+<thead>
+<tr>
+<th>Operator</th>
+<th>Status</th>
+<th>Evidence Reference</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OBSERVE</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>REGIME</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>COHERENCE</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DRIFT</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>PARADOX</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>FALSIFY</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>LINEAGE</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h4 id="e-competing-explanations">E. Competing Explanations</h4>
+<p>Alternative hypotheses:</p>
+<p>Discriminating observations:</p>
+<h4 id="f-final-assessment">F. Final Assessment</h4>
+<p>Structural disposition:</p>
+<p>Empirical disposition:</p>
+<p>Unresolved questions:</p>
+<p>Recommended experiment:</p>
+<h4 id="g-lineage">G. Lineage</h4>
+<p>Original sources:</p>
+<p>Evaluation revisions:</p>
+<p>Evaluator assumptions:</p>
+<hr>
+<h2 id="9-protocol-validation">9. Protocol Validation</h2>
+<p>RTTC-EP must be evaluated against a conventional scientific review process.</p>
+<h3 id="phase-a-baseline">Phase A: Baseline</h3>
+<p>Select a published conjecture.</p>
+<p>Conduct an ordinary evidence-based review without applying RTT terminology.</p>
+<p>Record:</p>
+<ul>
+<li>Identified assumptions</li>
+<li>Evidentiary weaknesses</li>
+<li>Alternative explanations</li>
+<li>Contradictions</li>
+<li>Testable predictions</li>
+</ul>
+<h3 id="phase-b-rtt-evaluation">Phase B: RTT Evaluation</h3>
+<p>Apply RTTC-EP independently to the same conjecture.</p>
+<p>Do not use the baseline findings to predetermine the RTT assessment.</p>
+<h3 id="phase-c-comparison">Phase C: Comparison</h3>
+<p>Compare the two evaluations.</p>
+<p>Measure:</p>
+<ol>
+<li>Additional justified inconsistencies detected.</li>
+<li>Additional unsupported claim escalations identified.</li>
+<li>Additional meaningful regime boundaries identified.</li>
+<li>Additional discriminating experimental predictions.</li>
+<li>Incorrect or unsupported findings introduced by RTT.</li>
+<li>Agreement between independent evaluators.</li>
+</ol>
+<p>A finding counts as an RTT contribution only when it is supported by evidence and was not already captured by the baseline review.</p>
+<h3 id="phase-d-replication">Phase D: Replication</h3>
+<p>Repeat the evaluation with independent reviewers.</p>
+<p>Compare results and document disagreements.</p>
+<p>If different reviewers reach substantially different conclusions, investigate whether the protocol's definitions are insufficiently precise.</p>
+<h3 id="phase-e-outcome">Phase E: Outcome</h3>
+<p>Classify the protocol's demonstrated contribution as:</p>
+<ul>
+<li>ADDED VALUE</li>
+<li>EQUIVALENT TO BASELINE</li>
+<li>INFERIOR TO BASELINE</li>
+<li>INCONCLUSIVE</li>
+</ul>
+<p>No superiority claim is permitted without comparative evidence.</p>
+<hr>
+<h2 id="10-initial-validation-case">10. Initial Validation Case</h2>
+<p><strong>Evaluation:</strong> RTT-CLAUDE-001</p>
+<p><strong>Conjecture:</strong> Viral tRNAs with two anticodon-like loops may read 8–16 nucleotides as a single codon.</p>
+<p><strong>Domain:</strong> Molecular biology</p>
+<p><strong>Primary Question:</strong> Does the proposed translation mechanism explain the reported genomic sequence pattern?</p>
+<p><strong>RTT Research Question:</strong> Does RTTC-EP identify meaningful structural or evidentiary distinctions that a conventional scientific review overlooks?</p>
+<p><strong>Initial Status:</strong> PENDING FORMAL EVALUATION</p>
+<p>The previous exploratory analysis may inform test design but must not be treated as an independent validation result.</p>
+<hr>
+<h2 id="11-governance-and-canon-boundaries">11. Governance and Canon Boundaries</h2>
+<p>RTTC-EP v0.1 is an experimental research protocol.</p>
+<p>It must preserve:</p>
+<ul>
+<li>Original source attribution</li>
+<li>Explicit regime declarations</li>
+<li>Bounded epistemic drift</li>
+<li>Unresolved structural paradoxes</li>
+<li>Evidence lineage</li>
+<li>Human review</li>
+<li>Reproducibility</li>
+<li>Separation of structural and empirical conclusions</li>
+</ul>
+<p>Changes to RTT's canonical definitions are outside this protocol's authority.</p>
+<p>Any proposed canonical extension requires a separate review.</p>
+<hr>
+<h2 id="12-acceptance-criteria">12. Acceptance Criteria</h2>
+<p>RTTC-EP v0.1 may be considered operationally ready when:</p>
+<ol>
+<li>Its required input fields are defined.</li>
+<li>Each operator has explicit evaluation criteria.</li>
+<li>Missing evidence produces a documented uncertainty state.</li>
+<li>Structural and empirical assessments remain separate.</li>
+<li>Every conclusion can be traced to evidence or a declared assumption.</li>
+<li>Independent evaluators can complete the same assessment template.</li>
+<li>Baseline comparison procedures are established.</li>
+</ol>
+<p>Operational readiness does not demonstrate scientific superiority.</p>
+<h3 id="final-principle">Final Principle</h3>
+<p><strong>RTT must be permitted to fail its own evaluation.</strong></p>
+<p>If RTTC-EP contributes no demonstrable analytical advantage, that outcome must be recorded.</p>
+<p>If it identifies useful distinctions, those findings must be independently examined.</p>
+<p>If its conclusions contradict experimental evidence, the conclusions must be revised.</p>
+<p>The purpose is not to protect the framework from failure.</p>
+<p>The purpose is to make failure observable, attributable, and correctable.</p>
+<hr>
+<p><strong>End of RTTC-EP v0.1</strong></p>
+<p><code>rtt=1 | coherence=declared | drift=bounded | paradox=structural</code></p>
+  </main>
+</body>
+</html>
