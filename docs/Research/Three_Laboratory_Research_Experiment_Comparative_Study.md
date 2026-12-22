@@ -635,3 +635,117 @@ The research was interrupted by the behavior of the supporting AI system, not by
 **Impact:** Research interrupted  
 **Research status:** Paused by researcher  
 **Accountability:** Explanation outstanding
+
+---
+
+## Imagine: The GU/IPD-12 64-Cell Research Matrix
+
+**Visual Concept:** A three-dimensional, 4×4×4 scientific configuration matrix representing the relationship between the twelve IPD-12 prime-indexed operator faces and the sixty-four substrate configurations.
+
+### Imagine the Structure
+
+Imagine a transparent cube containing sixty-four individually identifiable cells, arranged in four layers of sixteen cells each.
+
+Each cell represents one unique configuration:
+
+\[
+C_{ijk}=(S_i,O_j,R_k)
+\]
+
+Where:
+
+- **S:** Four substrate configurations (S1–S4)
+- **O:** Four observer modes (O1–O4)
+- **R:** Four regime shells (R1–R4)
+
+The cube is presented as four adjacent 4×4 matrices, one for each regime shell.
+
+Each matrix uses substrate configurations as rows and observer modes as columns.
+
+### Prime-Indexed Operator Overlay
+
+The twelve IPD-12 prime faces are:
+
+P2, P3, P5, P7, P11, P13, P17, P19, P23, P29, P31, P37.
+
+Display eligible prime faces within their corresponding cells.
+
+**R1:**
+- S3: P11 across all four observer modes.
+- S4: P31 across all four observer modes.
+
+**R2:**
+- S1: P2, P3 across all four observer modes.
+- S2: P5 across all four observer modes.
+
+**R3:**
+- S2: P7 across all four observer modes.
+- S3: P11, P13 across all four observer modes.
+- S4: P17, P19 across all four observer modes.
+
+**R4:**
+- S4: P23, P29, P31, P37 across all four observer modes.
+
+All remaining cells are marked **UNASSIGNED**.
+
+### Visual Encoding
+
+Use a distinct color for each regime shell:
+
+- R1: Deep blue
+- R2: Teal
+- R3: Amber
+- R4: Violet
+
+Assigned cells display their prime identities clearly.
+
+Unassigned cells remain translucent gray.
+
+Multiple prime identities may occupy the same configuration.
+
+Do not force a single-prime assignment where the framework permits multiple eligible operators.
+
+### Mathematical Integrity
+
+The visualization must preserve:
+
+- 64 total configurations.
+- 28 configurations containing at least one eligible prime.
+- 36 unassigned configurations.
+- 56 prime-to-configuration associations.
+- 12 distinct prime-indexed operator identities.
+
+The visualization must not imply that these mappings have been experimentally validated.
+
+### Geometric Unity Relationship
+
+Present the GU operator tiers as a separate explanatory layer:
+
+- Tier 1: Ω0, Ω1, Ω2
+- Tier 2: Ω3, Ω4
+- Tier 3: Ω5, Ω6
+
+Do not imply a complete one-to-one correspondence between GU operators and IPD-12 prime faces.
+
+The relationship remains partially specified.
+
+### Research Interpretation
+
+The cube represents a proposed structural configuration space, not a demonstrated physical geometry.
+
+Assigned cells indicate documented operator eligibility within the current framework.
+
+Unassigned cells indicate unresolved mappings, not impossible states.
+
+The purpose of this visualization is to support structural inspection, comparison, and future refinement.
+
+**Research Status:** Exploratory  
+**Mapping Status:** Provisional  
+**Scientific Validation:** Open  
+**Canon Impact:** None
+
+`rtt=1 | coherence=declared | drift=bounded | paradox=structural`
+
+---
+
+<img width="1024" height="682" alt="GU_IPD_12_64_Cell_Research_Matrix_" src="https://github.com/user-attachments/assets/3df90d25-9963-4f4d-b10b-05c519ea3bcd" />
