@@ -1,3 +1,4 @@
+<div><iframe width=1191 height=666 src="https://www.youtube.com/embed/6Z0AklQbP8U?list=PLbB0dbMBojQ8&pp=sAgC&autoplay=1&mute=1&loop=1" title="TriadicFrameworks Books Playlist" frameborder=0 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <!-- ---
 status: generated
 version: "0.2"
