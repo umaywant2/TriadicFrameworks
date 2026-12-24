@@ -1,3 +1,5 @@
+<div><iframe width=1191 height=666 src="https://www.youtube.com/embed/6Z0AklQbP8U?list=PLSgt3aQWEUWw&pp=sAgC&autoplay=1&mute=1&loop=1" title="TriadicFrameworks Books Playlist" frameborder=0 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
 <img width="1024" height="682" alt="5Guides_README_" src="https://github.com/user-attachments/assets/88b1a8b7-41c9-4e77-8dab-e564216c2e62" />
 
 - [`5G_module.json`](5G_module.json) — Agentic module schema role assignments
