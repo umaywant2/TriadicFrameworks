@@ -1,8 +1,10 @@
+<div><iframe width=1191 height=666 src="https://www.youtube.com/embed/6Z0AklQbP8U?list=PLNXaUhnxi7X8&si=DS2mM9cxPL1Cyf22&pp=sAgC&autoplay=1&mute=1&loop=1" title="TriadicFrameworks Books Playlist" frameborder=0 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<img width="1194" height="672" alt="Triadic_Pantheon_Profiles" src="https://github.com/user-attachments/assets/7d4bb522-0e84-4567-84b0-fc10eb9bf37d" />
+
 # **Triadic Pantheon Canon — Suite Overview**
 
 - pantheons_module.json — Agentic module schema role assignments
-
-<img width="1194" height="672" alt="Triadic_Pantheon_Profiles" src="https://github.com/user-attachments/assets/7d4bb522-0e84-4567-84b0-fc10eb9bf37d" />
 
 #### **Canon Layer:** Structural Cosmology  
 #### **Scope:** Cross‑tradition pantheon alignment  
