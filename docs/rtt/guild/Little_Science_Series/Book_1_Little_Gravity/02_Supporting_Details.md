@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_Series_Book_1_Little_Gravity_02_Supporting_Details_" src="https://github.com/user-attachments/assets/07e71a19-0f3d-461c-b980-0b96fcd10701" />
+
 # 📘 **Book 1 — Little Gravity**  
 ## **02_Supporting_Details.md**  
 ### *Conceptual Notes · Emotional Beats · Environmental Details · Gravity Resonance Behavior*
