@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_Series_Book_1_Little_Gravity_04_Animation_Beats_" src="https://github.com/user-attachments/assets/820361b3-1e01-4e66-a29f-e6fc47fbc2d3" />
+
 # 📘 **Book 1 — Little Gravity**  
 ## **04_Animation_Beats.md**  
 ### *Micro‑Motion Sequences · Gravity Dynamics · Resonance Timing*
