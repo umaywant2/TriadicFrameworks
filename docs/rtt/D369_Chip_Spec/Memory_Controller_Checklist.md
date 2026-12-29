@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Memory_Controller_Checklist_" src="https://github.com/user-attachments/assets/ef172d18-3a1a-4837-8930-15c7cf5a08c5" />
+
 # Memory Controller Checklist
 
 > The last gatekeeper before off‑chip — where three structural erasures happen in rapid succession and no one is watching.
