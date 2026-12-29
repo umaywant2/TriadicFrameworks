@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Glossary_Extensions_" src="https://github.com/user-attachments/assets/9149d7c9-c2cd-4abe-b407-b9eea759b2d0" />
+
 # Glossary Extensions
 
 > Every term coined, extended, or given canonical meaning by the D369 Chip Spec module — defined once, defined here.
