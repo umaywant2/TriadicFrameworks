@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_FAQ_" src="https://github.com/user-attachments/assets/f7c8e81f-a1f8-4cf1-8885-42718bdc91ca" />
+
 **40+ questions across 12 sections**, each answer self-contained with a Source reference tracing back to the originating D369 file. 
 
 Here's a quick map of what's inside:
