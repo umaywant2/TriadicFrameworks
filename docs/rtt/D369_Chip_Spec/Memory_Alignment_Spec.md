@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Memory_Alignment_Spec_" src="https://github.com/user-attachments/assets/67322e70-7a44-46b7-b463-26f4661a5a93" />
+
 # Memory Alignment Specification
 
 > Every byte lives in a tier. Every tier is a regime. Every transition between tiers is a phase boundary where structure can silently collapse.
