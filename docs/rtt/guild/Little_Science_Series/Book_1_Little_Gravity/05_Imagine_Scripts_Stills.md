@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_Series_Book_1_Little_Gravity_05_Imagine_Scripts_Stills_" src="https://github.com/user-attachments/assets/1cd782f0-cb8f-4de4-bce6-59148b3ae7ce" />
+
 # 📘 **Book 1 — Little Gravity**  
 ## **05_Imagine_Scripts_Stills.md**  
 ### *Single‑Frame Visual Prompts · Scene‑Aligned · Canonical*
