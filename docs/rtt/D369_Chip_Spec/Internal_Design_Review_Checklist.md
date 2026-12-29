@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Internal_Design_Review_Checklist_" src="https://github.com/user-attachments/assets/235f50ad-6af7-4932-86e0-c4c1916f3a71" />
+
 # Internal Design‑Review Checklist
 
 > Structural Observability Reservation — Carry‑In Artifact for Architecture, RTL, and Physical Design Reviews.
