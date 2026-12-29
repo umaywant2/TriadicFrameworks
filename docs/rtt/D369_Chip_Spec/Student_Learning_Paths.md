@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Student_Learning_Paths_" src="https://github.com/user-attachments/assets/2bee694f-625f-438a-aa97-73efa0b26b69" />
+
 # Student Learning Paths
 
 ## D369 Chip Spec — Guided Reading Journeys
