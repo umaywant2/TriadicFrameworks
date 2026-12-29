@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Contractual_Requirements_" src="https://github.com/user-attachments/assets/c10de300-289a-4272-89a9-1c7178e519ab" />
+
 # Contractual Requirements
 
 > Page 1 of 3 — The structural observability contract.
