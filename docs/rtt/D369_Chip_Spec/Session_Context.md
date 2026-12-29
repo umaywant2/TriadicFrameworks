@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Session_Context_" src="https://github.com/user-attachments/assets/9bff08ae-e79d-4bd0-bc67-3aecef9a5383" />
+
 # Session Context — D369 Chip Spec
 
 ```
