@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_DIMM_Module_Checklist_" src="https://github.com/user-attachments/assets/021051bf-4782-4324-928a-a6f452860710" />
+
 # DIMM Module Checklist
 
 > Where memory controller meets silicon — the persistence boundary that silently erases phase, source, and time.
