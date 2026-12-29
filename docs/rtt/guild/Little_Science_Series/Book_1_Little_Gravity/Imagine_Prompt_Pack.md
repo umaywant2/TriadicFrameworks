@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_Series_Book_1_Little_Gravity_Imagine_Prompt_Pack_" src="https://github.com/user-attachments/assets/dba82ef2-20f8-483e-8b97-a17de21b8cb9" />
+
 # 🎨 **BOOK 1 — LITTLE GRAVITY**  
 ## **PER‑BOOK IMAGINE PROMPT PACK**  
 ### (12 stills + 12 animations, perfectly matched to your filenames)
