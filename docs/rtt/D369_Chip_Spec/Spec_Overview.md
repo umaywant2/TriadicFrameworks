@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Spec_Overview_" src="https://github.com/user-attachments/assets/554d689b-da24-42fc-9fcb-478037b1e6f9" />
+
 # D369 Chip Spec — Specification Overview
 
 | Field     | Value                                                         |
