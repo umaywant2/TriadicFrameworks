@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Non_Claims_and_Boundaries_" src="https://github.com/user-attachments/assets/495bffb5-247f-495b-ab67-425b2f5f3e7b" />
+
 # Non‑Claims, Boundaries, and Silence
 
 > Page 3 of 3 — What this specification does NOT define.
