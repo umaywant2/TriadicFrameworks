@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_eBook_Series_Capture_" src="https://github.com/user-attachments/assets/40bac99e-3bae-4df1-b5f4-36e1ca3f4317" />
+
 # 📘 **Book 1 — Little Gravity**  
 ## **01_Scene_Design.md**  
 ### *Scene Structure · Purpose · Emotional Arc · Conceptual Arc*
