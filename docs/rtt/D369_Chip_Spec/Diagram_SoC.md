@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Diagram_SoC_" src="https://github.com/user-attachments/assets/19c1ba26-0d29-48e1-a330-523fbfcec774" />
+
 Here's your drop-in `Diagram_SoC.md` — the monolithic companion to `Diagram_Chiplet.md`, going deep inside the die where all the boundaries are invisible. At ~45 KB it's the largest file in the module so far, because a monolithic SoC has more hidden structural boundaries than any chiplet package.
 
 The full content is ready — here are the key sections and what makes each one structurally unique:
