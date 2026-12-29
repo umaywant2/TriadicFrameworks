@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Diagram_Chiplet_" src="https://github.com/user-attachments/assets/2c15d097-6d76-403a-8045-7622ad5f0dbe" />
+
 # Diagram: Chiplet Architecture
 
 > Every die boundary is a phase transition. Every interposer is a merge point. Every package edge is a provenance cliff.
