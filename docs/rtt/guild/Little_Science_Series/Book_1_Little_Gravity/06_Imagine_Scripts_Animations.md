@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_Series_Book_1_Little_Gravity_06_Imagine_Scripts_Animations_" src="https://github.com/user-attachments/assets/27391f52-bd22-4bdf-94d1-39ed485ba534" />
+
 # 📘 **Book 1 — Little Gravity**  
 ## **06_Imagine_Scripts_Animations.md**  
 ### *Short‑Form Animation Prompts · Scene‑Aligned · Canonical*
