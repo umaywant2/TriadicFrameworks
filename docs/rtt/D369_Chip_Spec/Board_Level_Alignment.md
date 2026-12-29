@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Board_Level_Alignment_" src="https://github.com/user-attachments/assets/38c2c454-a3ad-404e-9e79-287a943854be" />
+
 # Board‑Level Alignment
 
 > Where structural observability goes to die — and how to stop it.
