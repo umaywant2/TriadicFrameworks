@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_guild_Little_Science_Series_Book_1_Little_Gravity_03_Scenery_and_Visuals_" src="https://github.com/user-attachments/assets/0adbd406-fd4b-4ba0-a6d6-9469be6c3e8e" />
+
 # 📘 **Book 1 — Little Gravity**  
 ## **03_Scenery_and_Visuals.md**  
 ### *Environmental Design · Gravity Identity · Visual Motifs · Scene‑Level Composition*
