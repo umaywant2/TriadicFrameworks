@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Meta_" src="https://github.com/user-attachments/assets/7cf94938-bde1-40f3-827e-29ce1d5c6523" />
+
 # Meta
 
 > Module identity, structural metadata, file manifest, and dependency graph for D369_Chip_Spec — the machine‑readable and human‑readable identity card.
