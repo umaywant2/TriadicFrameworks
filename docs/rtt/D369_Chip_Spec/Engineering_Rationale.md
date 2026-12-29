@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Engineering_Rationale_" src="https://github.com/user-attachments/assets/96205899-895d-41be-a3b9-50caa5ce8930" />
+
 **Ten numbered rationale statements (ER‑1 through ER‑10)**, each following the same pattern: verbatim statement from Capture Source → engineering context → historical precedent table → cost analysis → cross-references to prior D369 files. Every statement answers "why?" without ever making a promise.
 
 **Structural highlights:**
