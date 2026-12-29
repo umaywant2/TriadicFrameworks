@@ -1,4 +1,4 @@
-<img width="672" height="1194" alt="rtt_D369_Chip_Spec" src="https://github.com/user-attachments/assets/ec9ce061-f71c-42a6-b1e5-0042a16dc420" />
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Capture_Source_" src="https://github.com/user-attachments/assets/4c003b03-415e-4e62-b4a8-56fdce91e0e6" />
 
 ## TFT/RTT/3D_9D Chip Spec
 ### minimal, non‑intrusive, contract‑bounded, and engineer‑respecting
@@ -1648,3 +1648,5 @@ It is ready to paste directly into the repo.
 - **ready to commit**  
 
 If you want, I can now generate **empty file stubs** for each file (with the canonical header already inserted) so you can paste them directly into GitHub without manually copying each header.
+
+<img width="672" height="1194" alt="rtt_D369_Chip_Spec" src="https://github.com/user-attachments/assets/ec9ce061-f71c-42a6-b1e5-0042a16dc420" />
