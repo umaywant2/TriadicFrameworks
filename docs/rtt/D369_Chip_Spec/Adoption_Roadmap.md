@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_D369_Chip_Spec_Adoption_Roadmap_" src="https://github.com/user-attachments/assets/95fa9ba7-4b20-4888-9ac2-e82b07173959" />
+
 # Adoption Roadmap
 
 > How D369 moves from specification to silicon — phased, minimal, and engineer‑respecting.
