@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_RTT_12_beta_plan_" src="https://github.com/user-attachments/assets/fb46ee42-b335-461c-afbd-21953567583f" />
+
 # 🔱 A Second‑Order Framework Built on RTT  
 
 What you’re sketching is essentially a **meta‑framework**:  
