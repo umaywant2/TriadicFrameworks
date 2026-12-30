@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_RTT_12_for_Colocation_" src="https://github.com/user-attachments/assets/94ffaa73-4e7d-4af6-aae0-39ebe1b6b4a1" />
+
 # RTT‑12 for Colocation Datacenters
 
 ## Overview
