@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_qmroot_dimensional_model_" src="https://github.com/user-attachments/assets/21f82085-3343-4f82-b8bc-ec8ac6f23fbb" />
+
 # **QMROOT Dimensional Model — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
