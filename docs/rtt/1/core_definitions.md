@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_core_definitions_" src="https://github.com/user-attachments/assets/41e54bf9-411f-4451-a1b2-de7a3f2ae1c2" />
+
 # **Core Definitions — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
