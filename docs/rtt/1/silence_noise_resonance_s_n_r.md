@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_silence_noise_resonance_s_n_r_" src="https://github.com/user-attachments/assets/29f1a60a-1840-485f-811a-30a5264ae65b" />
+
 # **Silence · Noise · Resonance (S‑N‑R) — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
