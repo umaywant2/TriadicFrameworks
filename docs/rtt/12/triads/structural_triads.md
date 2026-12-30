@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_triads_structural_triads_" src="https://github.com/user-attachments/assets/f552060a-c3d8-4601-907a-e2c538c623f6" />
+
 # 🧱 **RTT‑12 — Structural Triads**  
 ### *The foundational triadic forms underlying all harmonic layers*  
 *(Source: your active tab)*
