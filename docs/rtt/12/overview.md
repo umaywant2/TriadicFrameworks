@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_overview_" src="https://github.com/user-attachments/assets/e5a34002-8248-4874-9853-676887db4ee5" />
+
 # 🔺 **RTT‑12 Overview**  
 ### *The Harmonic Expansion of the Resonance–Time Triad*
 
