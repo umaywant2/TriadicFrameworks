@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="hephaestus_rtt2" src="https://github.com/user-attachments/assets/6ab14583-11f3-448f-abb6-95e5a0e64c9f" />
+<img width="1024" height="682" alt="rtt_2_RTT2_Extract_Minimal_" src="https://github.com/user-attachments/assets/9b53097b-2253-4854-a2b6-73cdd4d2151c" />
 
 # 🟣 **RTT/2 Extraction — Minimal Module Form**  
 ### *Structural Detection Layer — Distilled Canon Skeleton*
@@ -136,3 +136,5 @@ RTT/2 is the **detection backbone** of the canon.
 # 🟣 **RTT/2 Extraction is complete.**
 
 This is the *minimal skeleton* — the distilled geometry from which the true module identity will emerge.
+
+<img width="512" height="512" alt="hephaestus_rtt2" src="https://github.com/user-attachments/assets/6ab14583-11f3-448f-abb6-95e5a0e64c9f" />
