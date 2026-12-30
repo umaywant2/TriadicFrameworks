@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_examples_Example_02_Triadic_Inversion_" src="https://github.com/user-attachments/assets/bd512a10-8264-4f96-a84c-f8952775e9c5" />
+
 # ⭐ Example 02 — Triadic Inversion  
 
 ### The Sg↔Ns Flip • Resonance Invariance • Inversion Mechanics (v1.0)
