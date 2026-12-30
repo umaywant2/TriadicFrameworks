@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_validation_experimental_" src="https://github.com/user-attachments/assets/aec9b353-a9d1-426f-bef7-6d5d5b62145c" />
+
 # 🔬 **RTT‑12 — Experimental Validation**  
 ### *Empirical testing of the twelve‑layer harmonic framework*  
 *(Source: your active tab)*   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/validation/experimental.md)
