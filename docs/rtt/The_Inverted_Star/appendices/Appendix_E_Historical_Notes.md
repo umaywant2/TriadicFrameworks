@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_appendices_Appendix_E_Historical_Notes_" src="https://github.com/user-attachments/assets/e707d8d9-efc4-4232-b40b-9ff09ed86e26" />
+
 # ⭐ Appendix E — Historical Notes  
 
 ### Development History • Conceptual Evolution • Canon Formation (v1.0)
