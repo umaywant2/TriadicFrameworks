@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_dual_operator_system_engine_" src="https://github.com/user-attachments/assets/3ab5f4b3-d57d-40e4-8444-fcb3f448cfe4" />
+
 # **Dual Operator System Engine — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
