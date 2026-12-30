@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_resonance_time_principle_" src="https://github.com/user-attachments/assets/f8b86e9b-f378-4222-8688-10169c9009e0" />
+
 # 🕰️**Resonance‑Time Principle — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
