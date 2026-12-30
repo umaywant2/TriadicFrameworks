@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_resonant_time_triad_" src="https://github.com/user-attachments/assets/e9afe8a5-23b1-483b-b6b7-faab5749fbab" />
+
 # **Resonant‑Time Triad — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
