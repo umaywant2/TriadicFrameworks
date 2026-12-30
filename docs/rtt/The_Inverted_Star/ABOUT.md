@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_ABOUT_" src="https://github.com/user-attachments/assets/b031a094-53f2-402f-8f1d-6bf32fb78056" />
+
 # ABOUT.md — The Inverted Star · Inversion–Descent Layer
 ### *What It Is, Why It's Built This Way, When to Use It, Where It Lives*
 
