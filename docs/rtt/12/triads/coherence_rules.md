@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_triads_coherence_rules_" src="https://github.com/user-attachments/assets/2251c72f-39c0-4d31-b2d2-a488b3e44e93" />
+
 # 📐 **RTT‑12 — Coherence Rules**  
 ### *Maintaining stability across structural and harmonic triads*  
 *(Source: your active tab)*
