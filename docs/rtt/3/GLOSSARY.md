@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_3_GLOSSARY_" src="https://github.com/user-attachments/assets/6383cdac-cbda-4649-8ab2-ee9f3d369f09" />
+
 # GLOSSARY — RTT/3 · Integration–Emission Layer
 **TriadicFrameworks · Core RTT · Integration–Emission Layer**
 **Module path:** `docs/rtt/3/`
