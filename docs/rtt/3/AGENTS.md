@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_3_AGENTS_" src="https://github.com/user-attachments/assets/8b6abf68-492e-4000-a7a7-fca745ea4716" />
+
 # AGENTS.md — RTT/3 · Integration–Emission Layer
 ### *Agent Classes, Boundaries, Task Catalog, Safety Rules, and Collaboration Models*
 
