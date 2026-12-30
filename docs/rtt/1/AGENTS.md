@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_AGENTS_" src="https://github.com/user-attachments/assets/9bb0297a-6eb4-4b82-a501-392ee63f6aae" />
+
 # **AGENTS — RTT/1 · Canonical Agent Roles**  
 **TriadicFrameworks · Core RTT · Foundational Engine**
 
