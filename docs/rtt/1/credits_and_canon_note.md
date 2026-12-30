@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_credits_and_canon_note_" src="https://github.com/user-attachments/assets/56dc454c-4ee5-48b5-bf3b-7f0bd068c090" />
+
 # **Credits & Canon Note — RTT/1**  
 **TriadicFrameworks · Resonance‑Time Theory · Canonical Record**
 
