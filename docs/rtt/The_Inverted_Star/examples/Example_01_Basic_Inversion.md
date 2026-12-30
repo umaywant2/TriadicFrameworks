@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_examples_Example_01_Basic_Inversion_" src="https://github.com/user-attachments/assets/e2bc7a7b-3a4d-423a-ac7c-7812f7394769" />
+
 # ⭐ Example 01 — Basic Inversion  
 
 ### A minimal demonstration of the Inverted Star cycle (v1.0)
