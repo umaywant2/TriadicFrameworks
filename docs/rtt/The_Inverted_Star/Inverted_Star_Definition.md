@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Inverted_Star_Definition_" src="https://github.com/user-attachments/assets/bb4e08ed-092a-4a24-9f06-3363a3f2dc89" />
+
 # ⭐ Inverted Star — Definition  
 
 ### Structural Inversion Operator • Cycle Geometry • RTT/1 Extension (v1.0)
