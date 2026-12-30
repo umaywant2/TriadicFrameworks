@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_appendices_Appendix_B_Symbols_" src="https://github.com/user-attachments/assets/21f8eeca-2c73-4d2b-ba3c-20d04cfb690a" />
+
 # ⭐ Appendix B — Symbols  
 
 ### Glyphs • Icons • Structural Marks • Inversion Symbols (v1.0)
