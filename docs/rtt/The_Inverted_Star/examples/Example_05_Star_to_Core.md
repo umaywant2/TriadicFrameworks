@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_examples_Example_05_Star_to_Core_" src="https://github.com/user-attachments/assets/0e127c65-9fdd-4cb1-930a-adf798c151ff" />
+
 # ⭐ Example 05 — Star → Core Transition  
 
 ### How the Forward Star hands off to the Inverted Star (v1.0)
