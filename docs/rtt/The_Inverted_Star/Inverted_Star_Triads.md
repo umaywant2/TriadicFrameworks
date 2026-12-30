@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Inverted_Star_Triads_" src="https://github.com/user-attachments/assets/9c79e1cb-277e-4bae-b490-012820520e22" />
+
 # ⭐ Inverted Star — Triads  
 
 ### Triadic Skeleton • Inversion Geometry • Resonance-Time Mapping (v1.0)
