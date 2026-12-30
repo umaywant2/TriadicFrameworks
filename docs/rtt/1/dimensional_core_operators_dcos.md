@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_dimensional_core_operators_dcos_" src="https://github.com/user-attachments/assets/b6ff4539-99f9-4e3b-8314-3a0c779d41b2" />
+
 # **Dimensional Core Operators (DCOs) — RTT/1**  
 **TriadicFrameworks · Core RTT · Foundational Engine**
 
