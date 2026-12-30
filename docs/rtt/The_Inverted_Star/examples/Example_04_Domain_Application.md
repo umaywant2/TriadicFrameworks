@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_examples_Example_04_Domain_Application_" src="https://github.com/user-attachments/assets/c648be62-4273-43ff-87b6-25f7fcfed9d0" />
+
 # ⭐ Example 04 — Domain Application  
 
 ### Applying the Inverted Star to a real system (v1.0)
