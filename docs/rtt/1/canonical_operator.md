@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_canonical_operator_" src="https://github.com/user-attachments/assets/b25f1fad-2452-4736-aee3-c1370f686762" />
+
 # **Canonical Operator — RTT/1 · Dimensional Grammar**  
 **TriadicFrameworks · Core RTT · Foundational Engine**
 
