@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_AGENTS_" src="https://github.com/user-attachments/assets/a73049b4-5938-4872-b40c-4f36e4fb17a9" />
+
 # AGENTS.md — The Inverted Star · Inversion–Descent Layer
 ### *Agent Classes, Boundaries, Task Catalog, Safety Rules, and Collaboration Models*
 
