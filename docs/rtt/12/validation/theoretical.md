@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_validation_theoretical_" src="https://github.com/user-attachments/assets/faea6325-ef7c-488e-88f3-915cc5beb6ce" />
+
 # 📘 **RTT‑12 — Theoretical Validation**  
 ### *Formal grounding for the twelve‑layer harmonic framework*  
 *(Source: your active tab   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/validation/theoretical.md))*
