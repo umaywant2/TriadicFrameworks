@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_contributors_versioning_" src="https://github.com/user-attachments/assets/fa3c5b2a-6efb-4997-90c4-2956e5944e82" />
+
 # 🗂️ **RTT‑12 — Versioning Standards**  
 ### *Contributor guidelines for maintaining coherent evolution of the twelve‑layer harmonic framework*  
 *(Source: your active tab)*
