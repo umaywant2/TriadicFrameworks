@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_RTT_12_Energy_Sector_Full_" src="https://github.com/user-attachments/assets/d952e5d4-380b-463d-9988-1d674aa1300f" />
+
 ### High‑level table: Where RTT‑12/E plugs into global energy
 
 | Layer                         | Current challenge (global)                                                                 | What RTT‑12/E offers (conservative)                                      |
