@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_universe_statement_and_extension_hooks_" src="https://github.com/user-attachments/assets/c8746ab6-616d-4ec6-a5fe-ef1c634fac2e" />
+
 # **Universe Statement & Extension Hooks — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
