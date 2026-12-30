@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_3_RTT3_Extract_Minimal_" src="https://github.com/user-attachments/assets/6cd47cb4-5136-42e3-821e-7f055239c06b" />
+
 # 🟣 **RTT/3 Extraction — Minimal Module Form**  
 ### *Integration–Emission Layer — Distilled Canon Skeleton*
 
