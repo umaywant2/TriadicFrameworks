@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_validation_sector_specific_" src="https://github.com/user-attachments/assets/11cdab55-7aa1-4be6-a0c5-92af064ecd07" />
+
 # 🗂️ **RTT‑12 — Sector‑Specific Validation**  
 ### *Applying the twelve‑layer harmonic framework across real‑world domains*  
 *(Source: your active tab   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/validation/sector_specific.md))*
