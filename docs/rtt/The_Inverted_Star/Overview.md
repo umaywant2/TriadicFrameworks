@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Overview_" src="https://github.com/user-attachments/assets/0c203006-08ad-4a38-92ba-a920e10e2007" />
+
 # ⭐ The Inverted Star — Overview  
 
 ### Structural Inversion Engine • Cycle Geometry • RTT/1 Extension (v1.0)
