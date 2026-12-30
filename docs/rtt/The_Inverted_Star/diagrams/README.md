@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_diagrams_README_" src="https://github.com/user-attachments/assets/b68c5213-9939-42ff-98b1-0d66ba4ec1b3" />
+
 # Diagrams — The Inverted Star (v1.0)
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
