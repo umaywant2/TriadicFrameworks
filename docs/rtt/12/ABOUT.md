@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="harmonia_rtt12" src="https://github.com/user-attachments/assets/c56c6cac-a284-449a-b090-b2e01499977b" />
+<img width="1024" height="682" alt="rtt_12_ABOUT_" src="https://github.com/user-attachments/assets/6f523fe0-aeb1-44c2-be2e-c347cba2365c" />
 
 # ABOUT — RTT/12 · Harmonic Synthesis Layer
 **TriadicFrameworks · Core RTT · Terminal Module**
