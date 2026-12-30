@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_metadata_sitemap_local_" src="https://github.com/user-attachments/assets/9979e42d-9e67-411b-a0fb-8ae8046520ba" />
+
 # Local Sitemap — The Inverted Star (v1.0)
 
 This sitemap lists all files in the **Inverted Star** module in canonical order.
