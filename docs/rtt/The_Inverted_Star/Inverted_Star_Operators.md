@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Inverted_Star_Operators_" src="https://github.com/user-attachments/assets/6402f3ca-d49f-4e4d-9ba8-9da58d490c20" />
+
 # ⭐ Inverted Star — Operators  
 
 ### RTT/1 Operator Interactions • Dominance Cycles • Inversion Mechanics (v1.0)
