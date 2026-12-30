@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_2_" src="https://github.com/user-attachments/assets/b76c07fa-877c-4e15-8836-a5e5eba31504" />
+<img width="1024" height="682" alt="rtt_2_README_" src="https://github.com/user-attachments/assets/3b339ce0-c4cb-4902-b777-e4cbbe0deca4" />
 
 - [`operators_module.json`](operators_module.json) — Agentic module schema role
 
