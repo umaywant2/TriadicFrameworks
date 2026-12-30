@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_appendices_Appendix_A_Notation md_" src="https://github.com/user-attachments/assets/e3aade12-7a1f-44e2-9955-d1e5bd254fd5" />
+
 # ⭐ Appendix A — Notation  
 
 ### Symbols • Glyphs • Shorthand • Cycle Marks • Operator Notation (v1.0)
