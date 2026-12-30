@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Inverted_Star_Geometry_" src="https://github.com/user-attachments/assets/6b63ab52-8978-4100-b700-1c66b92bd6b0" />
+
 # ⭐ Inverted Star — Geometry  
 
 ### Symmetry • Axes • Rotations • Inversion Mechanics • Cycle Geometry (v1.0)
