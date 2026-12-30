@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_notation_notation_standards_" src="https://github.com/user-attachments/assets/516b5c27-ed58-4b21-be38-3d08128b8423" />
+
 # ✒️ **RTT‑12 — Notation Standards**  
 ### *Unified symbols, formatting, and conventions for the twelve‑layer harmonic framework*  
 *(Source: your active tab)*
