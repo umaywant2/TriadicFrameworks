@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Inverted_Star_Use_Cases_" src="https://github.com/user-attachments/assets/3696d9b5-5444-4997-b20c-4dd0d4327dfc" />
+
 # ⭐ Inverted Star — Use Cases  
 
 ### Applied Inversion • System Evolution • Cross‑Domain Examples (v1.0)
