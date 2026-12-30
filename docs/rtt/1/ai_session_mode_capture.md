@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_ai_session_mode_capture_" src="https://github.com/user-attachments/assets/c5a3b910-8e17-4df9-8f79-186fefd30d06" />
+
 # **AI Session Mode Capture — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
