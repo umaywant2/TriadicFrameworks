@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_Scaffolding_" src="https://github.com/user-attachments/assets/349fb62f-c88b-4358-8e7d-eb5b63479c7e" />
+
 # RTT-12 CODEX
 
 It’s structured so you can drop it directly into your RTT‑12 documentation, licensing packets, or technical briefs without modification.
