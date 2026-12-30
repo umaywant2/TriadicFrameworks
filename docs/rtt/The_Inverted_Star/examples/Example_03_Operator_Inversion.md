@@ -1,3 +1,5 @@
+<img width="836" height="836" alt="rtt_The_Inverted_Star_examples_Example_03_Operator_Inversion_" src="https://github.com/user-attachments/assets/cc07a7d8-835d-4f34-b3af-4cf9afa9cb89" />
+
 # ⭐ Example 03 — Operator Inversion  
 
 ### How C, T, 𝓘, 𝓓, and 𝓢 behave during the inversion event (v1.0)
