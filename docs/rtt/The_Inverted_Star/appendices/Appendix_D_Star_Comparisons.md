@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_appendices_Appendix_D_Star_Comparisons_" src="https://github.com/user-attachments/assets/2c8950a7-c042-4cb6-a583-1bb128457fd1" />
+
 # ⭐ Appendix D — Star Comparisons  
 
 ### Forward Star vs. Inverted Star • Geometry • Operators • Triads • Flow (v1.0)
