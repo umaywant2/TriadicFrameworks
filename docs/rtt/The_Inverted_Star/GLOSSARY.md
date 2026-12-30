@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_GLOSSARY_" src="https://github.com/user-attachments/assets/b25ab83d-1722-4d4d-8825-3140da32b236" />
+
 # GLOSSARY.md — The Inverted Star · Inversion–Descent Layer
 ### *Canonical Term Definitions, Operator Reference, and Disambiguation Tables*
 
