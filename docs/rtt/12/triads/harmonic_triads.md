@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_triads_harmonic_triads_" src="https://github.com/user-attachments/assets/28a05cb5-2e21-4bd4-b31d-b699d855bd58" />
+
 # 🎶 **RTT‑12 — Harmonic Triads**  
 ### *Triadic structures expressed in harmonic space*  
 *(Source: your active tab)*
