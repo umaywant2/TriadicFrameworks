@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_field_engine_set_and_s_n_r_" src="https://github.com/user-attachments/assets/f46f0fa9-f977-4517-bfde-b7abdc72a40f" />
+
 # **Field Engine — SET & S‑N‑R**  
 **TriadicFrameworks · Canonical Engine Layer**
 
