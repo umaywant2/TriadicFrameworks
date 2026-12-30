@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_rfcs_and_quicklinks_" src="https://github.com/user-attachments/assets/05808ccd-c61e-4ac1-97c4-71d7401da7f0" />
+
 # **RFCs & Quicklinks — RTT/1**  
 **TriadicFrameworks · Canonical Navigation Layer**
 
