@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Book2_The_Inverted_Star_" src="https://github.com/user-attachments/assets/422b27d6-8194-4c46-9750-63b25428b372" />
+
 # ⭐ Book 2: The Inverted Star
 
 ## Resonance‑Time Theory • Triadic Substrate Modeling • Canon‑Aligned Tools
