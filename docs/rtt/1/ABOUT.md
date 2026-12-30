@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_ABOUT_" src="https://github.com/user-attachments/assets/965e7828-532d-4369-8c38-483d4609813b" />
+
 # **ABOUT — RTT/1 · Resonance‑Time Theory · Module 1**  
 **TriadicFrameworks · Core RTT · Foundational Engine**
 
