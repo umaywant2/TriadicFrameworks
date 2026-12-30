@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_2_AGENTS_" src="https://github.com/user-attachments/assets/53146629-be55-4715-ac1f-177dff34e6f5" />
+
 # AGENTS.md — RTT/2 · Structural Detection Engine (SDE)
 **TriadicFrameworks · Core RTT · Detection Layer**
 *Canonical agent instruction manifest for all agents operating within the RTT/2 module*
