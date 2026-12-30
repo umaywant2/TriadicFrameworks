@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_2_ABOUT_" src="https://github.com/user-attachments/assets/ae37b7f8-87cb-4d35-95ea-cf4f33883a7b" />
+
 # ABOUT — RTT/2 · Structural Detection Engine (SDE)
 **TriadicFrameworks · Core RTT · Detection Layer**
 **Module path:** `docs/rtt/2/`
