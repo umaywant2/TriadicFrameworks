@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_examples_README_" src="https://github.com/user-attachments/assets/7e2099ba-40d7-4bc2-8ab7-80d681c94db0" />
+
 # Examples — The Inverted Star (v1.0)
 
 <div style="font-size: 0.8em; margin-bottom: 0.5rem;">
