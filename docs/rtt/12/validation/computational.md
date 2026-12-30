@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_validation_computational_" src="https://github.com/user-attachments/assets/95bf2317-f5df-44a7-8357-a5db477722a5" />
+
 # 💻 **RTT‑12 — Computational Validation**  
 ### *Simulating and modeling the twelve‑layer harmonic framework*  
 *(Source: your active tab)   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/validation/computational.md)*
