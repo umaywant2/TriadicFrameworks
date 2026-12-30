@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_harmonic_ladder_" src="https://github.com/user-attachments/assets/dc2e7cc8-b140-4416-afce-1500a1514c55" />
+
 # 🎼 **RTT‑12 Harmonic Ladder**  
 ### *The twelve‑step resonance progression*
 
