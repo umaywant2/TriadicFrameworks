@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_GLOSSARY_" src="https://github.com/user-attachments/assets/32e09ed1-c14d-4789-b4b4-733b9ee6ad2f" />
+
 # **GLOSSARY — RTT/1 · Resonance‑Time Theory · Module 1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
