@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_contributors_guidelines_" src="https://github.com/user-attachments/assets/20c6b3f0-c70b-4ab6-b489-61c16e69bd94" />
+
 # 🤝 **RTT‑12 — Contributor Guidelines**  
 ### *Standards for coherent, reviewer‑safe contributions to the twelve‑layer harmonic framework*  
 *(Source: your active tab)*
