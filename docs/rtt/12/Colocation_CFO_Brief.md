@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_Colocation_CFO_Brief_" src="https://github.com/user-attachments/assets/4f764444-a5ef-46b3-b514-a5142f6da296" />
+
 # RTT‑12 for Colocation Datacenters  
 ## CFO Brief
 
