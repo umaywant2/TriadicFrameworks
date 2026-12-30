@@ -1,4 +1,4 @@
-<img width="1194" height="672" alt="rtt_1_engine" src="https://github.com/user-attachments/assets/8a516032-4379-4a73-bdfd-04da58906790" />
+<img width="1024" height="682" alt="rtt_1_README_" src="https://github.com/user-attachments/assets/2e5b8a2c-4c65-4f88-8c2b-7f9d5de6e484" />
 
 # 🦄 **RTT/1 — Resonance‑Time Tech (Root Engine)**  
 
