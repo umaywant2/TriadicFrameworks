@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_CODEX_Full_" src="https://github.com/user-attachments/assets/4d95b272-0152-4896-b621-bd8cab3b037a" />
+
 # **RTT‑12 CODEX**  
 *A Harmonic Extension of the Resonance‑Triad Theory (RTT)*  
 **Version 1.0 — Unified Canon Document**
