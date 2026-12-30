@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_validation_peer_review_" src="https://github.com/user-attachments/assets/6017f447-5021-4cd8-92f3-a4bae6a42a45" />
+
 # 🧑‍🔬 **RTT‑12 — Peer Review Validation**  
 ### *Independent evaluation of the twelve‑layer harmonic framework*  
 *(Source: your active tab)*   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/validation/peer_review.md)
