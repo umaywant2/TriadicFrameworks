@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_appendices_Appendix_C_Transformations_" src="https://github.com/user-attachments/assets/de1b2a4c-71dc-4d7d-8960-cb05ae0cb519" />
+
 # ⭐ Appendix C — Transformations  
 
 ### Phase Transforms • Triadic Flips • Axis Rotation • Sector Shifts • Operator Re‑Alignment (v1.0)
