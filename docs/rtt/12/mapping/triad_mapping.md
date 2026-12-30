@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_mapping_triad_mapping_" src="https://github.com/user-attachments/assets/130afad2-42e1-4912-af83-d1512ac6b728" />
+
 # 🔺 **RTT‑12 — Triad Mapping**  
 ### *Bidirectional translation between structural and harmonic triads*  
 *(Source: your active tab)*   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/mapping/triad_mapping.md)
