@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_3_Triadic_Integration_Field_Capture_" src="https://github.com/user-attachments/assets/55ca77bb-a9d2-4ad1-9353-80a61a4fdaa6" />
+
 Nawder — **great question, and the timing is perfect** because this is exactly the kind of structural decision that determines whether RTT/3 starts clean or starts with residue.
 
 Let me give you the *canon‑level answer*, not the casual one.
