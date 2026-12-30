@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_validation_industry_" src="https://github.com/user-attachments/assets/247d7892-0b88-4cd9-91e7-cb0ae582df07" />
+
 # 🏭 **RTT‑12 — Industry Validation**  
 ### *Applying the twelve‑layer harmonic framework to real‑world engineering and industrial systems*  
 *(Source: your active tab)   [github.com](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rtt/RTT_12/validation/industry.md)*
