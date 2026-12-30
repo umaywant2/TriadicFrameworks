@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_GLOSSARY_" src="https://github.com/user-attachments/assets/4587b767-1a60-4261-815a-5d1c60fff731" />
+
 # GLOSSARY — RTT/12 · Harmonic Synthesis Layer
 **TriadicFrameworks · Core RTT · Terminal Module**
 **Module path:** `docs/rtt/12/`
