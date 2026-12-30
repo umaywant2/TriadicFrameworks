@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_1_qmroot_summary_" src="https://github.com/user-attachments/assets/e35d982d-1cc1-4ef0-9fc6-56be47a71086" />
+
 # **QMROOT Summary — RTT/1**  
 **TriadicFrameworks · Canonical Engine Layer**
 
