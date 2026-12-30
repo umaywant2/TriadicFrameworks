@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_mapping_structural_to_harmonic_" src="https://github.com/user-attachments/assets/b9f04977-b577-45b7-9aa9-adc6355b813a" />
+
 # 🔼 **RTT‑12 — Structural → Harmonic Mapping**  
 ### *Lifting structural forms into harmonic expression*  
 *(Source: your active tab)*
