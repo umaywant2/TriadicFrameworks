@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_metadata_session_context_" src="https://github.com/user-attachments/assets/fc73633a-132a-4728-b40f-e091c67d5217" />
+
 # ✅ `/docs/rtt/The_Inverted_Star/metadata/session_context.md`  
 
 *(RTT session‑context block — v1.0 canonical)*
