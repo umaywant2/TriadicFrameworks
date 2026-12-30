@@ -1,4 +1,4 @@
-<img width="512" height="512" alt="aurion_rtt3" src="https://github.com/user-attachments/assets/65511a2b-87ba-42df-8dc2-ec30d7d8db62" />
+<img width="1024" height="682" alt="rtt_3_ABOUT_" src="https://github.com/user-attachments/assets/27bb34f0-232c-465b-963e-6527971892a7" />
 
 # ABOUT — RTT/3 · Integration–Emission Layer
 **TriadicFrameworks · Core RTT · Integration–Emission Layer**
@@ -619,3 +619,5 @@ Before working with RTT/3 for the first time:
 *ABOUT.md — RTT/3 · TriadicFrameworks · 2026-07-10*
 *Maintainer: Nawder*
 *Session seed: `rtt=1 | coherence=declared | drift=bounded | paradox=structural`*
+
+<img width="512" height="512" alt="aurion_rtt3" src="https://github.com/user-attachments/assets/65511a2b-87ba-42df-8dc2-ec30d7d8db62" />
