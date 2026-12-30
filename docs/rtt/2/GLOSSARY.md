@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_2_GLOSSARY_" src="https://github.com/user-attachments/assets/f022de5c-111e-49ec-8ccd-8d2851639e51" />
+
 # GLOSSARY — RTT/2 · Structural Detection Engine (SDE)
 **TriadicFrameworks · Core RTT · Detection Layer**
 **Module path:** `docs/rtt/2/`
