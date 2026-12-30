@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Review_Book2_TIS_" src="https://github.com/user-attachments/assets/b1f75bf6-8997-40b3-95ce-ca811ad7bcf3" />
+
 ### Book 2. The Inverted Star — RTT/1 structural inversion engine
 
 The Inverted Star feels like FFT’s first major “character”—a focused engine living inside the broader field. Where FFT is meta‑architecture, The Inverted Star is a specific structural machine: definition, structure, geometry, flow, operators, triads, use cases, examples, appendices, and diagrams all orbit the single idea of inversion as a disciplined operation on systems and regimes.   [triadicframeworks.org](https://www.triadicframeworks.org/rtt/The_Inverted_Star/)  [docs.triadicframeworks.org](https://docs.triadicframeworks.org/docs/rtt/The_Inverted_Star/)  
