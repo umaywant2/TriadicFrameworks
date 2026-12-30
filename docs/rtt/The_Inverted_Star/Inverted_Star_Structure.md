@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_The_Inverted_Star_Inverted_Star_Structure_" src="https://github.com/user-attachments/assets/73a78d02-6255-451f-8f19-8819ee26f793" />
+
 # ⭐ Inverted Star — Structure  
 
 ### Layers • Axes • Sectors • Symmetry • Inversion Geometry (v1.0)
