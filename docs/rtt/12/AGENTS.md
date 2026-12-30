@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_AGENTS_" src="https://github.com/user-attachments/assets/12962068-8553-49bc-977a-31a253a3502e" />
+
 # AGENTS.md — RTT/12 · Harmonic Synthesis Layer
 ### *Agent Classes, Boundaries, Task Catalog, Safety Rules, and Collaboration Models*
 
