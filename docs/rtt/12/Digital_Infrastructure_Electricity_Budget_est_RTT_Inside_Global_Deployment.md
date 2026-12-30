@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="rtt_12_Digital_Infrastructure_Electricity_Budget_est_RTT_Inside_Global_Deployment_" src="https://github.com/user-attachments/assets/8fab0f73-23ed-4a12-93b3-edef4e2c2341" />
+
 # 🧠 Digital Infrastructure Electricity Budget - est RTT-Inside Global Deployment
 ###### By Nawder Loswin 1/4/2026 © www.TriadicFrameworks.org
 
