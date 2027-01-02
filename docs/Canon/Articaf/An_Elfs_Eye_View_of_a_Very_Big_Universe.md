@@ -1,3 +1,5 @@
+<img width="1024" height="682" alt="Canon_Articaf_An_Elfs_Eye_View_of_a_Very_Big_Universe_" src="https://github.com/user-attachments/assets/5335b50c-eeaa-461c-91f5-a788c5a4f248" />
+
 # An Elf’s-Eye View of a Very Big Universe
 
 ### A TriadicFrameworks Canon Interview
